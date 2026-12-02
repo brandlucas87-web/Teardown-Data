@@ -1,0 +1,120 @@
+<prefab version="1.6.0">
+	<group name="instance=player/player_gina_campbell.xml">
+		<group prop0="texture=12 0.5" prop1="density=4.000000">
+			<animator name="animator" file="playeranims_gina_campbell.bin">
+				<body name="Bip001" tags="bone=Bip001 Bip001 nomerge" pos="0.000000 0.875000 -0.075000" rot="-90.000000 -90.000000 0.000000" dynamic="false">
+					<body name="pelvis" tags="bone=pelvis pelvis nomerge" pos="0.000000 0.000000 0.000000" rot="-90.000000 -89.999992 0.000000" dynamic="false">
+						<vox tags="unbreakable nocull bone" pos="-0.075000 0.025000 -0.025000" rot="-90.000023 -90.000008 0.000010" file="player/player_gina_campbell.vox" object="pelvis" scale="0.5"/>
+						<joint tags="bone" type="ball" size="0.1"/>
+						<body name="stomach" tags="bone=stomach stomach nomerge" pos="0.150000 -0.000000 -0.000000" rot="0.000000 0.000000 -0.000000" dynamic="false">
+							<vox tags="unbreakable nocull noproxyshape" pos="0.000000 0.150000 -0.000000" rot="-90.000023 -90.000008 0.000010" file="player/player_gina_campbell.vox" object="belt_buckle" scale="0.5"/>
+							<vox tags="unbreakable nocull bone" pos="-0.025000 0.025000 -0.025000" rot="-90.000023 -90.000008 0.000010" file="player/player_gina_campbell.vox" object="stomach" scale="0.5"/>
+							<joint tags="bone" rot="0.0 90 0" type="cone" rotstrength="0.00001" rotspring="0.005" limits="30 10" iklimits="60 20"/>
+							<body name="chest" tags="bone=chest chest nomerge" pos="0.100000 -0.000220 -0.000000" rot="-0.000000 0.000000 0.000000" dynamic="false">
+								<vox tags="unbreakable nocull noproxyshape" pos="0.150000 0.137720 0.050000" rot="-90.000023 -90.000008 0.000010" file="player/player_gina_campbell.vox" object="badge" scale="0.5"/>
+								<vox tags="unbreakable nocull bone" pos="-0.025000 0.025220 -0.025000" rot="-90.000023 -90.000008 0.000010" file="player/player_gina_campbell.vox" object="chest" scale="0.5"/>
+								<joint tags="bone" rot="0.0 90 0" type="cone" rotstrength="0.00001" rotspring="0.005" limits="30 10" iklimits="60 20"/>
+								<body name="neck" tags="bone=neck neck nomerge" pos="0.275000 -0.024780 0.000000" rot="-0.000000 -0.000000 0.000000" dynamic="false">
+									<vox tags="unbreakable nocull bone" pos="0.0 0.0 0.0" rot="-90.000023 -90.000008 0.000010" density="6" file="player/player_gina_campbell.vox" object="neck" scale="0.5"/>
+									<joint tags="bone" rot="0.0 90 0" type="cone" rotstrength="0.0002" rotspring="0.005" limits="20 5" iklimits="50 30"/>
+									<body name="head" tags="bone=head head nomerge" pos="0.125000 0.000000 -0.000000" rot="-0.000000 -0.000000 0.000000" dynamic="false">
+										<vox tags="unbreakable nocull bone" pos="-0.025 0.025 -0.025" rot="-90.000023 -90.000008 0.000010" density="0.8" file="player/player_gina_campbell.vox" object="head" scale="0.5"/>
+										<joint tags="bone" rot="-90.0 180.0 70.0" type="cone" rotstrength="0.0002" rotspring="0.005" limits="30 15" iklimits="60 45"/>
+										<group name="ponytail" pos="0.05 -0.1 -0.0" rot="0.0 0.0 90.0">
+											<joint name="joint_ponytail_01" tags="attachment" pos="0.0 0.0 0.0" rot="0.0 270.0 -90.0" type="cone" size="0.075" rotstrength="0.000001" rotspring="0.1" limits="35 5">
+												<vox tags="attachment unbreakable nocull noproxyshape" pos="-0.025 -0.025 0.1" rot="0.0 270.0 90.0" texture="0 0" collide="false" prop="true" file="player/player_gina_campbell.vox" object="ponytail_01" scale="0.5"/>
+												<joint name="joint_ponytail_02" tags="attachment" pos="0.0 0.0 0.075" rot="0.0 0.0 0.0" type="cone" size="0.05" rotspring="0.01" limits="22.5 10">
+													<vox tags="attachment unbreakable nocull noproxyshape" pos="-0.025 -0.025 0.15" rot="0.0 270.0 90.0" texture="0 0" collide="false" prop="true" file="player/player_gina_campbell.vox" object="ponytail_02" scale="0.5"/>
+													<joint name="joint_ponytail_03" tags="attachment" pos="0.0 0.0 0.125" rot="0.0 0.0 0.0" type="cone" size="0.05" rotspring="0.0001" limits="15 10">
+														<vox tags="attachment unbreakable nocull noproxyshape" pos="-0.025 -0.025 0.15" rot="0.0 270.0 90.0" texture="0 0" collide="false" prop="true" file="player/player_gina_campbell.vox" object="ponytail_03" scale="0.5"/>
+													</joint>
+												</joint>
+											</joint>
+										</group>
+										<location name="ik_head" tags="name=ik_head" pos="0.175 0.075 0.0" rot="0.0 180.0 90.0"/>
+									</body>
+								</body>
+								<body name="shoulder_l" tags="bone=shoulder_l shoulder_l nomerge" pos="0.275000 -0.024780 0.075000" rot="179.954376 -89.999992 0.000000" dynamic="false">
+									<vox tags="unbreakable nocull bone" pos="0.050000 0.000040 -0.050000" rot="90.045616 0.000011 -0.000011" file="player/player_gina_campbell.vox" object="shoulder_l" scale="0.5"/>
+									<joint tags="bone" rot="90.0 0.0 80.0" type="cone" rotstrength="0.0002" rotspring="0.01" limits="15 5" iklimits="30 5"/>
+									<body name="arm_upper_l" tags="bone=arm_upper_l arm_upper_l nomerge" pos="0.125000 -0.000000 0.000000" rot="0.045631 -0.000015 0.019787" dynamic="false">
+										<vox tags="unbreakable nocull bone" pos="0.125000 -0.000043 -0.050000" rot="89.999985 0.000011 -0.019798" file="player/player_gina_campbell.vox" object="arm_upper_l" scale="0.5"/>
+										<joint tags="bone" rot="45.0 90.0 45.0" type="cone" rotstrength="0.00001" rotspring="0.01" limits="90 15" iklimits="120 90"/>
+										<body name="arm_lower_l" tags="bone=arm_lower_l arm_lower_l nomerge" pos="0.300000 0.000000 -0.000000" rot="-0.000000 0.000000 -0.059354" dynamic="false">
+											<vox tags="unbreakable nocull noproxyshape" pos="0.000017 -0.025104 -0.075000" rot="89.999992 0.000011 0.039556" file="player/player_gina_campbell.vox" object="arm_cuff_l" scale="0.5"/>
+											<vox tags="unbreakable nocull bone selfcollide" pos="0.075 0.0 -0.025" rot="89.999992 0.000011 0.039556" file="player/player_gina_campbell.vox" object="arm_lower_l" scale="0.5"/>
+											<joint tags="bone" rot="180 0 0" type="hinge" size="0.05" rotstrength="0.00001" rotspring="0.0001" limits="0 150"/>
+											<body name="hand_l" tags="bone=hand_l hand_l nomerge" pos="0.225000 0.000000 0.000000" rot="-90.000015 0.000001 0.039571" dynamic="false">
+												<vox tags="unbreakable nocull bone selfcollide" pos="0.05 0.075 0.0" rot="180.000000 0.000014 0.000009" file="player/player_gina_campbell.vox" object="hand_l" scale="0.5"/>
+												<joint tags="bone" rot="0.0 90.0 90.0" type="cone" rotstrength="0.00001" rotspring="0.005" limits="30 10" iklimits="60 90"/>
+												<location name="ik_hand_l" tags="name=ik_hand_l" pos="0.075 0.05 0.0" rot="-90.0 0.0 0.0"/>
+											</body>
+										</body>
+									</body>
+								</body>
+								<body name="shoulder_r" tags="bone=shoulder_r shoulder_r nomerge" pos="0.275000 -0.024780 -0.075000" rot="-179.954376 89.999992 0.000000" dynamic="false">
+									<vox tags="unbreakable nocull bone" pos="0.100000 0.000040 0.050000" rot="90.045616 180.000000 -0.000014" file="player/player_gina_campbell.vox" object="shoulder_r" scale="0.5"/>
+									<joint tags="bone" rot="90.0 0.0 80.0" type="cone" rotstrength="0.0002" rotspring="0.01" limits="15 5" iklimits="30 5"/>
+									<body name="arm_upper_r" tags="bone=arm_upper_r arm_upper_r nomerge" pos="0.125000 -0.000000 0.000000" rot="-0.045616 0.000036 0.019767" dynamic="false">
+										<vox tags="unbreakable nocull bone" pos="0.175000 -0.000060 0.050000" rot="89.999992 179.999969 0.019753" file="player/player_gina_campbell.vox" object="arm_upper_r" scale="0.5"/>
+										<joint tags="bone" rot="45.0 90.0 -45" type="cone" rotstrength="0.00001" rotspring="0.01" limits="90 15" iklimits="120 90"/>
+										<body name="arm_lower_r" tags="bone=arm_lower_r arm_lower_r nomerge" pos="0.300000 0.000000 0.000000" rot="0.000000 -0.000000 -0.059354" dynamic="false">
+											<vox tags="unbreakable nocull noproxyshape" pos="0.000017 -0.025103 0.075000" rot="90.000000 179.999969 -0.039601" file="player/player_gina_campbell.vox" object="arm_cuff_r" scale="0.5"/>
+											<vox tags="unbreakable nocull bone selfcollide" pos="0.125 0.0 0.025" rot="90.000000 179.999969 -0.039601" file="player/player_gina_campbell.vox" object="arm_lower_r" scale="0.5"/>
+											<joint tags="bone" rot="180 0 0" type="hinge" size="0.05" rotstrength="0.00001" rotspring="0.0001" limits="0 150"/>
+											<body name="hand_r" tags="bone=hand_r hand_r nomerge" pos="0.225000 0.000000 0.000000" rot="90.000015 0.000002 0.039587" dynamic="false">
+												<vox tags="unbreakable nocull bone selfcollide" pos="0.1 0.075 0.0" rot="-180.000000 -180.000000 -0.000034" file="player/player_gina_campbell.vox" object="hand_r" scale="0.5"/>
+												<joint tags="bone" rot="0.0 90.0 0.0" type="cone" rotstrength="0.00001" rotspring="0.005" limits="30 10" iklimits="60 90"/>
+												<location name="ik_hand_r" tags="name=ik_hand_r" pos="0.075 0.05 -0.0" rot="90.0 0.0 0.0"/>
+											</body>
+										</body>
+									</body>
+								</body>
+							</body>
+						</body>
+						<body name="leg_upper_l" tags="bone=leg_upper_l leg_upper_l nomerge" pos="-0.000000 0.000000 0.100000" rot="0.000010 180.000000 0.000112" dynamic="false">
+							<vox tags="unbreakable nocull bone" pos="0.425000 0.024999 0.025000" rot="-89.999916 90.000000 -0.000003" file="player/player_gina_campbell.vox" object="leg_upper_l" scale="0.5"/>
+							<joint tags="bone" rot="-30.0 120.0 0.0" type="cone" rotstrength="0.00001" rotspring="0.005" limits="45 10" iklimits="120 45"/>
+							<joint name="joint_purse" tags="attachment" pos="0.125 -0.002 -0.075" rot="-180.0 0.0 -1.0" type="hinge" size="0.05" rotstrength="0.00001" rotspring="0.25" collide="false" limits="-60 60">
+								<vox tags="attachment unbreakable nocull noproxyshape" pos="0.14951 -0.02961 -0.0" rot="89.0 -90.0 0.0" density="1" collide="false" prop="true" file="player/player_gina_campbell.vox" object="purse_l" scale="0.5"/>
+							</joint>
+							<body name="leg_lower_l" tags="bone=leg_lower_l leg_lower_l nomerge" pos="0.400000 -0.000000 0.000000" rot="0.000000 -0.000000 -3.814592" dynamic="false">
+								<vox tags="unbreakable nocull noproxyshape" pos="0.172949 0.036586 0.025000" rot="-93.814507 90.000000 0.000002" file="player/player_gina_campbell.vox" object="boot_cuff_l" scale="0.5"/>
+								<vox tags="unbreakable nocull bone" pos="0.424058 0.028273 0.000000" rot="-93.814507 90.000000 0.000002" file="player/player_gina_campbell.vox" object="leg_lower_l" scale="0.5"/>
+								<joint tags="bone" rot="180 0 0" type="hinge" size="0.05" rotstrength="0.00001" rotspring="0.0001" limits="0 110"/>
+								<body name="foot_l" tags="bone=foot_l foot_l nomerge" pos="0.375832 0.000000 0.000000" rot="-0.000011 0.000010 3.814482" dynamic="false">
+									<vox tags="unbreakable nocull bone selfcollide" pos="0.1 0.075 0.0" rot="-90.000031 90.000000 0.000010" file="player/player_gina_campbell.vox" object="foot_l" scale="0.5"/>
+									<joint tags="bone" rot="-90.0 0.0 -90.0" type="cone" rotstrength="0.00001" rotspring="0.005" limits="30 10" iklimits="45 10"/>
+									<location name="ik_foot_l" tags="name=ik_foot_l" pos="0.1 0.025 0.0" rot="0.0 0.0 90.0"/>
+									<body name="toes_l" tags="bone=toes_l toes_l nomerge" pos="0.100000 0.124997 0.000000" rot="0.000000 -0.000003 90.000000" dynamic="false">
+										<vox tags="unbreakable nocull bone" pos="0.050005 0.000000 0.000000" rot="-0.000017 89.999992 -0.000017" file="player/player_gina_campbell.vox" object="toes_l" scale="0.5"/>
+										<joint tags="bone" rot="0.0 0.0 0.0" type="hinge" size="0.05" rotstrength="0.001" rotspring="0.01" limits="-10 30"/>
+									</body>
+								</body>
+							</body>
+						</body>
+						<body name="leg_upper_r" tags="bone=leg_upper_r leg_upper_r nomerge" pos="0.000000 -0.000000 -0.100000" rot="0.000010 180.000000 -0.000119" dynamic="false">
+							<vox tags="unbreakable nocull bone" pos="0.425000 0.025001 0.025000" rot="-90.000145 90.000000 0.000000" file="player/player_gina_campbell.vox" object="leg_upper_r" scale="0.5"/>
+							<joint tags="bone" rot="-30.0 60.0 0.0" type="cone" rotstrength="0.00001" rotspring="0.005" limits="45 10" iklimits="120 45"/>
+							<body name="leg_lower_r" tags="bone=leg_lower_r leg_lower_r nomerge" pos="0.400000 -0.000000 -0.000000" rot="-0.000000 0.000000 -3.813363" dynamic="false">
+								<vox tags="unbreakable nocull noproxyshape" pos="0.172950 0.036585 0.025000" rot="-93.813507 90.000000 0.000000" file="player/player_gina_campbell.vox" object="boot_cuff_r" scale="0.5"/>
+								<vox tags="unbreakable nocull bone" pos="0.424059 0.028267 0.000000" rot="-93.813507 90.000000 0.000000" file="player/player_gina_campbell.vox" object="leg_lower_r" scale="0.5"/>
+								<joint tags="bone" rot="180 0 0" type="hinge" size="0.05" rotstrength="0.00001" rotspring="0.0001" limits="0 110"/>
+								<body name="foot_r" tags="bone=foot_r foot_r nomerge" pos="0.375832 -0.000000 -0.000000" rot="0.000000 0.000002 3.813485" dynamic="false">
+									<vox tags="unbreakable nocull bone selfcollide" pos="0.1 0.075 0.0" rot="-90.000038 90.000000 0.000003" file="player/player_gina_campbell.vox" object="foot_r" scale="0.5"/>
+									<joint tags="bone" rot="-90.0 0.0 -90.0" type="cone" rotstrength="0.00001" rotspring="0.005" limits="30 10" iklimits="45 10"/>
+									<location name="ik_foot_r" tags="name=ik_foot_r" pos="0.1 0.025 0.0" rot="0.0 0.0 90.0"/>
+									<body name="toes_r" tags="bone=toes_r toes_r nomerge" pos="0.100000 0.124997 -0.000000" rot="0.000000 -0.000027 90.000000" dynamic="false">
+										<vox tags="unbreakable nocull bone" pos="0.050000 0.000000 0.000000" rot="-0.000010 89.999992 0.000000" file="player/player_gina_campbell.vox" object="toes_r" scale="0.5"/>
+										<joint tags="bone" rot="0.0 0.0 0.0" type="hinge" size="0.05" rotstrength="0.001" rotspring="0.01" limits="-10 30"/>
+									</body>
+								</body>
+							</body>
+						</body>
+					</body>
+				</body>
+			</animator>
+		</group>
+	</group>
+</prefab>
+

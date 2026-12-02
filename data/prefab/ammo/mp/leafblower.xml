@@ -1,0 +1,11 @@
+<prefab version="2.0.0">
+	<group name="instance=ammo/mp/leafblower.xml" pos="-0.2 0.0 5.1" rot="0.0 0.0 0.0">
+		<body tags="mp-builtin-ammo unbreakable tool=leafblower interact=loc@PICK_UP" pos="0.0 0.5 0.0" dynamic="true" desc="loc@TOOL_NAME_LEAF_BLOWER">
+			<vox tags="nocull" pos="0.0 -0.5 0.0" rot="0.0 0.0 0.0" file="prop/toolcrate_open.vox" object="small_rarity-low">
+				<light pos="0.0 1.7 0.0"/>
+			</vox>
+			<vox tags="nocull" pos="-0.18 0.31 -0.04" rot="70.9 -134.60001 14.5" collide="false" file="tool/leafblower.vox" scale="0.7"/>
+		</body>
+	</group>
+</prefab>
+

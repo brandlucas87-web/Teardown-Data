@@ -1,0 +1,14 @@
+<prefab version="2.0.0">
+	<group name="instance=ammo/mp/gun.xml" pos="1.2 0.0 3.5" rot="0.0 0.0 0.0">
+		<body tags="mp-builtin-ammo unbreakable tool=gun amount=15 interact=loc@PICK_UP" pos="0.0 0.5 0.0" dynamic="true" desc="loc@TOOL_NAME_GUN">
+			<compound tags="nocull" pos="0.0 -0.5 0.0">
+				<vox pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="prop/toolcrate_open.vox" object="small_rarity-medium">
+					<light pos="0.0 1.7 0.0"/>
+				</vox>
+				<vox pos="0.0 0.2 0.0" rot="0.0 0.0 0.0" file="prop/toolcrate_open.vox" object="packing-peanuts"/>
+			</compound>
+			<vox tags="nocull" pos="-0.08 0.16 -0.04" rot="30.1 -134.0 34.2" collide="false" file="tool/gun.vox" scale="0.7"/>
+		</body>
+	</group>
+</prefab>
+

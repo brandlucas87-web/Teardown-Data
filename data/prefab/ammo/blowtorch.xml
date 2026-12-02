@@ -1,0 +1,11 @@
+<prefab version="1.5.4">
+	<group name="instance=ammo/blowtorch.xml" pos="-4.9 3.0 4.1" rot="0.0 0.0 0.0">
+		<script pos="0.0 0.0 0.1" rot="0.0 0.0 0.0" file="ammo.lua" param0="tool=blowtorch" param1="amount=60">
+			<body tags="ammo unbreakable" pos="-0.03 0.6 -0.02" rot="0.0 0.0 0.0" dynamic="true">
+				<vox pos="0.03 -0.6 0.02" file="prop/toolcrate_open.vox" object="small"/>
+				<vox pos="0.26 -0.087 0.086" rot="68.8 133.2 -49.3" file="tool/blowtorch.vox" scale=".5"/>
+			</body>
+		</script>
+	</group>
+</prefab>
+
