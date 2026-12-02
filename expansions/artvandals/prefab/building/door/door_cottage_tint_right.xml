@@ -1,0 +1,15 @@
+<prefab version="1.2.0">
+	<group name="instance=MOD/prefab/building/door/door_cottage_tint_right.xml" pos="-114.597 7.8 69.001" rot="0.0 -169.0 0.0">
+		<voxbox name="hole" pos="-0.5 0.1 -0.8" rot="0.0 0.0 0.0" size="16 25 9" brush="hole"/>
+		<vox pos="0.3 0.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/insert/doors_cottages_01.vox" object="door_frame_back_01">
+			<vox pos="-0.0 0.0 0.5" file="MOD/vox/insert/doors_cottages_01.vox" object="door_frame_front_01"/>
+			<compound name="tinted compunded door blade" pos="0.05 0.25 0.3" rot="0.0 -180.0 0.0" prop="true">
+				<vox pos="0.0 0.3 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/insert/doors_cottages_01.vox" object="door_metal_tint"/>
+				<vox pos="0.0 0.0 0.1" prop="true" file="MOD/vox/insert/doors_cottages_01.vox" object="door_blade_tint" color="0.66 0.62 0.55"/>
+			</compound>
+			<joint pos="0.55 1.95 0.3" rot="0.0 0.0 0.0" size="0.15" rotstrength="0.005" rotspring="0" collide="true" sound="true"/>
+			<joint pos="0.55 0.65 0.3" rot="0.0 0.0 0.0" size="0.15" rotstrength="0.005" rotspring="0" collide="true" sound="true"/>
+		</vox>
+	</group>
+</prefab>
+

@@ -1,0 +1,8 @@
+<prefab version="3">
+	<group id_="1593211904" open_="true" pos="3.5 4.6 -1.1">
+		<voxbox id_="326782432" open_="true" pos="0.1 -0.5 -1.2" rot="0.0 -90.0 0.0" size="25 5 3" brush="MOD/vox/light/hanglight_clean.vox">
+			<light id_="216806320" pos="1.25 0.0 0.15" rot="90.0 0.0 0.0" type="area" scale="5" size="2.3 .3" reach="10"/>
+		</voxbox>
+	</group>
+</prefab>
+

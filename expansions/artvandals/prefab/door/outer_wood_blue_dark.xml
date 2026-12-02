@@ -1,0 +1,11 @@
+<group id_="1232152064" open_="true" name="instance=MOD/prefab/door/outer_wood_dark_blue.xml" pos="9.4 0.2 3.4" rot="0.0 90.0 0.0">
+	<group id_="1205084032" open_="true" rot="0 180 0">
+		<vox id_="271859904" pos="0.0 -0.1 0.0" rot="0.0 0.0 0.0" file="MOD/vox/building/door/outer_wood_regular_blue_dark.vox" object="frame_front"/>
+		<vox id_="898618944" pos="0.0 0.0 0.4" rot="0.0 0.0 0.0" file="MOD/vox/building/door/outer_wood_regular_blue_dark.vox" object="frame_back"/>
+		<vox id_="2071457280" open_="true" pos="0.0 0.1 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/building/door/outer_wood_regular_blue_dark.vox" object="blade">
+			<joint id_="864865856" pos="-0.6 2.1 -0.1" rot="0.0 0.0 0.0" rotstrength="0.005" rotspring="0"/>
+			<joint id_="718908288" pos="-0.6 0.4 -0.1" rot="0.0 0.0 0.0" rotstrength="0.005" rotspring="0"/>
+		</vox>
+	</group>
+</group>
+

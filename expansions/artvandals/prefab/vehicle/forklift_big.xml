@@ -1,0 +1,50 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/vehicle/forklift_big.xml" pos="-52.9 -12.9 -149.8" rot="0.0 -150.0 -5.0">
+		<vehicle tags="forklift reversebeep" pos="0.0 0.0 -0.2" rot="0.0 0.0 0.0" driven="false" sound="forklift 0.8" spring="2" topspeed="15" acceleration="1" strength="7" antispin="0" difflock="0.5" friction="1.5">
+			<body pos="-0.05 0.4 0.05" rot="0.0 0.0 0.0" dynamic="true">
+				<vox pos="0.05 -0.3 0.15" rot="0 180 0" density="5" strength="6" file="MOD/vox/vehicle/forklift_big.vox" object="body">
+					<light pos="1.3 2.35 2.0" rot="0.0 0.0 0.0" type="cone" color="1 .9 .8" scale="15" angle="90" penumbra="30" size="0.1" unshadowed="0.2" glare="0.4"/>
+					<light pos="-1.2 2.35 2.0" rot="0.0 0.0 0.0" type="cone" color="1 .9 .8" scale="15" angle="90" penumbra="30" size="0.1" unshadowed="0.2" glare="0.4"/>
+					<light pos="1.35 1.85 -2.2" rot="0.0 -180.0 0.0" type="area" color="1 1 1" scale="2" size=".1 .1" unshadowed="0.2"/>
+					<light pos="-1.25 1.85 -2.2" rot="0.0 180.0 0.0" type="area" color="1 1 1" scale="2" size=".1 .1" unshadowed="0.2"/>
+					<location tags="exhaust=2" pos="0.05 2.1 -0.55" rot="-90.0 180.0 0.0"/>
+					<location tags="vital" pos="0.05 1.2 -1.85" rot="0.0 0.0 0.0"/>
+					<location name="player" tags="player" pos="0.05 2.7 0.75" rot="0.0 0.0 0.0">
+						<location name="player_steeringwheel" tags="player_steeringwheel" pos="0.0 -0.35 0.4" rot="45 0.0 0.0"/>
+					</location>
+				</vox>
+				<wheel name="bl" pos="-1.25 0.2 2.05" steer="-1" travel="-0.1 0.1">
+					<vox pos="-0.1 -0.7 -0.0" rot="0.0 180.0 0.0" file="MOD/vox/vehicle/forklift_big.vox" object="wheel_bl"/>
+				</wheel>
+				<wheel name="br" pos="1.25 0.2 2.05" drive="0" steer="-1" travel="-0.1 0.1">
+					<vox pos="0.2 -0.7 -0.0" rot="0.0 180.0 0.0" file="MOD/vox/vehicle/forklift_big.vox" object="wheel_br"/>
+				</wheel>
+				<wheel name="fl" pos="-1.05 0.2 -1.75" rot="0.0 0.0 0.0" drive="1" steer="0" travel="-0.1 0.1">
+					<vox pos="-0.1 -0.7 0.0" rot="0.0 180.0 0.0" file="MOD/vox/vehicle/forklift_big.vox" object="wheel_fl"/>
+				</wheel>
+				<wheel name="fr" pos="1.05 0.2 -1.75" drive="1" steer="0" travel="-0.1 0.1">
+					<vox pos="0.2 -0.7 -0.0" rot="0.0 -180.0 0.0" file="MOD/vox/vehicle/forklift_big.vox" object="wheel_fr"/>
+				</wheel>
+			</body>
+			<body pos="-0.1 1.3 -2.7" dynamic="true">
+				<vox pos="0.1 -1.1 0.4" rot="0.0 -180.0 0.0" density="5" strength="10" file="MOD/vox/vehicle/forklift_big.vox" object="lift">
+					<joint pos="0.9 1.0 -0.1" rot="-90.0 -90.0 0.0" type="prismatic" limits="0 2.5"/>
+					<joint pos="-0.8 1.0 -0.1" rot="-90.0 -90.0 0.0" type="prismatic" limits="-0 2.5"/>
+				</vox>
+			</body>
+			<body pos="-0.1 1.3 -2.7" dynamic="true">
+				<vox pos="0.1 -0.5 -0.8" rot="0.0 -180.0 0.0" density="5" strength="20" file="MOD/vox/vehicle/forklift_big.vox" object="fork">
+					<joint pos="0.9 0.7 -1.1" rot="-90.0 -90.0 0.0" type="prismatic" limits="-0.9 2.5"/>
+					<joint pos="-0.8 0.7 -1.1" rot="-90.0 270.0 0.0" type="prismatic" limits="-0.9 2.5"/>
+				</vox>
+			</body>
+			<rig name="driver" tags="driver sort=0">
+				<location name="ik_foot_l" tags="ik_foot_l" pos="-0.2 1.85 -0.9" rot="0.0 90.0 20.0"/>
+				<location name="seat" tags="seat" pos="-0.05001 2.05 -0.44999" rot="0.0 0.0 0.0"/>
+				<location name="ik_hand_r" tags="ik_hand_r" pos="0.15 2.45 -0.94999" rot="0.0 90.0 -45.0"/>
+				<location name="ik_foot_r" tags="ik_foot_r" pos="0.1 1.85 -0.9" rot="0.0 90.0 20.0"/>
+				<location name="ik_hand_l" tags="ik_hand_l" pos="-0.25 2.45 -0.95" rot="0.0 90.0 -45.0"/>
+			</rig>
+		</vehicle>
+	</group>
+</prefab>

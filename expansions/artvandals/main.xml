@@ -1,0 +1,6 @@
+<scene version="1.3.0" shadowVolume="10 10 10">
+	<spawnpoint pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+	<script file="MOD/script/menu.lua"/>
+	<environment ambience=" "/>
+</scene>
+

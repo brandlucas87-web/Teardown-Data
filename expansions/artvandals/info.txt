@@ -1,0 +1,31 @@
+en_name = Art Vandals
+ru_name = Уничтожители искусства
+de_name = Kunstvandalen
+es_name = Vándalos de Arte
+it_name = Vandali d'arte
+fr_name = Criminels artistiques
+jp_name = アートバンダル
+pl_name = Wandale
+sc_name = 艺术破坏者
+
+author = Tuxedo Labs
+
+en_description = School's out for summer but no time to work on your tan when you play as Freya Woo helping your stepmum Enid in her rowdy plans.
+ru_description = Наступили летние каникулы, однако Фрее Ву некогда загорать, ей предстоит помочь своей мачехе Энид воплотить коварные планы в жизнь.
+de_description = Wir haben Sommerferien, doch du kannst nicht in Ruhe braun werden, wenn du als Freya Woo deiner Stiefmutter Enid bei ihren finsteren Plänen hilfst.
+es_description = En verano no hay clases, pero tampoco tiempo para broncearte mientras juegas con Freya Woo y ayudas a tu madrastra Enid con sus malvados planes.
+it_description = La scuola è chiusa per le vacanze estive, ma non c'è tempo per prendere il sole quando si gioca nei panni di Freya Woo, che aiuta la matrigna Enid nei suoi mirabolanti piani.
+fr_description = L'école est finie pour l'été mais pas le temps de bronzer quand tu incarnes Freya Woo, qui aide ta belle-mère Enid dans ses forfaits tapageurs.
+jp_description = 夏休みで学校はお休み。でも外で遊んで日焼けをする暇などありません。フレイア・ウーとしてプレイすると、義母エニドの物騒な計画を手伝うことになります。
+pl_description = Szkoła się skończyła, ale ty nie masz czasu na opalanie, bo jako Freya Woo pomagasz swojej macosze Enid w jej szalonych planach.
+sc_description = 扮演芙蕾雅·吴，帮助继母艾妮实施各种粗暴计划，就算学校放暑假你也没机会晒日光浴。
+
+tags=Map,Gameplay
+
+# If description contains [noupload] the description on Steam workshop will not be overwritten.
+# Available tags (comma-separated):
+# Map      - A custom map with no particular gameplay
+# Gameplay - Mod has a mission, objective or other gameplay
+# Asset    - A collection of assets for others to use
+# Vehicle  - Mod contains drivable, custom vehicles
+# Tool     - Mod adds a custom weapon or other tool

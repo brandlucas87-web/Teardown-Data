@@ -1,0 +1,304 @@
+<prefab version="1.3.0">
+	<group name="instance=MOD/prefab/tier_3_4_castles.xml" pos="75.7 -3.2 -17.7" rot="0.0 0.0 0.0">
+		<instance pos="-55.19999 19.2 25.3" rot="0.0 -90.0 0.0" file="MOD/prefab/castle_04.xml"/>
+		<instance pos="-43.49999 13.9 24.6" rot="0.0 88.0 0.0" file="MOD/prefab/castle_05.xml"/>
+		<instance pos="-56.79999 14.1 32.9" rot="0.0 0.0 0.0" file="MOD/prefab/castle_06.xml"/>
+		<instance pos="-55.19999 14.0 43.5" rot="0.0 180.0 0.0" file="MOD/prefab/castle_03.xml"/>
+		<instance pos="-38.89999 14.1 32.7" rot="0.0 121.0 0.0" file="MOD/prefab/castle_07.xml"/>
+		<instance pos="-82.7 14.1 29.0" rot="0.0 65.0 0.0" file="MOD/prefab/castle_08.xml"/>
+		<instance pos="-74.59999 14.1 24.3" rot="0.0 -95.0 0.0" file="MOD/prefab/castle_08.xml"/>
+		<instance pos="-0.0 0.0 -0.0" rot="0.0 0.0 0.0" file="MOD/prefab/castle_tower.xml"/>
+		<instance pos="-75.7 19.2 17.7" rot="0.0 0.0 0.0" file="MOD/prefab/castle_tower_ruin.xml"/>
+		<group name="props" pos="-66.0 23.4 20.2" rot="0.0 -24.0 0.0">
+			<group name="KS appreciation banner" pos="1.0 0.3 7.7" rot="0.0 24.0 0.0" layer="-intro">
+				<group name="KS appreciation exhibition banner" pos="-0.25 0.0 -0.05" rot="0.0 0.0 0.0" prop0="texture=12 0.85" prop1="blendtexture=4 0.5" prop2="tags=awake nocull" prop3="density=0.2">
+					<group name="banner" pos="0.45 -1.3 0.1" prop0="rotstrength=0.0001" prop1="rotspring=0.5">
+						<vox pos="-3.72511 -0.23699 0.0" rot="0.0 0.0 -0.6" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="1" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="-2.9518 -0.25012 0.0" rot="0.0 0.0 -0.4" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="2" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="-2.17261 -0.26248 0.0" rot="0.0 0.0 -0.2" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="3" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="-1.38905 -0.27292 0.0" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="4" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="-0.60217 -0.27958 0.0" rot="0.0 0.0 0.4" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="5" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="0.18555 -0.2808 0.0" rot="0.0 0.0 0.7" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="6" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="0.97046 -0.27766 0.0" rot="0.0 0.0 0.8" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="7" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="1.75183 -0.27254 0.0" rot="0.0 0.0 1.0" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="8" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="2.52268 -0.26341 0.0" rot="0.0 0.0 0.8" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="9" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="3.2727 -0.25726 0.0" rot="0.0 0.0 0.1" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="10" color=".85 .85 .85"/>
+					</group>
+					<group name="ropes" pos="0.3 0.4 0.1" prop0="strength=2" prop1="slack=-0.25">
+						<rope name="rope" pos="2.7 0.05 -0.05" color=".05 .05 .05">
+							<location pos="1.1 -0.35 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="2.25 0.0 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope name="rope" pos="-2.8 0.05 -0.05" color=".05 .05 .05">
+							<location pos="-1.15 -0.35 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="-2.25 0.0 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope name="rope" pos="-2.8 -1.55 -0.05" color=".05 .05 .05">
+							<location pos="-1.15 -0.35 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="-2.25 0.0 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope name="rope" pos="2.7 -1.55 -0.05" color=".05 .05 .05">
+							<location pos="1.1 -0.35 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="2.25 0.0 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+				</group>
+				<group name="posts" pos="0.0 -9.7 0.0" prop0="texture=12 0.75" prop1="blendtexture=3 0.15">
+					<compound name="post" pos="-5.1 0.0 0.0">
+						<voxbox name="post" pos="-0.3 -0.0 0.3" rot="0.0 90.0 0.0" size="6 81 6" brush="MOD/vox/prop/brackets_signs_01.vox" object="lamppost_2x2"/>
+						<voxbox name="post" pos="-0.3 8.1 0.3" rot="0.0 90.0 0.0" size="6 28 6" brush="MOD/vox/prop/brackets_signs_01.vox" object="lamppost_2x2" offset="0 21"/>
+					</compound>
+					<voxbox name="post" pos="4.8 5.1 0.3" rot="0.0 90.0 0.0" size="6 58 6" brush="MOD/vox/prop/brackets_signs_01.vox" object="lamppost_2x2"/>
+				</group>
+			</group>
+			<group name="KS appreciation banner" pos="0.08844 -4.6 -12.63925" rot="0.0 -156.0 0.0">
+				<group name="KS appreciation exhibition banner" pos="-0.25 0.0 -0.05" rot="0.0 0.0 0.0" prop0="texture=12 0.85" prop1="blendtexture=4 0.5" prop2="tags=awake nocull" prop3="density=0.2">
+					<group name="banner" pos="0.45 -1.3 0.1" prop0="rotstrength=0.0001" prop1="rotspring=0.5">
+						<vox pos="-3.71331 -0.15879 -0.00587" rot="0.0 0.2 -0.1" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="1" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="-2.94123 -0.16532 -0.00891" rot="0.0 0.2 0.0" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="2" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="-2.16459 -0.172 -0.01143" rot="-0.1 0.1 0.0" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="3" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="-1.38448 -0.17814 -0.01331" rot="-0.1 0.1 0.2" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="4" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="-0.60196 -0.18237 -0.01449" rot="-0.1 0.0 0.4" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="5" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="0.18171 -0.18338 -0.01467" rot="-0.1 0.0 0.6" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="6" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="0.96332 -0.18139 -0.01406" rot="-0.1 -0.1 0.6" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="7" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="1.74144 -0.17908 -0.01258" rot="-0.1 -0.2 0.6" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="8" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="2.5108 -0.17492 -0.01036" rot="-0.1 -0.2 0.4" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="9" color=".85 .85 .85">
+							<joint pos="0.4 1.7 -0.05"/>
+							<joint pos="0.4 0.0 -0.05" rotstrength="0.0001"/>
+						</vox>
+						<vox pos="3.26082 -0.17377 -0.00783" rot="-0.1 -0.2 -0.2" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="10" color=".85 .85 .85"/>
+					</group>
+					<group name="ropes" pos="0.3 0.4 0.1" prop0="strength=2" prop1="slack=-0.25">
+						<rope name="rope" pos="2.7 0.05 -0.05" color=".05 .05 .05">
+							<location pos="1.1 -0.3 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="2.25 0.0 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope name="rope" pos="-2.8 0.05 -0.05" color=".05 .05 .05">
+							<location pos="-1.15 -0.25 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="-2.25 0.0 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope name="rope" pos="-2.8 -1.55 -0.05" color=".05 .05 .05">
+							<location pos="-1.15 -0.25 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="-2.25 0.0 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope name="rope" pos="2.7 -1.55 -0.05" color=".05 .05 .05">
+							<location pos="1.1 -0.25 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="2.25 0.0 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+				</group>
+				<group name="posts" pos="0.0 -9.7 0.0" prop0="texture=12 0.75" prop1="blendtexture=3 0.15">
+					<voxbox name="post" pos="5.1362 9.70001 0.10561" rot="0.0 179.0 0.0" size="3 12 8" brush="MOD/vox/prop/brackets_signs_01.vox" object="sign_wall_bracket_01" offset="0 0 5"/>
+					<voxbox name="post" pos="5.1362 8.10001 0.10561" rot="0.0 179.0 0.0" size="3 12 8" brush="MOD/vox/prop/brackets_signs_01.vox" object="sign_wall_bracket_01" offset="0 0 5"/>
+				</group>
+			</group>
+			<group name="KS exhib. arrow" pos="-15.56971 -11.8 -10.91657" rot="0.0 160.0 0.0">
+				<vox pos="-0.012 0.043 0.435" rot="-10.0 0.0 0.0" desc="loc@SIGN_ARROW_RIGHT_DESC" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="sign arrow right"/>
+				<vox pos="-0.012 0.043 -0.353" rot="-10.0 -180.0 0.0" desc="loc@SIGN_ARROW_RIGHT_DESC" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="sign arrow left"/>
+				<joint pos="-0.41233 1.69981 0.04057" rot="-10.0 180.0 0.0" rotstrength="0.01" collide="true"/>
+				<joint pos="0.38767 1.69981 0.04057" rot="-10.0 180.0 0.0" rotstrength="0.01" collide="true"/>
+			</group>
+			<group name="KS exhib. arrow" pos="13.86482 -11.8 -24.85198" rot="0.0 -60.0 0.0">
+				<vox pos="-0.012 0.043 0.435" rot="-10.0 0.0 0.0" desc="loc@SIGN_ARROW_RIGHT_DESC_2" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="sign arrow right"/>
+				<vox pos="-0.012 0.043 -0.353" rot="-10.0 -180.0 0.0" desc="loc@SIGN_ARROW_RIGHT_DESC_2" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="sign arrow left"/>
+				<joint pos="-0.41233 1.69981 0.04057" rot="-10.0 180.0 0.0" rotstrength="0.01" collide="true"/>
+				<joint pos="0.38767 1.69981 0.04057" rot="-10.0 180.0 0.0" rotstrength="0.01" collide="true"/>
+			</group>
+			<group name="KS exhib. arrow" pos="22.0354 -9.3 10.40745" rot="0.0 -180.0 0.0">
+				<vox pos="-0.012 0.043 0.435" rot="-10.0 0.0 0.0" desc="loc@SIGN_ARROW_RIGHT_DESC_2" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="sign arrow right"/>
+				<vox pos="-0.012 0.043 -0.353" rot="-10.0 -180.0 0.0" desc="loc@SIGN_ARROW_RIGHT_DESC_2" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="sign arrow left"/>
+				<joint pos="-0.41233 1.69981 0.04057" rot="-10.0 180.0 0.0" rotstrength="0.01" collide="true"/>
+				<joint pos="0.38767 1.69981 0.04057" rot="-10.0 180.0 0.0" rotstrength="0.01" collide="true"/>
+			</group>
+			<group name="KS exhib. arrow" pos="0.70817 -4.3 -10.28434" rot="0.0 -30.0 0.0">
+				<vox pos="-0.012 0.043 0.435" rot="-10.0 0.0 0.0" desc="loc@SIGN_ARROW_RIGHT_DESC_3" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="sign arrow right"/>
+				<vox pos="-0.012 0.043 -0.353" rot="-10.0 -180.0 0.0" desc="loc@SIGN_ARROW_RIGHT_DESC_3" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="sign arrow left"/>
+				<joint pos="-0.41233 1.69981 0.04057" rot="-10.0 180.0 0.0" rotstrength="0.01" collide="true"/>
+				<joint pos="0.38767 1.69981 0.04057" rot="-10.0 180.0 0.0" rotstrength="0.01" collide="true"/>
+			</group>
+			<group name="KS exhib. arrow" pos="-3.58662 -4.2 -4.06661" rot="0.0 -140.0 0.0">
+				<vox pos="-0.012 0.043 0.435" rot="-10.0 0.0 0.0" desc="loc@SIGN_ARROW_RIGHT_DESC_4" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="sign arrow right"/>
+				<vox pos="-0.012 0.043 -0.353" rot="-10.0 -180.0 0.0" desc="loc@SIGN_ARROW_RIGHT_DESC_4" prop="true" file="MOD/vox/prop/kerstin-straabaeck-appreciation-banner.vox" object="sign arrow left"/>
+				<joint pos="-0.41233 1.69981 0.04057" rot="-10.0 180.0 0.0" rotstrength="0.01" collide="true"/>
+				<joint pos="0.38767 1.69981 0.04057" rot="-10.0 180.0 0.0" rotstrength="0.01" collide="true"/>
+			</group>
+			<group name="KS gallery paintings" pos="7.211 -1.4 2.919" rot="-180.0 -66.0 0.0">
+				<vox pos="-1.4 -1.3 0.4" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/art/karin_studio_art.vox" object="gradient 01">
+					<group name="ropes" pos="0.0 -0.3 0.0" prop0="strength=10" prop1="slack=0.0" prop2="maxstretch=0.5">
+						<rope pos="-1.1 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="-0.0 -1.1 -0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="1.1 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="-0.0 -1.1 -0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+				</vox>
+				<vox pos="-1.4 1.8 0.3" rot="90" desc="loc@NOTE_DESC_5" file="MOD/vox/art/art-note.vox" object="note"/>
+				<vox pos="1.4 -1.3 0.4" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/art/karin_studio_art.vox" object="gradient 02">
+					<group name="ropes" pos="0.0 -0.3 0.0" prop0="strength=10" prop1="slack=0.0" prop2="maxstretch=0.5">
+						<rope pos="-1.1 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="-0.0 -1.1 -0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="1.1 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="-0.0 -1.1 -0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+				</vox>
+				<vox pos="1.4 1.8 0.3" rot="90" desc="loc@NOTE_DESC_6" file="MOD/vox/art/art-note.vox" object="note"/>
+				<vox pos="0.1 -1.3 4.1" rot="0.0 -180.0 0.0" prop="true" file="MOD/vox/art/karin_studio_art.vox" object="gradient 04 small">
+					<group name="ropes" pos="0.0 -0.3 0.0" prop0="strength=10" prop1="slack=0.0" prop2="maxstretch=0.25">
+						<rope pos="-0.4 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="0.0 -2.3 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="0.4 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="0.0 -2.3 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+				</vox>
+				<vox pos="0.0 1.5 3.6" rot="180.0 0.0 0.0" desc="loc@NOTE_DESC_7" file="MOD/vox/art/art-note.vox" object="note"/>
+				<vox pos="-2.1 -1.3 4.1" rot="0.0 -180.0 0.0" prop="true" file="MOD/vox/art/karin_studio_art.vox" object="gradient 03 small">
+					<group name="ropes" pos="0.0 -0.3 0.0" prop0="strength=10" prop1="slack=0.0" prop2="maxstretch=0.25">
+						<rope pos="-0.4 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="0.0 -2.3 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="0.4 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="0.0 -2.3 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+				</vox>
+				<vox pos="-2.2 1.5 3.6" rot="180.0 0.0 0.0" desc="loc@NOTE_DESC_8" file="MOD/vox/art/art-note.vox" object="note"/>
+				<vox pos="-2.1 -0.7 4.5" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/art/kerstin_home_art.vox" object="gradient 06 small">
+					<group name="ropes" pos="0.0 -0.3 0.0" prop0="strength=10" prop1="slack=0.0" prop2="maxstretch=0.25">
+						<rope pos="-0.4 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="0.0 -3.0 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="0.4 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="0.0 -3.0 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+				</vox>
+				<vox pos="-2.1 2.3 4.4" rot="90.0 0.0 0.0" desc="loc@NOTE_DESC_9" file="MOD/vox/art/art-note.vox" object="note"/>
+				<vox pos="0.1 -0.7 4.5" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/art/kerstin_home_art.vox" object="gradient 05 small">
+					<group name="ropes" pos="0.0 -0.3 0.0" prop0="strength=10" prop1="slack=0.0" prop2="maxstretch=0.25">
+						<rope pos="-0.4 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="0.0 -3.0 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="0.4 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="0.0 -3.0 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+				</vox>
+				<vox pos="0.1 2.3 4.4" rot="90.0 0.0 0.0" desc="loc@NOTE_DESC_10" file="MOD/vox/art/art-note.vox" object="note"/>
+			</group>
+			<group name="KS stable paintings" pos="23.75784 -9.1 -3.82738" rot="180.0 -68.0 0.0">
+				<vox pos="0.0 -2.8 -0.6" rot="0.0 0.0 0.0" desc="loc@PAINTING_1_DESC_4" prop="true" file="MOD/vox/art/karin_studio_art.vox" object="painting 1">
+					<group name="ropes" pos="0.0 -0.3 0.0" prop0="strength=10" prop1="slack=0.0" prop2="maxstretch=0.5">
+						<rope pos="-1.1 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="0.0 -0.9 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="1.1 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="0.0 -0.9 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+				</vox>
+				<vox pos="2.8 -1.7 -0.8" rot="0.0 0.0 0.0" desc="loc@NOTE_DESC_11" file="MOD/vox/art/art-note.vox" object="note"/>
+			</group>
+			<group name="KS shed paintings" pos="11.482 -8.2 6.953" rot="180.0 -156.0 0.0">
+				<vox pos="-0.6 -1.8 0.1" rot="0.0 0.0 0.0" desc="loc@PAINTING_1_DESC_5" prop="true" file="MOD/vox/art/kerstin_home_art.vox" object="painting 1">
+					<group name="ropes" pos="0.0 -0.3 0.0" prop0="strength=10" prop1="slack=0.0" prop2="maxstretch=0.5">
+						<rope pos="-1.1 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="0.0 -0.5 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="1.1 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="0.0 -0.5 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+				</vox>
+				<vox pos="2.2 -0.7 -0.1" rot="0.0 0.0 0.0" desc="loc@NOTE_DESC_12" file="MOD/vox/art/art-note.vox" object="note"/>
+			</group>
+			<group name="KS farrier workshop paintings" pos="22.662 -7.9 14.758" rot="180.0 114.0 0.0">
+				<vox pos="0.1 -1.4 0.2" rot="0.0 0.0 0.0" desc="loc@PAINTING_5_DESC_4" prop="true" file="MOD/vox/art/kerstin_home_art.vox" object="painting 5">
+					<group name="ropes" pos="0.0 -0.3 0.0" prop0="strength=10" prop1="slack=0.0" prop2="maxstretch=0.25">
+						<rope pos="-0.7 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="0.0 -1.8 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="0.7 0.1 -0.05" rot="0.0 0.0 0.0" color="0.75 0.75 0.75">
+							<location pos="0.0 -1.8 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 0.2 0.00001" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+				</vox>
+				<vox pos="1.4 -0.7 -0.1" rot="0.0 0.0 0.0" desc="loc@NOTE_DESC_13" file="MOD/vox/art/art-note.vox" object="note"/>
+			</group>
+		</group>
+	</group>
+</prefab>
+

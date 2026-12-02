@@ -1,0 +1,10 @@
+<prefab version="1.2.0">
+	<group name="lamp_standing_01">
+		<group name="lamp_standing" prop0="texture=12 0.5" prop1="blendtexture=3 0.25">
+			<vox name="lamp_stand" density="3" prop="true" file="MOD/vox/light/cottage_interior_lights.vox" object="lamp_standing_01">
+				<light name="light" tags="night" pos="0.05 1.85 -0.05" color="1 0.6 0.3" scale="1.5" size="0.15" unshadowed="0.55" fogscale="0.5"/>
+			</vox>
+		</group>
+	</group>
+</prefab>
+

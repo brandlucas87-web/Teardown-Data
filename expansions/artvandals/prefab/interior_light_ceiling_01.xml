@@ -1,0 +1,12 @@
+<prefab version="1.3.0">
+	<group name="instance=MOD/prefab/interior_light_ceiling_01.xml" pos="0.4 5.1 -0.05" rot="0.0 0.0 0.0">
+		<group name="interior_light" pos="0.0 -2.4 0.0" prop0="texture=12 0.5" prop1="blendtexture=3 0.25">
+			<vox name="light" pos="0.0 1.6 0.1" file="MOD/vox/light/cottage_interior_lights.vox" object="wood_metal_light_01">
+				<light name="light" tags="night" pos="0.05 0.2 -0.05" rot="90.0 0.0 0.0" type="cone" color="1 0.8 0.6" scale="3" angle="160" penumbra="40" size="0.15" unshadowed="0.3" fogscale="0.25">
+					<light name="light_fill" tags="night" pos="0.0 0.0 1.7" rot="0.0 0.0 0.0" color="1 0.7 0.5" scale="1.25" angle="160" penumbra="40" size="0.3" unshadowed="0.3" fogscale="0"/>
+				</light>
+			</vox>
+		</group>
+	</group>
+</prefab>
+

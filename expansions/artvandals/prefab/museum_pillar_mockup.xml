@@ -1,0 +1,59 @@
+<prefab version="1.2.0">
+	<group name="museum_pillar_mockup" pos="-134.274 3.2 68.971" rot="0.0 -70.0 0.0">
+		<voxbox name="wall" pos="1.0 0.0 -1.00002" rot="0.0 -90.0 0.0" size="20 20 19" brush="MOD/vox/wall/concrete_distressed_wall_01.vox" object="concrete_distressed_wall" offset="64 36 0" color="0.95 0.95 0.95"/>
+		<voxbox name="wall" pos="0.99999 3.7 0.99998" rot="0.0 -90.0 0.0" size="4 5 19" brush="MOD/vox/wall/concrete_distressed_wall_01.vox" object="concrete_distressed_wall" color="0.95 0.95 0.95"/>
+		<voxbox name="wall" pos="0.8 4.3 -1.4" rot="0.0 -90.0 0.0" size="24 33 15" brush="MOD/vox/wall/concrete_distressed_wall_01.vox" object="concrete_distressed_wall" offset="64 36 0" color="0.95 0.95 0.95"/>
+		<voxbox name="wall" pos="1.09999 4.6 0.09999" rot="0.0 -90.0 0.0" size="2 2 21" brush="MOD/vox/wall/concrete_distressed_wall_01.vox" object="concrete_distressed_wall" offset="64 36 0" color="0.59 0.59 0.59"/>
+		<voxbox name="wall" pos="1.09998 4.6 1.09999" rot="0.0 -90.0 0.0" size="2 2 21" brush="MOD/vox/wall/concrete_distressed_wall_01.vox" object="concrete_distressed_wall" offset="64 36 0" color="0.59 0.59 0.59"/>
+		<voxbox name="wall" pos="1.09998 3.8 1.09999" rot="0.0 -90.0 0.0" size="2 2 21" brush="MOD/vox/wall/concrete_distressed_wall_01.vox" object="concrete_distressed_wall" offset="64 36 0" color="0.59 0.59 0.59"/>
+		<voxbox name="wall" pos="1.09998 3.8 0.09999" rot="0.0 -90.0 0.0" size="2 2 21" brush="MOD/vox/wall/concrete_distressed_wall_01.vox" object="concrete_distressed_wall" offset="64 36 0" color="0.59 0.59 0.59"/>
+		<voxbox name="wall" pos="0.69998 4.3 -1.30001" rot="90.0 -90.0 0.0" size="2 2 21" brush="MOD/vox/wall/concrete_distressed_wall_01.vox" object="concrete_distressed_wall" offset="64 36 0" color="0.59 0.59 0.59"/>
+		<voxbox name="wall" pos="-0.40002 4.3 -1.29999" rot="90.0 -90.0 0.0" size="2 2 21" brush="MOD/vox/wall/concrete_distressed_wall_01.vox" object="concrete_distressed_wall" offset="64 36 0" color="0.59 0.59 0.59"/>
+		<voxagon name="foundation_01" pos="1.0 6.2 -1.1" rot="0.0 0.0 -90.0" brush="MOD/vox/wall/concrete_foundation_block_01.vox" object="concrete_foundation_block_cracked" extrude="-19">
+			<vertex pos="-1.4 2.4"/>
+			<vertex pos="-2.4 6.4"/>
+			<vertex pos="-2.7 6.4"/>
+			<vertex pos="-2.7 -4.8"/>
+			<vertex pos="-2.4 -4.8"/>
+			<vertex pos="-1.4 -0.8"/>
+		</voxagon>
+		<voxagon name="foundation_01" pos="1.0 0.6 -1.2" rot="0.0 0.0 -90.0" brush="MOD/vox/wall/concrete_foundation_block_01.vox" object="concrete_foundation_block_cracked" extrude="-19">
+			<vertex pos="0.8 -0.8"/>
+			<vertex pos="0.8 2.2"/>
+			<vertex pos="-1.4 2.2"/>
+			<vertex pos="-3.6 2.2"/>
+			<vertex pos="-3.6 1.8"/>
+			<vertex pos="-1.9 0.2"/>
+			<vertex pos="-0.8 -0.8"/>
+		</voxagon>
+		<voxagon name="foundation_01" pos="-0.7 2.3 -1.1" rot="0.0 0.0 -90.0" brush="MOD/vox/wall/concrete_foundation_block_01.vox" object="concrete_foundation_block_cracked" extrude="-2">
+			<vertex pos="-0.3 2.1"/>
+			<vertex pos="-1.9 2.1"/>
+			<vertex pos="-1.9 2.5"/>
+			<vertex pos="-2.6 2.5"/>
+			<vertex pos="-2.6 1.8"/>
+			<vertex pos="-2.6 1.2"/>
+			<vertex pos="-1.2 -0.3"/>
+			<vertex pos="0.6 -0.3"/>
+			<vertex pos="0.6 2.1"/>
+		</voxagon>
+		<voxagon name="foundation_01" pos="1.0 2.3 -1.10002" rot="0.0 0.0 -90.0" brush="MOD/vox/wall/concrete_foundation_block_01.vox" object="concrete_foundation_block_cracked" extrude="-2">
+			<vertex pos="-0.3 2.1"/>
+			<vertex pos="-1.9 2.1"/>
+			<vertex pos="-1.9 2.5"/>
+			<vertex pos="-2.6 2.5"/>
+			<vertex pos="-2.6 1.2"/>
+			<vertex pos="-1.2 -0.3"/>
+			<vertex pos="0.6 -0.3"/>
+			<vertex pos="0.6 2.1"/>
+		</voxagon>
+		<voxagon name="foundation_01" pos="0.6 2.3 -1.1" rot="0.0 0.0 -90.0" brush="MOD/vox/wall/concrete_foundation_block_01.vox" object="concrete_foundation_block_cracked" extrude="-11">
+			<vertex pos="-0.3 2.1"/>
+			<vertex pos="-1.9 2.1"/>
+			<vertex pos="-1.9 0.9"/>
+			<vertex pos="-1.0 0.1"/>
+			<vertex pos="-0.3 0.1"/>
+		</voxagon>
+	</group>
+</prefab>
+

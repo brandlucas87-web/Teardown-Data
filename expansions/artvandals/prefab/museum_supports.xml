@@ -1,0 +1,93 @@
+<prefab version="1.2.0">
+	<group name="instance=MOD/prefab/museum_supports.xml" pos="134.40002 -1.30001 -54.19999" rot="0.0 -180.0 0.0">
+		<group pos="111.4 3.3 -16.7" prop0="rotstrength=0.3" prop1="rotspring=0.1">
+			<group name="support_small" pos="10.2 0.0 -3.7" rot="0.0 180.0 0.0" prop0="texture=13 0.6" prop1="blendtexture=4 0.25">
+				<compound pos="0.0 2.2 0.0">
+					<voxbox name="main_extender" pos="-2.0 1.9 -1.2" rot="90.0 90.0 0.0" size="2 41 2" brush="MOD/vox/wall/museum_support.vox" object="metal_bar"/>
+					<voxbox name="main_extender" tags="nocull" pos="1.3 1.7 -1.2" rot="180.0 90.0 0.0" size="2 6 2" brush="MOD/vox/wall/museum_support.vox" object="metal_bar"/>
+					<voxbox name="main_extender" pos="1.5 2.7 1.6" rot="-180.0 90.0 0.0" size="32 27 29" brush="MOD/vox/wall/museum_support.vox" object="main_extender"/>
+					<voxbox name="main_extender" tags="nocull" pos="-1.0 1.7 -1.2" rot="180.0 90.0 0.0" size="2 6 2" brush="MOD/vox/wall/museum_support.vox" object="metal_bar"/>
+				</compound>
+				<voxbox name="main_extender" pos="-2.0 4.1 1.2" rot="90.0 90.0 0.0" size="2 41 2" brush="MOD/vox/wall/museum_support.vox" object="metal_bar"/>
+				<vox pos="0.1 0.0 0.0" rot="0.0 90.0 0.0" file="MOD/vox/wall/museum_support.vox" object="base"/>
+				<vox pos="1.9 3.6 -0.1" rot="0.0 90.0 0.0" file="MOD/vox/wall/museum_support.vox" object="top_support"/>
+				<vox pos="-1.7 3.6 -0.1" rot="0.0 90.0 0.0" file="MOD/vox/wall/museum_support.vox" object="top_support"/>
+			</group>
+			<group name="support_big" pos="-10.2 0.0 9.3" prop0="texture=13 0.6" prop1="blendtexture=4 0.25" prop2="rotstrength=0.1">
+				<vox pos="0.1 0.0 0.0" rot="0.0 90.0 0.0" file="MOD/vox/wall/museum_support.vox" object="base_higher_long_metal"/>
+				<voxbox name="main_extender" pos="1.5 7.4 1.6" rot="-180.0 90.0 0.0" size="32 38 6" brush="MOD/vox/wall/museum_support.vox" object="main_extender"/>
+				<voxbox name="main_extender" pos="-0.8 7.4 1.6" rot="-180.0 90.0 0.0" size="32 38 6" brush="MOD/vox/wall/museum_support.vox" object="main_extender"/>
+				<vox pos="0.1 7.4 0.0" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/wall/museum_support.vox" object="top_block"/>
+				<vox pos="1.6 3.9 0.0" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/wall/museum_support.vox" object="side_panel">
+					<joint pos="0.0 0.4 -0.2"/>
+					<joint pos="-1.2 3.9 -0.1"/>
+					<joint pos="1.2 3.9 -0.1"/>
+				</vox>
+				<vox pos="-1.5 3.9 0.0" rot="0.0 -90.0 0.0" prop="true" file="MOD/vox/wall/museum_support.vox" object="side_panel">
+					<joint pos="0.0 0.4 -0.2"/>
+					<joint pos="-1.2 3.9 -0.1"/>
+					<joint pos="1.2 3.9 -0.1"/>
+				</vox>
+				<vox pos="1.9 9.8 0.0" rot="0.0 90.0 0.0" file="MOD/vox/wall/museum_support.vox" object="top_support">
+					<joint pos="-1.2 0.4 0.4"/>
+					<joint pos="1.2 0.4 0.4"/>
+				</vox>
+				<vox pos="-1.7 9.8 0.0" rot="0.0 90.0 0.0" file="MOD/vox/wall/museum_support.vox" object="top_support">
+					<joint pos="1.2 0.4 0.4"/>
+					<joint pos="-1.2 0.4 0.4"/>
+				</vox>
+				<vox pos="0.1 4.2 -0.6" rot="0.0 90.0 0.0" file="MOD/vox/wall/museum_support.vox" object="step"/>
+				<vox pos="0.1 3.6 -1.2" rot="0.0 90.0 0.0" file="MOD/vox/wall/museum_support.vox" object="step"/>
+				<voxbox name="main_extender" tags="nocull" pos="-1.0 7.4 -1.2" rot="-180.0 90.0 0.0" prop="true" size="2 16 2" brush="MOD/vox/wall/museum_support.vox" object="metal_bar">
+					<joint pos="0.1 1.6 0.1"/>
+					<joint pos="0.1 0.0 0.1"/>
+				</voxbox>
+				<voxbox name="main_extender" tags="nocull" pos="1.3 7.4 -1.2" rot="-180.0 90.0 0.0" prop="true" size="2 16 2" brush="MOD/vox/wall/museum_support.vox" object="metal_bar">
+					<joint pos="0.1 1.6 0.1"/>
+					<joint pos="0.1 0.0 0.1"/>
+				</voxbox>
+				<voxbox name="main_extender" pos="-2.0 10.3 -1.1" rot="90.0 90.0 0.0" size="2 41 2" brush="MOD/vox/wall/museum_support.vox" object="metal_bar"/>
+				<voxbox name="main_extender" pos="-2.0 10.3 1.3" rot="90.0 90.0 0.0" size="2 41 2" brush="MOD/vox/wall/museum_support.vox" object="metal_bar"/>
+			</group>
+			<group name="support_big" pos="-10.2 0.0 -9.3" prop0="texture=13 0.6" prop1="blendtexture=4 0.25">
+				<vox pos="0.1 0.0 0.0" rot="0.0 90.0 0.0" file="MOD/vox/wall/museum_support.vox" object="base_higher_long_metal"/>
+				<voxbox name="main_extender" pos="1.5 7.4 1.6" rot="-180.0 90.0 0.0" size="32 38 6" brush="MOD/vox/wall/museum_support.vox" object="main_extender"/>
+				<voxbox name="main_extender" pos="-0.8 7.4 1.6" rot="-180.0 90.0 0.0" size="32 38 6" brush="MOD/vox/wall/museum_support.vox" object="main_extender"/>
+				<vox pos="0.1 7.4 0.0" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/wall/museum_support.vox" object="top_block"/>
+				<vox pos="1.6 3.9 0.0" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/wall/museum_support.vox" object="side_panel">
+					<joint pos="0.0 0.4 -0.2"/>
+					<joint pos="-1.2 3.9 -0.1"/>
+					<joint pos="1.2 3.9 -0.1"/>
+				</vox>
+				<vox pos="-1.5 3.9 0.0" rot="0.0 -90.0 0.0" prop="true" file="MOD/vox/wall/museum_support.vox" object="side_panel">
+					<joint pos="0.0 0.4 -0.2"/>
+					<joint pos="-1.2 3.9 -0.1"/>
+					<joint pos="1.2 3.9 -0.1"/>
+				</vox>
+				<vox pos="1.9 9.8 0.0" rot="0.0 90.0 0.0" file="MOD/vox/wall/museum_support.vox" object="top_support">
+					<joint pos="-1.2 0.4 -0.5"/>
+					<joint pos="1.2 0.4 -0.5"/>
+				</vox>
+				<vox pos="-1.7 9.8 0.0" rot="0.0 90.0 0.0" file="MOD/vox/wall/museum_support.vox" object="top_support">
+					<voxbox name="main_extender" tags="nocull" pos="-5.6 2.5 0.0" rot="-180.0 90.0 0.0" prop="false" size="1 5 1" brush="MOD/vox/wall/museum_support.vox" object="metal_bar"/>
+					<voxbox name="main_extender" tags="nocull" pos="5.7 2.5 0.0" rot="-180.0 90.0 0.0" prop="false" size="1 5 1" brush="MOD/vox/wall/museum_support.vox" object="metal_bar"/>
+					<joint pos="-1.2 0.4 0.4"/>
+					<joint pos="1.2 0.4 0.4"/>
+				</vox>
+				<vox pos="0.1 4.2 -0.6" rot="0.0 90.0 0.0" file="MOD/vox/wall/museum_support.vox" object="step"/>
+				<vox pos="0.1 3.6 -1.2" rot="0.0 90.0 0.0" file="MOD/vox/wall/museum_support.vox" object="step"/>
+				<voxbox name="main_extender" tags="nocull" pos="-1.0 7.4 -1.2" rot="-180.0 90.0 0.0" prop="true" size="2 16 2" brush="MOD/vox/wall/museum_support.vox" object="metal_bar">
+					<joint pos="0.1 1.6 0.1"/>
+					<joint pos="0.1 0.0 0.1"/>
+				</voxbox>
+				<voxbox name="main_extender" tags="nocull" pos="1.3 7.4 -1.2" rot="-180.0 90.0 0.0" prop="true" size="2 16 2" brush="MOD/vox/wall/museum_support.vox" object="metal_bar">
+					<joint pos="0.1 1.6 0.1"/>
+					<joint pos="0.1 0.0 0.1"/>
+				</voxbox>
+				<voxbox name="main_extender" pos="-2.0 10.3 -1.1" rot="90.0 90.0 0.0" size="2 41 2" brush="MOD/vox/wall/museum_support.vox" object="metal_bar"/>
+				<voxbox name="main_extender" pos="-2.0 10.3 1.3" rot="90.0 90.0 0.0" size="2 41 2" brush="MOD/vox/wall/museum_support.vox" object="metal_bar"/>
+			</group>
+		</group>
+	</group>
+</prefab>
+

@@ -1,0 +1,31 @@
+<prefab version="1.3.0">
+	<group name="instance=MOD/prefab/trapper_camp.xml" pos="-66.8 35.6 23.39999" rot="0.0 -60.0 0.0">
+		<script pos="107.8 -1.3 24.2" rot="0.0 -120.0 0.0" file="MOD/script/beartrap.lua">
+			<vox tags="clamp1 autobreak" pos="-0.3 0.1 0.3" prop="true" file="MOD/vox/beartrap.vox" object="clamp"/>
+			<vox tags="clamp2 autobreak" pos="-0.3 0.2 -0.4" rot="180.0 0.0 0.0" prop="true" file="MOD/vox/beartrap.vox" object="clamp"/>
+			<vox pos="1.3 0.8 -1.2" rot="180.0 0.0 0.0" file="MOD/vox/beartrap.vox" object="pole">
+				<rope>
+					<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location pos="-0.5 0.7 -1.2" rot="0.0 0.0 0.0"/>
+				</rope>
+			</vox>
+			<body tags="body" pos="0.0 0.0 -0.1" dynamic="true">
+				<vox tags="base" pos="0.0 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/vox/beartrap.vox" object="base">
+					<joint tags="hinge1" pos="0.3 0.1 0.0" rot="0.0 -90.0 0.0" type="hinge" limits="-90 0"/>
+					<joint pos="-0.8 0.1 0.0" rot="0.0 -90.0 0.0" type="hinge" limits="-90 0"/>
+					<joint tags="hinge2" pos="0.3 0.1 -0.1" rot="0.0 -90.0 0.0" type="hinge" limits="0 90"/>
+					<joint pos="-0.8 0.1 -0.1" rot="0.0 -90.0 0.0" type="hinge" limits="0 90"/>
+					<location tags="center" pos="-0.3 0.45 -0.05" rot="0.0 0.0 0.0"/>
+				</vox>
+			</body>
+		</script>
+		<instance pos="114.55359 -1.3 21.54115" rot="0.0 -50.0 0.0" file="MOD/prefab/challenge/remote_explosive_red.xml"/>
+		<group name="tent" pos="113.29641 -1.3 20.95263" rot="0.0 130.0 0.0">
+			<voxbox pos="-2.5 0.1 1.9" rot="-40.0 0.0 0.0" texture="1" blendtexture="3" size="50 31 1" material="foliage" color="0.36 0.48 0.31"/>
+			<voxbox pos="-2.5 2.398 -0.028" rot="-140.0 0.0 0.0" texture="1" blendtexture="3" size="50 30 1" material="foliage" color="0.36 0.48 0.31"/>
+			<voxbox pos="-2.6 -0.6 -0.1" rot="0.0 0.0 0.0" size="1 37 1" brush="MOD/vox/materials.vox" object="metal" material="foliage"/>
+			<voxbox pos="2.5 -0.4 -0.1" rot="0.0 0.0 0.0" size="1 33 1" brush="MOD/vox/materials.vox" object="metal" material="foliage"/>
+		</group>
+	</group>
+</prefab>
+

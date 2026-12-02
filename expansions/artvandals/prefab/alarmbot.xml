@@ -1,0 +1,48 @@
+<prefab version="0.9.0">
+	<group id_="614765184" open_="true" name="instance=robot/alarmbot.xml" pos="0.0 0.0 -0.1" rot="0.0 0.0 0.0">
+		<body id_="1321614080" name="body" tags="body stepsound=s" pos="0.05 1.0 0.1" rot="0.0 0.0 0.0" dynamic="true">
+			<vox id_="542671232" tags="unbreakable" pos="0.05 -0.5 0.1" rot="0.0 -180.0 0.0" texture="12 1" density="2.5" file="MOD/vox/robot/robot-2.vox" object="body"/>
+		</body>
+		<body id_="855690240" open_="true" name="head" tags="head heardist=25" pos="0.0 1.1 0.1" rot="0.0 0.0 0.0" dynamic="true">
+			<vox id_="272515328" open_="true" tags="unbreakable" pos="0.1 0.1 -0.4" rot="0.0 -180.0 0.0" texture="12 1" file="MOD/vox/robot/robot-2.vox" object="head">
+				<joint id_="1064172992" name="eye_joint" tags="head" pos="0.05 0.25 -0.1" rot="-90.0 -90.0 0.0" type="hinge" limits="-20 20"/>
+				<light id_="1749328128" name="eye_spotlight" tags="eye viewdist=18" pos="0.05 0.25 0.0" type="cone" color="1.0 0.4 0.2" scale="5" angle="60" size=".1 .1" reach="8" unshadowed="0.1" fogscale="5" glare="0.3"/>
+			</vox>
+		</body>
+		<group id_="1898235008" name="l_leg" pos="-0.4 -0.1 0.0">
+			<body id_="279855808" name="l_leg" tags="leg" pos="0.1 0.5 0.2" rot="0.0 0.0 0.0" dynamic="true">
+				<vox id_="985787136" open_="true" tags="unbreakable" pos="-0.1 0.2 -0.2" rot="0.0 -180.0 0.0" texture="12 1" density=".5" file="MOD/vox/robot/robot-2.vox" object="l_leg_upper">
+					<joint id_="1388399360" pos="-0.1 0.35 -0.15" rot="0.0 90.0 -90" type="hinge" limits="-90 45"/>
+				</vox>
+			</body>
+			<body id_="1465802112" name="l_foot" tags="foot" pos="0.1 0.1 0.1" rot="0.0 0.0 0.0" dynamic="true">
+				<vox id_="1248995840" open_="true" tags="unbreakable" pos="-0.1 0.0 0.0" rot="0.0 -180.0 0.0" texture="12 1" density="1.5" file="MOD/vox/robot/robot-2.vox" object="l_leg_lower">
+					<joint id_="57085340" pos="0.0 0.7 0.2" rot="0.0 90.0 -90.0" type="hinge" rotstrength="0" rotspring="0" limits="-60 10"/>
+				</vox>
+			</body>
+		</group>
+		<group id_="72618320" open_="true" name="r_leg" pos="0.5 -0.1 0.0">
+			<body id_="684761920" open_="true" name="r_leg" tags="leg" pos="-0.2 0.4 0.2" rot="0.0 0.0 0.0" dynamic="true">
+				<vox id_="1222124416" open_="true" tags="unbreakable" pos="0.3 0.3 -0.2" rot="0.0 -180.0 0.0" texture="12 1" density=".5" file="MOD/vox/robot/robot-2.vox" object="r_leg_upper">
+					<joint id_="81728384" pos="0.2 0.35 -0.15" rot="0.0 90.0 -90" type="hinge" limits="-90 45"/>
+				</vox>
+			</body>
+			<body id_="51973220" open_="true" name="r_foot" tags="foot" pos="-0.1 0.1 0.1" rot="0.0 0.0 0.0" dynamic="true">
+				<vox id_="1870904832" open_="true" tags="unbreakable" pos="0.1 0.0 0.0" rot="0.0 -180.0 0.0" texture="12 1" density="1.5" file="MOD/vox/robot/robot-2.vox" object="r_leg_lower">
+					<joint id_="1848293504" pos="0.0 0.7 0.2" rot="0.0 90.0 -90" type="hinge" rotstrength="0" rotspring="0" limits="-60 10"/>
+				</vox>
+			</body>
+		</group>
+		<group id_="962585984" name="cables" pos="0.0 0.8 0.4">
+			<rope id_="614240896" name="l_cable" pos="-0.45 0.7 0.35" rot="0.0 0.0 0.0" color="0.75 0.35 0.1" slack="0.1" strength="0.1">
+				<location id_="1740545792" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location id_="345592416" pos="-0.1 -0.55 -0.55" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope id_="1601732096" name="r_cable" pos="0.55 0.7 0.35" rot="0.0 0.0 0.0" color="0.75 0.35 0.1" slack="0.1" strength="0.1">
+				<location id_="771274752" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location id_="182004576" pos="0.1 -0.55 -0.55" rot="0.0 0.0 0.0"/>
+			</rope>
+		</group>
+	</group>
+</prefab>
+

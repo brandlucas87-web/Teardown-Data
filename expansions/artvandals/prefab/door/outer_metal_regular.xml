@@ -1,0 +1,13 @@
+<prefab version="3">
+	<group id_="941219968" open_="true" name="instance=MOD/prefab/door/outer_metal_regular.xml" pos="0.2 0.1 0.0" rot="0.0 90.0 0.0">
+		<group id_="272253152" open_="true" rot="0 180 0">
+			<vox id_="1689752320" pos="0.0 -0.1 0.0" rot="0.0 0.0 0.0" file="MOD/vox/building/door/outer_metal_regular.vox" object="frame_front"/>
+			<vox id_="596414016" pos="0.0 0.0 0.3" rot="0.0 0.0 0.0" file="MOD/vox/building/door/outer_metal_regular.vox" object="frame_back"/>
+			<vox id_="286803040" open_="true" pos="0.0 0.1 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/building/door/outer_metal_regular.vox" object="blade">
+				<joint id_="1836561920" pos="-0.6 2.1 -0.1" rot="0.0 0.0 0.0" rotstrength="0.005" rotspring="0" sound="true"/>
+				<joint id_="1069874944" pos="-0.6 0.4 -0.1" rot="0.0 0.0 0.0" rotstrength="0.005" rotspring="0" sound="true"/>
+			</vox>
+		</group>
+	</group>
+</prefab>
+
