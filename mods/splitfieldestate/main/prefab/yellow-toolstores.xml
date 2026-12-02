@@ -1,0 +1,11 @@
+<prefab version="2.0.0">
+	<group name="instance=LEVEL/prefab/yellow-toolstores.xml" pos="82.3 2.3 -10.3" rot="0.0 -180.0 0.0">
+		<instance pos="-2.6 0.0 1.30001" rot="0.0 -180.0 0.0" file="LEVEL/prefab/prop/toolstore-yellow.xml"/>
+		<instance pos="-2.6 0.0 -0.29999" rot="0.0 180.0 0.0" file="LEVEL/prefab/prop/toolstore-yellow.xml"/>
+		<instance pos="-2.6 0.0 -1.89999" rot="0.0 180.0 0.0" file="LEVEL/prefab/prop/toolstore-yellow.xml"/>
+		<instance pos="2.7 0.0 -1.79999" rot="0.0 0.0 0.0" file="LEVEL/prefab/prop/toolstore-yellow.xml"/>
+		<instance pos="2.7 0.0 -0.19999" rot="0.0 0.0 0.0" file="LEVEL/prefab/prop/toolstore-yellow.xml"/>
+		<instance pos="2.7 0.0 1.40001" rot="0.0 0.0 0.0" file="LEVEL/prefab/prop/toolstore-yellow.xml"/>
+	</group>
+</prefab>
+

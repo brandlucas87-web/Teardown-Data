@@ -1,0 +1,10 @@
+<prefab version="1.2.0">
+	<group name="instance=LEVEL/prefab/treasures.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<instance pos="-40.5 29.6 -0.7" rot="0.0 -90.0 0.0" file="LEVEL/prefab/treasure.xml"/>
+		<instance pos="-16.60001 29.5 1.6" rot="0.0 90.0 0.0" file="LEVEL/prefab/treasure.xml"/>
+		<instance pos="-17.10001 25.1 15.4" rot="0.0 0.0 0.0" file="LEVEL/prefab/treasure.xml"/>
+		<instance pos="-27.0 25.1 -12.5" rot="0.0 -180.0 0.0" file="LEVEL/prefab/treasure.xml"/>
+		<instance pos="-19.5 20.9 -3.3" rot="0.0 90.0 0.0" file="LEVEL/prefab/treasure.xml"/>
+	</group>
+</prefab>
+

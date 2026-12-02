@@ -1,0 +1,9 @@
+<prefab version="1.2.0">
+	<group name="instance=MOD/prefab/staffli.xml" pos="-0.03 0.1 0.22" rot="0.0 -90.0 0.0">
+		<vox pos="0.0 0.0 0.0" rot="0 0 5" prop="true" file="MOD/vox/prop/stafli.vox" object="base large"/>
+		<voxbox name="stafli:leg" pos="-0.7 0.0 0.0" rot="0.0 0.0 -12.5" prop="true" size="1 14 1" brush="MOD/vox/prop/stafli.vox" object="leg">
+			<joint pos="0.1 1.33 0.0" type="hinge" size="0.15" rotstrength="0.2" rotspring="0.1" collide="true" limits="0 80"/>
+		</voxbox>
+	</group>
+</prefab>
+

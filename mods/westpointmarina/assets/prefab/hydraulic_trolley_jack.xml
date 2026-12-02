@@ -1,0 +1,9 @@
+<prefab version="3">
+	<group id_="624858368" open_="true" pos="-133.10001 -1.8 -98.8">
+		<vox id_="1142231168" pos="-0.29999 0.0 0.0" prop="true" file="MOD/assets/vox/hydraulic_trolley_jack.vox" object="trolley"/>
+		<vox id_="981592576" open_="true" pos="0.30002 0.1 0.2" prop="true" file="MOD/assets/vox/hydraulic_trolley_jack.vox" object="lever">
+			<joint id_="1564833024" pos="-0.35 0.05 -0.1" type="hinge" rotstrength=".9" collide="true" sound="true"/>
+		</vox>
+	</group>
+</prefab>
+

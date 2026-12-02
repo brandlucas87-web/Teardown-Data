@@ -1,0 +1,31 @@
+en_name = Vehicle IK Rig Showcase
+ru_name = Витрина IK-риг для автомобилей
+de_name = Fahrzeug-IK-Rig-Präsentation
+es_name = Exhibición de rigs IK para vehículos
+it_name = Esposizione di rig IK per veicoli
+fr_name = Exposition de rigs IK pour véhicules
+jp_name = 車両IKリグ展示
+pl_name = Prezentacja rigów IK pojazdów
+sc_name = 车辆IK绑定展示
+
+author = TuxedoLabs
+
+en_description = Learn how IK works in vehicles.
+ru_description = Узнайте, как работает IK в транспортных средствах.
+de_description = Lernen Sie, wie IK in Fahrzeugen funktioniert.
+es_description = Aprende cómo funciona el IK en vehículos.
+it_description = Scopri come funziona l'IK nei veicoli.
+fr_description = Découvrez comment fonctionne l’IK dans les véhicules.
+jp_description = 車両内でIKがどのように機能するかを学びましょう。
+pl_description = Dowiedz się, jak działa IK w pojazdach.
+sc_description = 了解IK在车辆中的工作原理。
+
+tags = 
+
+# If description contains [noupload] the description on Steam workshop will not be overwritten.
+# Available tags (comma-separated):
+# Map      - A custom map with no particular gameplay
+# Gameplay - Mod has a mission, objective or other gameplay
+# Asset    - A collection of assets for others to use
+# Vehicle  - Mod contains drivable, custom vehicles
+# Tool     - Mod adds a custom weapon or other tool

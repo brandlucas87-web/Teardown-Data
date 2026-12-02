@@ -1,0 +1,29 @@
+<prefab version="3">
+	<group id_="1903347200" open_="true" name="instance=MOD/assets/prefab/gazebo.xml" pos="0.0 2.3 0.7" rot="0.0 180.0 0.0">
+		<group id_="1097139584" open_="true" pos="0.0 -2.3 0.1" prop0="texture=2 .3">
+			<vox id_="248396608" open_="true" pos="-0.0 0.1 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/exterior/gazebo.vox">
+				<voxagon id_="1623294720" pos="0.0 0.9 0.0" brush="MOD/assets/brush/floor/hardwood_dark.vox" extrude="1">
+					<vertex pos="-3.5 1.3"/>
+					<vertex pos="-3.5 -1.6"/>
+					<vertex pos="-1.5 -3.7"/>
+					<vertex pos="1.5 -3.7"/>
+					<vertex pos="3.6 -1.7"/>
+					<vertex pos="3.6 1.3"/>
+					<vertex pos="1.6 3.4"/>
+					<vertex pos="-1.5 3.4"/>
+				</voxagon>
+			</vox>
+		</group>
+		<voxbox id_="455503008" pos="-1.1 -2.0 -4.5" rot="0.0 0.0 0.0" size="21 8 6" brush="MOD/assets/brush/stair/cement_white.vox"/>
+		<group id_="1047001472" open_="true" name="ball_lamp" pos="0.0 2.4 0.0" rot="0.0 180.0 0.0">
+			<vox id_="1683460480" open_="true" prop="true" file="MOD/assets/vox/light/fixtures.vox" object="sphere_9x9x9">
+				<light id_="333795232" pos="0.05 0.35 -0.05" rot="90.0 0.0 0.0" color="1.0 0.96 0.87" scale="3" size=".7" fogscale=".5"/>
+			</vox>
+			<rope id_="156509520" open_="true" pos="0.05 2.1 -0.05">
+				<location id_="606441600" pos="0.0 2.1 0.0" rot="0.0 0.0 0.0"/>
+				<location id_="201601040" pos="0.0 -1.1 0.0" rot="0.0 0.0 0.0"/>
+			</rope>
+		</group>
+	</group>
+</prefab>
+

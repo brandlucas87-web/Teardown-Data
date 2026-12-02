@@ -1,0 +1,24 @@
+<prefab version="3">
+	<group id_="548307648" open_="true" name="instance=MOD/assets/prefab/light/florescentlight_large_thick.xml" pos="-11.2 8.8 1.2" rot="0.0 60.0 0.0">
+		<vox id_="1110313088" open_="true" pos="0.0 1.1 0.0" prop="true" file="MOD/assets/vox/light/florecentbulb_lengths.vox" object="straight_tile">
+			<rope id_="244857440" open_="true" pos="-2.85 0.2 0.75" rot="0.0 0.0 0.0" strength="10">
+				<location id_="50662420" pos="-0.0 0.1 0.0" rot="0.0 0.0 0.0"/>
+				<location id_="1180637568" pos="0.0 2.7 0.0" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope id_="1365394816" open_="true" pos="-2.85 0.2 -0.75" rot="0.0 0.0 0.0" strength="10">
+				<location id_="1281634688" pos="-0.0 0.1 0.0" rot="0.0 0.0 0.0"/>
+				<location id_="1974720256" pos="0.0 2.7 0.0" rot="0.0 0.0 0.0"/>
+			</rope>
+			<light id_="527662528" pos="0.0 0.0 0.0" rot="90.0 0.0 0.0" type="area" color="1.0 0.96 0.87" scale="20" size="5.4 1.6"/>
+			<rope id_="320031808" open_="true" pos="2.85 0.2 -0.75" rot="0.0 0.0 0.0" strength="10">
+				<location id_="2143420160" pos="-0.0 0.1 0.0" rot="0.0 0.0 0.0"/>
+				<location id_="1417630208" pos="0.0 2.7 0.0" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope id_="1906361984" open_="true" pos="2.85 0.2 0.75" rot="0.0 0.0 0.0" strength="10">
+				<location id_="1159533696" pos="-0.0 0.1 0.0" rot="0.0 0.0 0.0"/>
+				<location id_="322194624" pos="0.0 2.7 0.0" rot="0.0 0.0 0.0"/>
+			</rope>
+		</vox>
+	</group>
+</prefab>
+

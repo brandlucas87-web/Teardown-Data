@@ -1,0 +1,8 @@
+<prefab version="3">
+	<group id_="1595964544" open_="true" name="instance=MOD/assets/prefab/pipe_crank.xml" pos="21.9 6.9 -44.39999" rot="0.0 0.0 0.0">
+		<voxbox id_="1499489664" open_="true" pos="-0.4 0.1 -0.39999" rot="0.0 0.0 0.0" texture="4" prop="true" size="9 5 9" brush="MOD/assets/brush/pipe/pipes.vox" object="9x9_crank">
+			<joint id_="551256960" pos="0.45 0.0 0.45" rot="-90.0 0.0 0.0" type="hinge" rotstrength="0.01" rotspring="0" sound="true"/>
+		</voxbox>
+	</group>
+</prefab>
+

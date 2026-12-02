@@ -1,0 +1,23 @@
+<prefab version="3">
+	<group id_="873648192" open_="true" name="instance=MOD/assets/prefab/gate_metal_net_double_withsigns.xml" pos="-31.9 -0.7 21.9" rot="0.0 -90.0 0.0">
+		<script id_="1155273600" open_="true" pos="-0.9 0.89998 0.09999" rot="0.0 90.0 0.0" file="MOD/assets/script/garagedoor.lua">
+			<joint id_="1451448832" tags="motor" pos="5.95 2.7 0.05" rot="180.0 -90.0 0.0" type="prismatic" limits="0 5.5"/>
+			<vox id_="1944964992" pos="6.0 2.6 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/building/door/gate_metal_net.vox" object="motor"/>
+			<body id_="1518430720" open_="true" pos="5.79999 0.1 0.0" rot="0.0 -180.0 0.0" dynamic="true">
+				<vox id_="658742528" open_="true" pos="2.2 0.0 0.0" file="MOD/assets/vox/building/door/gate_metal_net.vox" object="gate">
+					<vox id_="632067776" pos="1.4 0.7 -0.2" rot="0.0 -180.0 -1.0" desc="loc@WARNING_WHITE_MEDIUM_DESC_2" file="MOD/assets/vox/exterior/signs.vox" object="warning_white_medium"/>
+				</vox>
+			</body>
+			<trigger id_="1658358656" tags="open" pos="-0.0 -0.8 1.0" type="box" size="13 7 20"/>
+		</script>
+		<script id_="852151104" open_="true" pos="-0.8 0.89998 0.09999" rot="0.0 -90.0 0.0" file="MOD/assets/script/garagedoor.lua">
+			<joint id_="1043265728" tags="motor" pos="5.95 2.7 0.05" rot="180.0 -90.0 0.0" type="prismatic" limits="0 5.5"/>
+			<vox id_="233322400" pos="5.9 2.6 0.3" rot="0.0 0.0 0.0" file="MOD/assets/vox/building/door/gate_metal_net.vox" object="motor"/>
+			<body id_="1056635904" open_="true" pos="5.79999 0.1 0.0" rot="0.0 -180.0 0.0" dynamic="true">
+				<vox id_="690988224" pos="2.2 0.0 0.0" file="MOD/assets/vox/building/door/gate_metal_net.vox" object="gate"/>
+			</body>
+			<trigger id_="398483200" tags="open" pos="-0.0 -0.8 -0.9" type="box" size="13 7 20"/>
+		</script>
+	</group>
+</prefab>
+

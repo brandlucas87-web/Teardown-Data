@@ -1,0 +1,8 @@
+<prefab version="1.2.0">
+	<group name="env_1.3_sunset">
+		<environment name="env_1.3_sunset" skybox="MOD/env/CGSkies_0274_8k.dds" skyboxrot="115" constant="0.002 0.0025 0.003" ambient="2.25" fogColor="0.2 0.135 0.085" fogParams="100 450 1.0 7.5" sunBrightness="3.14" sunColorTint="1.0 0.7 0.5" sunSpread="0.025" sunFogScale="0.1" sunGlare="0.25" exposure="1 9" fogscale="0.5">
+			<postprocessing name="pp" gamma="0.85"/>
+		</environment>
+	</group>
+</prefab>
+

@@ -1,0 +1,15 @@
+<prefab version="3">
+	<group id_="1019671296" open_="true" name="instance=MOD/assets/prefab/yacht.xml" pos="127.8 2.9 120.7" rot="0.0 100.0 0.0">
+		<vehicle id_="207892880" open_="true" tags="boat" pos="2.3 3.9 -0.3" rot="0.0 -90.0 0.0" sound="musclecar 0.8" spring="0.4" topspeed="20" steerassist="0.1">
+			<group id_="613847616" open_="true" pos="-0.1 -5.8 1.2" prop0="texture=3 .3">
+				<body id_="1845344256" open_="true" tags="boat" pos="-0.09999 3.2 -3.1" rot="0.0 0.0 0.0" dynamic="true">
+					<vox id_="154936560" pos="0.15 -2.8 10.1" rot="0.0 90.0 0.0" density=".2" file="MOD/assets/vox/boat/yacht.vox"/>
+					<location id_="1572042496" tags="exhaust" pos="0.19999 -3.1 16.00001" rot="0.0 0.0 0.0"/>
+					<location id_="2042029824" tags="player" pos="0.11998 3.29999 -4.63001" rot="0.0 -180.0 0.0"/>
+					<location id_="644454848" tags="propeller" pos="-0.10001 -3.1 16.00001" rot="0.0 0.0 0.0"/>
+				</body>
+			</group>
+		</vehicle>
+	</group>
+</prefab>
+

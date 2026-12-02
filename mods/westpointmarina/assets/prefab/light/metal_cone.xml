@@ -1,0 +1,12 @@
+<prefab version="3">
+	<group id_="574195968" open_="true" name="instance=MOD/assets/prefab/light/metal_cone.xml" pos="-1.6 0.1 8.9" rot="0.0 0.0 0.0">
+		<rope id_="485192608" open_="true" pos="-0.05 0.3 -0.05" rot="0.0 0.0 90.0">
+			<location id_="20907260" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+			<location id_="1764336768" pos="0.3 0.0 0.0" rot="0.0 0.0 0.0"/>
+		</rope>
+		<vox id_="1548382464" open_="true" pos="-0.1 -0.0 -0.0" prop="true" file="BUILT-IN/vox/light/ceiling_metal_cone.vox" object="cone_lamp">
+			<light id_="1375291392" pos="0.05 0.0 -0.05" rot="90.0 0.0 0.0" type="area" color="1.0 0.9 0.8" scale="5" size=".3 .3"/>
+		</vox>
+	</group>
+</prefab>
+

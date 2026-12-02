@@ -1,0 +1,71 @@
+<prefab version="1.3.0">
+	<group name="instance=MOD/assets/prefab/smooth-ramp.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<group pos="1.0 0.1 -9.5" rot="-2.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.2 2.0" rot="0.0 90.0 0.0" size="20 2 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-2 0 4"/>
+		</group>
+		<group pos="1.0 0.1698 -7.50122" rot="-4.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.2 2.0" rot="0.0 90.0 0.0" size="20 2 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="2 0 4"/>
+		</group>
+		<group pos="1.0 0.30931 -5.50609" rot="-6.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.2 1.3" rot="0.0 90.0 0.0" size="13 2 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="13 0 4"/>
+		</group>
+		<group pos="1.0 0.4452 -4.21321" rot="-8.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.2 1.0" rot="0.0 90.0 0.0" size="10 2 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="3 0 4"/>
+		</group>
+		<group pos="1.0 0.58437 -3.22294" rot="-10.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.2 1.0" rot="0.0 90.0 0.0" size="10 2 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-7 0 4"/>
+		</group>
+		<group pos="1.0 0.75802 -2.23813" rot="-12.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.2 1.0" rot="0.0 90.0 0.0" size="10 2 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-17 0 4"/>
+		</group>
+		<group pos="1.0 0.96593 -1.25999" rot="-14.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.2 1.0" rot="0.0 90.0 0.0" size="10 2 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-27 0 4"/>
+		</group>
+		<group pos="1.0 1.20785 -0.28969" rot="-16.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.2 1.0" rot="0.0 90.0 0.0" size="10 2 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-37 0 4"/>
+		</group>
+		<group pos="1.0 1.48349 0.67157" rot="-18.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.2 1.0" rot="0.0 90.0 0.0" size="10 2 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-47 0 4"/>
+		</group>
+		<group pos="1.0 1.79251 1.62263" rot="-20.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.2 1.0" rot="0.0 90.0 0.0" size="10 2 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-57 0 4"/>
+		</group>
+		<group pos="1.0 2.13453 2.56232" rot="-22.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.2 1.0" rot="0.0 90.0 0.0" size="10 2 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-67 0 4"/>
+		</group>
+		<group pos="1.0 2.50914 3.48951" rot="-24.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.2 1.0" rot="0.0 90.0 0.0" size="10 2 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-77 0 4"/>
+		</group>
+		<group pos="1.0 2.91587 4.40305" rot="-26.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.2 1.0" rot="0.0 90.0 0.0" size="10 2 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-87 0 4"/>
+		</group>
+		<group pos="1.0 3.35424 5.30185" rot="-28.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.2 1.0" rot="0.0 90.0 0.0" size="10 2 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-97 0 4"/>
+		</group>
+		<group pos="1.0 3.82372 6.1848" rot="-30.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.2 1.0" rot="0.0 90.0 0.0" size="10 2 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-107 0 4"/>
+		</group>
+		<group pos="1.0 4.32372 7.05082" rot="-32.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.2 1.0" rot="0.0 90.0 0.0" size="10 2 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-117 0 4"/>
+		</group>
+		<group pos="1.0 4.85364 7.89887" rot="-34.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.3 1.0" rot="0.0 90.0 0.0" size="10 3 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-127 1 4"/>
+		</group>
+		<group pos="1.0 5.41283 8.72791" rot="-32.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.3 0.6" rot="0.0 90.0 0.0" size="6 3 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-131 1 4 "/>
+		</group>
+		<group pos="1.0 5.984 9.77978" rot="-12.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.3 0.3" rot="0.0 90.0 0.0" size="3 3 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-140 1 4"/>
+		</group>
+		<group pos="1.0 5.87162 9.50163" rot="-22.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.2 0.3" rot="0.0 90.0 0.0" size="3 2 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-137 0 4"/>
+		</group>
+		<group pos="1.0 6.04638 10.07323" rot="-5.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.3 0.6" rot="0.0 90.0 0.0" size="6 3 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-146 1 4"/>
+		</group>
+		<group pos="1.0 5.73078 9.23674" rot="-28.0 0.0 0.0">
+			<voxbox pos="-2.9 -0.3 0.3" rot="0.0 90.0 0.0" size="3 3 58" brush="MOD/assets/brush/floor/tile_pattern_gray-light.vox" object="medium" offset="-134 1 4"/>
+		</group>
+	</group>
+</prefab>
+

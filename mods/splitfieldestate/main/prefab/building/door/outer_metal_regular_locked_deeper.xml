@@ -1,0 +1,14 @@
+<prefab version="2.0.0">
+	<group name="instance=LEVEL/prefab/building/door/outer_metal_regular_locked_deeper.xml" pos="7.9 0.1 -16.0" rot="0.0 -180.0 0.0">
+		<group rot="0 180 0" prop0="texture=1 .7">
+			<vox pos="0.0 -0.1 0.0" rot="0.0 0.0 0.0" file="LEVEL/vox/building/door/outer_metal_regular_deeper.vox" object="frame_front"/>
+			<vox pos="0.0 0.0 0.4" rot="0.0 0.0 0.0" file="LEVEL/vox/building/door/outer_metal_regular_deeper.vox" object="frame_back"/>
+			<vox pos="0.0 0.1 0.1" rot="0.0 0.0 0.0" prop="true" file="LEVEL/vox/building/door/outer_metal_regular_deeper.vox" object="blade">
+				<joint pos="-0.6 2.1 -0.1" rot="0.0 0.0 0.0" rotstrength="0.005" rotspring="0" sound="true"/>
+				<joint pos="-0.6 0.4 -0.1" rot="0.0 0.0 0.0" rotstrength="0.005" rotspring="0" sound="true"/>
+				<joint pos="0.6 1.2 -0.1" rot="0.0 0.0 0.0"/>
+			</vox>
+		</group>
+	</group>
+</prefab>
+

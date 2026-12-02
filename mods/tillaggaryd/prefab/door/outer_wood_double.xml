@@ -1,0 +1,15 @@
+<prefab version="0.9.6">
+	<group id_="187509936" open_="true" name="instance=MOD/prefab/door/outer_wood_double.xml" pos="5.0 0.1 0.1" rot="0.0 180.0 0.0">
+		<vox id_="860998976" pos="0.0 -0.1 -0.2" rot="0.0 0.0 0.0" file="MOD/vox/building/door/outer_wood_double.vox" object="frame_back"/>
+		<vox id_="1608613760" pos="0.0 -0.1 0.1" rot="0.0 0.0 0.0" file="MOD/vox/building/door/outer_wood_double.vox" object="frame_front"/>
+		<vox id_="1810870144" open_="true" pos="-0.9 0.1 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/building/door/outer_wood_double.vox" object="blade_left">
+			<joint id_="348279552" pos="-0.8 2.3 0.1" rot="0.0 0.0 0.0" rotstrength="0.01" rotspring="0" sound="true"/>
+			<joint id_="1824109312" pos="-0.8 0.5 0.1" rot="0.0 0.0 0.0" rotstrength="0.01" rotspring="0"/>
+		</vox>
+		<vox id_="20055240" open_="true" pos="0.8 0.1 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/building/door/outer_wood_double.vox" object="blade_right">
+			<joint id_="1939852928" pos="0.9 2.3 0.1" rot="0.0 0.0 0.0" rotstrength="0.01" rotspring="0" sound="true"/>
+			<joint id_="1039923200" pos="0.9 0.5 0.1" rot="0.0 0.0 0.0" rotstrength="0.01" rotspring="0"/>
+		</vox>
+	</group>
+</prefab>
+

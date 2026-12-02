@@ -1,0 +1,27 @@
+en_name = Villa Gordon
+ru_name = Вилла Гордона
+de_name = Villa Gordon
+es_name = Villa Gordon
+it_name = Villa Gordon
+fr_name = Villa Gordon
+jp_name = ゴードン邸
+pl_name = Willa Gordon
+sc_name = 戈登别墅
+
+author = Tuxedo Labs
+
+en_description = The home of mall manager and racing enthusiast Gordon Woo, his daughter Freya and fiancee Enid Coumans. An exclusive mansion with a private race track in the backyard.
+ru_description = Дом управляющего торгового центра и любителя гонок Гордона Ву, его дочери Фрейи и невесты Энид Куманс. Это эксклюзивный особняк с частной гоночной трассой на заднем дворе.
+de_description = Das Zuhause des Einkaufszentrum-Managers und Rennfanatikers Gordon Woo, seiner Tochter Freya und seiner Freundin Enid Coumans. Eine exklusive Villa mit einer privaten Rennstrecke auf dem Hinterhof.
+es_description = Hogar de Gordon Woo, director de un centro comercial y amante de las carreras; de su hija Freya y de su prometida Enid Coumans. Se trata de una mansión exclusiva cuyo patio trasero alberga un circuito privado.
+it_description = La villa in cui abita il direttore del centro commerciale e appassionato di corse Gordon Woo, insieme alla figlia Freya e alla fidanzata Enid Coumans. Una residenza esclusiva con una pista da corsa privata nel retro.
+fr_description = Le foyer de Gordon Woo, directeur du centre commercial et grand fan de courses automobiles, de sa fille Freya et de sa fiancée Enid Coumans. Un manoir unique dont le jardin abrite une piste de course privée.
+jp_description = モールの管理人であり、レース愛好家でもあるゴードン・ウー、娘のフレイヤ、そして婚約者のエニド・クーマンスが住む家。裏庭にプライベートサーキットを備えた豪邸だ。
+pl_description = Dom kierownika centrum handlowego i entuzjasty wyścigów Gordona Woo, jego córki Freyi oraz narzeczonej Enid Coumans. To ekskluzywny dworek, na którego podwórzu znajduje się prywatny tor wyścigowy.
+sc_description = 戈登·吴是一名酷爱赛车的商场经理。他和女儿芙蕾雅、未婚妻艾妮·考曼斯居住于此。豪宅雍容华贵，后院建有私人赛车场。
+
+preview = preview.png
+
+tags = Map
+
+version = 2

@@ -1,0 +1,10 @@
+<prefab version="2.0.0">
+	<group name="red security light" pos="-11.0 3.2 -0.1">
+		<vox tags="nocull" pos="-0.1 0.4 0.2" rot="0.0 0.0 0.0" file="LEVEL/vox/furniture/light/security-light.vox">
+			<light name="light" pos="0.05 0.1 -0.15" rot="90.0 0.0 0.0" type="area" color="0.92 0.37 0.36" scale="2.6" size="0.3 0.3" unshadowed="0.5" fogscale="0.5">
+				<light name="fill" pos="0.0 0.0 0.5" rot="-180.0 0.0 0.0" type="area" color="0.99 0.26 0.24" scale="0.2" size="0.5 0.5" unshadowed="0.6" fogscale="0"/>
+			</light>
+		</vox>
+	</group>
+</prefab>
+

@@ -1,0 +1,460 @@
+<scene version="2.0.0" shadowVolume="293 40 140">
+	<boundary>
+		<vertex pos="106.4 -19.3"/>
+		<vertex pos="106.3 5.0"/>
+		<vertex pos="105.6 16.8"/>
+		<vertex pos="112.7 23.7"/>
+		<vertex pos="112.7 43.2"/>
+		<vertex pos="97.8 51.4"/>
+		<vertex pos="48.1 51.4"/>
+		<vertex pos="39.1 43.9"/>
+		<vertex pos="-22.7 43.9"/>
+		<vertex pos="-30.6 49.8"/>
+		<vertex pos="-42.4 54.1"/>
+		<vertex pos="-81.6 54.1"/>
+		<vertex pos="-91.2 47.5"/>
+		<vertex pos="-106.8 31.4"/>
+		<vertex pos="-107.0 -15.8"/>
+		<vertex pos="-111.8 -23.3"/>
+		<vertex pos="-111.8 -45.9"/>
+		<vertex pos="-95.9 -51.5"/>
+		<vertex pos="-47.3 -51.8"/>
+		<vertex pos="-41.3 -44.1"/>
+		<vertex pos="24.2 -44.5"/>
+		<vertex pos="30.2 -49.4"/>
+		<vertex pos="43.4 -53.1"/>
+		<vertex pos="83.5 -52.9"/>
+		<vertex pos="87.0 -51.1"/>
+		<vertex pos="91.1 -47.5"/>
+		<vertex pos="105.8 -32.9"/>
+	</boundary>
+	<environment name="env_sunset_old" template="sunset" pos="0.0 0.0 0.0" rot="0.0 -180.0 0.0"/>
+	<instance pos="0.0 0.0 0.0" rot="0.0 180.0 0.0" file="LEVEL/prefab/env/env_tt_day.xml"/>
+	<group name="geometry">
+		<group name="before_ground">
+			<group name="tunnel_ivy_a_left" prop0="texture=12 0.5">
+				<vox pos="-32.4 9.1 -39.5" rot="0.0 0.0 0.0" file="MOD/main/vox/nature/tunnel_entrance_ivy.vox" object="ivy_05" mirrorx="false"/>
+				<vox pos="-21.6 9.2 -35.9" rot="0.0 0.0 0.0" file="MOD/main/vox/nature/tunnel_entrance_ivy.vox" object="ivy_04" mirrorx="false"/>
+				<vox pos="-35.7 7.0 -39.7" rot="0.0 0.0 0.0" file="MOD/main/vox/nature/tunnel_entrance_ivy.vox" object="ivy_03" mirrorx="false"/>
+				<vox pos="-27.5 10.0 -38.7" rot="0.0 0.0 0.0" file="MOD/main/vox/nature/tunnel_entrance_ivy.vox" object="ivy_02" mirrorx="false"/>
+				<vox pos="-24.4 9.5 -37.3" rot="0.0 0.0 0.0" file="MOD/main/vox/nature/tunnel_entrance_ivy.vox" object="ivy_01" mirrorx="false"/>
+			</group>
+			<group name="tunnel_ivy_a_right" prop0="texture=12 0.5">
+				<vox pos="-27.3 5.5 44.5" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_10" mirrorx="false"/>
+				<vox pos="-27.3 9.1 43.6" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_09" mirrorx="false"/>
+				<vox pos="-26.6 10.0 41.4" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_08" mirrorx="false"/>
+				<vox pos="-25.4 10.0 39.8" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_07" mirrorx="false"/>
+				<vox pos="-23.8 10.0 38.4" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_06" mirrorx="false"/>
+				<vox pos="-22.3 10.0 36.9" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_05" mirrorx="false"/>
+				<vox pos="-21.2 10.0 35.7" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_04" mirrorx="false"/>
+				<vox pos="-19.8 9.1 34.5" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_03" mirrorx="false"/>
+				<vox pos="-19.6 7.3 33.8" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_02" mirrorx="false"/>
+				<vox pos="-20.3 5.2 33.8" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_01" mirrorx="false"/>
+			</group>
+			<group name="tunnel_ivy_b_left" pos="0.0 0.0 0.0" rot="0.0 -180.0 0.0" prop0="texture=12 0.5">
+				<vox pos="-32.4 9.1 -39.5" rot="0.0 0.0 0.0" file="MOD/main/vox/nature/tunnel_entrance_ivy.vox" object="ivy_05" mirrorx="false"/>
+				<vox pos="-21.6 9.2 -35.9" rot="0.0 0.0 0.0" file="MOD/main/vox/nature/tunnel_entrance_ivy.vox" object="ivy_04" mirrorx="false"/>
+				<vox pos="-35.7 7.0 -39.7" rot="0.0 0.0 0.0" file="MOD/main/vox/nature/tunnel_entrance_ivy.vox" object="ivy_03" mirrorx="false"/>
+				<vox pos="-27.5 10.0 -38.7" rot="0.0 0.0 0.0" file="MOD/main/vox/nature/tunnel_entrance_ivy.vox" object="ivy_02" mirrorx="false"/>
+				<vox pos="-24.4 9.5 -37.3" rot="0.0 0.0 0.0" file="MOD/main/vox/nature/tunnel_entrance_ivy.vox" object="ivy_01" mirrorx="false"/>
+			</group>
+			<group name="tunnel_ivy_b_right" pos="0.0 0.0 0.0" rot="0.0 180.0 0.0" prop0="texture=12 0.5">
+				<vox pos="-27.3 5.5 44.5" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_10" mirrorx="false"/>
+				<vox pos="-27.3 9.1 43.6" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_09" mirrorx="false"/>
+				<vox pos="-26.6 10.0 41.4" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_08" mirrorx="false"/>
+				<vox pos="-25.4 10.0 39.8" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_07" mirrorx="false"/>
+				<vox pos="-23.8 10.0 38.4" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_06" mirrorx="false"/>
+				<vox pos="-22.3 10.0 36.9" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_05" mirrorx="false"/>
+				<vox pos="-21.2 10.0 35.7" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_04" mirrorx="false"/>
+				<vox pos="-19.8 9.1 34.5" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_03" mirrorx="false"/>
+				<vox pos="-19.6 7.3 33.8" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_02" mirrorx="false"/>
+				<vox pos="-20.3 5.2 33.8" rot="0.0 -90.0 0.0" file="MOD/main/vox/nature/tunnel_exit_ivy.vox" object="ivy_01" mirrorx="false"/>
+			</group>
+		</group>
+		<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="LEVEL/prefab/ground.xml"/>
+		<instance pos="0.0 0.0 0.0" rot="0.0 180.0 0.0" file="LEVEL/prefab/ground.xml"/>
+		<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="LEVEL/prefab/pavement.xml"/>
+		<instance pos="0.0 0.0 0.0" rot="0.0 180.0 0.0" file="LEVEL/prefab/pavement.xml"/>
+		<group name="houses" pos="-70.1 1.3 0.3">
+			<group name="colored shell blue" pos="70.1 -1.3 -0.3" rot="0.0 0.0 0.0" prop1="blendtexture=10 0.2" prop2="texture=19 0.5">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="LEVEL/prefab/building/houseshell_blue.xml"/>
+			</group>
+			<group name="colored shell yellow" pos="70.1 -1.3 -0.3" rot="0.0 -180.0 0.0" prop0="blendtexture=10 0.2" prop1="texture=19 0.5">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="LEVEL/prefab/building/houseshell_yellow.xml"/>
+			</group>
+			<instance pos="70.1 -2.0 -0.3" rot="0.0 0.0 0.0" file="LEVEL/prefab/building/mansion_base_blue.xml"/>
+			<instance pos="70.1 -2.0 -0.3" rot="0.0 180.0 0.0" file="LEVEL/prefab/building/mansion_base_yellow.xml"/>
+		</group>
+		<instance pos="0.0 -0.7 0.0" rot="0.0 0.0 0.0" file="LEVEL/prefab/building/fence.xml"/>
+		<instance pos="0.0 -0.7 0.0" rot="0.0 -180.0 0.0" file="LEVEL/prefab/building/fence.xml"/>
+		<instance pos="0.0 0.1 0.0" rot="0.0 0.0 0.0" file="LEVEL/prefab/emergency-exit_tunnel.xml"/>
+		<instance pos="0.0 0.1 0.0" rot="0.0 -180.0 0.0" file="LEVEL/prefab/emergency-exit_tunnel.xml"/>
+		<group name="flowers_blue_side" pos="-48.3 4.3 2.5" rot="0.0 0.0 0.0">
+			<voxbox name="flower" pos="0.2 0.0 -4.7" rot="0.0 180.0 0.0" size="32 14 43" brush="LEVEL/vox/nature/flowers.vox" object="blue_ground_flowers" mirrory="true"/>
+			<voxbox name="flower" pos="3.0 0.0 -7.6" rot="0.0 -90.0 0.0" size="32 14 43" brush="LEVEL/vox/nature/flowers.vox" object="blue_ground_flowers" mirrory="true"/>
+			<voxbox name="flower" pos="2.9 -0.0 5.7" rot="0.0 -90.0 0.0" size="32 14 43" brush="LEVEL/vox/nature/flowers.vox" object="blue_ground_flowers"/>
+		</group>
+		<group name="flowers_yellow_side" pos="48.3 4.3 -2.5" rot="0.0 180.0 0.0">
+			<voxbox name="flower" pos="0.2 0.0 -4.7" rot="0.0 180.0 0.0" size="32 14 43" brush="LEVEL/vox/nature/flowers.vox" object="yellow_ground_flowers" mirrory="true"/>
+			<voxbox name="flower" pos="3.0 0.0 -7.6" rot="0.0 -90.0 0.0" size="32 14 43" brush="LEVEL/vox/nature/flowers.vox" object="yellow_ground_flowers" mirrory="true"/>
+			<voxbox name="flower" pos="2.9 -0.0 5.7" rot="0.0 -90.0 0.0" size="32 14 43" brush="LEVEL/vox/nature/flowers.vox" object="yellow_ground_flowers"/>
+		</group>
+	</group>
+	<group name="game mode Treasure Thieves" layer="treasure">
+		<script file="LEVEL/script/playerrevive.lua"/>
+		<script file="LEVEL/script/treasurethieves.lua"/>
+		<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="LEVEL/prefab/blue-toolstores.xml"/>
+		<instance pos="82.3 2.3 -10.3" rot="0.0 -180.0 0.0" file="LEVEL/prefab/yellow-toolstores.xml"/>
+		<group name="treasures" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+			<group name="blue">
+				<instance pos="-69.90002 6.4 8.8" rot="0.0 0.0 0.0" file="LEVEL/prefab/treasure.xml"/>
+				<instance pos="-70.00002 6.4 -2.60001" rot="0.0 180.0 0.0" file="LEVEL/prefab/treasure.xml"/>
+				<instance pos="-71.4 10.5 2.9" rot="0.0 -90.0 0.0" file="LEVEL/prefab/treasure.xml"/>
+				<instance pos="-71.2 10.5 -5.0" rot="0.0 0.0 0.0" file="LEVEL/prefab/treasure.xml"/>
+				<instance pos="-82.49999 10.5 -20.9" rot="0.0 180.0 0.0" file="LEVEL/prefab/treasure.xml"/>
+			</group>
+			<group name="yellow" rot="0 180">
+				<instance pos="-71.4 10.5 2.9" rot="0.0 -90.0 0.0" file="LEVEL/prefab/treasure.xml"/>
+				<instance pos="-70.00002 6.4 8.8" rot="0.0 0.0 0.0" file="LEVEL/prefab/treasure.xml"/>
+				<instance pos="-70.10002 6.4 -2.60001" rot="0.0 180.0 0.0" file="LEVEL/prefab/treasure.xml"/>
+				<instance pos="-71.2 10.5 -5.0" rot="0.0 0.0 0.0" file="LEVEL/prefab/treasure.xml"/>
+				<instance pos="-82.49999 10.5 -20.9" rot="0.0 180.0 0.0" file="LEVEL/prefab/treasure.xml"/>
+			</group>
+		</group>
+		<group name="blue triggers" pos="-73.3 6.3 -2.3">
+			<trigger name="blue vault trigger" tags="bluetrigger" pos="3.3 0.1 10.5" rot="0.0 0.0 0.0" type="box" size="9 3.5 5.4"/>
+			<trigger name="blue vault trigger" tags="bluetrigger" pos="2.5 4.1 5.3" type="box" size="5 4.7 7"/>
+			<trigger name="blue vault trigger" tags="bluetrigger" pos="2.1 4.1 -3.3" type="box" size="4.6 4.7 3."/>
+			<trigger name="blue vault trigger" tags="bluetrigger" pos="-9.2 4.1 -18.5" type="box" size="5.6 4.7 3."/>
+			<trigger name="blue vault trigger" tags="bluetrigger" pos="3.3 0.1 0.1" rot="0.0 0.0 0.0" type="box" size="9 3.5 5.4"/>
+			<trigger name="blue vault trigger" tags="bluetrigger" pos="-8.95 -4.0 12.15" rot="0.0 90.0 0.0" type="box" size="16.9 3.5 6.1"/>
+		</group>
+		<group name="yellow triggers" pos="73.3 6.3 2.3" rot="0 180 0">
+			<trigger name="yellow vault trigger" tags="yellowtrigger" pos="3.3 0.1 10.5" rot="0.0 0.0 0.0" type="box" size="9 3.5 5.4"/>
+			<trigger name="yellow vault trigger" tags="yellowtrigger" pos="2.5 4.1 5.3" type="box" size="5 4.7 7"/>
+			<trigger name="yellow vault trigger" tags="yellowtrigger" pos="2.1 4.1 -3.3" type="box" size="4.6 4.7 3."/>
+			<trigger name="yellow vault trigger" tags="yellowtrigger" pos="-9.2 4.1 -18.5" type="box" size="5.6 5 3."/>
+			<trigger name="yellow vault trigger" tags="yellowtrigger" pos="3.3 0.1 0.1" rot="0.0 0.0 0.0" type="box" size="9 3.5 5.4"/>
+			<trigger name="yellow vault trigger" tags="yellowtrigger" pos="-8.95 -4.0 12.15" rot="0.0 90.0 0.0" type="box" size="16.9 3.5 6.1"/>
+		</group>
+	</group>
+	<group name="ready room" pos="0.0 12.2 -31.8" rot="0.0 0.0 0.0" layer="treasure">
+		<voxbox name="hole" pos="-14.9 0.3 -6.9" rot="0.0 0.0 0.0" size="300 65 119" brush="BUILT-IN/brush/hole.vox" offset="4.0 1.0 0.0"/>
+		<instance pos="-0.00001 0.2 -7.1" rot="0.0 -90.0 0.0" file="LEVEL/prefab/readyroom.xml"/>
+		<spawnpoint name="default spawn" pos="0.0 0.5 -2.4" rot="0.0 0.0 0.0"/>
+		<group name="Door to no where" pos="-0.8 -7.6 1.7" rot="0.0 -90.0 0.0" prop1="texture=13 0.65">
+			<compound name="exit" tags="unbreakable" pos="0.0 -0.2 0.3">
+				<vox pos="0.0 0.0 -0.2" rot="0.0 0.0 0.0" file="LEVEL/vox/building/door/outer_metal_regular_deeper.vox" object="frame_front"/>
+				<vox pos="0.0 0.1 0.0" rot="0.0 0.0 0.0" file="LEVEL/vox/building/door/outer_metal_regular_deeper.vox" object="frame_back"/>
+				<vox pos="0.0 0.2 -0.1" rot="0.0 0.0 0.0" prop="false" file="LEVEL/vox/building/door/outer_metal_regular_deeper.vox" object="blade_red_sign"/>
+			</compound>
+			<vox pos="1.2 0.9 0.0" rot="0.0 -180.0 0.0" file="MOD/main/vox/prop/keycard.vox"/>
+		</group>
+	</group>
+	<group name="vehicles blue side" prop0="texture=12 .4" prop1="blendtexture=3 .15">
+		<instance pos="-60.1 4.2 -28.2" rot="0.0 100.0 0.0" file="BUILT-IN/prefab/vehicle/land/classic_blue.xml"/>
+		<instance pos="-81.7 4.2 -31.1" rot="0.0 -130.0 0.0" file="BUILT-IN/prefab/vehicle/land/classic_blue.xml"/>
+		<instance pos="-61.2 4.3 -23.8" rot="0.0 -90.0 0.0" file="BUILT-IN/prefab/vehicle/land/boxtruck_fish_blue_light.xml"/>
+		<instance pos="-74.4 4.3 -23.4" rot="0.0 90.0 0.0" file="BUILT-IN/prefab/vehicle/land/van_lts_new_white.xml"/>
+	</group>
+	<group name="vehicles yellow side" rot="0 180 0" prop0="texture=12 .4" prop1="blendtexture=3 .15">
+		<instance pos="-60.1 4.3 -28.2" rot="0.0 100.0 0.0" file="BUILT-IN/prefab/vehicle/land/classic_pink.xml"/>
+		<instance pos="-81.8 4.3 -31.1" rot="0.0 -130.0 0.0" file="BUILT-IN/prefab/vehicle/land/classic_pink.xml"/>
+		<instance pos="-61.2 4.3 -23.5" rot="0.0 -90.0 0.0" file="BUILT-IN/prefab/vehicle/land/boxtruck_white.xml"/>
+		<instance pos="-74.4 4.3 -23.1" rot="0.0 90.0 0.0" file="BUILT-IN/prefab/vehicle/land/van_lts_beige.xml"/>
+	</group>
+	<group name="sandbox" layer="-treasure">
+		<script file="sandbox.lua"/>
+		<script file="main.lua"/>
+		<spawnpoint name="default spawn" pos="74.60001 4.5 31.4" rot="0.0 -130.0 0.0"/>
+	</group>
+	<group name="multiplayer">
+		<group name="ammo spawn">
+			<group name="center">
+				<location name="ammospawn" tags="ammospawn rarity=high" pos="0.0 8.3 1.6" rot="0.0 -40.0 0.0"/>
+				<location name="ammospawn" tags="ammospawn rarity=high" pos="-0.4 2.3 -0.9" rot="0.0 60.0 0.0"/>
+			</group>
+			<group name="blue side" rot="0.0 180.0 0.0">
+				<group name="low" prop0="tags=ammospawn rarity=low">
+					<location name="ammospawn" pos="59.6 6.3 -7.9" rot="0.0 -110.0 0.0"/>
+					<location name="ammospawn" pos="84.5 6.3 8.2" rot="0.0 110.0 0.0"/>
+					<location name="ammospawn" pos="83.3 2.3 -8.7" rot="0.0 140.0 0.0"/>
+					<location name="ammospawn" pos="83.2 2.3 10.0" rot="0.0 30.0 0.0"/>
+					<location name="ammospawn" pos="81.4 6.3 -17.4" rot="0.0 140.0 0.0"/>
+					<location name="ammospawn" pos="63.7 2.2 -3.7" rot="0.0 -50.0 0.0"/>
+				</group>
+				<group name="medium" prop0="tags=ammospawn rarity=medium">
+					<location name="ammospawn" pos="21.9 2.7 -13.2" rot="0.0 90.0 0.0"/>
+					<location name="ammospawn" pos="8.8 4.3 23.1" rot="0.0 180.0 0.0"/>
+					<location name="ammospawn" pos="2.4 4.4 33.9" rot="0.0 90.0 0.0"/>
+					<location name="ammospawn" pos="49.4 4.3 28.5" rot="0.0 -50.0 0.0"/>
+					<location name="ammospawn" pos="77.6 2.3 14.7" rot="0.0 70.0 0.0"/>
+					<location name="ammospawn" pos="90.0 2.3 5.7" rot="0.0 70.0 0.0"/>
+					<location name="ammospawn" pos="74.8 2.3 -20.3" rot="0.0 70.0 0.0"/>
+					<location name="ammospawn" pos="83.3 5.5 -30.6" rot="0.0 -150.0 0.0"/>
+					<location name="ammospawn" pos="84.5 10.3 -8.4" rot="0.0 130.0 0.0"/>
+					<location name="ammospawn" pos="72.5 10.4 -0.3" rot="0.0 60.0 0.0"/>
+					<location name="ammospawn" pos="83.4 10.4 20.6" rot="0.0 120.0 0.0"/>
+					<location name="ammospawn" pos="78.2 10.3 4.9" rot="0.0 140.0 0.0"/>
+					<location name="ammospawn" pos="66.2 10.3 11.1" rot="0.0 -70.0 0.0"/>
+					<location name="ammospawn" pos="78.1 10.3 -10.8" rot="0.0 50.0 0.0"/>
+					<location name="ammospawn" pos="73.7 6.3 -12.4" rot="0.0 50.0 0.0"/>
+					<location name="ammospawn" pos="76.0 2.3 1.9" rot="0.0 0.0 0.0"/>
+					<location name="ammospawn" pos="78.0 2.3 -15.1" rot="0.0 90.0 0.0"/>
+					<location name="ammospawn" pos="59.5 2.3 -17.5" rot="0.0 -90.0 0.0"/>
+					<location name="ammospawn" pos="80.8 2.3 -10.6" rot="0.0 -140.0 0.0"/>
+				</group>
+				<group name="high" prop0="tags= ammospawn rarity=high">
+					<location name="ammospawn" pos="27.8 4.6 24.1" rot="0.0 -40.0 0.0"/>
+					<location name="ammospawn" pos="22.2 10.7 6.4" rot="0.0 -40.0 0.0"/>
+					<location name="ammospawn" pos="70.0 5.6 -35.1" rot="0.0 170.0 0.0"/>
+					<location name="ammospawn" pos="73.0 6.4 2.2" rot="0.0 60.0 0.0"/>
+					<location name="ammospawn" pos="67.1 6.4 -8.6" rot="0.0 -110.0 0.0"/>
+					<location name="ammospawn" pos="61.4 2.2 -3.5" rot="0.0 -10.0 0.0"/>
+					<location name="ammospawn" pos="62.2 2.2 -2.1" rot="0.0 -160.0 0.0"/>
+					<location name="ammospawn" pos="71.5 4.4 35.6" rot="0.0 20.0 0.0"/>
+					<location name="ammospawn" pos="107.6 5.8 41.1" rot="0.0 20.0 0.0"/>
+					<location name="ammospawn" pos="59.5 2.3 4.6" rot="0.0 130.0 0.0"/>
+				</group>
+			</group>
+			<group name="yellow side">
+				<group name="low" prop0="tags=ammospawn rarity=low">
+					<location name="ammospawn" pos="59.6 6.3 -7.9" rot="0.0 -110.0 0.0"/>
+					<location name="ammospawn" pos="84.5 6.3 8.2" rot="0.0 110.0 0.0"/>
+					<location name="ammospawn" pos="83.3 2.3 -8.7" rot="0.0 140.0 0.0"/>
+					<location name="ammospawn" pos="83.2 2.3 10.0" rot="0.0 30.0 0.0"/>
+					<location name="ammospawn" pos="81.4 6.3 -17.4" rot="0.0 140.0 0.0"/>
+					<location name="ammospawn" pos="63.7 2.2 -3.7" rot="0.0 -50.0 0.0"/>
+				</group>
+				<group name="medium" prop0="tags=ammospawn rarity=medium">
+					<location name="ammospawn" pos="21.9 2.7 -13.2" rot="0.0 90.0 0.0"/>
+					<location name="ammospawn" pos="8.8 4.3 23.1" rot="0.0 180.0 0.0"/>
+					<location name="ammospawn" pos="2.4 4.4 33.9" rot="0.0 90.0 0.0"/>
+					<location name="ammospawn" pos="49.4 4.3 28.5" rot="0.0 -50.0 0.0"/>
+					<location name="ammospawn" pos="77.6 2.3 14.7" rot="0.0 70.0 0.0"/>
+					<location name="ammospawn" pos="90.0 2.3 5.7" rot="0.0 70.0 0.0"/>
+					<location name="ammospawn" pos="74.8 2.3 -20.3" rot="0.0 70.0 0.0"/>
+					<location name="ammospawn" pos="83.3 5.5 -30.6" rot="0.0 -150.0 0.0"/>
+					<location name="ammospawn" pos="84.5 10.3 -8.4" rot="0.0 130.0 0.0"/>
+					<location name="ammospawn" pos="72.5 10.4 -0.3" rot="0.0 60.0 0.0"/>
+					<location name="ammospawn" pos="83.4 10.4 20.6" rot="0.0 120.0 0.0"/>
+					<location name="ammospawn" pos="78.2 10.3 4.9" rot="0.0 140.0 0.0"/>
+					<location name="ammospawn" pos="66.2 10.3 11.1" rot="0.0 -70.0 0.0"/>
+					<location name="ammospawn" pos="78.1 10.3 -10.8" rot="0.0 50.0 0.0"/>
+					<location name="ammospawn" pos="73.7 6.3 -12.4" rot="0.0 50.0 0.0"/>
+					<location name="ammospawn" pos="76.0 2.3 1.9" rot="0.0 0.0 0.0"/>
+					<location name="ammospawn" pos="78.0 2.3 -15.1" rot="0.0 90.0 0.0"/>
+					<location name="ammospawn" pos="59.8 2.3 -17.5" rot="0.0 -90.0 0.0"/>
+					<location name="ammospawn" pos="80.8 2.3 -10.6" rot="0.0 -140.0 0.0"/>
+				</group>
+				<group name="high" prop0="tags= ammospawn rarity=high">
+					<location name="ammospawn" pos="27.8 4.6 24.1" rot="0.0 -40.0 0.0"/>
+					<location name="ammospawn" pos="22.2 10.7 6.4" rot="0.0 -40.0 0.0"/>
+					<location name="ammospawn" pos="70.0 5.6 -35.1" rot="0.0 170.0 0.0"/>
+					<location name="ammospawn" pos="73.0 6.4 2.2" rot="0.0 60.0 0.0"/>
+					<location name="ammospawn" pos="67.1 6.4 -8.6" rot="0.0 -110.0 0.0"/>
+					<location name="ammospawn" pos="61.4 2.2 -3.5" rot="0.0 -10.0 0.0"/>
+					<location name="ammospawn" pos="62.2 2.2 -2.1" rot="0.0 -160.0 0.0"/>
+					<location name="ammospawn" pos="71.5 4.4 35.6" rot="0.0 20.0 0.0"/>
+					<location name="ammospawn" pos="107.6 5.8 41.1" rot="0.0 20.0 0.0"/>
+					<location name="ammospawn" pos="59.5 2.3 4.6" rot="0.0 130.0 0.0"/>
+				</group>
+			</group>
+		</group>
+		<group name="player spawn">
+			<group name="free for all" prop0="tags=playerspawn">
+				<group name="blue side" pos="0.0 0.0 0.0" rot="0.0 180.0 0.0">
+					<location name="playerspawn" pos="82.2 2.3 -16.7" rot="0.0 -180.0 0.0"/>
+					<location name="playerspawn" pos="76.10001 2.3 -12.1" rot="0.0 130.0 0.0"/>
+					<location name="playerspawn" pos="76.2 2.3 -17.3" rot="0.0 130.0 0.0"/>
+					<location name="playerspawn" pos="70.2 2.3 -17.0" rot="0.0 90.0 0.0"/>
+					<location name="playerspawn" pos="74.2 2.3 0.1" rot="0.0 30.0 0.0"/>
+					<location name="playerspawn" pos="74.6 2.3 9.6" rot="0.0 10.0 0.0"/>
+					<location name="playerspawn" pos="73.1 2.3 6.7" rot="0.0 -170.0 0.0"/>
+					<location name="playerspawn" pos="80.5 2.3 10.8" rot="0.0 80.0 0.0"/>
+					<location name="playerspawn" pos="80.1 2.3 7.2" rot="0.0 -50.0 0.0"/>
+					<location name="playerspawn" pos="84.4 2.3 -0.2" rot="0.0 140.0 0.0"/>
+					<location name="playerspawn" pos="86.9 2.3 1.3" rot="0.0 -80.0 0.0"/>
+					<location name="playerspawn" pos="79.10001 6.3 -10.9" rot="0.0 -120.0 0.0"/>
+					<location name="playerspawn" pos="68.1 6.3 -12.6" rot="0.0 -50.0 0.0"/>
+					<location name="playerspawn" pos="71.1 6.3 -16.5" rot="0.0 160.0 0.0"/>
+					<location name="playerspawn" pos="62.8 2.3 -17.7" rot="0.0 -180.0 0.0"/>
+					<location name="playerspawn" pos="66.6 6.4 3.9" rot="0.0 -50.0 0.0"/>
+					<location name="playerspawn" pos="73.6 6.4 -9.6" rot="0.0 110.0 0.0"/>
+					<location name="playerspawn" pos="58.1 6.3 10.7" rot="0.0 -40.0 0.0"/>
+					<location name="playerspawn" pos="66.4 6.3 6.8" rot="0.0 -110.0 0.0"/>
+					<location name="playerspawn" pos="76.7 6.3 5.0" rot="0.0 150.0 0.0"/>
+					<location name="playerspawn" pos="81.7 6.3 15.4" rot="0.0 90.0 0.0"/>
+					<location name="playerspawn" pos="82.1 10.3 -5.8" rot="0.0 -170.0 0.0"/>
+					<location name="playerspawn" pos="83.7 10.3 1.3" rot="0.0 30.0 0.0"/>
+					<location name="playerspawn" pos="74.0 10.3 -16.9" rot="0.0 -150.0 0.0"/>
+					<location name="playerspawn" pos="61.0 10.3 -12.4" rot="0.0 -80.0 0.0"/>
+					<location name="playerspawn" pos="67.1 10.3 -16.6" rot="0.0 170.0 0.0"/>
+					<location name="playerspawn" pos="72.4 10.3 -7.7" rot="0.0 40.0 0.0"/>
+					<location name="playerspawn" pos="72.0 10.4 -5.5" rot="0.0 140.0 0.0"/>
+					<location name="playerspawn" pos="72.6 10.4 5.1" rot="0.0 140.0 0.0"/>
+					<location name="playerspawn" pos="63.7 10.3 10.8" rot="0.0 110.0 0.0"/>
+					<location name="playerspawn" pos="58.1 10.3 4.7" rot="0.0 160.0 0.0"/>
+					<location name="playerspawn" pos="77.3 10.3 11.1" rot="0.0 40.0 0.0"/>
+					<location name="playerspawn" pos="83.9 10.3 13.5" rot="0.0 60.0 0.0"/>
+					<location name="playerspawn" pos="80.6 10.4 21.4" rot="0.0 -30.0 0.0"/>
+					<location name="playerspawn" pos="92.9 5.4 7.9" rot="0.0 -30.0 0.0"/>
+					<location name="playerspawn" pos="99.2 5.6 17.6" rot="0.0 90.0 0.0"/>
+					<location name="playerspawn" pos="90.8 5.3 -7.1" rot="0.0 -60.0 0.0"/>
+					<location name="playerspawn" pos="87.7 7.5 -39.1" rot="0.0 90.0 0.0"/>
+					<location name="playerspawn" pos="74.3 6.8 -41.7" rot="0.0 140.0 0.0"/>
+					<location name="playerspawn" pos="59.0 4.7 -28.8" rot="0.0 -50.0 0.0"/>
+					<location name="playerspawn" pos="36.2 4.6 -46.2" rot="0.0 170.0 0.0"/>
+					<location name="playerspawn" pos="20.3 4.5 -30.1" rot="0.0 170.0 0.0"/>
+					<location name="playerspawn" pos="54.7 4.5 -14.7" rot="0.0 50.0 0.0"/>
+					<location name="playerspawn" pos="54.9 4.3 11.2" rot="0.0 170.0 0.0"/>
+					<location name="playerspawn" pos="75.4 4.4 21.4" rot="0.0 60.0 0.0"/>
+					<location name="playerspawn" pos="69.1 5.4 43.5" rot="0.0 60.0 0.0"/>
+					<location name="playerspawn" pos="20.4 4.5 27.1" rot="0.0 60.0 0.0"/>
+				</group>
+				<group name="yellow side">
+					<location name="playerspawn" pos="82.2 2.3 -16.7" rot="0.0 -180.0 0.0"/>
+					<location name="playerspawn" pos="76.8 2.3 -12.1" rot="0.0 130.0 0.0"/>
+					<location name="playerspawn" pos="76.2 2.3 -17.3" rot="0.0 130.0 0.0"/>
+					<location name="playerspawn" pos="70.2 2.3 -17.0" rot="0.0 90.0 0.0"/>
+					<location name="playerspawn" pos="74.2 2.3 0.1" rot="0.0 30.0 0.0"/>
+					<location name="playerspawn" pos="74.6 2.3 9.6" rot="0.0 10.0 0.0"/>
+					<location name="playerspawn" pos="73.1 2.3 6.7" rot="0.0 -170.0 0.0"/>
+					<location name="playerspawn" pos="80.5 2.3 10.8" rot="0.0 80.0 0.0"/>
+					<location name="playerspawn" pos="80.1 2.3 7.2" rot="0.0 -50.0 0.0"/>
+					<location name="playerspawn" pos="84.4 2.3 -0.2" rot="0.0 140.0 0.0"/>
+					<location name="playerspawn" pos="86.9 2.3 1.3" rot="0.0 -80.0 0.0"/>
+					<location name="playerspawn" pos="79.10001 6.3 -10.9" rot="0.0 -120.0 0.0"/>
+					<location name="playerspawn" pos="68.1 6.3 -12.6" rot="0.0 -50.0 0.0"/>
+					<location name="playerspawn" pos="71.1 6.3 -16.5" rot="0.0 160.0 0.0"/>
+					<location name="playerspawn" pos="62.8 2.3 -17.7" rot="0.0 -180.0 0.0"/>
+					<location name="playerspawn" pos="66.6 6.4 3.9" rot="0.0 -50.0 0.0"/>
+					<location name="playerspawn" pos="73.6 6.4 -9.6" rot="0.0 110.0 0.0"/>
+					<location name="playerspawn" pos="58.1 6.3 10.7" rot="0.0 -40.0 0.0"/>
+					<location name="playerspawn" pos="66.4 6.3 6.8" rot="0.0 -110.0 0.0"/>
+					<location name="playerspawn" pos="76.7 6.3 5.0" rot="0.0 150.0 0.0"/>
+					<location name="playerspawn" pos="81.7 6.3 15.4" rot="0.0 90.0 0.0"/>
+					<location name="playerspawn" pos="82.1 10.3 -5.8" rot="0.0 -170.0 0.0"/>
+					<location name="playerspawn" pos="83.7 10.3 1.3" rot="0.0 30.0 0.0"/>
+					<location name="playerspawn" pos="74.0 10.3 -16.9" rot="0.0 -150.0 0.0"/>
+					<location name="playerspawn" pos="61.0 10.3 -12.4" rot="0.0 -80.0 0.0"/>
+					<location name="playerspawn" pos="67.1 10.3 -16.6" rot="0.0 170.0 0.0"/>
+					<location name="playerspawn" pos="72.4 10.3 -7.7" rot="0.0 40.0 0.0"/>
+					<location name="playerspawn" pos="72.0 10.4 -5.5" rot="0.0 140.0 0.0"/>
+					<location name="playerspawn" pos="72.6 10.4 5.1" rot="0.0 140.0 0.0"/>
+					<location name="playerspawn" pos="63.7 10.3 10.8" rot="0.0 110.0 0.0"/>
+					<location name="playerspawn" pos="58.1 10.3 4.7" rot="0.0 160.0 0.0"/>
+					<location name="playerspawn" pos="77.3 10.3 11.1" rot="0.0 40.0 0.0"/>
+					<location name="playerspawn" pos="83.9 10.3 13.5" rot="0.0 60.0 0.0"/>
+					<location name="playerspawn" pos="80.6 10.4 21.4" rot="0.0 -30.0 0.0"/>
+					<location name="playerspawn" pos="92.9 5.4 7.9" rot="0.0 -30.0 0.0"/>
+					<location name="playerspawn" pos="99.2 5.6 17.6" rot="0.0 90.0 0.0"/>
+					<location name="playerspawn" pos="90.8 5.3 -7.1" rot="0.0 -60.0 0.0"/>
+					<location name="playerspawn" pos="87.7 7.5 -39.1" rot="0.0 90.0 0.0"/>
+					<location name="playerspawn" pos="74.3 6.8 -41.7" rot="0.0 140.0 0.0"/>
+					<location name="playerspawn" pos="59.0 4.7 -28.8" rot="0.0 -50.0 0.0"/>
+					<location name="playerspawn" pos="36.2 4.6 -46.2" rot="0.0 170.0 0.0"/>
+					<location name="playerspawn" pos="20.3 4.5 -30.1" rot="0.0 170.0 0.0"/>
+					<location name="playerspawn" pos="54.7 4.5 -14.7" rot="0.0 50.0 0.0"/>
+					<location name="playerspawn" pos="54.9 4.3 11.2" rot="0.0 170.0 0.0"/>
+					<location name="playerspawn" pos="75.4 4.4 21.4" rot="0.0 60.0 0.0"/>
+					<location name="playerspawn" pos="69.1 5.4 43.5" rot="0.0 60.0 0.0"/>
+					<location name="playerspawn" pos="20.4 4.5 27.1" rot="0.0 60.0 0.0"/>
+				</group>
+			</group>
+			<group name="team based global game mode" layer="-treasure">
+				<group name="blue team" pos="-82.0 2.2 17.1" rot="0.0 90.0 0.0" prop0="tags=teamspawn=1">
+					<location pos="3.7 0.1 2.1" rot="0.0 0.0 0.0"/>
+					<location pos="2.3 0.1 2.1" rot="0.0 0.0 0.0"/>
+					<location pos="-0.6 0.1 2.1" rot="0.0 0.0 0.0"/>
+					<location pos="0.8 0.1 2.1" rot="0.0 0.0 0.0"/>
+					<location pos="-0.6 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="0.8 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="3.70001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="2.30001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="10.50001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="11.90001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="13.30001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="14.70001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="5.8 0.1 5.2" rot="0.0 -130.0 0.0"/>
+					<location pos="-0.2 0.1 5.8" rot="0.0 -130.0 0.0"/>
+					<location pos="-0.7 0.1 19.0" rot="0.0 -90.0 0.0"/>
+					<location pos="17.5 0.1 7.7" rot="0.0 120.0 0.0"/>
+					<location pos="28.1 0.1 1.4" rot="0.0 170.0 0.0"/>
+					<location pos="24.3 0.1 1.9" rot="0.0 30.0 0.0"/>
+					<location pos="18.2 0.1 -4.9" rot="0.0 10.0 0.0"/>
+					<location pos="8.4 4.1 5.5" rot="0.0 -30.0 0.0"/>
+					<location pos="4.6 4.1 13.9" rot="0.0 50.0 0.0"/>
+					<location pos="22.0 4.1 5.3" rot="0.0 -110.0 0.0"/>
+					<location pos="27.9 4.1 23.9" rot="0.0 50.0 0.0"/>
+					<location pos="27.3 8.1 19.0" rot="0.0 -150.0 0.0"/>
+					<location pos="0.2 8.1 8.0" rot="0.0 -50.0 0.0"/>
+					<location pos="18.5 8.1 -1.7" rot="0.0 120.0 0.0"/>
+					<location pos="31.1 0.1 17.8" rot="0.0 -10.0 0.0"/>
+				</group>
+				<group name="yellow team" pos="82.0 2.2 -17.1" rot="0.0 -90.0 0.0" prop0="tags=teamspawn=2">
+					<location pos="31.1 0.1 17.8" rot="0.0 -10.0 0.0"/>
+					<location pos="3.7 0.1 2.1" rot="0.0 0.0 0.0"/>
+					<location pos="2.3 0.1 2.1" rot="0.0 0.0 0.0"/>
+					<location pos="-0.5 0.1 2.1" rot="0.0 0.0 0.0"/>
+					<location pos="0.9 0.1 2.1" rot="0.0 0.0 0.0"/>
+					<location pos="-0.5 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="0.9 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="3.70001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="2.30001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="10.50001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="11.90001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="13.30001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="14.70001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="4.9 0.1 5.2" rot="0.0 -130.0 0.0"/>
+					<location pos="-0.2 0.1 5.8" rot="0.0 -130.0 0.0"/>
+					<location pos="-0.7 0.1 19.0" rot="0.0 -90.0 0.0"/>
+					<location pos="17.5 0.1 7.7" rot="0.0 120.0 0.0"/>
+					<location pos="28.1 0.1 1.4" rot="0.0 170.0 0.0"/>
+					<location pos="24.3 0.1 1.9" rot="0.0 30.0 0.0"/>
+					<location pos="18.2 0.1 -4.9" rot="0.0 10.0 0.0"/>
+					<location pos="8.4 4.1 5.5" rot="0.0 -30.0 0.0"/>
+					<location pos="4.6 4.1 13.9" rot="0.0 50.0 0.0"/>
+					<location pos="22.0 4.1 5.3" rot="0.0 -110.0 0.0"/>
+					<location pos="27.9 4.1 23.9" rot="0.0 50.0 0.0"/>
+					<location pos="27.3 8.1 19.0" rot="0.0 -150.0 0.0"/>
+					<location pos="0.2 8.1 8.0" rot="0.0 -50.0 0.0"/>
+					<location pos="18.5 8.1 -1.7" rot="0.0 120.0 0.0"/>
+				</group>
+			</group>
+			<group name="team based treasure thieves" layer="treasure">
+				<group name="blue team" pos="-82.0 2.2 17.1" rot="0.0 90.0 0.0" prop0="tags=teamspawn=1">
+					<location pos="3.7 0.1 2.1" rot="0.0 0.0 0.0"/>
+					<location pos="2.3 0.1 2.1" rot="0.0 0.0 0.0"/>
+					<location pos="-0.6 0.1 2.1" rot="0.0 0.0 0.0"/>
+					<location pos="0.8 0.1 2.1" rot="0.0 0.0 0.0"/>
+					<location pos="-0.6 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="0.8 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="3.70001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="2.30001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="10.50001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="11.90001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="13.30001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="14.70001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+				</group>
+				<group name="yellow team" pos="82.0 2.2 -17.1" rot="0.0 -90.0 0.0" prop0="tags=teamspawn=2">
+					<location pos="3.7 0.1 2.1" rot="0.0 0.0 0.0"/>
+					<location pos="2.3 0.1 2.1" rot="0.0 0.0 0.0"/>
+					<location pos="-0.5 0.1 2.1" rot="0.0 0.0 0.0"/>
+					<location pos="0.9 0.1 2.1" rot="0.0 0.0 0.0"/>
+					<location pos="-0.5 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="0.9 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="3.70001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="2.30001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="10.50001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="11.90001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="13.30001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+					<location pos="14.70001 0.1 -2.5" rot="0.0 180.0 0.0"/>
+				</group>
+			</group>
+		</group>
+		<location name="point of interest 1" tags="pointofinterest=1" pos="-82.4 6.3 3.1" rot="0.0 -90.0 0.0"/>
+		<location name="point of interest 2" tags="pointofinterest=2" pos="82.1 6.3 -3.1" rot="0.0 90.0 0.0"/>
+	</group>
+</scene>
+

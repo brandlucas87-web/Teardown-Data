@@ -1,0 +1,8 @@
+<prefab version="3">
+	<group id_="910612736" open_="true" name="instance=MOD/prefab/light/fluorescentlight_large.xml" pos="0.0 0.0 -8.2" rot="0.0 -90.0 0.0">
+		<vox id_="742109440" open_="true" pos="-0.1 0.1 0.1" texture="2 .5" prop="true" file="MOD/vox/furniture/car_repair_set.vox" object="fluorescentlight">
+			<light id_="1174018048" pos="0.05 0.0 -0.05" rot="90.0 0.0 0.0" type="area" scale="8" size="5.9 .3" fogscale="0.5" sound="fluorescent4.ogg 0.5"/>
+		</vox>
+	</group>
+</prefab>
+

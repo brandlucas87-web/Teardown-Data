@@ -1,0 +1,14 @@
+<prefab version="1.2.0">
+	<group name="instance=MOD/prefab/lamppost_02_tall.xml" pos="0.3 0.4 -0.3">
+		<group name="lamppost" pos="-0.3 -0.4 0.3" prop0="texture=12 0.75" prop1="blendtexture=3 0.15">
+			<compound name="lamppost">
+				<voxbox name="post" rot="0.0 90.0 0.0" size="6 81 6" brush="MOD/vox/prop/brackets_signs_01.vox" object="lamppost_2x2">
+					<vox pos="-0.6 6.8 0.3" rot="0.0 -90.0 0.0" file="MOD/vox/prop/brackets_signs_01.vox" object="lammpost_2x2_light">
+						<light name="light" pos="0.0 0.5 0.8" rot="90.0 0.0 0.0" type="cone" color="1.0 0.8 0.6" scale="12.5" angle="120" penumbra="30" size="0.15" unshadowed="0.5"/>
+					</vox>
+				</voxbox>
+			</compound>
+		</group>
+	</group>
+</prefab>
+

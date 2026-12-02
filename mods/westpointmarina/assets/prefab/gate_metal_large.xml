@@ -1,0 +1,18 @@
+<prefab version="0.9.6">
+	<group name="instance=MOD/assets/prefab/gate_metal_large.xml" pos="6.1 0.3 -5.9" rot="0.0 90.0 0.0">
+		<vox file="MOD/assets/vox/building/door/metal_gate_large.vox" object="frame">
+			<vox pos="0.0 0.1 -0.3" file="MOD/assets/vox/building/door/metal_gate_large.vox" object="innerframe"/>
+			<vox pos="-1.3 0.1 -0.1" prop="true" file="MOD/assets/vox/building/door/metal_gate_large.vox" object="door_left">
+				<joint pos="-1.3 4.7 0.0" rot="0.0 0.0 0.0" rotstrength="0.01" rotspring="0" sound="true"/>
+				<joint pos="-1.3 2.5 0.0" rot="0.0 0.0 0.0" rotstrength="0.01" rotspring="0" sound="true"/>
+				<joint pos="-1.3 0.3 0.0" rot="0.0 0.0 0.0" rotstrength="0.01" rotspring="0" sound="true"/>
+			</vox>
+			<vox pos="1.3 0.1 -0.1" prop="true" file="MOD/assets/vox/building/door/metal_gate_large.vox" object="door_right">
+				<joint pos="1.3 2.5 0.0" rot="0.0 0.0 0.0" rotstrength="0.01" rotspring="0" sound="true"/>
+				<joint pos="1.3 0.3 0.0" rot="0.0 0.0 0.0" rotstrength="0.01" rotspring="0" sound="true"/>
+				<joint pos="1.3 4.7 0.0" rot="0.0 0.0 0.0" rotstrength="0.01" rotspring="0" sound="true"/>
+			</vox>
+		</vox>
+	</group>
+</prefab>
+

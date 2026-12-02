@@ -1,0 +1,23 @@
+en_name = UI showcase
+ru_name = Демонстрация разработки UI
+de_name = Schaufenster der Benutzeroberfläche
+es_name = Escaparate de la interfaz de usuario
+it_name = Interfaccia utente vetrina
+fr_name = Vitrine de l'interface utilisateur
+jp_name = ユーザーインターフェイスショーケース
+pl_name = Prezentacja Interfejsu Użytkownika
+sc_name = 用户界面展示
+
+author = Saber Interactive
+
+en_description = This mod serves as an example of how to develop a ui for gamepad control
+ru_description = Этот мод служит примером того, как разрабатывать пользовательский интерфейс для управления геймпадом
+de_description = Dieser Mod dient als Beispiel für die Entwicklung einer Benutzeroberfläche für die Gamepad-Steuerung
+es_description = Este mod sirve como ejemplo de cómo desarrollar una interfaz de usuario para el control del gamepad
+it_description = Questa mod serve come esempio di come sviluppare un'interfaccia utente per il controllo del gamepad
+fr_description = Ce mod sert d'exemple de développement d'une interface utilisateur pour le contrôle de la manette de jeu
+jp_description = これは、ゲームパッド制御用のユーザーインターフェイスを開発する方法の例として機能します
+pl_description = Służy to jako przykład opracowania interfejsu użytkownika do sterowania gamepadem
+sc_description = 这是如何为gamepad控件开发用户界面的一个例子
+
+tags = Asset

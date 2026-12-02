@@ -1,0 +1,14 @@
+<prefab version="3">
+	<group id_="1368606336" open_="true" name="instance=MOD/prefab/building/door/outer_glass_medium_double_dark.xml" pos="9.3 0.0 0.1" rot="0.0 -180.0 0.0">
+		<vox id_="213463776" pos="0.0 0.0 0.0" file="MOD/vox/building/door/outer_glass_medium_double_dark.vox" object="frame"/>
+		<vox id_="1288844160" open_="true" pos="0.8 0.1 0.2" prop="true" file="MOD/vox/building/door/outer_glass_medium_double_dark.vox" object="door_left">
+			<joint id_="1110444160" pos="0.8 0.3 -0.1" rotstrength="0.005" rotspring="0"/>
+			<joint id_="1628537856" pos="0.8 3.0 -0.1" rotstrength="0.005" rotspring="0"/>
+		</vox>
+		<vox id_="1397837056" open_="true" pos="-0.8 0.1 0.2" prop="true" file="MOD/vox/building/door/outer_glass_medium_double_dark.vox" object="door_right">
+			<joint id_="1570469504" pos="-0.8 0.3 -0.1" rotstrength="0.005" rotspring="0"/>
+			<joint id_="483160896" pos="-0.8 3.0 -0.1" rotstrength="0.005" rotspring="0"/>
+		</vox>
+	</group>
+</prefab>
+

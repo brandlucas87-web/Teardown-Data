@@ -1,0 +1,12 @@
+<prefab version="3">
+	<group id_="101980240" open_="true" name="instance=MOD/assets/prefab/light/ricelamp.xml" pos="-1.5 1.9 -0.8" rot="0.0 0.0 0.0">
+		<vox id_="1146294656" open_="true" pos="0.0 -1.3 0.1" prop="true" file="MOD/assets/vox/lamp/ricelamp.vox">
+			<rope id_="787528640" open_="true" pos="0.0 0.7 -0.1" rot="0.0 0.0 90.0">
+				<location id_="1434736128" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location id_="1018294976" pos="0.4 0.0 0.0" rot="0.0 0.0 0.0"/>
+			</rope>
+			<light id_="199503760" pos="0.0 0.3 -0.1" color="1.0 0.93 0.87" size=".5" reach="8"/>
+		</vox>
+	</group>
+</prefab>
+

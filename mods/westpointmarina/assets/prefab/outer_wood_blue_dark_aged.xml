@@ -1,0 +1,13 @@
+<prefab version="0.9.6">
+	<group id_="362239584" open_="true" name="instance=MOD/assets/prefab/outer_wood_blue_dark_aged.xml" pos="1.7 8.1 1.8" rot="0.0 0.0 0.0">
+		<group id_="1205084032" open_="true" rot="0 180 0" prop0="texture=2 .3">
+			<vox id_="271859904" pos="0.0 -0.1 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/building/door/outer_wood_regular_blue_dark_aged.vox" object="frame_front"/>
+			<vox id_="898618944" pos="0.0 0.0 0.4" rot="0.0 0.0 0.0" file="MOD/assets/vox/building/door/outer_wood_regular_blue_dark_aged.vox" object="frame_back"/>
+			<vox id_="2071457280" open_="true" pos="0.0 0.1 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/building/door/outer_wood_regular_blue_dark_aged.vox" object="blade">
+				<joint id_="864865856" pos="-0.6 2.1 -0.1" rot="0.0 0.0 0.0" rotstrength="0.005" rotspring="0" sound="true"/>
+				<joint id_="718908288" pos="-0.6 0.4 -0.1" rot="0.0 0.0 0.0" rotstrength="0.005" rotspring="0"/>
+			</vox>
+		</group>
+	</group>
+</prefab>
+

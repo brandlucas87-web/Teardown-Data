@@ -1,0 +1,10 @@
+<prefab version="3">
+	<group id_="440363264" open_="true" name="instance=door/gate_steel_double_black.xml" pos="3.1 -1.35 0.1" rot="0.0 150.0 0.0">
+		<vox id_="657497280" open_="true" pos="-0.0 0.1 0.1" rot="0.0 0.0 0.0" file="MOD/vox/building/door/gate_steel_double_black.vox" object="frame_left">
+			<joint id_="1866906880" pos="0.1 1.85 -0.05" rotstrength="0.01" rotspring="0" sound="true"/>
+			<joint id_="1436505728" pos="0.1 0.15 -0.05" rotstrength="0.01" rotspring="0" sound="true"/>
+		</vox>
+		<vox id_="91952624" pos="1.5 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/building/door/gate_steel_double_black.vox" object="blade_left"/>
+	</group>
+</prefab>
+

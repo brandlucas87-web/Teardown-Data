@@ -1,0 +1,12 @@
+<prefab version="0.9.6">
+	<group id_="493319584" open_="true" name="instance=MOD/prefab/light/large_outdoor_spotlight.xml" pos="-54.3 0.8 -31.3" rot="0.0 0.0 0.0">
+		<group id_="1183914624" open_="true" pos="-0.2 0.95 -0.1" rot="1.1 -20.0 25.9">
+			<vox id_="342970816" open_="true" pos="0.05 0.0 0.0" rot="20.0 90.0 0.0" prop="true" file="MOD/vox/light/outdoor_spotlights.vox" object="animal_spotlight_head">
+				<light id_="820954048" tags="night" pos="0.0 0.2 0.2" rot="0.0 -360.0 -90.0" type="cone" color="1.0 0.894 0.807" scale="35" angle="70" penumbra="30" size="0.25" unshadowed="0.25" fogscale="0.5" glare=".2"/>
+				<joint id_="348803872" pos="0.0 0.0 -0.05" size=".2" rotstrength=".3" rotspring=".5"/>
+			</vox>
+		</group>
+		<vox id_="439314624" pos="-0.17011 -0.55 -0.03591" rot="0.0 70.0 0.0" file="MOD/vox/light/outdoor_spotlights.vox" object="animal_spotlight_base"/>
+	</group>
+</prefab>
+

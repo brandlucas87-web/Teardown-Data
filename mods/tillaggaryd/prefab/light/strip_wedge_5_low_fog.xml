@@ -1,0 +1,8 @@
+<prefab version="0.9.6">
+	<group id_="909301952" open_="true" name="instance=MOD/prefab/light/strip_wedge_5_low_fog.xml" pos="53.1 5.3 -9.1" rot="0.0 -90.0 0.0">
+		<vox id_="709863744" open_="true" pos="0.1 0.4 -0.1" rot="0.0 180.0 0.0" prop="false" file="MOD/vox/light/fixtures.vox" object="strip_wedge_5">
+			<light id_="1772201600" pos="0.05 0.1 -0.1" rot="120.0 0.0 0.0" type="area" color="1 .9 .8" scale="5" size=".3 .1" fogscale="0.25"/>
+		</vox>
+	</group>
+</prefab>
+

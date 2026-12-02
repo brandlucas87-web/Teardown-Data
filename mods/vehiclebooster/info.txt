@@ -1,0 +1,25 @@
+en_name = Vehicle Booster
+ru_name = Транспортный бустер
+de_name = Fahrzeug-Booster
+es_name = Impulsor de vehículos
+it_name = Propulsore per veicoli
+fr_name = Booster pour véhicule
+jp_name = 車両ブースター
+pl_name = Silnik rakietowy do pojazdów
+sc_name = 载具推进器
+
+author = Tuxedo Labs
+
+en_description = Puts a rocket booster on vehicles.
+ru_description = Устанавливает ракетный бустер на транспорт.
+de_description = Fahrzeuge mit einem Raketenbooster ausrüsten.
+es_description = Coloca un propulsor de cohetes en los vehículos.
+it_description = Installa un propulsore a razzo sui veicoli.
+fr_description = Installe une fusée booster sur les véhicules.
+jp_description = ロケットブースターを車両に搭載します。
+pl_description = Umieszcza silnik rakietowy na pojazdach.
+sc_description = 在载具上安装火箭推进器。
+
+tags = Gameplay
+
+preview = preview.png

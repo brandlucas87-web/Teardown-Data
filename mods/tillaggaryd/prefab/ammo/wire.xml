@@ -1,0 +1,46 @@
+<prefab version="1.2.0">
+	<group name="instance=MOD/prefab/ammo/wire.xml" pos="-149.0 6.0 -7.6" rot="0.0 -21.0 0.0">
+		<script file="MOD/script/ammo.lua" param0="tool=wire" param1="amount=16">
+			<body tags="ammo unbreakable" pos="0.0 0.6 0.0" rot="0.0 0.0 0.0" dynamic="true">
+				<group pos="0.0 -0.6 0.0">
+					<vox file="MOD/vox/prop/toolcrate_open.vox" object="medium"/>
+					<group name="ropes" pos="0.3 0.0 -1.8">
+						<voxbox name="Plank" pos="0.1407 0.28936 1.60448" rot="-85.3 158.2 -41.3" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.02763 0.31395 1.9665" rot="-48.3 158.2 -41.3" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.30166 0.51389 2.17846" rot="2.7 158.2 -41.3" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.53934 0.81417 2.06298" rot="49.7 158.2 -41.3" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.58433 1.00864 1.71634" rot="116.0 161.7 -40.0" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.36457 0.87421 1.41034" rot="173.39999 162.39999 -36.0" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.12784 0.55293 1.43741" rot="-145.89999 158.2 -31.2" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.0521 0.26942 1.70924" rot="-96.9 158.2 -31.2" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.17654 0.22827 2.08716" rot="-30.6 157.10001 -38.0" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.45115 0.49954 2.19202" rot="27.2 158.3 -39.8" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.59518 0.77295 1.93805" rot="73.7 160.7 -40.4" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.53703 0.85813 1.55157" rot="155.2 162.89999 -36.8" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.27994 0.56747 1.45448" rot="-152.8 159.5 -31.5" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.16977 0.26417 1.69085" rot="-94.7 156.0 -31.3" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.31648 0.23669 2.06196" rot="-26.7 152.3 -37.6" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.57579 0.50207 2.1163" rot="-25.1 154.89999 -28.7" size="1 3 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.24327 0.81455 1.2044" rot="59.2 -12.1 36.6" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.43469 0.97882 1.51484" rot="96.2 -12.1 36.6" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.49271 0.94403 1.90908" rot="147.2 -12.1 36.6" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.34188 0.67415 2.16287" rot="-165.8 -12.1 36.6" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.09508 0.36299 2.11527" rot="-99.6 -15.8 37.2" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="0.05084 0.31003 1.74662" rot="-40.6 -19.1 34.2" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.0253 0.56103 1.44462" rot="2.2 -18.7 28.2" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.20907 0.91329 1.39838" rot="51.2 -18.7 28.2" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.42152 1.13419 1.65541" rot="115.5 -13.6 33.4" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.41377 0.99079 2.02874" rot="172.3 -13.2 35.4" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.20213 0.66799 2.13363" rot="-141.8 -14.7 37.0" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="0.04398 0.41704 1.9427" rot="-59.2 -19.0 35.1" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="0.04513 0.58421 1.57931" rot="-5.0 -19.6 29.1" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.12582 0.93237 1.48155" rot="53.7 -16.9 27.4" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.32363 1.14249 1.75854" rot="120.4 -10.1 31.1" size="1 4 1" brush="MOD/vox/tool/wire.vox"/>
+						<voxbox name="Plank" pos="-0.28384 0.9799 2.09411" rot="124.1 -17.5 24.6" size="1 3 1" brush="MOD/vox/tool/wire.vox"/>
+					</group>
+				</group>
+			</body>
+		</script>
+	</group>
+</prefab>
+

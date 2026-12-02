@@ -1,0 +1,6 @@
+<group id_="1336360576" open_="true" name="instance=MOD/assets/prefab/light/streetlight_old_1_no-power.xml" pos="53.2 5.5 0.9" rot="0.0 90.0 0.0">
+	<vox id_="663133696" open_="true" pos="0.0 0.0 0.0" rot="0.0 -90.0 0.0" texture="6" file="MOD/assets/vox/lamp/streetlight_old_1_no-power.vox">
+		<light id_="245971616" tags="night" pos="0.1 5.6 -0.1" rot="90.0 0.0 0.0" type="area" color="1.0 0.86 0.68" scale="6" angle="80" size=".1 .1" reach="10"/>
+	</vox>
+</group>
+

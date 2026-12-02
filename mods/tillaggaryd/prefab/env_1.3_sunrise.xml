@@ -1,0 +1,8 @@
+<prefab version="1.3.0">
+	<group name="instance=MOD/prefab/env_1.3_sunrise.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<environment name="env_1.3_sunrise" skybox="MOD/env/CGSkies_0086_8k.dds" skyboxbrightness="1.5" skyboxrot="195" constant="0.002 0.0025 0.003" ambient="1.5" fogColor="0.1 0.12 0.14" fogParams="100 300 1.0 3" sunBrightness="2.2" sunColorTint="1.0 0.75 0.5" sunSpread="0.025" sunFogScale="0.05" sunGlare="0.25" exposure="5 15" nightlight="false" fogscale="0.25">
+			<postprocessing name="pp" gamma="0.85" bloom="0.5"/>
+		</environment>
+	</group>
+</prefab>
+

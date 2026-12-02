@@ -1,0 +1,15 @@
+<prefab version="1.2.0">
+	<group name="instance=MOD/prefab/small_sliding_door.xml" pos="1.4 0.0 0.4" rot="0.0 0.0 0.0">
+		<script pos="-1.8 0.05 0.0" rot="0.0 180.0 0.0" file="MOD/script/slidingdoor.lua">
+			<group pos="-1.4 -0.1 0.05" rot="0.0 0.0 0.0">
+				<trigger name="Sensor for automatic door" tags="sensor" pos="0.05 0.0 0.0" rot="0.0 0.0 0.0" type="box" size="3.5 3 5.4"/>
+				<voxbox name="Joint connector" pos="-0.9 0.0 -0.1" rot="0.0 0.0 0.0" size="19 1 2" material="metal" color="0.28 0.28 0.28"/>
+				<vox tags="door nonav" pos="0.0 0.15 0.05" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/building/windows_doors_museum_01.vox" object="bridge_door_01">
+					<joint name="motor" tags="motor" pos="-0.6 0.0 -0.05" rot="0.0 -90.0 0.0" type="prismatic" size="0.15" rotspring="0" limits="0 1.4"/>
+				</vox>
+				<voxbox name="Hole for sliding door" pos="-2.3 0.1 -0.1" rot="0.0 0.0 0.0" size="32 27 2" brush="hole"/>
+			</group>
+		</script>
+	</group>
+</prefab>
+
