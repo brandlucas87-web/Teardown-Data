@@ -1,0 +1,10 @@
+<group id_="1652918784" open_="true" name="instance=MOD/prefab/kitchen/kitchen_counter_wood_white_sink.xml" pos="-2.2 0.2 -0.7" rot="0.0 -90.0 0.0">
+	<vox id_="1506699008" open_="true" pos="0.0 0.0 0.0" file="MOD/vox/kitchen/kitchen_counter_wood_white.vox" object="counter">
+		<vox id_="706390144" pos="0.3 0.1 0.0" rot="0.0 0.0 0.0" file="MOD/vox/kitchen/kitchen_counter_wood_white.vox" object="door_frame"/>
+		<vox id_="468938688" open_="true" pos="0.4 0.2 0.0" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/kitchen/kitchen_counter_wood_white.vox" object="door">
+			<joint id_="22742380" pos="0.0 0.3 -0.4" rot="90 0 0" type="hinge" rotstrength=".001" rotspring="0"/>
+		</vox>
+		<vox id_="918280960" pos="0.0 0.3 0.2" file="MOD/vox/kitchen/sink.vox"/>
+	</vox>
+</group>
+

@@ -1,0 +1,7 @@
+DESC_MOTORPARK_FIERLY_FRANCES				"Francisca Feroz - Una amenaza naranja que se zampa obstáculos para desayunar"
+DESC_MOTORPARK_TOXIC_TONY				"Toni Tóxico - Un corrosivo solucionador de problemas para las pistas de prueba"
+MOTORPARK_START				"¡YA!"
+MOTORPARK_TRACK_CLEAR				"¡Has despejado la pista a falta de {STRING} segundos!"
+MOTORPARK_BONUS_TIME				"{STRING} segundos ganados"
+MOTORPARK_FAILURE_TIME_OUT				"¡Oh, no! No lo lograste..."
+MOTORPARK_FAILURE_FELL_OFF				"¡Oh, no! Te saliste de la pista..."

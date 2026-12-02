@@ -1,0 +1,19 @@
+<scene version="1.4.0" shadowVolume="200 50 200">
+	<script pos="0.0 -0.2 2.1" rot="0.0 0.0 0.0" file="main.lua"/>
+	<group name="Scene" pos="0.0 -0.2 2.1">
+		<environment template="night" pos="0.0 0.2 -2.1" ambience=" "/>
+		<spawnpoint pos="-0.3 0.3 12.60001" rot="0.0 -180.0 0.0"/>
+		<voxbox pos="-25.0 0.2 -22.8" rot="0.0 0.0 0.0" size="500 1 457"/>
+		<vox pos="-6.70001 0.3 -3.5" rot="0.0 0.0 0.0" file="MOD/vox/lamppost1.vox">
+			<light pos="-0.05 3.75 -0.15" rot="0.0 0.0 0.0" color="1 .7 .5" scale="5" size="0.3"/>
+		</vox>
+		<vox pos="-0.30001 0.3 4.3" rot="0.0 0.0 0.0" file="MOD/vox/lamppost1.vox">
+			<light pos="-0.05 3.75 -0.15" rot="0.0 0.0 0.0" color="1 .7 .5" scale="5" size="0.3"/>
+		</vox>
+		<vox pos="6.69999 0.3 -3.5" rot="0.0 0.0 0.0" file="MOD/vox/lamppost1.vox">
+			<light pos="-0.05 3.75 -0.15" rot="0.0 0.0 0.0" color="1 .7 .5" scale="5" size="0.3"/>
+		</vox>
+	</group>
+	<script file="MOD/script/shapemanipulation.lua"/>
+</scene>
+

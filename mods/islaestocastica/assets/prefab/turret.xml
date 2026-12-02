@@ -1,0 +1,28 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/assets/prefab/turret.xml" pos="0.2 1.1 0.4" rot="0.0 0.0 0.0">
+		<script pos="-0.8 0.5 0.5" rot="0.0 -90.0 0.0" file="MOD/assets/script/turret.lua">
+			<vox pos="-0.5 -0.4 -0.15" rot="0.0 0.0 0.0" file="MOD/assets/vox/ww2_turrets.vox" object="turret_base"/>
+			<body name="arm" tags="arm" pos="-0.44984 1.34281 -0.05223" rot="-0.2 0.0 0.2" dynamic="true">
+				<vox pos="0.047 -0.944 -0.703" rot="0.0 180.0 0.0" strength="10" file="MOD/assets/vox/ww2_turrets.vox" object="barrel">
+					<joint name="armmotor" tags="armmotor" pos="-0.3 0.65 -0.35" rot="180.0 -90.0 0.0" type="hinge" limits="-30 30"/>
+				</vox>
+				<location name="player" tags="camera" pos="0.0 0.306 1.0" rot="0.1 0.0 -0.2"/>
+				<location name="thirdperson" tags="third_camera" pos="0.001 1.01 3.901" rot="0 0 0"/>
+				<rig tags="driver relative_parent">
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.29999 -0.75593 0.29998" rot="0.0 80.0 40.0"/>
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.30001 -0.75593 0.29998" rot="0.0 100.0 40.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.35 -0.05593 0.34998" rot="90.0 90.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.34999 -0.05593 0.34998" rot="-90.0 90.0 0.0"/>
+					<location name="seat" tags="seat" pos="0.0 -0.606 0.85" rot="0.0 0.0 0.0"/>
+				</rig>
+			</body>
+			<body name="cab" tags="cab" pos="-0.89978 0.09893 -0.85019" rot="0.1 -180.0 0.0" dynamic="true">
+				<joint name="cabmotor" tags="cabmotor" pos="-0.45 0.0 -0.55" rot="270.0 0.0 0.0" type="hinge"/>
+				<vox pos="-0.5 0.0 -0.3" rot="0.0 0.0 0.0" strength="10" file="MOD/assets/vox/ww2_turrets.vox" object="turret"/>
+				<location name="exit" tags="exit" pos="0.45 -0.3 -1.85" rot="0.0 180.0 0.0"/>
+			</body>
+			<location name="muzzle" tags="muzzle" pos="-0.4514 1.14036 -1.5038" rot="0.2 180.0 -0.2"/>
+			<location name="direction" tags="direction" pos="-0.4514 1.13966 -2.80379" rot="0.2 180.0 -0.2"/>
+		</script>
+	</group>
+</prefab>

@@ -1,0 +1,9 @@
+<prefab version="0.9.4">
+	<group id_="2121923072" open_="true" name="sandwich_board_saucy">
+		<vox id_="478835232" pos="0.1 0.1 0.4" rot="16.95 -180.0 0.0" texture="12 0.75" blendtexture="3 0.25" prop="true" file="MOD/vox/kiosk_stands_ads.vox" object="saucy"/>
+		<vox id_="788118528" pos="0.0 0.1 -0.3" rot="16.95 0.0 0.0" texture="12 0.75" blendtexture="3 0.25" prop="true" file="MOD/vox/kiosk_stands_ads.vox" object="saucy"/>
+		<joint id_="1718458752" pos="0.7 1.25 0.05" rot="0.0 -90.0 -90.0" type="hinge" limits="-30 30"/>
+		<joint id_="365123328" pos="-0.6 1.25 0.05" rot="0.0 -90.0 -90.0" type="hinge" limits="-30 30"/>
+	</group>
+</prefab>
+

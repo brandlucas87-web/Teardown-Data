@@ -1,0 +1,25 @@
+en_name = Multiplayer Classics
+ru_name = Классическая многопользовательская игра
+de_name = Mehrspieler-Klassiker
+es_name = Clásicos multijugador
+it_name = Classici del multiplayer
+fr_name = Classiques en multijoueur
+jp_name = マルチプレイクラシック
+pl_name = Wieloosobowe klasyki
+sc_name = 多人经典模式
+
+
+author = Tuxedo Labs
+
+en_description = Deathmatch, Team deathmatch & Capture the flag.
+ru_description = Deathmatch, командный Deathmatch и захват флага.
+de_description = Deathmatch, Team-Deathmatch & Flaggeneroberung.
+es_description = Combate a muerte, combate a muerte por equipos y captura la bandera.
+it_description = Deathmatch, Deathmatch di squadra e Capture the flag.
+fr_description = Match à mort, match à mort en équipe et capture de drapeau.
+jp_description = デスマッチ、チームデスマッチ、キャプチャー・ザ・フラッグ。
+pl_description = Deathmatch, deathmatch drużynowy i zdobądź flagę.
+sc_description = 死斗、团队死斗和夺旗。
+
+version = 2
+preview = mpclassics_thumb.jpg

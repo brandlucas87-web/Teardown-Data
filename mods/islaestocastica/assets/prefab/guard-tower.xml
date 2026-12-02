@@ -1,0 +1,32 @@
+<prefab version="0.7.1">
+	<group id_="1539927808" open_="true" pos="37.9 20.5 -76.6">
+		<voxbox id_="1649904000" name="stair" pos="0.00001 0.0 -2.2" size="15 41 41" brush="stair/metal_industrial_15.vox"/>
+		<voxbox id_="1684115840" name="stair" pos="2.89998 3.9 1.8" rot="0.0 -180.0 0.0" size="15 41 41" brush="stair/metal_industrial_15.vox"/>
+		<voxbox id_="1595899008" name="stair" pos="-0.00002 3.9 1.8" rot="0.0 0.0 0.0" size="29 2 15" brush="floor/metal_grid_square.vox"/>
+		<voxbox id_="575768896" name="stair" pos="-0.0 15.6 -5.2" rot="0.0 0.0 0.0" size="85 2 29" brush="floor/metal_grid_square.vox"/>
+		<voxbox id_="32704460" name="stair" pos="2.80001 15.6 -2.3" rot="0.0 0.0 0.0" size="57 2 29" brush="floor/metal_grid_square.vox"/>
+		<voxbox id_="648387200" name="stair" pos="2.79999 3.0 -5.2" rot="0.0 0.0 0.0" size="56 3 57" brush="floor/wood_planks.vox"/>
+		<voxbox id_="560366976" name="stair" pos="2.79999 18.8 -5.2" rot="0.0 0.0 0.0" size="56 3 57" brush="floor/wood_planks.vox"/>
+		<voxbox id_="2004606464" name="stair" pos="8.5 15.9 -5.0" rot="-90.0 0.0 90.0" size="12 3 57" brush="floor/wood_planks.vox"/>
+		<voxbox id_="1630241920" name="stair" pos="8.30003 15.9 0.5" rot="0.0 180.0 90.0" size="12 3 57" brush="floor/wood_planks.vox"/>
+		<voxbox id_="1208885248" name="stair" pos="2.80003 15.9 0.3" rot="0.0 90.0 90.0" size="12 3 57" brush="floor/wood_planks.vox"/>
+		<voxbox id_="1745330176" name="stair" pos="3.00004 15.9 -2.4" rot="0.0 0.0 90.0" size="12 3 29" brush="floor/wood_planks.vox"/>
+		<voxbox id_="422929632" name="stair" pos="2.79999 -0.0 -5.2" rot="0.0 0.0 0.0" size="56 3 57" brush="floor/wood_planks.vox"/>
+		<voxbox id_="1762960512" name="stair" pos="2.90001 7.8 -2.3" rot="0.0 180.0 0.0" size="29 2 29" brush="floor/metal_grid_square.vox"/>
+		<voxbox id_="435840992" name="stair" pos="0.00001 7.8 -2.3" rot="0.0 0.0 0.0" size="15 41 41" brush="stair/metal_industrial_15.vox"/>
+		<voxbox id_="2039080448" name="stair" pos="-0.00002 11.7 1.8" rot="0.0 0.0 0.0" size="29 2 15" brush="floor/metal_grid_square.vox"/>
+		<voxbox id_="752726912" name="stair" pos="2.89998 11.7 1.8" rot="0.0 -180.0 0.0" size="15 41 41" brush="stair/metal_industrial_15.vox"/>
+		<voxbox id_="1754571392" pos="8.5 0.0 0.0" rot="180.0 180.0 90.0" size="190 4 5" brush="beam/girder_h_small.vox"/>
+		<voxbox id_="338251936" pos="3.2 0.0 0.0" rot="180.0 180.0 90.0" size="190 4 5" brush="beam/girder_h_small.vox"/>
+		<voxbox id_="759149824" pos="3.20001 0.0 2.8" rot="180.0 180.0 90.0" size="190 4 5" brush="beam/girder_h_small.vox"/>
+		<voxbox id_="43977340" pos="3.2 0.0 -5.2" rot="180.0 180.0 90.0" size="190 4 5" brush="beam/girder_h_small.vox"/>
+		<voxbox id_="814072320" pos="0.1 0.0 -5.2" rot="180.0 180.0 90.0" size="190 4 5" brush="beam/girder_h_small.vox"/>
+		<voxbox id_="2055596544" pos="0.10003 0.0 2.8" rot="180.0 180.0 90.0" size="190 4 5" brush="beam/girder_h_small.vox"/>
+		<voxbox id_="986245888" pos="8.49998 0.0 -5.2" rot="180.0 180.0 90.0" size="190 4 5" brush="beam/girder_h_small.vox"/>
+		<voxbox id_="1358382080" name="stair" pos="3.00004 0.3 -2.4" rot="0.0 0.0 90.0" size="12 3 29" brush="floor/wood_planks.vox"/>
+		<voxbox id_="746435072" name="stair" pos="2.80003 0.3 0.3" rot="0.0 90.0 90.0" size="12 3 57" brush="floor/wood_planks.vox"/>
+		<voxbox id_="50072560" name="stair" pos="8.30003 0.3 0.5" rot="0.0 180.0 90.0" size="12 3 57" brush="floor/wood_planks.vox"/>
+		<voxbox id_="1894105984" name="stair" pos="8.5 0.3 -5.0" rot="-90.0 0.0 90.0" size="12 3 57" brush="floor/wood_planks.vox"/>
+	</group>
+</prefab>
+

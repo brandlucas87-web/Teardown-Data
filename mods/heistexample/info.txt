@@ -1,0 +1,21 @@
+en_name = Heist Example
+ru_name = Демонстрация ограбления
+de_name = Raubzug-Beispiel
+es_name = Ejemplo de atraco
+it_name = Esempio di furto
+fr_name = Exemple de casse
+jp_name = 強盗の例
+pl_name = Misja rabunkowa – przykład
+sc_name = 抢劫示例
+
+author = Tuxedo Labs
+
+en_description = An example mod to showcase how to set up heist missions. In this example you have to steal information to be able to replicate the tasty Löckelle Jam.
+ru_description = Демонстрационная модификация, обучающая созданию заданий с ограблением. На этом уровне вам предстоит выкрасть информацию о приготовлении джема Лёкелле.
+de_description = Ein Beispiel-Mod für Raubzug-Missionen. In diesem Beispiel musst du Daten stehlen, um die leckere Löckelle-Marmelade selbst herstellen zu können.
+es_description = Un mod que muestra cómo realizar misiones de atraco. Tu tarea consiste en robar información para poder replicar la deliciosa mermelada de Löckelle.
+it_description = Una mod di esempio che mostra come configurare le missioni di furto. In questo esempio, dovrai rubare informazioni per ricreare la gustosa marmellata di Löckelle.
+fr_description = Un exemple de mod pour montrer comment configurer des missions de casse. Dans cet exemple, tu dois voler des informations pour voler la recette de la savoureuse confiture Löckelle.
+jp_description = 強盗ミッションを設定する方法を紹介するサンプルMOD。この例では、おいしいルーケレージャムを再現するための情報を盗む必要があります。
+pl_description = Przykładowy mod pokazujący, jak skonfigurować misje rabunkowe. W tym przykładzie musisz ukraść informacje, aby móc odtworzyć smakowity dżem Löckelle.
+sc_description = 该模组示例可展示如何设置抢劫任务。在这个示例中，你需要窃取相关信息才能做出味道相同的美味洛克勒果酱。

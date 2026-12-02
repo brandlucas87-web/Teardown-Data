@@ -1,0 +1,9 @@
+<group id_="2141126272" open_="true" name="instance=MOD/assets/prefab/kitchen/kitchen_counter_wood_white.xml" pos="3.9 0.3 5.9" rot="0.0 180.0 0.0">
+	<vox id_="1765844224" open_="true" pos="0.0 0.0 0.0" file="MOD/assets/vox/kitchen/kitchen_counter_wood_white.vox" object="counter">
+		<vox id_="388455584" pos="0.3 0.1 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/kitchen/kitchen_counter_wood_white.vox" object="door_frame"/>
+		<vox id_="176826912" open_="true" pos="0.4 0.2 0.0" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/kitchen/kitchen_counter_wood_white.vox" object="door">
+			<joint id_="778090880" pos="0.0 0.3 -0.4" rot="90 0 0" type="hinge" rotstrength=".001" rotspring="0"/>
+		</vox>
+	</vox>
+</group>
+

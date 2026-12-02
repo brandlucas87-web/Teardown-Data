@@ -1,0 +1,11 @@
+<prefab version="0.9.0">
+	<group id_="994438400" open_="true" name="instance=MOD/assets/prefab/showcase-medium.xml" pos="2.0 0.3 -11.6" rot="0.0 0.0 0.0">
+		<vox id_="1685557760" pos="0.0 0.1 0.0" rot="0.0 0.0 0.0" density="2" prop="true" file="MOD/assets/vox/showroom_props.vox" object="piedestal medium"/>
+		<vox id_="870305664" open_="true" pos="0.0 0.9 0.0" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/showroom_props.vox" object="glass cover medium">
+			<voxbox id_="1337343744" open_="true" pos="-0.5 1.5 0.4" rot="0.0 0.0 0.0" size="10 1 1" material="plastic" pbr="0 0 0 1">
+				<light id_="1206984704" pos="0.5 0.0 0.05" rot="130.0 0.0 0.0" type="area" scale="0.33" size="1 0.1" unshadowed="0.2"/>
+			</voxbox>
+		</vox>
+	</group>
+</prefab>
+

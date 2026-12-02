@@ -1,0 +1,23 @@
+en_name = Scripting Showcase
+ru_name = Демонстрация создания скриптов
+de_name = Skripting-Showcase
+es_name = Demostración de comandos
+it_name = Vetrina degli script
+fr_name = Démonstration de scripting
+jp_name = スクリプティングショーケース
+pl_name = Demonstracja skryptów
+sc_name = 脚本编写示例
+
+author = Tuxedo Labs
+
+en_description = A set of example scripts to showcase what you can do with Lua scripting in Teardown modding. Feel free to use or modify these in your own mods.
+ru_description = Набор примеров скриптов для демонстрации возможностей Lua-скриптинга при модификации игры Teardown. Вы можете использовать или изменять их в своих собственных модах.
+de_description = Eine Reihe von Beispielskripten, um zu zeigen, was Sie mit Lua-Skripting bei der Modifizierung von Teardown tun können. Fühlen Sie sich frei, diese in Ihren eigenen Mods zu verwenden oder anzupassen.
+es_description = Un conjunto de ejemplos de scripts para mostrar lo que puedes hacer con Lua scripting en la modificación de Teardown. Siéntete libre de usarlos o modificarlos en tus propios mods.
+it_description = Un insieme di script di esempio per mostrare cosa puoi fare con lo scripting Lua nella modifica di Teardown. Sentiti libero di usarli o modificarli nei tuoi mod.
+fr_description = Un ensemble de scripts exemples pour montrer ce que vous pouvez faire avec le script Lua dans la modification de Teardown. N'hésitez pas à les utiliser ou à les modifier dans vos propres mods.
+jp_description = TeardownのモッディングにおけるLuaスクリプトの使用例を示す一連のスクリプトです。これらを自分のモッドで使用または変更しても構いません。
+pl_description = Zbiór przykładowych skryptów, które prezentują, co można zrobić za pomocą skryptów Lua podczas modyfikowania gry Teardown. Możesz śmiało używać lub modyfikować je w swoich własnych modyfikacjach.
+sc_description = 一组示例脚本，展示了在 Teardown 修改中使用 Lua 脚本可以实现的功能。请随意在自己的模组中使用或修改这些脚本。
+
+tags=Asset

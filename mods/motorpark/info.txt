@@ -1,0 +1,35 @@
+en_name = Löckelle MotorPark
+ru_name = АвтоПарк Лёкелле
+de_name = Löckelle MotorPark
+es_name = Parque automotor de Löckelle
+it_name = Autoparco di Löckelle
+fr_name = Parc à motos de Löckelle
+jp_name = レッケルモーターパーク
+pl_name = Park samochodowy Löckelle
+sc_name = 洛克勒汽车公园
+
+author = Tuxedo Labs
+
+en_description = Löckelle’s own motor park. Maintained and run by a group of local motorsport aficionados. On event days this place is full of people eating hot dogs, admiring cars and spectating the bone-chilling manoeuvres on the trials track. It’s so popular visitors must buy tickets in advance of the shows.
+ru_description = Автопарк в Лёкелле. Спонсируется и управляется группой местных любителей автоспорта. В дни соревнований здесь полно людей, которые едят хот-доги, восхищаются автомобилями и с увлечением следят за леденящими кровь маневрами на гоночной трассе. Парк настолько популярен, что посетители должны покупать билеты на шоу заранее.
+de_description = Löckelles eigener Motorpark Er wird von einer Gruppe von Motorsport-Aficionados betrieben und instandgehalten. An Eventtagen wimmelt es hier von Leuten die Hotdogs essen, Autos bestaunen und die atemberaubenden Manöver auf der Trials-Strecke bewundern. Es ist so populär, dass man Karten für die Show im Voraus bestellen muss.
+es_description = Sí, Löckelle tiene su propio parque automotor. Su mantenimiento y gestión depende de un grupo local de aficionados al motor. En ocasiones celebran eventos en los que se atiborran de perritos calientes, contemplan coches y alucinan viendo maniobras trepidantes en la pista de carreras. Estos eventos son tan populares que para ir hay que comprar entradas con muchísima antelación.
+it_description = L'autoparco di Löckelle, gestito da un gruppo di appassionati di motori locali. In occasione degli eventi, questo luogo si riempie di persone che mangiano hot dog, ammirano auto e assistono a manovre da brivido in pista. È così affollato che i visitatori devono acquistare i biglietti per gli spettacoli in largo anticipo.
+fr_description = Parc à motos détenu par Löckelle Entretenu et géré par un groupe de locaux passionnés de motosport. Pendant les événements cet endroit est rempli de personnes qui mangent des hot dogs, admirent les voitures et regardent tout un tas de manœuvres à glacer le sang sur la piste d'essais. Cet événement est tellement populaire que les visiteurs achètent leurs billets en avance.
+jp_description = レッケル独自のモーターパーク。地元のモータースポーツ愛好家グループによって管理と運営が行われている。イベント開催日には、ホットドッグを食べたり、マシンを眺めたり、トライアルコースで繰り広げられる手に汗握る技を観戦したりする人々でいっぱいになる。あまりの人気に、来場者はショーのチケットを事前に購入しなければならない。
+pl_description = Park samochodowy w Löckelle. Miejsce utrzymywane i prowadzone przez grupę lokalnych miłośników sportów motorowych. W dni zawodów miejsce to pełne jest ludzi jedzących hot dogi, podziwiających samochody i obserwujących mrożące krew w żyłach manewry na torze próbnym. Popularność wydarzenia jest tak wielka, że zwiedzający muszą kupić bilety na długo przed występami.
+sc_description = 洛克勒所自己的汽车公园。由一群当地赛车运动爱好者维护和运营。举办活动时，这个地方挤满了人群，大家吃着热狗，在试车场上欣赏赛车和令人毛骨悚然的演习。这地方非常热门，参观者必须提前购买门票才能观看演出。
+
+tags = Map, Gameplay
+
+preview=ModBrowser_Motorpark.png
+
+version = 2
+
+# If description contains [noupload] the description on Steam workshop will not be overwritten.
+# Available tags (comma-separated):
+# Map      - A custom map with no particular gameplay
+# Gameplay - Mod has a mission, objective or other gameplay
+# Asset    - A collection of assets for others to use
+# Vehicle  - Mod contains drivable, custom vehicles
+# Tool     - Mod adds a custom weapon or other tool

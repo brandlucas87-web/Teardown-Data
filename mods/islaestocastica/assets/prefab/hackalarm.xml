@@ -1,0 +1,13 @@
+<prefab version="0.7.2">
+	<group id_="1870904832" open_="true" name="instance=MOD/assets/prefab/hackalarm.xml" pos="17.1 23.1 -99.4" rot="0.0 150.0 0.0">
+		<script id_="330190528" open_="true" pos="0.25 0.2 0.0" rot="0.0 0.0 0.0" file="MOD/assets/script/hackalarm.lua">
+			<body id_="432891712" open_="true" tags="unbreakable target=custom optional interact=loc@OBJ_INTERACT_HACK" pos="-0.25 -0.3 0.15" dynamic="true">
+				<vox id_="1793043328" pos="-0.05 -0.1 0.15" file="prop/alarmbox.vox">
+					<light id_="255474912" pos="-0.05 0.25 0.0" type="area" color="1 .5 .5" size="0.1 0.1"/>
+				</vox>
+				<joint id_="1998969984" pos="-0.0 0.1 -0.15" collide="true"/>
+			</body>
+		</script>
+	</group>
+</prefab>
+

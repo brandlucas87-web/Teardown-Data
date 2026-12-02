@@ -1,0 +1,7 @@
+DESC_MOTORPARK_FIERLY_FRANCES				"火热的弗朗西斯——一个把障碍物当早饭的橙色威胁"
+DESC_MOTORPARK_TOXIC_TONY				"有毒的托尼——一个解决测试赛道腐蚀问题的求解器"
+MOTORPARK_START				"开始！"
+MOTORPARK_TRACK_CLEAR				"你在比赛还剩 {STRING} 秒时清除了赛道！"
+MOTORPARK_BONUS_TIME				"提高了 {STRING} 秒"
+MOTORPARK_FAILURE_TIME_OUT				"哦不！你没做到......"
+MOTORPARK_FAILURE_FELL_OFF				"哦不！你驶离了赛道......"

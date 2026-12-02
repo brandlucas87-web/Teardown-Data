@@ -1,0 +1,27 @@
+en_name = Simple House
+ru_name = Обычный дом
+de_name = Einfaches Haus
+es_name = Casa sencilla
+it_name = Casa semplice
+fr_name = Maison basique
+jp_name = 簡素な家
+pl_name = Prosty dom
+sc_name = 简约房屋
+
+author = Tuxedo Labs
+
+en_description = A simple house to showcase the editor.
+ru_description = Обычный дом, демонстрирующий свойства редактора.
+de_description = Ein einfaches Haus als Editor-Beispiel.
+es_description = Una casa sencilla para mostrar el editor.
+it_description = Una casa semplice per mostrare il funzionamento dell'editor.
+fr_description = Une maison basique pour montrer les capacités de l'éditeur.
+jp_description = エディターを紹介する簡素な家。
+pl_description = Prosty dom do zaprezentowania edytora.
+sc_description = 用于展示编辑器功能的简约房屋。
+
+tags = Map
+
+preview = simple-house-thumb.jpg
+
+version = 2

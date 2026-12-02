@@ -1,0 +1,8 @@
+<prefab version="3">
+	<group id_="880398848" open_="true" name="instance=MOD/assets/prefab/light/fluorecent_medium_white.xml" pos="7.7 0.1 -9.6" rot="0.0 -90.0 0.0">
+		<vox id_="579897920" open_="true" file="BUILT-IN/vox/light/ceiling_fluorecent_medium_yellow.vox">
+			<light id_="311380544" pos="0.0 0.0 -0.15" rot="90.0 0.0 0.0" type="area" color="1.0 0.98 0.91" scale="6" angle="180" size="1.4 .1" reach="8" fogscale=".5" sound="fluorescent3.ogg"/>
+		</vox>
+	</group>
+</prefab>
+

@@ -1,0 +1,85 @@
+<prefab version="3">
+	<group id_="475689312" name="instance=MOD/assets/prefabs/house18.xml" pos="-40.00001 2.7 -37.9" rot="0.0 0.0 0.0">
+		<voxscript id_="1131941376" pos="-8.5 0.5 3.9" rot="0.0 0.0 0.0" file="bwalls.lua">
+			<parameters inside="innerwall/plaster_white.vox" size="299 36 87"/>
+		</voxscript>
+		<voxscript id_="355423424" pos="-8.8 0.0 3.7" rot="0.0 0.0 0.0" file="bfoundation.lua">
+			<parameters floor="floor/epoxy_wet_grey.vox" size="304 5 91"/>
+		</voxscript>
+		<voxscript id_="835045120" pos="21.4 4.1 3.4" rot="0.0 -90.0 0.0" file="broof.lua">
+			<parameters inside="innerwall/plaster_white.vox" extension="4 4 4 0" size="91 12 299"/>
+		</voxscript>
+		<instance id_="203042912" pos="-4.6 0.5 12.5" rot="0.0 0.0 0.0" file="door/outer_wood_double_wide.xml"/>
+		<instance id_="225129904" pos="2.9 0.5 12.5" rot="0.0 0.0 0.0" file="door/outer_wood_double_wide.xml"/>
+		<instance id_="1371686656" pos="10.4 0.5 12.5" rot="0.0 0.0 0.0" file="door/outer_wood_double_wide.xml"/>
+		<instance id_="642816320" pos="17.9 0.5 12.5" rot="0.0 0.0 0.0" file="door/outer_wood_double_wide.xml"/>
+		<voxbox id_="1926286080" pos="-8.4 4.1 12.2" rot="0.0 0.0 0.0" size="297 24 5" brush="outerwall/brick.vox"/>
+		<group id_="861261120" name="walls">
+			<compound id_="609390912" open_="true" pos="-1.0 0.5 5.4">
+				<voxbox id_="1378109568" pos="0.0 0.0 -1.0" rot="0.0 -90.0 0.0" size="77 30 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="865128000" pos="0.2 0.0 -1.0" rot="0.0 -90.0 0.0" size="77 30 2" brush="innerwall/wood_framework.vox"/>
+				<voxbox id_="400056160" pos="0.3 0.0 -1.0" rot="0.0 -90.0 0.0" size="77 30 1" brush="innerwall/plaster_white.vox"/>
+			</compound>
+			<compound id_="2040456832" open_="true" pos="6.5 0.5 5.4">
+				<voxbox id_="1728289792" pos="0.0 0.0 -1.0" rot="0.0 -90.0 0.0" size="77 30 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="1530424576" pos="0.2 0.0 -1.0" rot="0.0 -90.0 0.0" size="77 30 2" brush="innerwall/wood_framework.vox"/>
+				<voxbox id_="10093160" pos="0.3 0.0 -1.0" rot="0.0 -90.0 0.0" size="77 30 1" brush="innerwall/plaster_white.vox"/>
+			</compound>
+			<compound id_="1441355648" open_="true" pos="14.0 0.5 5.4">
+				<voxbox id_="2088038912" pos="0.0 0.0 -1.0" rot="0.0 -90.0 0.0" size="77 30 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="275399072" pos="0.2 0.0 -1.0" rot="0.0 -90.0 0.0" size="77 30 2" brush="innerwall/wood_framework.vox"/>
+				<voxbox id_="586189760" pos="0.3 0.0 -1.0" rot="0.0 -90.0 0.0" size="77 30 1" brush="innerwall/plaster_white.vox"/>
+			</compound>
+		</group>
+		<group id_="278020672" open_="true" name="garage">
+			<vox id_="451439520" pos="14.6 0.5 5.9" rot="0.0 270.0 0.0" file="exterior/electric_transformer3.vox"/>
+			<vox id_="651598656" pos="14.57199 2.2 9.61969" rot="0.0 -97.6 0.0" prop="true" file="prop/toolbox.vox"/>
+			<vox id_="1803267584" pos="7.32189 2.39999 7.24501" rot="0.0 -73.5 0.0" prop="true" file="prop/toolbox.vox"/>
+			<vox id_="19793080" pos="-0.39995 1.00001 6.90026" rot="0.0 -106.0 0.0" prop="true" file="prop/toolbox.vox"/>
+			<vox id_="974252096" pos="8.0 1.4 9.9" rot="0.0 -4.0 0.0" prop="true" file="prop/styrofoam.vox"/>
+			<vox id_="182070112" pos="7.63918 2.39988 7.51203" rot="0.0 95.3 0.0" prop="true" file="prop/small-sledge.vox"/>
+			<vox id_="1611300864" pos="6.25497 1.17329 10.20026" rot="0.0 -0.2 77.4" prop="true" file="prop/pallet.vox" object="small"/>
+			<vox id_="1945882624" pos="5.92754 1.37857 9.75856" rot="0.0 -4.0 63.6" prop="true" file="prop/pallet.vox" object="medium"/>
+			<vox id_="1989073408" pos="6.1557 1.45591 7.94596" rot="0.0 0.1 75.2" prop="true" file="prop/pallet.vox" object="medium"/>
+			<vox id_="51121200" pos="5.5 1.8 5.7" rot="0.0 12.0 0.0" prop="true" file="prop/crate_open.vox" object="large_lid_narrow"/>
+			<vox id_="1451579904" pos="5.6 0.5 5.8" rot="0.0 -180.0 0.0" prop="true" file="prop/crate_open.vox" object="large_narrow"/>
+			<vox id_="203960480" pos="-7.1239 1.49685 10.55626" rot="0.1 -25.3 1.0" prop="true" file="prop/crate_open.vox" object="small_lid"/>
+			<vox id_="300894144" pos="13.19253 1.3 10.09157" rot="0.0 -0.3 0.0" prop="true" file="prop/crate_open.vox" object="medium_lid"/>
+			<vox id_="580422272" pos="13.22116 0.5 10.20589" rot="0.0 90.0 0.0" prop="true" file="prop/crate_open.vox" object="medium"/>
+			<vox id_="1361527936" pos="-7.29992 0.50001 10.49992" rot="0.0 0.0 0.0" prop="true" file="prop/crate_open.vox" object="small"/>
+			<vox id_="1000926848" pos="20.0 1.4 6.2" rot="0.0 -174.0 0.0" prop="true" file="prop/buckets.vox"/>
+			<vox id_="448162528" pos="-3.07346 0.47967 5.012" rot="39.1 41.4 0.0" prop="true" file="prop/brooms.vox" object="broom"/>
+			<vox id_="1152652032" pos="20.37752 0.48843 10.42628" rot="15.5 92.0 0.0" prop="true" file="prop/brooms.vox" object="brush"/>
+			<vox id_="1849538816" pos="-1.69815 2.00084 5.10125" rot="-90.1 -180.0 0.0" prop="true" file="prop/barrel.vox" object="blue"/>
+			<vox id_="1103234816" pos="13.2556 1.10011 7.60892" rot="-90.0 1.5 0.0" prop="true" file="prop/barrel.vox" object="green"/>
+			<vox id_="966583936" pos="-0.13142 0.50001 10.904" rot="0.0 46.1 0.0" prop="true" file="prop/barrel.vox" object="brown"/>
+			<vox id_="1588165248" pos="-0.19094 0.5 9.3282" rot="0.0 -55.7 0.0" prop="true" file="prop/barrel.vox" object="brown"/>
+			<vox id_="1422152448" pos="13.36652 0.5 5.22797" rot="0.0 101.3 0.0" prop="true" file="prop/barrel.vox" object="grey"/>
+			<vox id_="408510816" pos="14.94188 0.50001 8.00115" rot="0.0 -88.6 0.0" prop="true" file="prop/barrel.vox" object="yellow"/>
+			<vox id_="147071760" pos="7.61874 0.50008 11.02961" rot="0.0 88.9 0.0" prop="true" file="prop/industrial/ladder1.vox"/>
+			<vox id_="15795140" pos="7.5 2.4 9.7" rot="0.0 0.0 0.0" prop="true" file="prop/industrial/pylone1.vox"/>
+			<vox id_="614175360" pos="-7.37998 1.40018 6.95422" rot="0.0 3.6 0.0" prop="true" file="prop/industrial/pylone1.vox"/>
+			<vox id_="1554150016" pos="-7.12777 1.51363 6.10057" rot="108.4 174.10001 0.0" prop="true" file="prop/industrial/pylone1.vox"/>
+			<vox id_="2026693376" pos="14.69987 2.20009 10.60002" rot="0.0 44.0 0.0" prop="true" file="dunk.vox"/>
+			<vox id_="298796864" pos="7.52935 1.40006 6.82628" rot="0.0 90.9 0.0" prop="true" file="dunk.vox"/>
+			<vox id_="1901380992" pos="-7.14877 1.40033 8.80371" rot="0.0 -88.5 -0.1" prop="true" file="dunk.vox"/>
+			<vox id_="371087488" pos="-7.10015 1.40035 8.3001" rot="0.0 -86.0 0.0" prop="true" file="dunk.vox"/>
+			<vox id_="1098057216" pos="-7.10007 1.40046 7.50008" rot="0.0 -88.0 -0.1" prop="true" file="dunk.vox"/>
+			<vox id_="410935808" pos="-1.7161 0.50003 6.7061" rot="0.0 -144.3 0.0" prop="true" file="dunk.vox"/>
+			<vox id_="1238771584" pos="7.7 1.4 6.1" rot="0.0 82.0 0.0" prop="true" file="dunk.vox"/>
+			<vox id_="387734656" pos="7.38328 2.40004 6.47683" rot="0.0 78.2 0.0" prop="true" file="dunk.vox"/>
+			<vox id_="1681625344" pos="14.70845 1.8 9.90006" rot="0.0 -270.0 -90.0" prop="true" file="dunk.vox"/>
+			<vox id_="313281216" pos="20.50454 2.49972 7.78909" rot="90.0 -12.4 -0.3" prop="true" file="prop/industrial/liquidcontainer2-lee.vox"/>
+			<vox id_="1170085632" pos="-0.19733 2.29764 6.21028" rot="90.0 -6.8 -2.7" prop="true" file="prop/industrial/liquidcontainer2-lee.vox"/>
+			<vox id_="1481007360" pos="-1.7998 0.50009 5.49998" rot="0.0 0.0 0.0" prop="true" file="furniture/industrial.vox" object="pallet_shelf_small"/>
+			<vox id_="272711936" pos="14.69992 0.49999 10.00003" rot="0.0 90.0 0.0" prop="true" file="furniture/industrial.vox" object="shelf"/>
+			<vox id_="427976192" pos="-0.19953 0.50008 7.19963" rot="0.0 90.0 0.0" prop="true" file="furniture/industrial.vox" object="shelf"/>
+			<voxbox id_="1961743232" pos="20.9 0.5 5.1" rot="0.0 270.0 0.0" size="45 30 12" brush="shelf.vox"/>
+			<voxbox id_="403595328" pos="8.0 0.5 5.5" rot="0.0 270.0 0.0" size="45 30 12" brush="shelf.vox"/>
+			<voxbox id_="1940835968" pos="-6.70224 0.50032 5.00008" rot="0.0 -90.0 0.0" prop="true" size="45 20 12" brush="shelf.vox"/>
+			<vox id_="2137193856" pos="-7.31697 2.40028 8.30201" rot="0.0 90.0 0.0" prop="true" file="prop/crate.vox" object="medium"/>
+			<vox id_="1544777856" pos="-7.30036 2.40036 6.20012" rot="0.0 82.0 0.0" prop="true" file="prop/crate.vox" object="medium"/>
+		</group>
+	</group>
+</prefab>
+

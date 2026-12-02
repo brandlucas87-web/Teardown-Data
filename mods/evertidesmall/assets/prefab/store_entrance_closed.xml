@@ -1,0 +1,13 @@
+<prefab version="0.7.0">
+	<group id_="1017770688" open_="true" name="instance=MOD/assets/prefab/store_entrance_closed.xml" pos="6.0 -0.1 0.2" rot="0.0 90.0 0.0">
+		<voxbox id_="1361200256" name="hole" pos="0.3 0.0 4.1" rot="0.00001 180.0 -0.00001" size="5 29 40" brush="hole"/>
+		<vox id_="1764402304" pos="0.5 0.2 2.3" rot="0.0 0.0 0.0" file="MOD/assets/vox/storeEntranceAlarmPillar.vox"/>
+		<vox id_="1559327744" pos="0.5 0.2 0.4" rot="0.0 0.0 0.0" file="MOD/assets/vox/storeEntranceAlarmPillar.vox"/>
+		<vox id_="1504077440" pos="0.5 0.2 4.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/storeEntranceAlarmPillar.vox"/>
+		<vox id_="450653056" pos="-0.1 0.2 2.0" rot="0.0 180.0 0.0" file="MOD/assets/vox/storeEntranceFenceClosed.vox"/>
+		<voxbox id_="854182848" pos="-0.2 0.2 4.0" rot="0.0 0.0 0.0" size="5 26 1" brush="MOD/assets/brush/wall_dark_wood_corner.vox"/>
+		<voxbox id_="312167008" pos="-0.1 2.8 0.1" rot="0.0 0.0 0.0" size="4 1 40" brush="MOD/assets/brush/wall_dark_wood_corner.vox"/>
+		<voxbox id_="187051168" pos="-0.2 0.2 0.1" rot="0.0 0.0 0.0" size="5 26 1" brush="MOD/assets/brush/wall_dark_wood_corner.vox"/>
+	</group>
+</prefab>
+

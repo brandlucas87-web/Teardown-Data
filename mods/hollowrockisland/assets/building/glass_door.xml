@@ -1,0 +1,10 @@
+<scene id_="727625088" version="1">
+	<vox id_="1375356928" pos="0.1 0.0 0.0" rot="0.0 -180.0 0.0" file="building/door/inner_glass_regular.vox" object="hole"/>
+	<vox id_="977725696" pos="0.1 0.0 0.0" rot="0.0 -180.0 0.0" file="building/door/inner_glass_regular.vox" object="frame"/>
+	<vox id_="437610592" pos="0.1 0.05 0.0" rot="0.0 -180.0 0.0" prop="true" file="building/door/inner_glass_regular.vox" object="door">
+		<joint id_="135471184" pos="-0.6 0.3 -0.1" rotstrength="0.01" rotspring="0"/>
+		<joint id_="1401245184" pos="-0.6 2.2 -0.1" rotstrength="0.01" rotspring="0"/>
+	</vox>
+	<layers/>
+</scene>
+

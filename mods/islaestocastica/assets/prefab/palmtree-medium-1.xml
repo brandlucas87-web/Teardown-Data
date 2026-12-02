@@ -1,0 +1,17 @@
+<prefab version="0.9.0">
+	<group id_="1714133120" open_="true" name="instance=MOD/assets/prefab/palmtree-medium-1.xml" pos="-5.80001 0.1 17.8" rot="0.0 0.0 0.0">
+		<vox id_="1113655680" open_="true" pos="3.0 -0.1 -0.7" rot="0.0 0.0 0.0" file="MOD/assets/palmtree.vox" object="trunk-medium-1">
+			<compound id_="654875648" open_="true" pos="3.9 8.1 -1.1">
+				<group id_="1097467264" name="crown" pos="1.0 6.1 0.0" rot="0.0 0.0 -40.0">
+					<vox id_="1988418048" pos="-0.3 -2.6 0.1" file="MOD/assets/palmtree.vox" object="ground_head-1"/>
+					<vox id_="1933954304" pos="-0.1 -3.7 0.1" file="MOD/assets/palmtree.vox" object="crown-piece-1"/>
+					<vox id_="1930087424" pos="-0.1 -2.0 0.1" rot="0.0 47.5 0.0" file="MOD/assets/palmtree.vox" object="crown-piece-2"/>
+					<vox id_="1930284032" pos="-0.1 -2.3 0.1" rot="0.0 69.0 0.0" file="MOD/assets/palmtree.vox" object="crown-piece-3"/>
+					<vox id_="280707808" pos="-0.1 -0.7 0.1" rot="0.0 112.5 0.0" file="MOD/assets/palmtree.vox" object="crown-piece-4"/>
+					<vox id_="1266429440" pos="-0.1 0.3 0.1" rot="0.0 150 0.0" file="MOD/assets/palmtree.vox" object="crown-piece-5"/>
+				</group>
+			</compound>
+		</vox>
+	</group>
+</prefab>
+

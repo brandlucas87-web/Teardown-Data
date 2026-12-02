@@ -1,0 +1,10 @@
+<scene id_="1865268352" version="2">
+	<vox id_="225850848" open_="true" pos="-0.2 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/kitchen/kitchen_counter_shelf_wood_dark.vox" object="shelf">
+		<vox id_="1999232128" pos="0.3 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/kitchen/kitchen_counter_shelf_wood_dark.vox" object="door_frame"/>
+		<vox id_="1481597184" open_="true" pos="0.4 0.1 0.0" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/kitchen/kitchen_counter_shelf_wood_dark.vox" object="door">
+			<joint id_="978053440" pos="0.0 0.4 -0.4" rot="90 0 0" type="hinge" rotstrength=".001" rotspring="0"/>
+		</vox>
+	</vox>
+	<layers/>
+</scene>
+

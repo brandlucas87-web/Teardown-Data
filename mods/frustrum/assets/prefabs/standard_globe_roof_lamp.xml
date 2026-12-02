@@ -1,0 +1,8 @@
+<prefab version="3">
+	<group id_="611947008" open_="true" name="instance=MOD/assets/prefabs/standard_globe_roof_lamp.xml" pos="7.7 8.9 4.1" rot="0.0 0.0 0.0">
+		<vox id_="1071841152" open_="true" pos="0.0 0.0 0.19999" file="lamp/roof_globe.vox">
+			<light id_="1241327616" pos="0.0 -0.2 0.0" rot="90.0 0.0 0.0" type="cone" color="1.0 0.96 0.75" scale="3" angle="180" unshadowed="0.5" fogscale=".5"/>
+		</vox>
+	</group>
+</prefab>
+

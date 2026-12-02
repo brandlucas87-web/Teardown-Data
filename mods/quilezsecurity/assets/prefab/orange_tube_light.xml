@@ -1,0 +1,10 @@
+<prefab version="0.9.0">
+	<group id_="1194532096" open_="true" name="instance=MOD/assets/prefab\orange_tube_light.xml" pos="0.2 0.7 3.60001" rot="0.0 -90.0 0.0">
+		<vox id_="1242572800" pos="-2.1 0.0 0.2" rot="-180.0 90.0 0.0" texture="12 0.75" file="MOD/assets/brush/br_metal_dividers_airducts_vents.vox" object="AirDuct_Clamp"/>
+		<vox id_="1560179712" pos="-0.1 0.0 0.1" rot="-180.0 -90.0 0.0" texture="12 0.75" file="MOD/assets/brush/br_metal_dividers_airducts_vents.vox" object="AirDuct_Clamp"/>
+		<voxbox id_="583240448" open_="true" name="Light_Tube" tags="nocull" pos="-2.1 -0.5 0.2" rot="0.0 90.0 -90.0" size="1 1 20" material="glass" color="1.0 0.2 0.01" pbr="0 0 0 6">
+			<light id_="1328692480" name="Area_01" tags="night" pos="0.11 0.05 1.0" rot="0.0 90.0 -90.0" type="area" color="1.0 0.5 0.01" scale="15" size=".1 2"/>
+		</voxbox>
+	</group>
+</prefab>
+

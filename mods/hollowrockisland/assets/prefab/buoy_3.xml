@@ -1,0 +1,8 @@
+<group id_="522222720" open_="true" name="instance=MOD/assets/prefab/buoy_3.xml" pos="45.1 0.4 96.0" rot="-2.4 11.5 -3.9">
+	<vox id_="1006497792" open_="true" pos="-0.17 0.49 -0.01" density=".5" prop="true" file="MOD/assets/vox/fishingprops.vox" object="buoy_bottom">
+		<vox id_="313608896" open_="true" pos="0.0 0.6 0.0" rot="0.0 0.0 0.0" density=".01" prop="false" file="MOD/assets/vox/fishingprops.vox" object="buoy_top_3">
+			<light id_="982116928" pos="0.05 3.85 -0.05" fogscale="2"/>
+		</vox>
+	</vox>
+</group>
+

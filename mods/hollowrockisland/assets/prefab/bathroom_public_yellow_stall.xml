@@ -1,0 +1,11 @@
+<scene id_="2045831040" version="1">
+	<vox id_="1080623488" pos="-0.1 -0.0 0.1" file="MOD/assets/vox/restroom_public_yellow.vox" object="stall"/>
+	<vox id_="69275776" open_="true" pos="-0.1 0.2 1.0" file="MOD/assets/vox/restroom_public_yellow.vox" object="doorframe">
+		<vox id_="1625392000" open_="true" pos="0.1 0.0 -0.1" rot="0.0 180.0 0.0" prop="true" file="MOD/assets/vox/restroom_public_yellow.vox" object="door">
+			<joint id_="1142100096" pos="-0.6 1.8 -0.1" rotstrength="0.01" rotspring="0"/>
+			<joint id_="446392928" pos="-0.6 0.4 -0.1" rotstrength="0.01" rotspring="0"/>
+		</vox>
+	</vox>
+	<layers/>
+</scene>
+

@@ -1,0 +1,21 @@
+en_name = Screen Recorder
+ru_name = Запись экрана
+de_name = Bildschirm-Rekorder
+es_name = Grabador de pantalla
+it_name = Registratore di schermo
+fr_name = Enregistrement d’écran
+jp_name = 画面録画
+pl_name = Rejestrator ekranu
+sc_name = 屏幕录制
+
+author = Tuxedo Labs
+
+en_description = Record movie clips frame by frame, resulting in lag-free playback. Use button on pause menu to activate. Each frame is saved out as a JPEG file and the audio is experted as a WAV file. You need to download and install FFmpeg in order to convert the files into a movie.
+ru_description = Для плавного воспроизведения записывайте ролики покадрово. Для включения используйте кнопку в меню паузы. Каждый кадр сохраняется в виде JPEG-файла, а аудио экспортируется в виде WAV-файла. Загрузите и установите FFmpeg для преобразования файлов в фильм.
+de_description = Filmclips Bild für Bild aufnehmen, für eine ruckelfreie Wiedergabe. Mit Taste im Pause-Menü aktivieren. Jedes Bild wird als JPEG-Datei gespeichert, Audio als WAV-Datei exportiert. Du musst FFmpeg herunterladen und installieren, um die Dateien in einen Film umzuwandeln.
+es_description = Graba clips fotograma a fotograma para reproducirlos sin cortes. Usa el botón en el menú de pausa para activar la opción. Cada fotograma se guarda en formato JPEG y el sonido en formato WAV. Debes descargar e instalar FFmpeg para convertir los archivos en una película.
+it_description = Registra i filmati fotogramma per fotogramma, consentendo una riproduzione senza lag. Per attivare questa funzione, usa il pulsante del menu di pausa. Ciascun fotogramma viene salvato come file JPEG e l'audio viene esportato come file WAV. È necessario scaricare e installare FFmpeg per convertire i file in un filmato.
+fr_description = Enregistre les clips vidéo image par image, ce qui permet une lecture sans décalage. Utilise le bouton du menu pause pour l'activer. Chaque image est enregistrée sous forme de fichier JPEG et l'audio est extrait sous forme de fichier WAV. Tu dois télécharger et installer FFmpeg afin de convertir les fichiers en film.
+jp_description = 動画クリップをフレームごとに記録し、遅延のない再生が可能です。一時停止メニューのボタンで作動します。各フレームはJPEGファイルとして保存され、音声はWAVファイルとしてエクスポートされます。動画に変換するには、FFmpegをダウンロードし、インストールする必要があります。
+pl_description = Nagrywaj klipy filmowe klatka po klatce, zapewniając odtwarzanie bez opóźnień. Użyj przycisku w menu pauzy, aby aktywować. Każda klatka jest zapisywana jako plik JPEG, a dźwięk jest przetwarzany jako plik WAV. Musisz pobrać i zainstalować FFmpeg, aby przekonwertować pliki na film.
+sc_description = 逐帧录制影片片段，实现无延迟播放。可使用暂停菜单上的按钮激活。每一帧画面都会保存为JPEG文件，而音频则会导出为WAV文件。你需要下载并安装FFmpeg才能将上述文件转换成影片。

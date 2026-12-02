@@ -1,0 +1,12 @@
+<prefab version="3">
+	<group id_="132063104" open_="true" name="instance=MOD/prefab/light/streetlight_old_1.xml" pos="-2.5 6.6 0.2" rot="0.0 180.0 0.0">
+		<vox id_="663133696" open_="true" pos="0.0 0.0 0.0" rot="0.0 -90.0 0.0" texture="6" file="MOD/assets/vox/lamp/streetlight_old_1.vox">
+			<light id_="245971616" tags="night" pos="0.1 5.6 -0.1" rot="90.0 0.0 0.0" type="area" color="1.0 0.86 0.68" scale="20" angle="80" size=".1 .1" reach="10" glare="0.6"/>
+			<rope id_="1886372224" open_="true" pos="-0.1 5.75 0.05">
+				<location id_="2018697600" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location id_="258030976" pos="-0.1 -4.4 0.0" rot="0.0 0.0 0.0"/>
+			</rope>
+		</vox>
+	</group>
+</prefab>
+

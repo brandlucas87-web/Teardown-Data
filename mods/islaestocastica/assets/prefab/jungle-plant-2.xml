@@ -1,0 +1,10 @@
+<prefab version="0.6.0">
+	<group id_="1048246784" open_="true" name="instance=MOD/assets/jungle-plant-2.xml" pos="-36.3 7.5 11.5" rot="0.0 0.0 0.0">
+		<compound id_="1320303360" pos="0.0 -0.1 0.4">
+			<vox id_="877842752" pos="0.1 0.5 -0.3" rot="0.0 0.0 0.0" file="MOD/assets/jungleplants.vox" object="fern-8"/>
+			<vox id_="2039998080" pos="0.1 1.6 0.3" rot="0.0 0.0 0.0" file="MOD/assets/jungleplants.vox" object="fern-6"/>
+			<vox id_="1759290240" pos="0.1 0.1 0.3" rot="0.0 0.0 0.0" file="MOD/assets/jungleplants.vox" object="fern-0"/>
+		</compound>
+	</group>
+</prefab>
+

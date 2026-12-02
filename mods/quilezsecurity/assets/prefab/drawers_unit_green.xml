@@ -1,0 +1,15 @@
+<prefab version="0.9.0">
+	<group id_="733195968" open_="true" name="instance=MOD/assets/prefab\drawers_unit_green.xml" pos="2.3 0.0 2.8" rot="0.0 -180.0 0.0">
+		<compound id_="1290613632" open_="true" pos="0.0 0.0 0.0">
+			<vox id_="656841856" open_="true" pos="0.0 0.1 -0.0" rot="0.0 0.0 0.0" texture="13 0.35" file="MOD/assets/vox/server_machines.vox" object="drawers_unit_green">
+				<vox id_="552567744" pos="0.0 2.2 0.2" rot="0.0 0.0 0.0" texture="13 0.35" file="MOD/assets/vox/server_machines.vox" object="drawer_green"/>
+				<vox id_="448293600" pos="0.0 1.8 0.2" rot="0.0 0.0 0.0" texture="13 0.35" file="MOD/assets/vox/server_machines.vox" object="drawer_green"/>
+				<vox id_="1537109632" pos="0.0 1.4 0.2" rot="0.0 0.0 0.0" texture="13 0.35" file="MOD/assets/vox/server_machines.vox" object="drawer_green"/>
+				<vox id_="589139072" pos="0.0 1.0 0.2" rot="0.0 0.0 0.0" texture="13 0.35" file="MOD/assets/vox/server_machines.vox" object="drawer_green"/>
+				<vox id_="792837376" pos="0.0 0.6 0.2" rot="0.0 0.0 0.0" texture="13 0.35" file="MOD/assets/vox/server_machines.vox" object="drawer_green"/>
+				<vox id_="525958496" pos="0.0 0.2 0.2" rot="0.0 0.0 0.0" texture="13 0.35" file="MOD/assets/vox/server_machines.vox" object="drawer_green"/>
+			</vox>
+		</compound>
+	</group>
+</prefab>
+

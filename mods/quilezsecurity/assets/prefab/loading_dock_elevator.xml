@@ -1,0 +1,53 @@
+<prefab version="0.7.2">
+	<group id_="2093282048" open_="true" name="Loading dock" pos="36.3 3.8 -54.8" rot="0.0 -90.0 0.0">
+		<group id_="1403670144" open_="true" name="elevator" pos="-0.1 6.2 -2.8" rot="0.0 0.0 0.0">
+			<script id_="1371096832" open_="true" pos="0.2 0.2 -0.1" file="MOD/assets/script/elevator.lua" param0="speed=1.5">
+				<body id_="192425440" open_="true" tags="elevatorcab" pos="0.0 -0.2 0.2" dynamic="true">
+					<group id_="1306736512" name="elevator buttons" pos="-3.1 -5.45 8.3" rot="0.0 0.0 0.0">
+						<voxbox id_="1431524736" name="elevator button" tags="button=1 unbreakable" pos="0.0 0.7 0.0" rot="0.0 0.0 0.0" size="1 1 1" color="0.0 1.0 0.0" pbr="0 0 0 32"/>
+						<voxbox id_="971630528" name="elevator button" tags="button=2 unbreakable" pos="0.0 1.0 0.0" rot="0.0 0.0 0.0" size="1 1 1" color="0.0 1.0 0.0" pbr="0 0 0 32"/>
+						<voxbox id_="647600768" name="elevator button" tags="button=3 unbreakable" pos="0.0 1.3 0.0" rot="0.0 0.0 0.0" size="1 1 1" color="0.0 1.0 0.0" pbr="0 0 0 32"/>
+						<voxbox id_="202453056" name="elevator panic button" tags="panicbutton unbreakable" pos="0.0 1.9 0.0" rot="0.0 0.0 0.0" size="1 1 1" color="1.0 0.0 0.0"/>
+					</group>
+					<group id_="573278400" open_="true" name="car" pos="-1.8 -6.5 0.9">
+						<voxbox id_="1738055296" name="bottom" tags="unbreakable" pos="-1.6 0.3 -0.8" rot="0.0 0.0 0.0" size="82 1 85" brush="MOD/assets/vox/elevator_cab.vox" object="top"/>
+						<voxbox id_="563644032" name="top" pos="-1.6 4.4 -0.8" rot="0.0 0.0 0.0" size="82 1 85" brush="MOD/assets/vox/elevator_cab.vox" object="top"/>
+						<vox id_="813482496" pos="-1.3 0.4 -0.4" rot="0.0 0.0 0.0" file="MOD/assets/vox/elevator_cab.vox" object="1"/>
+						<joint id_="2047666176" tags="motor" pos="2.4 0.3 3.6" rot="-90.0 0.0 0.0" type="prismatic" size="0.2" limits="0 18"/>
+						<vox id_="1943654272" pos="6.2 0.4 -0.4" rot="0.0 0.0 0.0" file="MOD/assets/vox/elevator_cab.vox" object="2"/>
+						<vox id_="393436608" pos="6.2 0.4 7.3" rot="0.0 0.0 0.0" file="MOD/assets/vox/elevator_cab.vox" object="3"/>
+						<vox id_="2085679360" pos="-1.3 0.4 7.3" rot="0.0 0.0 0.0" file="MOD/assets/vox/elevator_cab.vox" object="4"/>
+						<group id_="1445615744" name="light" pos="2.2 4.4 3.3" rot="0.0 0.0 0.0">
+							<voxbox id_="178530960" name="light_tube_frame" pos="0.20002 -0.3 1.4" rot="0.0 180.0 0.0" texture="18 0.75" size="3 3 27" material="metal" pbr="0.75 0.75 0 0">
+								<voxbox id_="938467264" name="Light_Tube_8000K" tags="nocull" pos="0.1 -0.1 0.1" rot="0.0 0.0 0.0" prop="false" size="1 1 25" material="glass" color="1.0 0.82 0.64" pbr="0 0 0 32">
+									<light id_="2035082496" name="Light_4000K" pos="0.05 0.05 1.25" rot="90.0 90.0 0.0" type="area" color="1.0 0.82 0.64" scale="5" size="2.5 0.1" unshadowed="0.05" glare="0.25"/>
+								</voxbox>
+							</voxbox>
+						</group>
+					</group>
+				</body>
+				<location id_="379869824" name="floor 1" tags="floortarget" pos="-1.0 -6.3 2.2" rot="0.0 0.0 0.0"/>
+				<location id_="85660784" name="floor 2" tags="floortarget" pos="1.0 0.2 10.7" rot="0.0 0.0 0.0"/>
+				<location id_="2026038016" name="floor 3" template="P" tags="floortarget" pos="1.2 8.5 10.1" rot="0.0 0.0 0.0"/>
+				<group id_="1388530432" name="elevator call buttons">
+					<group id_="420242496" pos="5.5 -5.3 0.1" rot="0.0 90.0 0.0">
+						<voxbox id_="1649445120" name="elevator button" tags="button=1 callbutton unbreakable" pos="0.1 0.1 0.3" rot="0.0 -180.0 0.0" size="1 1 1" color="0.0 1.0 0.0" pbr="0 0 0 32"/>
+						<voxbox id_="315968352" name="elevator panic button" tags="panicbutton unbreakable" pos="0.1 0.4 0.3" rot="0.0 -180.0 0.0" size="1 1 1" color="1.0 0.0 0.0"/>
+						<voxbox id_="2051598592" name="backplate" tags="unbreakable" pos="0.2 -0.0 0.2" rot="0.0 -180.0 0.0" size="3 6 2" color="0.35 0.35 0.35" pbr="00 0.2 1"/>
+					</group>
+					<group id_="1058405440" pos="4.9 1.0 9.5" rot="0.0 -180.0 0.0">
+						<voxbox id_="212546224" name="elevator button" tags="button=2 callbutton unbreakable" pos="0.2 0.1 0.0" rot="0.0 -90.0 0.0" size="1 1 1" color="0.0 1.0 0.0" pbr="0 0 0 32"/>
+						<voxbox id_="1737858688" name="elevator panic button" tags="panicbutton unbreakable" pos="0.2 0.4 -0.0" rot="0.0 -90.0 0.0" size="1 1 1" color="1.0 0.0 0.0"/>
+						<voxbox id_="80548656" name="backplate" tags="unbreakable" pos="0.1 0.0 -0.1" rot="0.0 -90.0 0.0" size="3 6 2" color="0.35 0.35 0.35" pbr="00 0.2 1"/>
+					</group>
+					<group id_="2021253632" pos="4.9 9.1 9.2" rot="0.0 -180.0 0.0">
+						<voxbox id_="2078797696" name="elevator button" tags="button=3 callbutton unbreakable" pos="0.2 0.1 0.0" rot="0.0 -90.0 0.0" size="1 1 1" color="0.0 1.0 0.0" pbr="0 0 0 32"/>
+						<voxbox id_="1425822720" name="elevator panic button" tags="panicbutton unbreakable" pos="0.2 0.4 -0.0" rot="0.0 -90.0 0.0" size="1 1 1" color="1.0 0.0 0.0"/>
+						<voxbox id_="1670221312" name="backplate" tags="unbreakable" pos="0.1 0.0 -0.1" rot="0.0 -90.0 0.0" size="3 6 2" color="0.35 0.35 0.35" pbr="00 0.2 1"/>
+					</group>
+				</group>
+			</script>
+		</group>
+	</group>
+</prefab>
+

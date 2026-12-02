@@ -1,0 +1,25 @@
+en_name = Prop Pack
+ru_name = Набор предметов
+de_name = Requisiten-Paket
+es_name = Pack de objetos
+it_name = Pacchetto oggetti
+fr_name = Pack d'accessoires
+jp_name = 小道具パック
+pl_name = Pakiet elementów
+sc_name = 道具包
+
+author = Tuxedo Labs
+
+en_description = Assortment of props for spawning.
+ru_description = Набор предметов для создания.
+de_description = Diverse Requisiten zum Spawnen.
+es_description = Una selección de objetos que puedes hacer aparecer.
+it_description = Assortimento di oggetti da generare.
+fr_description = Assortiment d'accessoires à faire apparaître.
+jp_description = スポーン用の小道具の詰め合わせ。
+pl_description = Zestaw elementów do generowania.
+sc_description = 各种可生成道具。
+
+tags = Asset, Spawn, Map
+
+preview = preview.png

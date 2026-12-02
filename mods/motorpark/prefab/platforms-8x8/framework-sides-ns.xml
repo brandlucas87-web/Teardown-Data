@@ -1,0 +1,19 @@
+<prefab version="1.4.0">
+	<group name="instance=MOD/prefab/platforms-8x8/framework-sides-ns.xml" pos="0.0 8.0 0.0" rot="0.0 180.0 0.0">
+		<compound pos="0.0 0.0 0.0">
+			<voxbox name="east-side" pos="-3.8 2.0 -4.0" rot="90.0 0.0 0.0" size="75 1 20" brush="MOD/vox/platform-parts.vox" object="grid"/>
+			<group name="framework" pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0">
+				<voxbox pos="-3.89999 1.6 3.6" rot="0.0 0.0 0.0" size="78 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+				<voxbox pos="-3.89999 1.6 -3.9" rot="0.0 0.0 0.0" size="78 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+				<voxbox pos="-3.6 1.6 -3.6" rot="0.0 -90.0 0.0" size="72 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+				<voxbox pos="3.9 1.6 -3.6" rot="0.0 -90.0 0.0" size="72 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+				<voxbox pos="-3.9 1.6 -3.6" rot="0.0 90.0 -90.0" size="16 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+				<voxbox pos="-3.9 1.6 3.9" rot="0.0 90.0 -90.0" size="16 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+				<voxbox pos="3.6 1.6 3.9" rot="0.0 90.0 -90.0" size="16 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+				<voxbox pos="3.6 1.6 -3.6" rot="0.0 90.0 -90.0" size="16 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+			</group>
+			<voxbox name="north-side" pos="-3.8 2.0 3.9" rot="90.0 0.0 0.0" size="75 1 20" brush="MOD/vox/platform-parts.vox" object="grid"/>
+		</compound>
+	</group>
+</prefab>
+

@@ -1,0 +1,8 @@
+<prefab version="0.9.0">
+	<group id_="921885632" open_="true" name="instance=MOD/assets/prefab/env_carib_sunny_sandbox.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<environment id_="1226843264" open_="true" name="carib_sunny" skybox="sunflowers_2k.dds" skyboxtint="0.75 0.85 1.0" skyboxbrightness="0.25" ambient="1.5" fogColor="0.1 0.2 0.35" fogParams="50 250 0.95 4" sunBrightness="3.14" sunColorTint="1.0 0.77 0.63" sunFogScale="0.15" sunGlare="0.25" exposure="1 20" brightness="1" nightlight="false" snowonground="false">
+			<postprocessing id_="1010430208" name="pp_carib_sunny" colorbalance="1.1 1 0.95" brightness="1.1" gamma="0.75" bloom="0.5"/>
+		</environment>
+	</group>
+</prefab>
+

@@ -1,0 +1,9 @@
+<prefab version="0.7.2">
+	<group id_="1304180480" open_="true" name="instance=MOD/assets/prefab/lasermirror.xml" pos="2.4 -0.5 12.2" rot="0.0 50.0 0.0">
+		<body id_="90510736" open_="true" tags="mirror unbreakable" pos="0.1 0.0 0.0" dynamic="true" desc="loc@LASER_REFLECTOR_DESC">
+			<voxbox id_="1498113280" pos="-0.6 1.27 -0.53" rot="135.0 0.0 0.0" size="12 17 1" material="glass" color="0 0 0" pbr=".5 1 0 0"/>
+			<vox id_="354899104" pos="0.0 0.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/assets/vox/lasermirror.vox"/>
+		</body>
+	</group>
+</prefab>
+

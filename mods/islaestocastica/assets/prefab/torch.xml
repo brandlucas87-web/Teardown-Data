@@ -1,0 +1,11 @@
+<prefab version="0.7.2">
+	<group id_="739815552" open_="true" name="instance=MOD/assets/prefab/torch.xml" pos="2.91602 0.3 -3.0507" rot="0.0 -30.0 0.0">
+		<script id_="2044389248" open_="true" pos="0.1 0.0 0.1" file="MOD/assets/script/torch.lua">
+			<vox id_="1517840896" open_="true" tags="coal" pos="-0.1 1.1 -0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/torch.vox" object="coal">
+				<light id_="1419465344" name="light" tags="light" pos="0.05 0.05 -0.05" color="0.93 0.59 0.32" scale="2" size="2" unshadowed="0.3"/>
+			</vox>
+			<vox id_="1301296640" tags="nocull" pos="-0.1 0.0 -0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/torch.vox" object="main"/>
+		</script>
+	</group>
+</prefab>
+

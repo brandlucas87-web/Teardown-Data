@@ -1,0 +1,25 @@
+en_name = Jetpack
+ru_name = Реактивный ранец
+de_name = Jetpack
+es_name = Mochila cohete
+it_name = Jetpack
+fr_name = Jetpack
+jp_name = ジェットパック
+pl_name = Plecak odrzutowy
+sc_name = 喷气背包
+
+author = Tuxedo Labs
+
+en_description = Jetpack is used for fast traveling within the world.
+ru_description = Реактивный ранец для быстрого перемещения по миру.
+de_description = Das Jetpack wird zum Schnellreisen benutzt.
+es_description = Utiliza la mochila propulsora para viajar rápidamente por el mundo.
+it_description = Usa il jetpack per viaggiare velocemente all’interno del mondo.
+fr_description = Le jetpack est utilisé pour voyager plus rapidement dans le monde.
+jp_description = ジェットパックは、ワールド内の高速移動に使用します。
+pl_description = Plecak rakietowy jest używany do szybkiego poruszania się po świecie.
+sc_description = 喷气背包用于在世界范围内快速旅行。
+
+tags = Gameplay
+
+preview = preview.png

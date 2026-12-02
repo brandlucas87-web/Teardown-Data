@@ -1,0 +1,95 @@
+<prefab version="3">
+	<group id_="39127380" open_="true" name="instance=MOD/assets/prefabs/house7.xml" pos="-238.0 3.0 1.4" rot="0.0 0.0 0.0">
+		<voxscript id_="687907840" pos="-8.5 0.5 -4.6" file="bwalls.lua">
+			<parameters outside="outerwall/plaster_cracked_yellow.vox" inside="innerwall/plaster_white.vox" size="168 60 159"/>
+		</voxscript>
+		<voxscript id_="1726323584" pos="-8.8 0.0 -4.8" rot="0.0 0.0 0.0" file="bfoundation.lua">
+			<parameters size="173 5 163"/>
+		</voxscript>
+		<voxscript id_="1213473152" pos="8.39999 6.5 11.2" rot="0.0 180.0 0.0" file="broof.lua">
+			<parameters outside="outerwall/plaster_cracked_yellow.vox" inside="innerwall/plaster_white.vox" size="170 30 158"/>
+		</voxscript>
+		<compound id_="2145714048" open_="true" pos="-0.2 3.5 -4.3">
+			<voxbox id_="288376000" pos="0.7 0.0 -0.3" rot="0.0 0.0 0.0" size="58 28 7" brush="hole">
+				<vox id_="1550414208" pos="2.89999 0.0 0.3" rot="0.0 0.0 0.0" file="building/window/metal_industrial_large.vox"/>
+			</voxbox>
+			<voxbox id_="1873657472" pos="-6.3 0.0 -0.3" rot="0.0 0.0 0.0" size="58 28 7" brush="hole">
+				<vox id_="778615168" pos="2.89999 0.0 0.3" rot="0.0 0.0 0.0" file="building/window/metal_industrial_large.vox"/>
+			</voxbox>
+		</compound>
+		<instance id_="1488085760" pos="8.1 0.5 8.1" rot="0.0 90.0 0.0" file="door/outer_wood_double_wide.xml"/>
+		<group id_="1818538368" open_="true" name="interior" pos="-3.65 0.5 2.95" rot="0.0 270.0 0.0" prop0="texture=3">
+			<compound id_="1451579904" open_="true" pos="6.5 0.0 3.2">
+				<vox id_="1656457984" pos="0.15 0.6 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+				<vox id_="1888993920" pos="0.15 0.0 1.0" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="foundation"/>
+				<vox id_="662347264" pos="0.15 2.5 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+			</compound>
+			<compound id_="195833520" open_="true" pos="1.5 0.0 3.2">
+				<vox id_="1424905088" pos="0.15 0.6 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+				<vox id_="262160000" pos="0.15 2.4 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+				<vox id_="354964640" pos="0.15 0.0 1.0" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="foundation"/>
+			</compound>
+			<compound id_="519928832" pos="-0.5 0.0 3.2">
+				<vox id_="1898169472" pos="0.15 2.9 0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="short-bar"/>
+				<vox id_="741650624" pos="0.15 0.0 1.0" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="foundation"/>
+				<vox id_="623809728" pos="0.15 1.8 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+				<vox id_="1067449984" pos="0.15 0.6 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+			</compound>
+			<compound id_="341856640" open_="true" pos="1.6 0.0 -4.2">
+				<vox id_="1297560960" pos="0.05 0.0 -0.9" rot="0.0 0.0 0.0" file="MOD/assets/vox/stallage.vox" object="foundation"/>
+				<vox id_="1383614976" pos="0.05 2.90001 -0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/stallage.vox" object="short-bar"/>
+				<vox id_="1912260608" pos="0.05 1.7 -0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/stallage.vox" object="short-bar"/>
+				<vox id_="166537136" pos="0.05 0.6 0.3" rot="0.0 0.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+			</compound>
+			<compound id_="353457216" pos="6.7 0.0 -4.2">
+				<vox id_="391667040" pos="-0.04999 0.6 0.3" rot="0.0 0.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+				<vox id_="257768816" pos="-0.04999 1.7 -0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/stallage.vox" object="short-bar"/>
+				<vox id_="753906624" pos="-0.04999 2.90001 -0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/stallage.vox" object="short-bar"/>
+				<vox id_="2093609728" pos="-0.04999 0.0 -0.9" rot="0.0 0.0 0.0" file="MOD/assets/vox/stallage.vox" object="foundation"/>
+			</compound>
+			<compound id_="658152704" open_="true" pos="-5.5 0.0 3.2">
+				<vox id_="1591835520" pos="0.15 1.8 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+				<vox id_="1143935104" pos="0.15 0.6 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+				<vox id_="468873152" pos="0.15 2.9 0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="short-bar"/>
+				<vox id_="944431424" pos="0.15 0.0 1.0" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="foundation"/>
+			</compound>
+		</group>
+		<group id_="138944800" open_="true" name="interior2">
+			<vox id_="1525967872" open_="true" pos="3.05 0.5 -3.0" rot="0.0 180.0 0.0" file="MOD/assets/vox/sawtable.vox" object="Sawtable">
+				<vox id_="1918683520" open_="true" pos="-0.29112 0.71977 0.39993" rot="0.0 0.0 -11.8" prop="true" file="MOD/assets/vox/sawtable.vox" object="sawblade">
+					<joint id_="1690997504" pos="0.05 0.45 -0.1" type="hinge"/>
+				</vox>
+			</vox>
+			<vox id_="359814592" pos="6.8 0.5 0.0" rot="0.0 270.0 0.0" file="MOD/assets/vox/industrial_shelf.vox"/>
+			<instance id_="1848293504" pos="-2.8 0.5 6.85" rot="0.0 -96.0 0.0" file="vehicle/forklift.xml"/>
+			<voxbox id_="1063386496" pos="0.74495 3.70079 4.22671" rot="0.3 -87.9 0.0" prop="true" size="60 2 2" brush="log/2x2_painted_beam.vox"/>
+			<voxbox id_="416244544" pos="0.9142 1.40004 4.25644" rot="0.0 -91.1 0.0" prop="true" size="60 6 6 " brush="log/6x6Log.vox"/>
+			<voxbox id_="1527409664" pos="0.05708 1.39993 4.12832" rot="0.0 -90.5 0.0" prop="true" size="62 6 6" brush="log/6x6Log.vox"/>
+			<voxbox id_="1087046400" pos="-6.84369 1.4049 4.11157" rot="0.8 -89.7 0.0" prop="true" size="60 5 5" brush="log/5x5Log.vox"/>
+			<voxbox id_="1626768384" pos="-6.25641 1.39647 3.99754" rot="-1.3 -89.7 0.0" prop="true" size="64 5 5" brush="log/5x5Log.vox"/>
+			<voxbox id_="117644304" pos="-6.54436 1.80895 4.19751" rot="0.8 -89.7 0.0" prop="true" size="60 5 5" brush="log/5x5Log.vox"/>
+			<voxbox id_="1197088128" pos="-6.77335 3.19693 4.20012" rot="0.1 -88.0 1.1" prop="true" size="63 5 5" brush="log/5x5Log.vox"/>
+			<voxbox id_="823968896" pos="-7.34978 3.89996 -2.9286" rot="-180.0 -90.0 0.0" prop="true" size="63 2 2" brush="log/2x2Log.vox"/>
+			<voxbox id_="1313749248" pos="-7.05174 2.53142 -3.20926" rot="-30.3 -87.0 0.0" prop="true" size="63 4 4" brush="log/4x4Log.vox"/>
+			<voxbox id_="391601504" pos="-6.47575 2.7905 -3.52403" rot="44.9 -86.8 0.0" prop="true" size="66 4 4" brush="log/4x4Log.vox"/>
+			<voxbox id_="1738120832" pos="-6.60422 1.40007 -3.39913" rot="-90.1 -86.0 0.0" prop="true" size="66 4 4" brush="log/4x4_painted_beam.vox"/>
+			<voxbox id_="208941520" pos="-6.62563 1.40067 -3.50243" rot="0.0 -89.8 0.0" prop="true" size="66 4 4" brush="log/4x4_painted_beam.vox"/>
+			<voxbox id_="1278357760" pos="-6.70958 3.70004 -3.24036" rot="0.0 -87.4 0.0" prop="true" size="62 2 2" brush="log/2x2Log.vox"/>
+			<voxbox id_="1137643264" pos="-6.05269 3.19611 4.20723" rot="0.0 -90.1 1.1" prop="true" size="60 5 5" brush="log/5x5Log.vox"/>
+			<voxbox id_="121314544" pos="-5.6721 1.40002 4.00763" rot="0.0 -90.4 0.0" prop="true" size="61 5 5" brush="log/5x5Log.vox"/>
+			<voxbox id_="1623884544" pos="0.48946 3.6889 4.79576" rot="1.3 -87.4 0.2" prop="true" size="60 2 2" brush="log/2x2_painted_beam.vox"/>
+			<voxbox id_="1063714176" pos="0.43483 3.89411 4.43168" rot="2.1 -84.3 0.1" prop="true" size="60 2 2" brush="log/2x2_painted_beam.vox"/>
+			<voxbox id_="1705678464" pos="0.37781 2.50041 4.01765" rot="0.1 -87.4 0.0" prop="true" size="60 2 2" brush="log/2x2_painted_beam.vox"/>
+			<vox id_="951247552" pos="6.89999 0.9 1.1" rot="0.0 90.0 0.0" prop="true" file="prop/crate.vox" object="medium"/>
+			<vox id_="433940352" pos="6.89999 4.5 0.8" rot="0.0 87.0 0.0" prop="true" file="prop/crate.vox" object="medium"/>
+			<vox id_="1626243968" pos="6.89999 4.5 -0.8" rot="0.0 93.0 0.0" prop="true" file="prop/crate.vox" object="medium"/>
+			<vox id_="640456896" pos="6.72066 2.70001 -0.21806" rot="0.0 94.9 0.0" prop="true" file="prop/crate.vox" object="medium"/>
+			<vox id_="1533373824" pos="0.31 0.5 -2.98" rot="0.0 -180.0 0.0" prop="true" file="MOD/assets/vox/machine4_split.vox" object="Bottom"/>
+			<vox id_="1974392448" pos="-2.69 0.5 -2.98" rot="0.0 -180.0 0.0" prop="true" file="MOD/assets/vox/machine4_split.vox" object="Bottom"/>
+			<vox id_="2031412352" pos="7.2 1.0 -1.1" rot="-90.0 138.0 0.0" prop="true" file="MOD/assets/vox/sawtable.vox" object="sawblade"/>
+			<vox id_="1883947264" pos="7.2 1.1 -1.1" rot="-90.0 150.0 0.0" prop="true" file="MOD/assets/vox/sawtable.vox" object="sawblade"/>
+		</group>
+		<instance id_="1853733376" pos="-0.6 6.0 3.9" rot="0.0 0.0 0.0" file="MOD/assets/prefabs/fluorecent_medium_bluewhite.xml"/>
+	</group>
+</prefab>
+

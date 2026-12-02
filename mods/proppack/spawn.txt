@@ -1,0 +1,34 @@
+#Explosive
+prop/explosive/propanetank.xml : SPAWN_EXPLOSIVE/SPAWN_EXPLOSIVE_PROPANE_TANK
+prop/explosive/propanecanister.xml : SPAWN_EXPLOSIVE/SPAWN_EXPLOSIVE_PROPANE_CANISTER
+prop/explosive/nitroglycerin.xml : SPAWN_EXPLOSIVE/SPAWN_EXPLOSIVE_NITROGLICERIN
+prop/explosive/remote_explosive.xml : SPAWN_EXPLOSIVE/SPAWN_EXPLOSIVE_REMOTE_EXPLOSIVES
+
+#Furniture
+prop/furniture/bed.xml : SPAWN_FURNITURE/SPAWN_FURNITURE_BED
+prop/furniture/lamp.xml : SPAWN_FURNITURE/SPAWN_FURNITURE_LAMP
+prop/furniture/armchair.xml : SPAWN_FURNITURE/SPAWN_FURNITURE_ARMCHAIR
+prop/furniture/sofa.xml : SPAWN_FURNITURE/SPAWN_FURNITURE_SOFA
+prop/furniture/desk.xml : SPAWN_FURNITURE/SPAWN_FURNITURE_DESK
+prop/furniture/bookshelf.xml : SPAWN_FURNITURE/SPAWN_FURNITURE_BOOKSHELF
+prop/furniture/chair.xml : SPAWN_FURNITURE/SPAWN_FURNITURE_CHAIR
+prop/furniture/treadmill.xml : SPAWN_FURNITURE/SPAWN_FURNITURE_TREADMILL
+
+#Industrial
+prop/industrial/cabinet.xml : SPAWN_INDUSTRIAL/SPAWN_INDUSTRIAL_CABINET
+prop/industrial/metal_box.xml : SPAWN_INDUSTRIAL/SPAWN_INDUSTRIAL_METAL_BOX
+prop/industrial/fence.xml : SPAWN_INDUSTRIAL/SPAWN_INDUSTRIAL_FENCE
+prop/industrial/shelf.xml : SPAWN_INDUSTRIAL/SPAWN_INDUSTRIAL_SHELF
+prop/industrial/barrel.xml : SPAWN_INDUSTRIAL/SPAWN_INDUSTRIAL_BARREL
+prop/industrial/cabledrum.xml : SPAWN_INDUSTRIAL/SPAWN_INDUSTRIAL_CABLE_DRUM
+prop/industrial/vehicle_container.xml : SPAWN_INDUSTRIAL/SPAWN_INDUSTRIAL_VEHICLE_CONTAINER
+prop/industrial/crate_small.xml : SPAWN_INDUSTRIAL/SPAWN_INDUSTRIAL_SMALL_CRATE
+prop/industrial/crate_big.xml : SPAWN_INDUSTRIAL/SPAWN_INDUSTRIAL_BIG_CRATE
+prop/industrial/dumpster.xml : SPAWN_INDUSTRIAL/SPAWN_INDUSTRIAL_DUMPSTER
+prop/industrial/liquidcontainer.xml : SPAWN_INDUSTRIAL/SPAWN_INDUSTRIAL_LIQUID_CONTAINER
+prop/industrial/pallet.xml : SPAWN_INDUSTRIAL/SPAWN_INDUSTRIAL_PALLET
+prop/industrial/trashcan.xml : SPAWN_INDUSTRIAL/SPAWN_INDUSTRIAL_TRASHCAN
+prop/industrial/pylone.xml : SPAWN_INDUSTRIAL/SPAWN_INDUSTRIAL_PYLONE
+prop/industrial/anchor.xml : SPAWN_INDUSTRIAL/SPAWN_INDUSTRIAL_ANCHOR
+prop/industrial/linepost.xml : SPAWN_INDUSTRIAL/SPAWN_INDUSTRIAL_LINE_POST
+prop/industrial/container.xml : SPAWN_INDUSTRIAL/SPAWN_INDUSTRIAL_CONTAINER

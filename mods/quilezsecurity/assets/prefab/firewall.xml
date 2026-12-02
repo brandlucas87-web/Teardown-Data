@@ -1,0 +1,14 @@
+<prefab version="0.7.2">
+	<group id_="672636992" open_="true" name="1" pos="38.9 -4.0 4.8">
+		<script id_="993127616" open_="true" pos="0.0 -0.1 0.0" file="MOD/assets/script/firewalldoor.lua">
+			<vox id_="1601011072" open_="true" name="firewall frame" pos="0.0 0.1 0.0" rot="0.0 -90.0 0.0" file="MOD/assets/vox/tunnel-segments.vox" object="firewall-frame">
+				<body id_="479556192" open_="true" name="firewall door" tags="firewall" pos="0.0 3.4 0.0" dynamic="true">
+					<vox id_="441608512" pos="-0.05 0.1 0.05" file="MOD/assets/vox/tunnel-segments.vox" object="firewall-door"/>
+				</body>
+				<joint id_="1814147200" tags="motor" pos="0.0 6.9 0.0" rot="90.0 0.0 0.0" type="prismatic" limits="0 3.3"/>
+			</vox>
+			<location id_="1417564672" tags="soundsource" pos="-0.1 3.6 0.3" rot="0.0 0.0 0.0"/>
+		</script>
+	</group>
+</prefab>
+

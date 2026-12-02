@@ -1,0 +1,10 @@
+<scene id_="136257664" version="2">
+	<vox id_="786152320" open_="true" pos="0.0 0.0 0.0" file="MOD/assets/vox/kitchen/kitchen_counter_wood_dark.vox" object="counter">
+		<vox id_="995355968" pos="0.3 0.1 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/kitchen/kitchen_counter_wood_dark.vox" object="door_frame"/>
+		<vox id_="314526464" open_="true" pos="0.4 0.2 0.0" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/kitchen/kitchen_counter_wood_dark.vox" object="door">
+			<joint id_="178989744" pos="0.0 0.3 -0.4" rot="90 0 0" type="hinge" rotstrength=".001" rotspring="0"/>
+		</vox>
+	</vox>
+	<layers/>
+</scene>
+

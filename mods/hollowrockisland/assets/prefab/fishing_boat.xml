@@ -1,0 +1,85 @@
+<group id_="26150460" open_="true" name="instance=MOD/assets/vox/boat/fishing_boat.vox.xml" pos="0.7 4.1 3.6" rot="0.0 0.0 0.0">
+	<group id_="1620673152" open_="true" name="boat" pos="6.7 -4.1 -2.6" rot="0.0 90.0 0.0" prop0="texture=8">
+		<body id_="1485267456" open_="true" pos="-0.1 0.3 -6.1" rot="0.0 -90.0 ">
+			<vox id_="1214456192" pos="7.92 5.9 -0.1" rot="0 0 59" file="MOD/assets/vox/boat/fishing_boat.vox" object="4"/>
+			<vox id_="1282421120" open_="true" pos="9.0 3.3 1.0" prop="true" file="MOD/assets/vox/boat/fishing_boat.vox" object="door_3">
+				<joint id_="1426084864" pos="0.0 0.2 0.4" rot="-90 0 0" type="hinge" rotstrength=".005" rotspring="0" limits="-120 0"/>
+				<joint id_="1509517312" pos="0.0 1.5 0.4" rot="-90 0 0" type="hinge" rotstrength=".005" rotspring="0" limits="-120 0"/>
+			</vox>
+			<vox id_="298010368" open_="true" pos="12.0 5.4 -2.2" prop="true" file="MOD/assets/vox/boat/fishing_boat.vox" object="door_2">
+				<joint id_="769701760" pos="-0.4 0.3 -0.1" rot="-90.0 0.0 0.0" type="hinge" rotstrength=".005" rotspring="0" limits="-120 0"/>
+				<joint id_="1161172224" pos="-0.4 1.5 -0.1" rot="-90.0 0.0 0.0" type="hinge" rotstrength=".005" rotspring="0" limits="-120 0"/>
+			</vox>
+			<vox id_="561087936" open_="true" pos="12.0 5.4 2.0" prop="true" file="MOD/assets/vox/boat/fishing_boat.vox" object="door_1">
+				<joint id_="383015744" pos="0.5 1.5 0.0" rot="-90.0 0.0 0.0" type="hinge" rotstrength=".005" rotspring="0" limits="-120 0"/>
+				<joint id_="590449856" pos="0.5 0.3 0.0" rot="-90.0 0.0 0.0" type="hinge" rotstrength=".005" rotspring="0" limits="-120 0"/>
+			</vox>
+			<vox id_="862375296" pos="8.3 12.6 -0.1" file="MOD/assets/vox/boat/fishing_boat.vox" object="3"/>
+			<vox id_="657104064" pos="0.1 0.0 -0.1" file="MOD/assets/vox/boat/fishing_boat.vox" object="1"/>
+			<vox id_="760526144" open_="true" pos="12.6 0.0 -0.1" file="MOD/assets/vox/boat/fishing_boat.vox" object="2">
+				<voxbox id_="1168316032" pos="-0.4 3.0 -2.1" rot="0.0 180.0 0.0" size="30 10 1" brush="fence/metal_industrial_gray.vox"/>
+				<voxbox id_="215692144" pos="-2.5 0.9 -2.0" rot="0.0 90.0 0.0" size="1 31 21" brush="fence/metal_industrial_gray_stairs.vox"/>
+				<voxbox id_="982772288" pos="-2.5 0.9 -0.6" rot="0.0 90.0 0.0" size="1 31 21" brush="fence/metal_industrial_gray_stairs.vox"/>
+				<voxbox id_="815710848" pos="-0.4 3.0 -0.5" rot="0.0 180.0 0.0" size="30 10 1" brush="fence/metal_industrial_gray.vox"/>
+			</vox>
+			<rope id_="1924713216" pos="10.4 0.0 0.0" slack="-1">
+				<location id_="2042947328" pos="8.3 6.25 -0.15" rot="0.0 0.0 0.0"/>
+				<location id_="925162624" pos="-1.8 14.4 -0.15" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope id_="211038800" open_="true" pos="10.4 0.0 0.0" slack="-1">
+				<location id_="540508352" pos="1.8 7.6 -0.15" rot="0.0 0.0 0.0"/>
+				<location id_="1927269248" pos="-2.0 12.5 -0.15" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope id_="721464320" open_="true" pos="8.55 0.0 0.0" slack="-1">
+				<location id_="340283680" pos="1.9 8.0 -0.15" rot="0.0 0.0 0.0"/>
+				<location id_="185216032" pos="-0.1 14.55 -0.15" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope id_="255606000" open_="true" pos="10.4 0.0 0.0" slack="-1">
+				<location id_="1146360192" pos="0.1 8.0 1.6" rot="0.0 0.0 0.0"/>
+				<location id_="988343168" pos="-0.93 13.7 -0.1" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope id_="678535616" open_="true" pos="10.4 0.0 0.0" slack="-1">
+				<location id_="1310210176" pos="0.1 8.0 -1.9" rot="0.0 0.0 0.0"/>
+				<location id_="1506895616" pos="-0.93 13.7 -0.2" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope id_="462646848" slack="-1">
+				<location id_="1650493824" pos="0.55 10.4 -0.25" rot="0.0 0.0 0.0"/>
+				<location id_="69079160" pos="8.1 12.1 -0.25" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope id_="1763157120" slack="-1">
+				<location id_="657824960" pos="0.55 10.4 -0.05" rot="0.0 0.0 0.0"/>
+				<location id_="364402400" pos="8.1 12.1 -0.05" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope id_="1071644544" open_="true" pos="0.02 -1.85 0.0" slack="-1">
+				<location id_="312887968" pos="2.58 10.95 -0.05" rot="0.0 0.0 0.0"/>
+				<location id_="523926752" pos="8.1 12.1 -0.05" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope id_="381508352" pos="-0.7 4.9 4.0" slack="-1">
+				<location id_="1818866048" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location id_="893375744" pos="1.2 5.5 -4.05" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope id_="246168240" pos="-0.7 4.9 -4.3" slack="-1">
+				<location id_="637442048" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location id_="1094321408" pos="1.2 5.5 4.05" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope id_="754889728" pos="2.0 4.7 4.05" slack="-1">
+				<location id_="667590464" pos="-1.05 4.95 -4.05" rot="0.0 0.0 0.0"/>
+				<location id_="1377847424" pos="1.0 0.0 0.15" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope id_="1008136256" pos="5.65 4.7 4.05" slack="-1">
+				<location id_="1985468800" pos="-4.65 4.95 -4.05" rot="0.0 0.0 0.0"/>
+				<location id_="1038743488" pos="1.0 0.0 0.15" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope id_="17105940" pos="5.65 4.7 4.05" slack="-1">
+				<location id_="834324224" pos="-4.65 4.95 -4.35" rot="0.0 0.0 0.0"/>
+				<location id_="2073030144" pos="1.0 0.0 -8.55" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope id_="595365376" pos="2.0 4.7 4.05" slack="-1">
+				<location id_="819774336" pos="-1.05 4.95 -4.35" rot="0.0 0.0 0.0"/>
+				<location id_="1697223808" pos="1.0 0.0 -8.55" rot="0.0 0.0 0.0"/>
+			</rope>
+			<vox id_="1444108416" pos="8.06 7.4 -0.1" rot="0 0 10" file="MOD/assets/vox/boat/fishing_boat.vox" object="5"/>
+		</body>
+	</group>
+</group>
+

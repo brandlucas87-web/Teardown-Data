@@ -1,0 +1,7 @@
+DESC_MOTORPARK_FIERLY_FRANCES				"Frances la Focosa - Una minaccia arancione che mangia ostacoli a colazione"
+DESC_MOTORPARK_TOXIC_TONY				"Antony l'Acido - Una soluzione corrosiva agli imprevisti di gara"
+MOTORPARK_START				"INIZIA!"
+MOTORPARK_TRACK_CLEAR				"Hai finito la corsa con {STRING} secondi rimasti!"
+MOTORPARK_BONUS_TIME				"{STRING} secondi guadagnati"
+MOTORPARK_FAILURE_TIME_OUT				"Oh no! Non ce l'hai fatta..."
+MOTORPARK_FAILURE_FELL_OFF				"Oh no! Sei uscito di pista..."

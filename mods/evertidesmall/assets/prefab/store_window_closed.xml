@@ -1,0 +1,11 @@
+<prefab version="0.7.0">
+	<group id_="1802415488" open_="true" name="instance=MOD/assets/prefab/store_window_closed.xml" pos="10.40004 0.1 0.39999" rot="0.0 90.0 0.0">
+		<voxbox id_="787659712" name="hole" pos="-0.1 0.6 0.1" rot="0.0 0.0 0.0" size="5 22 40" brush="hole"/>
+		<voxbox id_="2029708288" name="glass" pos="0.1 0.6 0.1" rot="0.0 0.0 0.0" size="1 22 40" material="glass" color=".2 .3 .4 0"/>
+		<vox id_="1358251008" pos="0.1 0.2 2.0" rot="0.0 -180.0 0.0" file="MOD/assets/vox/storeWindowFenceClosed.vox"/>
+		<voxbox id_="1306736512" pos="0.0 0.6 0.1" rot="0.0 0.0 0.0" size="3 1 40" brush="MOD/assets/brush/wall_dark_wood_corner.vox"/>
+		<voxbox id_="188820736" pos="0.0 0.7 0.1" rot="0.0 0.0 0.0" size="3 21 1" brush="MOD/assets/brush/wall_dark_wood_corner.vox"/>
+		<voxbox id_="253115488" pos="-0.0 0.7 4.0" rot="0.0 0.0 0.0" size="3 21 1" brush="MOD/assets/brush/wall_dark_wood_corner.vox"/>
+	</group>
+</prefab>
+

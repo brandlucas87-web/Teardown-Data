@@ -1,0 +1,33 @@
+en_name = Merlin
+ru_name = Мэрлин
+de_name = Merlin
+es_name = Merlín
+it_name = Merlino
+fr_name = Merlin
+jp_name = マーリン
+pl_name = Merlin
+sc_name = 梅林
+
+author = Tuxedo Labs
+
+en_description = Merlin The Ragdoll
+ru_description = Мэрлин Рэгдолл
+de_description = Merlin die Ragdoll
+es_description = Merlin el Ragdoll
+it_description = Merlin il Ragdoll
+fr_description = Merlin le Ragdoll
+jp_description = ラグドールのマーリン
+pl_description = Merlin Ragdoll
+sc_description = 梅林布偶猫
+
+tags= Map, Asset
+
+preview=preview.png
+
+# If description contains [noupload] the description on Steam workshop will not be overwritten.
+# Available tags (comma-separated):
+# Map      - A custom map with no particular gameplay
+# Gameplay - Mod has a mission, objective or other gameplay
+# Asset    - A collection of assets for others to use
+# Vehicle  - Mod contains drivable, custom vehicles
+# Tool     - Mod adds a custom weapon or other tool

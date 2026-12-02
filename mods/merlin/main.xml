@@ -1,0 +1,1228 @@
+<scene version="2.0.0" pos="0.0 0.5 0.0" rot="0 180" shadowVolume="88 15 88">
+	<script file="sandbox.lua"/>
+	<script file="MOD/merlin/scripts/controlpanel.lua"/>
+	<boundary name="boundary" padleft="0" padright="0" padtop="0" padbottom="0" maxheight="0">
+		<vertex pos="-37.5 -37.5"/>
+		<vertex pos="37.5 -37.5"/>
+		<vertex pos="37.5 37.5"/>
+		<vertex pos="-37.5 37.5"/>
+	</boundary>
+	<spawnpoint name="player_spawn" pos="0.05 0.95 12.5" rot="0.0 180.0 0.0"/>
+	<group name="ground_prep" pos="0.0 -0.4 -0.1" prop0="texture=13 0.75" prop1="blendtexture=3 0.25">
+		<vox tags="unbreakable" pos="0.0 0.6 0.1" file="MOD/merlin/vox/terrain.vox"/>
+		<voxbox name="hole" pos="-7.7 0.9 -5.0" rot="0.0 0.0 0.0" size="155 19 214" brush="MOD/merlin/brush/br_hole.vox" offset="-59.0 0.0 0.0"/>
+		<group name="rocks" pos="4.3 -0.1 -2.4" prop0="tags=unbreakable">
+			<vox pos="-15.1 1.0 -28.6" rot="0.0 -90.0 0.0" file="MOD/merlin/vox/wenlock_rock.vox" object="rock_01"/>
+			<vox pos="-2.6 -1.2 -25.4" rot="0.0 90.0 0.0" file="MOD/merlin/vox/wenlock_rock.vox" object="rock_01_flipped"/>
+			<vox pos="15.3 1.2 -28.6" rot="0.0 -90.0 0.0" file="MOD/merlin/vox/wenlock_rock.vox" object="rock_01_flipped"/>
+			<vox pos="-24.8 1.2 -20.5" rot="0.0 -180.0 0.0" file="MOD/merlin/vox/wenlock_rock.vox" object="rock_01"/>
+			<vox pos="-19.1 0.8 28.3" rot="0.0 -90.0 0.0" file="MOD/merlin/vox/wenlock_rock.vox" object="rock_01"/>
+			<vox pos="-34.1 0.8 -5.1" rot="0.0 -180.0 0.0" file="MOD/merlin/vox/wenlock_rock.vox" object="rock_01_flipped"/>
+			<vox pos="-28.9 0.8 15.2" rot="0.0 0.0 0.0" file="MOD/merlin/vox/wenlock_rock.vox" object="rock_01"/>
+			<vox pos="20.9 1.2 -22.2" rot="0.0 -180.0 0.0" file="MOD/merlin/vox/wenlock_rock.vox" object="rock_01_flipped"/>
+			<vox pos="26.9 1.2 -7.9" rot="0.0 -180.0 0.0" file="MOD/merlin/vox/wenlock_rock.vox" object="rock_01"/>
+			<vox pos="15.9 1.1 7.4" rot="0.0 0.0 0.0" file="MOD/merlin/vox/wenlock_rock.vox" object="rock_01"/>
+		</group>
+	</group>
+	<group name="merlin_lab" prop0="texture=12 0.5">
+		<group name="floor" pos="0.0 0.0 0.6">
+			<voxbox name="floor_room" tags="unbreakable" pos="-7.7 0.8 -5.7" rot="90.0 0.0 0.0" size="155 214 3" brush="MOD/Merlin/brush/br_wall_concrete_variants.vox" object="Concrete_Only_Wall_x5" offset="-6.0 -2.0 0.0"/>
+			<compound name="floor_coat" pos="0.0 0.8 5.0">
+				<voxbox name="floor_coat" pos="7.2 0.0 10.1" rot="-90.0 90.0 0.0" texture="13 0.5" blendtexture="3 0.25" size="202 143 1" offset="-58.0 -39.0 0.0" material="plaster" color="0.8 0.8 0.8" pbr="0.025 0.65 0 0">
+					<group name="yellow" pos="4.4 7.1 0.0" rot="0.0 -90.0 -90.0" prop0="color=0.85 0.7 0.3">
+						<voxbox name="floor_yellow" tags="14 0.5" pos="3.9 0.0 -2.4" rot="0.0 90.0 90.0" texture="13 0.25" blendtexture="3 0.5" size="1 48 1" offset="0.0 -1.0 0.0" material="plaster" pbr="0.05 0.35 0 0"/>
+						<voxbox name="floor_yellow" tags="14 0.5" pos="-4.1 0.0 -2.4" rot="0.0 90.0 90.0" texture="13 0.25" blendtexture="3 0.5" size="1 48 1" offset="0.0 -1.0 0.0" material="plaster" pbr="0.05 0.35 0 0"/>
+						<voxbox name="floor_yellow" tags="14 0.5" pos="4.0 0.0 -2.5" rot="0.0 0.0 90.0" texture="13 0.25" blendtexture="3 0.5" size="1 81 1" offset="0.0 -1.0 0.0" material="plaster" pbr="0.05 0.35 0 0"/>
+						<voxbox name="floor_yellow" tags="14 0.5" pos="4.0 0.0 2.4" rot="0.0 0.0 90.0" texture="13 0.25" blendtexture="3 0.5" size="1 81 1" offset="0.0 -1.0 0.0" material="plaster" pbr="0.05 0.35 0 0"/>
+						<voxbox name="floor_yellow" tags="14 0.5" pos="-2.0 0.0 -2.3" rot="0.0 90.0 90.0" texture="13 0.25" blendtexture="3 0.5" size="1 46 39" offset="-0.00001 0.0 -20.99999" material="plaster" pbr="0.05 0.35 0 0"/>
+					</group>
+					<group name="platform_border" pos="13.5 3.1 0.0" prop0="color=0.85 0.7 0.3">
+						<voxbox name="floor_yellow" tags="14 0.5" pos="5.0 0.3 0.0" rot="90.0 -90.0 0.0" texture="13 0.25" blendtexture="3 0.5" size="1 101 3" offset="0.0 -9.0 0.0" material="plaster" pbr="0.05 0.35 0 0"/>
+						<voxbox name="floor_yellow" tags="14 0.5" pos="-5.1 0.3 0.0" rot="-90.0 -90.0 0.0" texture="13 0.25" blendtexture="3 0.5" size="1 3 75" offset="0.0 -1.0 -32.0" material="plaster" pbr="0.05 0.35 0 0"/>
+						<voxbox name="floor_yellow" tags="14 0.5" pos="4.7 0.3 0.0" rot="-90.0 -90.0 0.0" texture="13 0.25" blendtexture="3 0.5" size="1 3 75" offset="0.0 0.0 0.0" material="plaster" pbr="0.05 0.35 0 0"/>
+						<voxbox name="floor_yellow" tags="14 0.5" pos="5.0 7.8 0.0" rot="0.0 -90.0 0.0" texture="13 0.25" blendtexture="3 0.5" size="1 3 101" offset="0.0 -0.0 -10.0" material="plaster" pbr="0.05 0.35 0 0"/>
+					</group>
+				</voxbox>
+			</compound>
+			<group name="platform" pos="0.05 -0.4 1.6" rot="0.0 0.0 0.0">
+				<vox tags="unbreakable" rot="0.0 -90.0 0.0" texture="12 0.5" blendtexture="3 0.35" file="MOD/Merlin/vox/zombie_platform.vox" object="laser_machine_room"/>
+				<vox name="ejecting_platform" tags="unbreakable" pos="-0.05 0.3 1.75" rot="0.0 -90.0 0.0" texture="12 0.5" blendtexture="3 0.35" prop="true" file="MOD/Merlin/vox/zombie_platform.vox" object="platform">
+					<joint name="joint_platform" tags="joint_platform" pos="0.05 0.0 -0.05" rot="-90.0 0.0 0.0" type="prismatic" size="0.2" limits="0 1"/>
+				</vox>
+			</group>
+		</group>
+		<group name="roof" pos="0.1 8.6 6.0">
+			<voxbox name="ceiling" pos="7.5 1.9 -10.9" rot="90.0 -90.0 0.0" size="190 151 5" brush="MOD/Merlin/brush/br_wall_concrete_bunker_light.vox" object="concrete_bunker_wall" offset="128.0 0.0 -1.0"/>
+			<compound name="yellow_pipes" tags="fxbreak=g1" pos="4.8 0.9 -8.0" rot="0.0 90.0 90.0" texture="12 0.65" blendtexture="3 0.25">
+				<voxbox name="pipe_yellow_3x3" tags="nocull" pos="0.1 1.3 -1.4" rot="90.0 -90.0 0.0" size="32 3 3" brush="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_3x3"/>
+				<vox tags="nocull" pos="0.1 1.0 -1.7" rot="0.0 -90.0 0.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_corner_3x3"/>
+				<vox pos="0.4 0.9 -1.9" rot="0.0 -90.0 0.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_socket"/>
+				<vox pos="0.4 8.2 -0.4" rot="0.0 -90.0 0.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_socket"/>
+				<vox pos="0.4 17.7 -1.2" rot="90.0 -90.0 0.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_socket"/>
+				<vox pos="0.4 17.9 -1.2" rot="90.0 -90.0 0.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_socket"/>
+				<vox pos="-0.3 4.6 1.9" rot="-90.0 -90.0 0.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_socket"/>
+				<voxbox name="pipe_yellow_3x3" tags="nocull" pos="0.1 1.8 1.3" rot="90.0 -90.0 0.0" size="5 3 3" brush="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_3x3" offset="25 0 0"/>
+				<voxbox name="pipe_yellow_3x3" tags="nocull" pos="0.1 1.8 0.8" rot="90.0 -90.0 0.0" size="5 3 3" brush="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_3x3"/>
+				<vox tags="nocull" pos="0.1 1.5 0.5" rot="0.0 -90.0 0.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_corner_3x3"/>
+				<voxbox name="pipe_yellow_3x3" tags="nocull" pos="0.1 4.3 0.1" rot="90.0 -90.0 0.0" size="17 3 3" brush="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_3x3"/>
+				<voxbox name="pipe_yellow_3x3" tags="nocull" pos="0.1 4.6 -0.5" rot="0.0 360.0 90.0" size="19 3 3" brush="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_3x3"/>
+				<vox tags="nocull" pos="0.1 4.3 -0.2" rot="90.0 -90.0 0.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_corner_3x3"/>
+				<vox tags="nocull" pos="0.3 5.6 1.8" rot="-90.0 90.0 0.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_corner_3x3"/>
+				<vox tags="nocull" pos="0.3 5.9 0.5" rot="90.0 -90.0 0.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_corner_3x3"/>
+				<vox tags="nocull" pos="0.3 13.2 -0.99999" rot="90.0 -90.0 0.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_corner_3x3"/>
+				<vox tags="nocull" pos="0.1 8.3 -0.5" rot="0.0 -90.0 -90.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_corner_3x3"/>
+				<voxbox name="pipe_yellow_3x3" pos="0.1 4.5 1.8" rot="0.0 -90.0 -90.0" size="7 3 3" brush="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_3x3"/>
+				<vox pos="0.1 3.7 0.8" rot="0.0 -90.0 -90.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_wall_bracket_small"/>
+				<vox pos="0.2 5.4 1.2" rot="0.0 -90.0 -90.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_wall_bracket_very_small"/>
+				<vox pos="0.1 6.7 -1.5" rot="0.0 -90.0 -90.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_wall_bracket_small"/>
+				<vox pos="0.2 10.6 -0.4" rot="0.0 -90.0 -90.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_wall_bracket_very_small"/>
+				<vox pos="0.2 12.8 -0.4" rot="0.0 -90.0 -90.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_wall_bracket_very_small"/>
+				<vox pos="0.2 14.6 -1.9" rot="0.0 -90.0 -90.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_wall_bracket_very_small"/>
+				<vox pos="0.1 2.5 0.8" rot="0.0 -90.0 -90.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_wall_bracket_small"/>
+				<vox pos="0.0 0.0 0.8" rot="0.0 -90.0 -90.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_wall_bracket"/>
+				<vox pos="-0.0 -1.8 0.8" rot="0.0 -90.0 -90.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_wall_bracket"/>
+				<voxbox name="pipe_yellow_cross_3x3" pos="0.1 3.8 1.8" rot="0.0 -90.0 -90.0" size="15 3 3" brush="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_3x3"/>
+				<voxbox name="pipe_yellow_cross_3x3" pos="0.3 12.6 0.2" rot="0.0 -90.0 -90.0" size="22 3 3" brush="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_3x3"/>
+				<voxbox name="pipe_yellow_cross_3x3" pos="0.3 19.4 -1.3" rot="0.0 -90.0 -90.0" size="59 3 3" brush="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_3x3" offset="-12.0 -0.0 0.0"/>
+				<voxbox name="pipe_yellow_cross_3x3" pos="0.3 5.9 1.5" rot="180.0 90.0 0.0" size="7 3 3" brush="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_3x3"/>
+				<voxbox name="pipe_yellow_cross_3x3" pos="0.1 0.8 1.8" rot="0.0 -90.0 -90.0" size="26 3 3" brush="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_3x3"/>
+				<voxbox name="pipe_yellow_cross_3x3" pos="-0.2 5.3 2.1" rot="0.0 90.0 -90.0" size="8 3 5" brush="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_link"/>
+				<voxbox name="pipe_yellow_cross_3x3" pos="0.1 8.0 -0.5" rot="0.0 -90.0 -90.0" size="15 3 3" brush="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_3x3"/>
+				<voxbox name="pipe_yellow_3x3" pos="0.1 2.3 1.8" rot="0.0 -90.0 -90.0" size="15 3 3" brush="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_3x3"/>
+				<voxbox name="pipe_yellow_3x3" pos="0.3 10.4 0.20001" rot="0.0 -90.0 -90.0" size="42 3 3" brush="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_3x3"/>
+				<vox tags="nocull" pos="0.1 -2.1 2.1" rot="0.0 -90.0 90.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_corner_3x3"/>
+				<vox pos="0.4 -2.3 2.2" rot="0.0 -90.0 90.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_socket"/>
+				<voxbox name="pipe_yellow_cross_3x3" pos="0.3 13.2 -0.09999" rot="180.0 90.0 0.0" size="6 3 3" brush="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_3x3"/>
+				<vox tags="nocull" pos="0.3 12.9 0.20001" rot="-90.0 90.0 0.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_corner_3x3"/>
+				<voxbox name="AirDuctBig" pos="-0.1 3.0 -2.1" rot="0.0 0.0 0.0" size="6 17 15" brush="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="AirDuctBig_EndGrill"/>
+			</compound>
+			<compound name="yellow_pipes_02" pos="3.6 1.2 11.8" rot="0.0 270.0 -90.0">
+				<voxbox name="pipe_yellow_cross_3x3" pos="0.6 0.2 -0.2" rot="90.0 0.0 0.0" size="87 3 3" brush="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_3x3" offset="-12.0 0.0 0.0"/>
+				<vox tags="nocull" pos="0.3 -0.1 0.10001" rot="-90.0 0.0 0.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_yellow_cross_corner_3x3"/>
+				<vox pos="0.4 -0.2 -0.1" rot="0.0 -90.0 0.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_socket"/>
+				<vox pos="1.8 -0.2 -0.1" rot="0.0 -90.0 0.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_socket"/>
+				<vox pos="9.2 -0.2 -0.1" rot="0.0 -90.0 0.0" file="MOD/Merlin/brush/br_pipes_brackets.vox" object="pipe_socket"/>
+			</compound>
+			<compound name="ceiling_grates" pos="-1.0 1.3 -1.1" texture="13 1.0" blendtexture="4 0.5">
+				<voxbox name="ceiling_grill_extension" pos="-3.6 0.4 3.9" rot="-180.0 -90.0 0.0" size="40 4 42" brush="MOD/Merlin/brush/br_metal_grills.vox" object="grill_diagonal_extension"/>
+				<voxbox name="ceiling_cap" pos="-1.8 0.4 7.9" rot="-180.0 -90.0 0.0" size="11 4 25" brush="MOD/Merlin/brush/br_metal_grills.vox" object="grill_diagonal_pins_caps" offset="0 0 0 "/>
+				<voxbox name="ceiling_cap" pos="-1.8 0.4 -9.1" rot="-180.0 -90.0 0.0" size="10 4 25" brush="MOD/Merlin/brush/br_metal_grills.vox" object="grill_diagonal_pins_caps" offset="10 0 0 "/>
+				<voxbox name="ceiling_caps" pos="1.1 0.4 -5.1" rot="-180.0 -90.0 0.0" size="61 4 25" brush="MOD/Merlin/brush/br_metal_grills.vox" object="grill_diagonal_pins_caps" offset="10 0 0 "/>
+				<voxbox name="ceiling_grill" pos="-1.8 0.4 -8.1" rot="-180.0 -90.0 0.0" size="120 4 25" brush="MOD/Merlin/brush/br_metal_grills.vox" object="grill_diagonal_pins_extruded"/>
+			</compound>
+			<group name="gutters" pos="0.0 1.4 -7.0" rot="0.0 0.0 0.0" prop0="texture=17 0.75" prop1="blendtexture=3 0.25">
+				<voxbox name="gutter" pos="-7.6 0.0 -4.5" rot="0.0 0.0 0.0" size="151 4 6" brush="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="Gutter_Metal_Exterior" offset="0.0 0.0 0.0">
+					<voxbox name="gutter" pos="-0.6 0.0 0.0" size="6 4 6" brush="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="Gutter_Metal_Exterior_Corner"/>
+				</voxbox>
+				<voxbox name="gutter" pos="7.2 -1.9 9.9" rot="0.0 -180.0 0.0" size="145 4 6" brush="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="Gutter_Metal_Exterior" offset="0.0 0.0 0.0"/>
+				<voxbox name="gutter" pos="8.1 0.0 -3.9" rot="0.0 -90.0 0.0" size="190 4 6" brush="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="Gutter_Metal_Exterior" offset="-3.0 0.0 0.0">
+					<voxbox name="gutter" pos="-0.6 0.0 0.0" size="6 4 6" brush="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="Gutter_Metal_Exterior_Corner"/>
+				</voxbox>
+				<voxbox name="gutter" pos="7.5 0.0 15.7" rot="0.0 180.0 0.0" size="151 4 6" brush="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="Gutter_Metal_Exterior" offset="-3.0 0.0 0.0">
+					<voxbox name="gutter" pos="-0.6 0.0 0.0" size="6 4 6" brush="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="Gutter_Metal_Exterior_Corner"/>
+				</voxbox>
+				<voxbox name="gutter" pos="-8.2 0.0 15.1" rot="0.0 90.0 0.0" size="190 4 6" brush="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="Gutter_Metal_Exterior" offset="-109.0 0.0 -0.00001">
+					<voxbox name="gutter" pos="-0.6 0.0 0.0" size="6 4 6" brush="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="Gutter_Metal_Exterior_Corner"/>
+				</voxbox>
+			</group>
+			<group name="radio_tower_night_light" tags="nocull" pos="-0.3 0.7 -6.6">
+				<vox tags="nocull" pos="0.1 1.0 0.1" rot="-180.0 90.0 0.0" texture="12 0.75" file="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="AirDuct_Clamp"/>
+				<vox pos="0.4 1.0 0.0" rot="-180.0 -90.0 0.0" texture="12 0.75" file="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="AirDuct_Clamp"/>
+				<voxbox name="Light_Tube" tags="nocull" pos="0.1 0.4 0.2" rot="0.0 90.0 -90.0" size="1 3 3" material="glass" color="1.0 0.35 0.1" pbr="0 0 0 8">
+					<light name="area_light" pos="1.21 0.15 0.15" rot="0.0 -90.0 90.0" type="area" color="1.0 0.35 0.05" size=".5 .5" fogscale="0"/>
+					<light name="area_light" pos="0.11 0.15 0.15" rot="0.0 -270.0 -90.0" type="area" color="1.0 0.35 0.05" scale="5" size=".3 .3"/>
+				</voxbox>
+			</group>
+		</group>
+		<group name="walls" pos="-5.1 -2.0 5.6">
+			<group name="walls_interior" pos="5.1 2.8 0.0" prop0="texture=30 0.25" prop1="blendtexture=3 0.25">
+				<compound name="wall_back_interior" pos="-2.2 -2.8 10.3">
+					<voxbox name="wall_plaster" pos="-4.9 2.8 -0.2" rot="0.0 0.0 0.0" size="143 27 1" brush="MOD/Merlin/brush/br_smooth_stained_01.vox" object="concrete_smooth_stained_01" offset="0.0 0.0 0.0" color="0.75 0.3 0.35"/>
+					<voxbox name="white_padded_wall" pos="9.2 8.8 -0.1" rot="0.0 180.0 -90.0" size="31 139 2" brush="MOD/Merlin/brush/br_white_lab_brushes.vox" object="Padded_Tile_Wall" offset="5.0 -37.0 -0.00001" color="1 1 1"/>
+					<voxbox name="panel_metal" pos="-4.7 5.5 -0.3" rot="0.0 0.0 0.0" size="140 2 2" offset="2.0 0.0 0.0" material="metal" color="0.9 0.9 0.9" pbr="0.5 0.9 0.1 0"/>
+					<voxbox name="panel_metal" pos="9.4 2.9 -0.1" rot="0.0 -90.0 90.0" size="59 2 2" offset="0.0 0.0 -1.0" material="metal" color="0.9 0.9 0.9" pbr="0.5 0.9 0.1 0"/>
+					<voxbox name="panel_metal" pos="-4.7 2.9 -0.1" rot="0.0 -90.0 90.0" size="59 2 2" offset="0.0 0.0 -1.0" material="metal" color="0.9 0.9 0.9" pbr="0.5 0.9 0.1 0"/>
+				</compound>
+				<compound name="wall_front_interior" pos="0.0 0.0 -10.1" texture="19 0.25" blendtexture="3 0.15">
+					<voxagon name="wall_front_interior_plaster" pos="7.2 0.0 -0.1" rot="-90.0 180.0 0.0" brush="MOD/Merlin/brush/br_smooth_stained_01.vox" object="concrete_smooth_stained_01" axis="y" extrude="1" color="0.5 0.65 0.6">
+						<vertex pos="0.0 0.0"/>
+						<vertex pos="14.3 0.0"/>
+						<vertex pos="14.3 2.7"/>
+						<vertex pos="1.2 2.7"/>
+						<vertex pos="1.2 7.2"/>
+						<vertex pos="13.1 7.2"/>
+						<vertex pos="13.1 2.7"/>
+						<vertex pos="14.3 2.7"/>
+						<vertex pos="14.3 9.2"/>
+						<vertex pos="0.0 9.2"/>
+					</voxagon>
+					<voxbox name="panel_metal" pos="-7.2 2.7 -0.1" rot="0.0 0.0 0.0" size="143 2 2" offset="-2.0 0.0 0.0" material="metal" color="0.9 0.9 0.9" pbr="0.5 0.9 0.1 0"/>
+				</compound>
+				<group name="wall_left_interior" pos="-7.1 0.0 -0.0" rot="0.0 0.0 0.0">
+					<voxbox name="panel_metal" pos="0.1 2.7 -10.2" rot="0.0 -90.0 0.0" size="204 2 2" offset="-2.0 0.0 0.0" material="metal" color="0.9 0.9 0.9" pbr="0.5 0.9 0.1 0"/>
+					<compound name="interior_plaster" pos="-0.1 0.0 0.0">
+						<voxagon name="wall_side_interior_plaster" pos="0.1 0.0 10.6" rot="-90.0 90.0 0.0" brush="MOD/Merlin/brush/br_smooth_stained_01.vox" object="concrete_smooth_stained_01" axis="y" extrude="1" color="0.5 0.65 0.6">
+							<vertex pos="0.5 0.0"/>
+							<vertex pos="20.7 0.0"/>
+							<vertex pos="20.7 2.7"/>
+							<vertex pos="7.9 2.7"/>
+							<vertex pos="7.9 7.2"/>
+							<vertex pos="19.8 7.2"/>
+							<vertex pos="19.8 2.9"/>
+							<vertex pos="20.7 2.9"/>
+							<vertex pos="20.7 7.4"/>
+							<vertex pos="20.7 9.2"/>
+							<vertex pos="0.5 9.2"/>
+						</voxagon>
+						<vox pos="0.1 3.6 6.3" rot="0.0 90.0 0.0" file="MOD/Merlin/vox/decals_numbers.vox" object="safe_zone"/>
+						<vox pos="0.1 1.5 4.4" rot="0.0 90.0 0.0" file="MOD/Merlin/vox/decals_numbers.vox" object="danger_live_fire" color="0.75 0.725 0.7"/>
+					</compound>
+				</group>
+				<group name="wall_right_interior" pos="7.2 0.0 0.0" rot="0.0 0.0 0.0">
+					<voxbox name="panel_metal" pos="0.1 2.7 -10.2" rot="0.0 -90.0 0.0" size="204 2 2" offset="-0.0 0.0 -1.0" material="metal" color="0.9 0.9 0.9" pbr="0.5 0.9 0.1 0"/>
+					<compound name="decal_yellow_lines" pos="0.1 5.1 4.4" rot="0.0 180.0 -90.0">
+						<voxagon name="wall_side_interior_plaster" pos="5.1 0.0 -6.2" rot="0.0 -90.0 0.0" brush="MOD/Merlin/brush/br_smooth_stained_01.vox" object="concrete_smooth_stained_01" axis="y" extrude="1" color="0.5 0.65 0.575">
+							<vertex pos="0.5 0.0"/>
+							<vertex pos="20.7 0.0"/>
+							<vertex pos="20.7 2.7"/>
+							<vertex pos="11.8 2.7"/>
+							<vertex pos="11.8 7.2"/>
+							<vertex pos="19.8 7.2"/>
+							<vertex pos="19.8 2.9"/>
+							<vertex pos="20.7 2.9"/>
+							<vertex pos="20.7 7.4"/>
+							<vertex pos="20.7 9.2"/>
+							<vertex pos="0.5 9.2"/>
+						</voxagon>
+						<group name="yellow_decals" pos="-0.4 0.0 0.0" prop0="material=plaster" prop1="color=0.75 0.65 0.1">
+							<voxbox name="floor_yellow" tags="14 0.5" pos="0.8 0.0 -5.2" rot="-90.0 -90.0 0.0" texture="13 0.25" blendtexture="3 0.5" size="104 2 1" offset="36.99999 0.0 -0.00002" pbr="0.01 0.65 0 0"/>
+							<voxbox name="floor_yellow" tags="14 0.5" pos="0.8 0.0 -0.4" rot="-90.0 180.0 0.0" texture="13 0.25" blendtexture="3 0.5" size="15 2 1" pbr="0.01 0.65 0 0"/>
+							<voxbox name="floor_yellow" tags="14 0.5" pos="-0.9 0.0 -5.2" rot="-90.0 -90.0 0.0" texture="13 0.25" blendtexture="3 0.5" size="104 2 1" offset="36.99999 0.0 -0.00002" pbr="0.01 0.65 0 0"/>
+							<voxbox name="floor_yellow" tags="14 0.5" pos="1.0 0.0 5.2" rot="-90.0 -180.0 0.0" texture="13 0.25" blendtexture="3 0.5" size="19 2 1" pbr="0.01 0.65 0 0"/>
+							<voxbox name="floor_yellow" tags="14 0.5" pos="1.0 0.0 -5.4" rot="-90.0 -180.0 0.0" texture="13 0.25" blendtexture="3 0.5" size="19 2 1" pbr="0.01 0.65 0 0"/>
+						</group>
+					</compound>
+					<group name="yellow_wall_stripes" pos="0.1 4.7 -0.8" rot="0.0 180.0 -90.0" prop0="material=plaster" prop1="color=0.75 0.65 0.25">
+						<voxbox name="floor_yellow" tags="14 0.5" pos="0.0 0.001 -5.6" rot="-90.0 -140.0 0.0" texture="13 0.25" blendtexture="3 0.5" size="22 2 1" pbr="0.01 0.65 0 0"/>
+						<voxbox name="floor_yellow" tags="14 0.5" pos="0.0 0.001 -4.2" rot="-90.0 -140.0 0.0" texture="13 0.25" blendtexture="3 0.5" size="22 2 1" pbr="0.01 0.65 0 0"/>
+						<voxbox name="floor_yellow" tags="14 0.5" pos="0.0 0.001 -2.8" rot="-90.0 -140.0 0.0" texture="13 0.25" blendtexture="3 0.5" size="22 2 1" pbr="0.01 0.65 0 0"/>
+						<voxbox name="floor_yellow" tags="14 0.5" pos="0.0 0.001 -1.4" rot="-90.0 -140.0 0.0" texture="13 0.25" blendtexture="3 0.5" size="22 2 1" pbr="0.01 0.65 0 0"/>
+					</group>
+				</group>
+			</group>
+			<group name="walls_exterior" pos="5.1 2.8 0.0" prop0="texture=13 0.65" prop1="tags=unbreakable">
+				<compound name="wall_front" pos="7.4 -2.8 -0.1">
+					<voxagon name="exterior_concrete" pos="-0.2 2.8 -10.4" rot="-90.0 -180.0 0.0" brush="MOD/Merlin/brush/br_wall_concrete_bunker_light.vox" object="concrete_bunker_wall" offset="160 160 0" axis="y" extrude="3">
+						<vertex pos="0.0 0.0"/>
+						<vertex pos="14.7 0.0"/>
+						<vertex pos="14.7 2.9"/>
+						<vertex pos="1.2 2.9"/>
+						<vertex pos="1.2 7.2"/>
+						<vertex pos="13.1 7.2"/>
+						<vertex pos="13.1 2.9"/>
+						<vertex pos="14.7 2.9"/>
+						<vertex pos="14.7 9.2"/>
+						<vertex pos="0.0 9.2"/>
+					</voxagon>
+					<voxbox name="windows" pos="-13.3 5.7 -10.4" rot="0.0 0.0 0.0" size="119 43 3" brush="MOD/Merlin/brush/br_windows_test_facility.vox" object="windows_white_frame_shaped" offset="0.0 0.0 0.0"/>
+				</compound>
+				<compound name="wall_right" pos="7.4 0.0 0.0" rot="0.0 0.0 0.0">
+					<voxagon name="exterior_concrete" pos="0.2 0.0 10.1" rot="-90.0 90.0 0.0" brush="MOD/Merlin/brush/br_wall_concrete_bunker_light.vox" object="concrete_bunker_wall" offset="0 64 0" axis="y" extrude="3">
+						<vertex pos="0.00002 0.0"/>
+						<vertex pos="20.20001 -0.0"/>
+						<vertex pos="20.20001 2.9"/>
+						<vertex pos="11.30001 2.9"/>
+						<vertex pos="11.30001 7.2"/>
+						<vertex pos="19.30001 7.2"/>
+						<vertex pos="19.30001 2.9"/>
+						<vertex pos="20.20001 2.9"/>
+						<vertex pos="20.20001 9.2"/>
+						<vertex pos="0.00002 9.2"/>
+					</voxagon>
+					<voxbox name="windows" pos="0.2 2.9 -9.2" rot="0.0 -90.0 0.0" size="80 43 3" brush="MOD/Merlin/brush/br_windows_test_facility.vox" object="windows_white_frame_shaped" offset="0.0 0.0 0.0"/>
+				</compound>
+				<compound name="wall_left" pos="-7.4 0.0 0.0" rot="0.0 0.0 0.0">
+					<voxagon name="exterior_concrete" pos="0.2 0.0 10.1" rot="-90.0 90.0 0.0" brush="MOD/Merlin/brush/br_wall_concrete_bunker_light.vox" object="concrete_bunker_wall" offset="128 128 0" axis="y" extrude="3">
+						<vertex pos="-0.00002 0.0"/>
+						<vertex pos="20.2 -0.0"/>
+						<vertex pos="20.2 2.9"/>
+						<vertex pos="7.39998 2.9"/>
+						<vertex pos="7.39998 7.2"/>
+						<vertex pos="19.3 7.2"/>
+						<vertex pos="19.3 2.9"/>
+						<vertex pos="20.2 2.9"/>
+						<vertex pos="20.2 9.2"/>
+						<vertex pos="0.0 9.2"/>
+					</voxagon>
+					<voxbox name="windows" pos="0.2 2.9 -9.2" rot="0.0 -90.0 0.0" size="119 43 3" brush="MOD/Merlin/brush/br_windows_test_facility.vox" object="windows_white_frame_shaped" offset="0.0 0.0 0.0"/>
+				</compound>
+				<compound name="wall_back" pos="0.1 0.0 10.3">
+					<voxbox name="back_exterior_wall" pos="7.1 0.0 -0.1" rot="0.0 0.0 90.0" size="60 143 3" brush="MOD/Merlin/brush/br_wall_concrete_bunker_light.vox" object="concrete_bunker_wall" offset="128.0 0.0 -1.0"/>
+				</compound>
+				<voxbox name="corner_frame" pos="7.2 0.0 -10.6" rot="0.0 0.0 0.0" texture="12 0.75" blendtexture="3 0.5" size="5 92 5" brush="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="Wall_Divider_5x5" offset="105.0 1.0 0.0"/>
+				<voxbox name="corner_frame" pos="-7.6 0.0 -10.6" rot="0.0 0.0 0.0" texture="12 0.75" blendtexture="3 0.5" size="5 92 5" brush="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="Wall_Divider_5x5" offset="105.0 1.0 0.0"/>
+				<compound name="window_support" pos="-7.3 0.0 10.4">
+					<voxbox name="corner_frame" pos="-0.3 0.0 -0.3" rot="0.0 0.0 0.0" texture="12 0.75" blendtexture="3 0.5" size="5 56 5" brush="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="Wall_Divider_5x5" offset="105.0 1.0 0.0"/>
+					<voxbox name="corner_frame" pos="-0.3 5.6 0.2" rot="0.0 90.0 0.0" texture="12 0.75" blendtexture="3 0.5" size="5 3 5" brush="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="Wall_Divider_5x5_end"/>
+				</compound>
+				<compound name="window_support" pos="7.5 0.0 10.4">
+					<voxbox name="corner_frame" pos="0.2 5.6 0.2" rot="0.0 -180.0 0.0" texture="12 0.75" blendtexture="3 0.5" size="5 3 5" brush="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="Wall_Divider_5x5_end"/>
+					<voxbox name="corner_frame" pos="-0.3 0.0 -0.3" rot="0.0 0.0 0.0" texture="12 0.75" blendtexture="3 0.5" size="5 56 5" brush="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="Wall_Divider_5x5" offset="105.0 1.0 0.0"/>
+				</compound>
+				<voxbox name="windows" pos="7.7 5.9 10.6" rot="0.0 -180.0 0.0" size="153 35 17" brush="MOD/Merlin/brush/br_windows_test_facility.vox" object="windows_back"/>
+			</group>
+			<group name="wall_props" pos="12.0 7.5 7.9">
+				<voxbox name="AirDuctBig" pos="-0.3 2.3 -1.7" rot="0.0 0.0 0.0" texture="12 0.5" size="6 17 15" brush="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="AirDuctBig_EndGrill"/>
+				<vox pos="0.1 0.35 -0.2" rot="0.0 -90.0 0.0" texture="12 0.25" blendtexture="3 0.15" file="MOD/Merlin/vox/aircon.vox" object="AC_Small_02"/>
+				<vox pos="0.1 0.35 0.9" rot="0.0 -90.0 0.0" texture="12 0.25" blendtexture="3 0.15" file="MOD/Merlin/vox/aircon.vox" object="AC_Small_02"/>
+				<vox pos="0.1 0.35 -1.5" rot="0.0 -90.0 0.0" texture="12 0.25" blendtexture="3 0.15" file="MOD/Merlin/vox/aircon.vox" object="AC_Small_01"/>
+				<group name="air_ducts" pos="0.5 -4.0 -13.1">
+					<group name="air_duct" pos="0.1 0.0 1.5" rot="0.0 -180.0 0.0" prop0="texture=13 0.65" prop1="blendtexture=3 0.35">
+						<vox tags="unbreakable" pos="0.2 0.0 0.0" rot="0.0 90.0 0.0" file="MOD/Merlin/vox/wall_shoots.vox" object="wall_shoot">
+							<vox pos="0.0 0.1 0.3" rot="0.0 0.0 0.0" prop="true" file="MOD/Merlin/vox/wall_shoots.vox" object="wall_shoot_flap">
+								<joint name="j_shoot_flap" pos="-0.25 1.0 -0.1" rot="0.0 -90.0 -90.0" type="hinge" limits="0 160"/>
+							</vox>
+						</vox>
+						<vox tags="unbreakable" pos="0.0 0.0 -0.1" rot="0.0 -90.0 0.0" file="MOD/Merlin/vox/wall_shoots.vox" object="wall_shoot">
+							<vox pos="0.0 0.1 0.3" rot="0.0 0.0 0.0" prop="true" file="MOD/Merlin/vox/wall_shoots.vox" object="wall_shoot_flap">
+								<joint name="j_shoot_flap" pos="-0.25 1.0 -0.1" rot="0.0 -90.0 -90.0" type="hinge" limits="0 160"/>
+							</vox>
+						</vox>
+					</group>
+					<group name="air_duct" pos="0.1 0.0 -0.1" rot="0.0 -180.0 0.0" prop0="texture=13 0.65" prop1="blendtexture=3 0.35">
+						<vox tags="unbreakable" pos="0.2 0.0 0.0" rot="0.0 90.0 0.0" file="MOD/Merlin/vox/wall_shoots.vox" object="wall_shoot">
+							<vox pos="0.0 0.1 0.3" rot="0.0 0.0 0.0" prop="true" file="MOD/Merlin/vox/wall_shoots.vox" object="wall_shoot_flap">
+								<joint name="j_shoot_flap" pos="-0.25 1.0 -0.1" rot="0.0 -90.0 -90.0" type="hinge" limits="0 160"/>
+							</vox>
+						</vox>
+						<vox tags="unbreakable" pos="0.0 0.0 -0.1" rot="0.0 -90.0 0.0" file="MOD/Merlin/vox/wall_shoots.vox" object="wall_shoot">
+							<vox pos="0.0 0.1 0.3" rot="0.0 0.0 0.0" prop="true" file="MOD/Merlin/vox/wall_shoots.vox" object="wall_shoot_flap">
+								<joint name="j_shoot_flap" pos="-0.25 1.0 -0.1" rot="0.0 -90.0 -90.0" type="hinge" limits="0 160"/>
+							</vox>
+						</vox>
+					</group>
+					<group name="air_duct" pos="0.1 0.0 -1.7" rot="0.0 -180.0 0.0" prop0="texture=13 0.65" prop1="blendtexture=3 0.35">
+						<vox tags="unbreakable" pos="0.2 0.0 0.0" rot="0.0 90.0 0.0" file="MOD/Merlin/vox/wall_shoots.vox" object="wall_shoot">
+							<vox pos="0.0 0.1 0.3" rot="0.0 0.0 0.0" prop="true" file="MOD/Merlin/vox/wall_shoots.vox" object="wall_shoot_flap">
+								<joint name="j_shoot_flap" pos="-0.25 1.0 -0.1" rot="0.0 -90.0 -90.0" type="hinge" limits="0 160"/>
+							</vox>
+						</vox>
+						<vox tags="unbreakable" pos="0.0 0.0 -0.1" rot="0.0 -90.0 0.0" file="MOD/Merlin/vox/wall_shoots.vox" object="wall_shoot">
+							<vox pos="0.0 0.1 0.3" rot="0.0 0.0 0.0" prop="true" file="MOD/Merlin/vox/wall_shoots.vox" object="wall_shoot_flap">
+								<joint name="j_shoot_flap" pos="-0.25 1.0 -0.1" rot="0.0 -90.0 -90.0" type="hinge" limits="0 160"/>
+							</vox>
+						</vox>
+					</group>
+				</group>
+			</group>
+		</group>
+		<group name="props" pos="-0.4 -1.8 12.5" rot="0.0 0.0 0.0">
+			<vox tags="unbreakable nocull" pos="6.3 2.7 2.3" rot="0.0 -75.5 0.0" prop="true" file="MOD/Merlin/vox/decals_numbers.vox" object="target_base"/>
+			<vox pos="6.4 2.7 -9.6" rot="0.0 -170.0 0.0" prop="true" file="MOD/Merlin/vox/sciencelab.vox" object="table_large"/>
+			<vox pos="-3.0 3.1 0.15" rot="-90.0 175.2 0.0" prop="true" file="MOD/Merlin/vox/sciencelab.vox" object="push_cart"/>
+			<vox pos="-4.1 2.7 -11.0" rot="0.0 -30.0 0.0" prop="true" file="MOD/Merlin/vox/sciencelab.vox" object="push_cart"/>
+			<vox name="conveyor_control" pos="-6.20001 2.7 -7.09999" rot="0.0 90.0 0.0" texture="12 0.75" blendtexture="3 0.5" prop="true" file="MOD/Merlin/vox/conveyor_machines.vox" object="conveyor_control"/>
+			<vox name="security_check-in" pos="4.1 2.7 -3.5" rot="0.0 -20.0 0.0" texture="18 0.5" prop="true" file="MOD/Merlin/vox/kitchen_counters.vox" object="info_sign_stand">
+				<group name="screen_pivot_change" pos="0.0 1.3 0.0" rot="-30.0 0.0 0.0">
+					<vox pos="0.0 -0.35 0.1" file="MOD/Merlin/vox/kitchen_counters.vox" object="info_sign_screen"/>
+				</group>
+			</vox>
+			<vox name="alarm" tags="nocull" pos="7.4 3.2 -6.1" rot="0.0 -90.0 0.0" texture="18 0.5" file="MOD/Merlin/vox/server_machines.vox" object="wall_alarm_red"/>
+			<group name="lab_furniture" pos="-4.4 2.7 -1.9" rot="0.0 0.0 0.0">
+				<vox pos="-1.40002 -0.0 0.2" rot="0.0 -90.0 0.0" texture="12 0.25" blendtexture="3 0.25" prop="true" file="MOD/Merlin/vox/lab_machinery_plastic.vox" object="Table_Mid"/>
+				<vox pos="-1.1 0.0 2.4" rot="0.0 80.0 0.0" texture="12 0.25" blendtexture="3 0.25" prop="true" file="MOD/Merlin/vox/lab_machinery_plastic.vox" object="stool_02"/>
+				<vox pos="-0.10001 -0.0 1.1" rot="0.0 -50.0 0.0" texture="12 0.25" blendtexture="3 0.25" prop="true" file="MOD/Merlin/vox/lab_machinery_plastic.vox" object="stool_01"/>
+			</group>
+			<group name="vat" pos="-5.8 2.7 2.3" rot="0.0 0.0 0.0">
+				<vox pos="0.0 0.0 -0.1" rot="0.0 -180.0 0.0" prop="true" file="MOD/Merlin/vox/sciencelab.vox" object="stove"/>
+				<vox tags="fxbreak=l1yellow" pos="0.0 0.6 -0.0" rot="0.0 -180.0 0.0" prop="true" file="MOD/Merlin/vox/sciencelab.vox" object="pressure_pot"/>
+			</group>
+			<group name="heating" pos="1.1 2.7 -11.6" rot="0.0 0.0 0.0" prop0="texture=12 0.35" prop1="blendtexture=3 0.15">
+				<vox tags="fxbreak=g1" pos="-4.95 0.0 -5.2" rot="0.0 0.0 0.0" file="MOD/Merlin/vox/aircon_freestanding.vox" object="AC_Wall_01"/>
+				<vox tags="fxbreak=g1" pos="3.65 0.0 -5.2" rot="0.0 0.0 0.0" file="MOD/Merlin/vox/aircon_freestanding.vox" object="AC_Wall_03"/>
+				<vox tags="fxbreak=g1" pos="1.9 0.0 14.6" rot="0.0 -180.0 0.0" file="MOD/Merlin/vox/aircon_freestanding.vox" object="AC_Wall_04"/>
+			</group>
+			<group name="corner_light" pos="-6.3 6.2 -16.6" rot="0.0 0.0 0.0">
+				<vox pos="-0.2 1.0 -0.2" rot="0.0 90.0 0.0" texture="12 0.75" file="MOD/Merlin/vox/merlin_machinery.vox" object="bracket_corner">
+					<joint name="bracket" pos="0.0 0.4 0.0" rot="-90.0 -135.0 0.0" type="hinge" size="0.15" limits="-45 45"/>
+				</vox>
+				<group name="light_panel" pos="0.15 0.0 0.15" rot="0.0 45.0 0.0">
+					<vox pos="-0.05 -0.1 -0.1" rot="0.0 0.0 0.0" texture="12 0.75" prop="true" file="MOD/Merlin/vox/merlin_machinery.vox" object="bracket_arm">
+						<voxbox name="light_tube_voxbox" tags="nocull" pos="-0.4 0.1 0.2" rot="0.0 0.0 0.0" size="9 29 1" offset="0.0 0.0 0.0" material="glass" color="0.15 0.55 1.0" pbr="0.5 0.95 0 6">
+							<light name="light_capsule_blue" pos="0.45 1.45 0.1" rot="0.0 0.0 0.0" type="area" color="0.15 0.55 1.0" scale="10" size="0.9 2.9" unshadowed="0.1"/>
+						</voxbox>
+					</vox>
+				</group>
+			</group>
+			<group name="corner_light" pos="7.2 6.2 -16.6" rot="0.0 -90.0 0.0">
+				<vox pos="-0.2 1.0 -0.2" rot="0.0 90.0 0.0" texture="12 0.75" file="MOD/Merlin/vox/merlin_machinery.vox" object="bracket_corner">
+					<joint name="bracket" pos="0.0 0.4 0.0" rot="-90.0 -135.0 0.0" type="hinge" size="0.15" limits="-45 45"/>
+				</vox>
+				<group name="light_panel" pos="0.15 0.0 0.15" rot="0.0 45.0 0.0">
+					<vox pos="-0.05 -0.1 -0.1" rot="0.0 0.0 0.0" texture="12 0.75" prop="true" file="MOD/Merlin/vox/merlin_machinery.vox" object="bracket_arm">
+						<voxbox name="light_tube_voxbox" tags="nocull" pos="-0.4 0.1 0.2" rot="0.0 0.0 0.0" size="9 29 1" offset="0.0 0.0 0.0" material="glass" color="0.15 0.55 1.0" pbr="0.5 0.95 0 6">
+							<light name="light_capsule_blue" pos="0.45 1.45 0.1" rot="0.0 0.0 0.0" type="area" color="0.15 0.55 1.0" scale="10" size="0.9 2.9" unshadowed="0.1"/>
+						</voxbox>
+					</vox>
+				</group>
+			</group>
+		</group>
+		<group name="control_panel" pos="0.0 1.1 9.95" rot="0.0 180.0 0.0" prop0="texture=12 0.35" prop1="blendtexture=3 0.15" prop2="tags=unbreakable">
+			<vox pos="0.0 -0.3 0.0" rot="0.0 -180.0 0.0" file="MOD/Merlin/vox/merlin_machinery.vox" object="control_panel_base"/>
+			<group name="control_panel_base" pos="0.0 0.5 0.5" rot="-10.0 0.0 0.0">
+				<vox pos="0.0 0.0 -0.7" rot="0.0 -180.0 0.0" file="MOD/Merlin/vox/merlin_machinery.vox" object="control_panel_main"/>
+				<vox name="button_01" tags="button_01 interact" pos="1.4 0.3 -1.0" rot="0.0 -180.0 0.0" prop="true" file="MOD/Merlin/vox/merlin_machinery.vox" object="button"/>
+				<vox name="button_02" tags="button_02 interact" pos="-1.5 0.3 -1.0" rot="0.0 -180.0 0.0" prop="true" file="MOD/Merlin/vox/merlin_machinery.vox" object="button"/>
+				<vox name="lever" tags="lever" pos="0.0 0.2 -0.8" rot="0.0 -180.0 0.0" prop="true" file="MOD/Merlin/vox/merlin_machinery.vox" object="anim_lever">
+					<joint name="lever_joint" tags="lever_joint unbreakable" pos="0.0 0.0 0.0" rot="0.0 90.0 90.0" type="hinge" rotstrength="1.0" rotspring="0.5" limits="0.0 60"/>
+				</vox>
+			</group>
+			<group name="control_panel_top" pos="0.0 0.5 0.5" rot="-60.0 0.0 0.0">
+				<vox pos="0.0 0.0 0.4" rot="0.0 -180.0 0.0" texture="19 0.25" blendtexture="3 0.25" file="MOD/Merlin/vox/merlin_machinery.vox" object="control_panel_info"/>
+			</group>
+		</group>
+		<group name="ceiling_cables" pos="1.0 7.7 2.0" rot="0.0 90.0 0.0">
+			<vox pos="-6.2 0.0 -2.3" rot="0.0 0.0 0.0" texture="8 0.5" prop="true" file="MOD/Merlin/vox/light_metal_frames.vox" object="Ceiling_Power_Connector_Lit">
+				<rope name="cable" pos="-0.1 0.05 -0.05" rot="-90.0 -90.0 0.0" color="0.7 0.5 0.05" slack="0.15">
+					<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location pos="8.3 -4.7 -1.55" rot="0.0 0.0 0.0"/>
+				</rope>
+				<joint name="joint_light_holder" pos="0.05 0.5 -0.05"/>
+			</vox>
+			<vox pos="-1.1 0.1 -1.0" rot="0.0 180.0 0.0" texture="8 0.5" prop="true" file="MOD/Merlin/vox/light_metal_frames.vox" object="Ceiling_Power_Connector">
+				<rope name="cable" pos="-0.1 0.05 -0.05" rot="-90.0 180.0 0.0" color="0.7 0.5 0.05" slack="0.3">
+					<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location pos="2.2 -4.2 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope name="cable" pos="-0.05 0.05 -0.1" rot="-90.0 180.0 0.0" color="0.7 0.1 0.05">
+					<location pos="-0.25 0.05 0.0" rot="0.0 0.0 0.0"/>
+					<location pos="-4.95 1.45 -0.1" rot="0.0 0.0 0.0"/>
+				</rope>
+				<joint name="joint_light_holder" pos="0.05 0.4 -0.05"/>
+			</vox>
+			<vox pos="1.4 0.1 3.2" rot="0.0 180.0 0.0" texture="8 0.5" prop="true" file="MOD/Merlin/vox/light_metal_frames.vox" object="Ceiling_Power_Connector_Lit"/>
+			<rope name="power_cables" pos="3.85 0.5 0.45" rot="0.0 90.0 0.0" color="0.7 0.1 0.05" slack="0.1">
+				<location pos="1.35 -0.35 -5.1" rot="0.0 0.0 0.0"/>
+				<location pos="-5.4 -0.2 -13.65" rot="0.0 0.0 0.0"/>
+			</rope>
+		</group>
+		<group name="suspended_ceiling_daddy" pos="7.2 8.2 -4.5" rot="0.0 -90.0 0.0" prop0="rotstrength=0.0" prop1="texture=12 0.35" prop2="strength=0.2" prop3="density=0.2">
+			<group name="suspended_ceiling" pos="-0.0 0.0 -0.0">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="-0.0 0.0 1.4">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="2.5 0.0 -0.0">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="2.5 0.0 1.4">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="5.0 0.0 -0.0" prop0="rotstrength=0.5">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="5.0 0.0 1.4">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="7.5 0.0 -0.0">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="7.5 0.0 1.4">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="0.0 0.0 2.8">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="0.0 0.0 4.2">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="2.5 0.0 2.8">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="2.5 0.0 4.2">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="5.0 0.0 2.8" prop0="rotstrength=0.5">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="5.0 0.0 4.2">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="7.5 0.0 2.8">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="7.5 0.0 4.2">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="0.0 0.0 5.6">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="0.0 0.0 7.0">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="2.5 0.0 5.6">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="2.5 0.0 7.0">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="5.0 0.0 5.6" prop0="rotstrength=0.5">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="5.0 0.0 7.0">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="7.5 0.0 5.6">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="7.5 0.0 7.0">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="0.0 0.0 8.4">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="0.0 0.0 9.8">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="2.5 0.0 8.4">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="2.5 0.0 9.8">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="5.0 0.0 8.4" prop0="rotstrength=0.5">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="5.0 0.0 9.8">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="7.5 0.0 8.4">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="7.5 0.0 9.8">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="-0.0 0.0 11.2">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="-0.0 0.0 12.6">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="2.5 0.0 11.2">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="2.5 0.0 12.6">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="5.0 0.0 11.2" prop0="rotstrength=0.5">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="5.0 0.0 12.6">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="7.5 0.0 11.2">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="7.5 0.0 12.6">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="7.5 0.0 14.0">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="10.0 0.0 14.0">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="12.5 0.0 14.0">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="5.0 0.0 14.0">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="2.5 0.0 14.0">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="-0.0 0.0 14.0">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="10.0 0.0 0.0">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="10.0 0.0 1.4">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="10.0 0.0 4.2">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="10.0 0.0 2.8">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="10.0 0.0 7.0">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="10.0 0.0 5.6">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="10.0 0.0 9.8">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="10.0 0.0 8.4">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="10.0 0.0 12.6">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="10.0 0.0 11.2">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.3 0.0 -0.0" prop="true" size="22 2 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_long"/>
+				<voxbox name="ceiling_frame_suspended" pos="0.2 0.1 0.2" prop="true" size="24 1 13" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_panel"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="12.5 0.0 0.0">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="12.5 0.0 1.4">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="12.5 0.0 4.2">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="12.5 0.0 2.8">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="12.5 0.0 7.0">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="12.5 0.0 5.6">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="12.5 0.0 9.8">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="12.5 0.0 8.4">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="12.5 0.0 12.6">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+			<group name="suspended_ceiling" pos="12.5 0.0 11.2">
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 -0.0" prop="true" size="3 18 3" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_suspended"/>
+				<voxbox name="ceiling_frame_suspended" pos="-0.0 0.0 0.3" prop="true" size="3 2 11" brush="MOD/Merlin/vox/merlin_machinery.vox" object="ceiling_frame_short"/>
+				<joint name="joint" pos="0.15 1.8 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.3" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.0 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.3 0.2 0.15" rot="0.0 0.0 0.0"/>
+				<joint name="joint" pos="0.15 0.2 0.0" rot="0.0 0.0 0.0"/>
+			</group>
+		</group>
+		<group name="props_exterior" pos="-2.2 0.5 -8.5">
+			<group name="container" pos="13.3 0.4 -7.7" rot="0.0 -20.0 0.0">
+				<voxbox name="hole" pos="-5.1 0.0 3.0" rot="0.0 90.0 0.0" size="61 10 101" brush="MOD/merlin/brush/br_hole.vox" offset="-68.0 0.0 -1.0"/>
+				<vox rot="0.0 90.0 0.0" texture="19 0.5" blendtexture="3 0.5" density="0.6" prop="true" file="MOD/Merlin/vox/container_room_beige.vox" object="container_room_beige">
+					<vox pos="-2.2501 0.75012 2.88104" rot="0.1 0.0 0.0" texture="19 0.5" blendtexture="3 0.5" prop="true" file="MOD/Merlin/vox/container_room_beige.vox" object="door">
+						<joint pos="-0.0 -0.05 0.0" rot="0.0 -180.0 0.0" type="prismatic" size="0.15" limits="0 1.5" sound="true"/>
+					</vox>
+					<voxbox name="light_tube_frame" pos="-1.8 3.29999 -2.3" rot="0.0 0.0 0.0" texture="18 0.75" size="3 3 27" material="metal" pbr="0.75 0.75 0 0">
+						<voxbox name="Light_Tube_8000K" tags="nocull" pos="0.1 -0.1 0.1" rot="0.0 0.0 0.0" size="1 1 25" material="glass" color="1.0 0.91 0.84" pbr="0 0 0 32">
+							<light name="Light_8000K" pos="0.05 0.05 1.25" rot="45.0 90.0 0.0" type="area" color="0.89 0.91 1.0" scale="4" size="2.5 0.05" unshadowed="0.1" glare="0.25"/>
+						</voxbox>
+					</voxbox>
+				</vox>
+			</group>
+			<group name="container" pos="-16.7 0.2 2.1" rot="0.0 -20.0 0.0">
+				<voxbox name="hole" pos="-2.2 0.0 -5.1" size="44 10 101" brush="MOD/merlin/brush/br_hole.vox" offset="-60.0 0.0 -1.0"/>
+				<vox texture="19 0.5" blendtexture="3 0.5" prop="true" file="MOD/Merlin/vox/container_room_yellow.vox" object="container_room_flipped">
+					<vox pos="1.44907 0.74974 -2.99908" rot="0.0 -179.90001 0.0" texture="19 0.5" blendtexture="3 0.5" prop="true" file="MOD/Merlin/vox/container_room_beige.vox" object="door">
+						<joint pos="0.0 -0.05 -0.9" rot="0.0 -180.0 0.0" type="prismatic" size="0.15" limits="0 1.5" sound="true"/>
+					</vox>
+					<group name="Light" pos="-0.34493 2.89983 -2.94129" rot="0.0 -95.0 0.0">
+						<vox pos="-1.0 0.7 0.1" rot="-180.0 90.0 0.0" texture="12 0.75" file="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="AirDuct_Clamp"/>
+						<vox pos="1.0 0.7 0.0" rot="-180.0 -90.0 0.0" texture="12 0.75" file="MOD/Merlin/brush/br_metal_dividers_airducts_vents.vox" object="AirDuct_Clamp"/>
+						<voxbox name="Light_Tube" tags="nocull" pos="-1.0 0.2 0.1" rot="0.0 90.0 -90.0" size="1 1 20" material="glass" color="1.0 0.25 0.025" pbr="0 0 0 5">
+							<light name="area_light" tags="night" pos="0.11 0.05 1.0" rot="0.0 90.0 -90.0" type="area" color="1 0.5 0.05" scale="10" size=".1 2"/>
+						</voxbox>
+					</group>
+				</vox>
+			</group>
+			<group name="pipe_left" pos="6.7 11.1 25.79999" rot="0.0 0.0 90.0">
+				<compound name="pipes_01" pos="-0.3 0.0 4.1" texture="17 0.5" blendtexture="2 0.5">
+					<vox pos="0.2 1.8 0.7" rot="0.0 -90.0 90.0" texture="17 0.5" blendtexture="2 0.5" file="MOD/Merlin/brush/br_large_pipes.vox" object="pipe_cap"/>
+					<voxbox name="pipe_straight" pos="0.6 1.5 0.6" rot="0.0 270.0 90.0" texture="17 0.5" blendtexture="2 0.5" size="22 7 7" brush="MOD/Merlin/brush/br_large_pipes.vox" object="br_pipe_straight" offset="0.0 0.0 0.0"/>
+					<voxbox name="pipe_straight" pos="0.6 5.2 0.6" rot="0.0 270.0 90.0" texture="17 0.5" blendtexture="2 0.5" size="18 7 7" brush="MOD/Merlin/brush/br_large_pipes.vox" object="br_pipe_straight" offset="4.0 -0.0 -0.0"/>
+					<vox pos="0.7 7.8 0.0" rot="-90.0 90.0 0.0" texture="17 0.5" blendtexture="2 0.5" file="MOD/Merlin/brush/br_large_pipes.vox" object="pipe_bend"/>
+					<vox pos="0.1 4.5 0.7" rot="0.0 90.0 -90.0" texture="17 0.5" blendtexture="2 0.5" file="MOD/Merlin/brush/br_large_pipes.vox" object="pipe_t_junction"/>
+					<vox pos="0.2 6.5 0.7" rot="0.0 -90.0 90.0" texture="17 0.5" blendtexture="2 0.5" file="MOD/Merlin/brush/br_large_pipes.vox" object="pipe_cap"/>
+					<vox pos="0.0 0.7 -0.2" rot="0.0 90.0 90.0" texture="17 0.5" blendtexture="2 0.5" file="MOD/Merlin/brush/br_large_pipes.vox" object="pipe_bend"/>
+				</compound>
+				<compound name="pipes_02" pos="0.1 7.6 0.0" rot="0.0 0.0 0.0">
+					<voxbox name="pipe_straight" pos="0.2 0.8 3.3" rot="-180.0 90.0 0.0" texture="17 0.5" blendtexture="2 0.5" size="30 7 7" brush="MOD/Merlin/brush/br_large_pipes.vox" object="br_pipe_straight"/>
+					<voxbox name="pipe_straight" pos="0.2 0.8 -1.2" rot="-180.0 90.0 0.0" texture="17 0.5" blendtexture="2 0.5" size="21 7 7" brush="MOD/Merlin/brush/br_large_pipes.vox" object="br_pipe_straight"/>
+					<vox pos="0.0 0.0 -0.5" rot="0.0 -90.0 0.0" texture="17 0.5" blendtexture="2 0.5" file="MOD/Merlin/brush/br_large_pipes.vox" object="pipe_t_junction"/>
+				</compound>
+				<compound name="pipes_03" pos="-0.4 7.6 -4.1" texture="17 0.5" blendtexture="2 0.5">
+					<vox pos="0.8 0.7 0.0" rot="90.0 -90.0 0.0" texture="17 0.5" blendtexture="2 0.5" file="MOD/Merlin/brush/br_large_pipes.vox" object="pipe_bend"/>
+					<vox pos="0.1 3.0 0.2" rot="0.0 -270.0 -90.0" texture="17 0.5" blendtexture="2 0.5" file="MOD/Merlin/brush/br_large_pipes.vox" object="pipe_bend"/>
+					<voxbox name="pipe_straight" pos="0.7 1.5 0.1" rot="0.0 -90.0 90.0" texture="17 0.5" blendtexture="2 0.5" size="7 7 7" brush="MOD/Merlin/brush/br_large_pipes.vox" object="br_pipe_straight"/>
+				</compound>
+				<compound name="pipes_04" pos="-6.0 0.0 4.4">
+					<vox pos="-4.9 0.5 0.4" rot="-90.0 0.0 0.0" texture="17 0.5" blendtexture="2 0.5" file="MOD/Merlin/brush/br_large_pipes.vox" object="pipe_cap"/>
+					<vox pos="-4.7 0.5 0.4" rot="-90.0 0.0 0.0" texture="17 0.5" blendtexture="2 0.5" file="MOD/Merlin/brush/br_large_pipes.vox" object="pipe_cap"/>
+					<vox pos="1.1 0.5 0.4" rot="-90.0 0.0 0.0" texture="17 0.5" blendtexture="2 0.5" file="MOD/Merlin/brush/br_large_pipes.vox" object="pipe_cap"/>
+					<voxbox name="pipe_straight" pos="4.9 0.8 0.3" rot="90.0 -180.0 0.0" texture="17 0.5" blendtexture="2 0.5" size="99 7 7" brush="MOD/Merlin/brush/br_large_pipes.vox" object="br_pipe_straight" offset="0.0 0.0 0.0"/>
+				</compound>
+			</group>
+			<group name="bridge_girders" pos="8.89999 4.8 -12.2" rot="0.0 -180.0 0.0">
+				<group name="girders_49_degrees_on_Y" pos="8.1 0.2 -1.3" rot="0.0 49.0 0.0">
+					<compound name="girders_angled" pos="-0.4 -4.5 -7.7" texture="13 0.75">
+						<voxbox name="girders_yellow" pos="0.5 0.09999 -6.8" rot="0.0 -180.0 0.0" texture="13 0.75" size="9 1 9" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmallPlateC_01"/>
+						<voxbox name="girders_yellow" pos="-0.19999 5.2 7.8" rot="90.0 -180.0 0.0" texture="13 0.75" size="1 6 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_Angle_extension"/>
+						<voxbox name="girders_yellow" pos="0.4 5.2 7.7" rot="90.0 180.0 0.0" texture="13 0.75" size="1 5 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_Angle_extension"/>
+						<voxbox name="girders_yellow" pos="0.4 5.2 7.2" rot="90.0 180.0 0.0" texture="13 0.75" size="7 29 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmall_01" offset="0 1 0"/>
+						<voxbox name="girders_yellow" pos="0.4 5.2 3.6" rot="90.0 180.0 0.0" texture="13 0.75" size="7 105 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmall_01" offset="0 1 0"/>
+						<voxbox name="girders_yellow" pos="0.4 4.5 -6.9" rot="0.0 -180.0 0.0" texture="13 0.75" size="7 7 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmallJunction_01"/>
+						<voxbox name="girders_yellow" pos="0.4 4.5 4.3" rot="0.0 -180.0 0.0" texture="13 0.75" size="7 7 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmallJunction_01"/>
+						<voxbox name="girders_yellow" pos="0.4 0.19999 -7.6" rot="0.0 -90.0 0.0" texture="13 0.75" size="7 43 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmall_01"/>
+					</compound>
+				</group>
+				<group name="girders" pos="-0.1 -4.4 -0.5">
+					<compound name="girders" pos="0.0 0.0 0.0" texture="13 0.75">
+						<voxbox name="girders_yellow" pos="8.3 0.09999 0.5" rot="0.0 -180.0 0.0" texture="13 0.75" size="9 1 9" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmallPlateC_01"/>
+						<voxbox name="girders_yellow" pos="8.2 0.19999 0.4" rot="0.0 -180.0 0.0" texture="13 0.75" size="7 44 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmall_01"/>
+						<voxbox name="girders_yellow" pos="8.2 4.6 0.4" rot="0.0 -180.0 0.0" texture="13 0.75" size="7 7 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmallJunction_01"/>
+						<voxbox name="girders_yellow" pos="8.2 5.3 0.4" rot="0.0 180.0 0.0" texture="13 0.75" size="1 5 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_Angle_extension"/>
+						<voxbox name="girders_yellow" pos="7.6 5.3 0.4" rot="0.0 180.0 0.0" texture="13 0.75" size="1 5 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_Angle_extension"/>
+						<voxbox name="girders_yellow" pos="8.2 5.8 0.4" rot="0.0 -180.0 0.0" texture="13 0.75" size="7 7 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmallJunction_01"/>
+						<voxbox name="girders_yellow" pos="7.5 6.5 0.4" rot="0.0 -180.0 -90.0" texture="13 0.75" size="7 26 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmall_01"/>
+						<voxbox name="girders_yellow" pos="4.9 5.8 0.4" rot="0.0 -180.0 0.0" texture="13 0.75" size="7 7 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmallJunction_01"/>
+						<voxbox name="girders_yellow" pos="4.9 6.49999 0.4" rot="0.0 -180.0 0.0" texture="13 0.75" size="7 15 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmall_01"/>
+						<voxbox name="girders_yellow" pos="4.9 8.0 0.4" rot="0.0 -180.0 0.0" texture="13 0.75" size="7 7 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmallJunction_01"/>
+						<voxbox name="girders_yellow" pos="4.2 8.7 0.4" rot="0.0 -180.0 -90.0" texture="13 0.75" size="7 71 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmall_01" offset="0 -1 0"/>
+						<voxbox name="girders_yellow" pos="-2.9 8.0 0.4" rot="0.0 -180.0 0.0" texture="13 0.75" size="7 7 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmallJunction_01"/>
+						<voxbox name="girders_yellow" pos="-2.9 6.49999 0.4" rot="0.0 -180.0 0.0" texture="13 0.75" size="7 15 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmall_01"/>
+						<voxbox name="girders_yellow" pos="4.2 6.5 0.4" rot="0.0 -180.0 -90.0" texture="13 0.75" size="7 71 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmall_01"/>
+						<voxbox name="girders_yellow" pos="-2.9 5.8 0.4" rot="0.0 -180.0 0.0" texture="13 0.75" size="7 7 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmallJunction_01"/>
+						<voxbox name="girders_yellow" pos="-3.6 6.5 0.4" rot="0.0 -180.0 -90.0" texture="13 0.75" size="7 39 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmall_01"/>
+						<voxbox name="girders_yellow" pos="-7.5 5.8 0.4" rot="0.0 -180.0 0.0" texture="13 0.75" size="7 7 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmallJunction_01"/>
+						<voxbox name="girders_yellow" pos="-7.5 0.19999 0.4" rot="0.0 -180.0 0.0" texture="13 0.75" size="7 56 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmall_01"/>
+						<voxbox name="girders_yellow" pos="-7.4 0.09999 0.5" rot="0.0 -180.0 0.0" texture="13 0.75" size="9 1 9" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_TileSmallPlateC_01"/>
+						<voxbox name="girders_yellow" pos="8.2 5.3 -0.3" rot="90.0 -180.0 0.0" texture="13 0.75" size="1 5 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_Angle_extension"/>
+						<voxbox name="girders_yellow" pos="7.6 5.3 -0.3" rot="90.0 -180.0 0.0" texture="13 0.75" size="1 2 7" brush="MOD/Merlin/brush/br_girders.vox" object="Girder_Angle_extension"/>
+					</compound>
+					<compound pos="-3.2 5.2 -5.0"/>
+				</group>
+			</group>
+			<vox tags="unbreakable" pos="9.6 0.3 19.7" rot="0.0 90.0 0.0" file="MOD/Merlin/vox/test_facility_door.vox" object="firewall-door-wide"/>
+		</group>
+		<group name="damage_decals" pos="-7.1 0.9 -0.6">
+			<compound name="decal_damage_01" pos="-0.1 0.2 0.0">
+				<voxbox name="windows" pos="0.3 2.9 -2.1" rot="90.0 -90.0 0.0" size="23 4 18" brush="MOD/Merlin/brush/br_windows_test_facility.vox" object="decal_damage_01" offset="0.0 0.0 0.0"/>
+				<voxbox name="windows" pos="0.2 -0.1 2.6" rot="-90.0 90.0 0.0" size="23 4 18" brush="MOD/Merlin/brush/br_windows_test_facility.vox" object="decal_damage_01" offset="0.0 0.0 0.0"/>
+				<voxbox name="windows" pos="0.2 2.6 0.1" rot="90.0 -90.0 0.0" size="9 4 11" brush="MOD/Merlin/brush/br_windows_test_facility.vox" object="decal_damage_small_01" offset="0.0 0.0 0.0"/>
+				<voxbox name="windows" pos="0.2 0.9 2.6" rot="90.0 -90.0 0.0" size="9 4 11" brush="MOD/Merlin/brush/br_windows_test_facility.vox" object="decal_damage_small_01" offset="0.0 0.0 0.0"/>
+				<voxbox name="windows" pos="0.2 2.4 -2.1" rot="0.0 -180.0 -90.0" size="9 4 11" brush="MOD/Merlin/brush/br_windows_test_facility.vox" object="decal_damage_small_01" offset="0.0 0.0 0.0"/>
+				<voxbox name="windows" pos="0.2 -0.0 2.9" rot="0.0 0.0 90.0" size="9 4 11" brush="MOD/Merlin/brush/br_windows_test_facility.vox" object="decal_damage_small_01" offset="0.0 0.0 0.0"/>
+				<voxbox name="windows" pos="0.2 1.1 -3.9" rot="90.0 -90.0 0.0" size="9 4 11" brush="MOD/Merlin/brush/br_windows_test_facility.vox" object="decal_damage_small_01" offset="0.0 0.0 0.0"/>
+				<voxbox name="windows" pos="0.2 -0.2 -3.0" rot="0.0 0.0 90.0" size="9 4 11" brush="MOD/Merlin/brush/br_windows_test_facility.vox" object="decal_damage_small_01" offset="0.0 0.0 0.0"/>
+			</compound>
+			<voxbox name="windows" pos="0.2 6.95 10.75" rot="90.0 -90.0 0.0" size="23 4 18" brush="MOD/Merlin/brush/br_windows_test_facility.vox" object="decal_damage_01" offset="0.0 0.0 0.0"/>
+			<voxbox name="windows" pos="0.1 5.8 12.2" rot="0.0 -180.0 -90.0" size="23 4 18" brush="MOD/Merlin/brush/br_windows_test_facility.vox" object="decal_damage_01" offset="0.0 0.0 0.0"/>
+			<voxbox name="windows" pos="0.2 3.7 13.6" rot="-90.0 90.0 0.0" size="23 4 18" brush="MOD/Merlin/brush/br_windows_test_facility.vox" object="decal_damage_01" offset="0.0 0.0 0.0"/>
+			<voxbox name="damage_decal_01" pos="1.8 -0.0 -3.6" rot="-180.0 -90.0 0.0" size="23 4 18" brush="MOD/Merlin/brush/br_windows_test_facility.vox" object="decal_damage_01" offset="0.0 0.0 0.0"/>
+		</group>
+	</group>
+	<group name="env" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<environment name="merlin_env" skybox="MOD/Merlin/data/env/merlin_sky.dds" skyboxrot="345" constant="0.001 0.0015 0.002" fogColor="0.15 0.2 0.3" fogParams="10 75 0.75 5" sunBrightness="3.14" sunColorTint="0.75 1.0 0.95" sunSpread="0.01" sunFogScale="0.35" sunGlare="0.35" exposure="2 6" nightlight="false" ambience="outdoor/field.ogg">
+			<postprocessing name="pp" saturation="0.9" colorbalance="0.9 0.925 1.0" gamma="0.75"/>
+		</environment>
+	</group>
+	<group name="merlin">
+		<instance pos="0.05 1.4 4.6" rot="0.0 0.0 0.0" file="MOD/merlin/merlin/prefab.xml"/>
+	</group>
+</scene>
+

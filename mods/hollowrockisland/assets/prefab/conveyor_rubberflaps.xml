@@ -1,0 +1,21 @@
+<scene id_="1631159552" version="2">
+	<vox id_="12518140" open_="true" pos="0.0 0.9 0.1" rot="0.0 90.0 0.0" prop="false" file="MOD/assets/rubberflap.vox" object="frame">
+		<vox id_="2058873600" open_="true" pos="-0.0 -0.9 0.5" prop="true" file="MOD/assets/rubberflap.vox" object="rubberflap">
+			<joint id_="1703974400" pos="0.05 0.9 0.0" rot="0 90 0" type="hinge" rotstrength="0" rotspring="0"/>
+		</vox>
+		<vox id_="945152320" open_="true" pos="0.3 -0.9 0.5" prop="true" file="MOD/assets/rubberflap.vox" object="rubberflap">
+			<joint id_="1629586560" pos="0.05 0.9 0.0" rot="0 90 0" type="hinge" rotstrength="0" rotspring="0"/>
+		</vox>
+		<vox id_="369907776" open_="true" pos="0.6 -0.9 0.5" prop="true" file="MOD/assets/rubberflap.vox" object="rubberflap">
+			<joint id_="2085417216" pos="0.05 0.9 0.0" rot="0 90 0" type="hinge" rotstrength="0" rotspring="0"/>
+		</vox>
+		<vox id_="128655024" open_="true" pos="-0.3 -0.9 0.5" prop="true" file="MOD/assets/rubberflap.vox" object="rubberflap">
+			<joint id_="354440320" pos="0.05 0.9 0.0" rot="0 90 0" type="hinge" rotstrength="0" rotspring="0"/>
+		</vox>
+		<vox id_="1995758592" open_="true" pos="-0.6 -0.9 0.5" prop="true" file="MOD/assets/rubberflap.vox" object="rubberflap">
+			<joint id_="194326096" pos="0.05 0.9 0.0" rot="0 90 0" type="hinge" rotstrength="0" rotspring="0"/>
+		</vox>
+	</vox>
+	<layers/>
+</scene>
+

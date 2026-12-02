@@ -1,0 +1,12 @@
+<prefab version="3">
+	<group id_="1290417024" open_="true" name="instance=MOD/assets/prefab/fish.xml" pos="0.45 -1.7 -0.1" rot="90.0 -80.0 0.0">
+		<vox id_="1346453760" pos="0.0 0.1 -0.6" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/fish.vox" object="3"/>
+		<vox id_="512916032" open_="true" pos="0.0 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/fish.vox" object="2">
+			<joint id_="1778362368" pos="0.05 0.45 -0.35" rot="-90.0 90.0 0.0" type="hinge" rotstrength="0.002" limits="-30 30"/>
+		</vox>
+		<vox id_="2084892928" open_="true" pos="0.0 0.2 0.7" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/fish.vox" object="1">
+			<joint id_="1623819008" pos="0.05 0.25 -0.25" rot="-90.0 90.0 0.0" type="hinge" rotstrength="0.002" limits="-30 30"/>
+		</vox>
+	</group>
+</prefab>
+

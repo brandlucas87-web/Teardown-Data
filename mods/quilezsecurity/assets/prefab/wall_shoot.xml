@@ -1,0 +1,15 @@
+<prefab version="0.7.2">
+	<group id_="1704695424" open_="true" name="instance=MOD/assets/prefab\wall_shoot.xml" pos="-12.69998 0.3 -35.39999" rot="0.0 -180.0 0.0">
+		<vox id_="1736678912" open_="true" pos="0.0 0.1 0.1" rot="0.0 90.0 0.0" texture="17 0.85" file="MOD/assets/vox/wall_shoots.vox" object="wall_shoot">
+			<vox id_="282805088" pos="0.0 0.1 0.4" rot="0.0 0.0 0.0" texture="17 0.85" prop="true" file="MOD/assets/vox/wall_shoots.vox" object="wall_shoot_flap">
+				<joint id_="764524096" name="j_shoot_flap" pos="-0.25 1.0 -0.1" rot="0.0 -90.0 -90.0" type="hinge" limits="0 160"/>
+			</vox>
+		</vox>
+		<vox id_="649566912" open_="true" pos="-0.1 0.1 -0.0" rot="0.0 -90.0 0.0" texture="17 0.85" file="MOD/assets/vox/wall_shoots.vox" object="wall_shoot">
+			<vox id_="50203640" pos="0.0 0.1 0.4" rot="0.0 0.0 0.0" texture="17 0.85" prop="true" file="MOD/assets/vox/wall_shoots.vox" object="wall_shoot_flap">
+				<joint id_="1340292992" name="j_shoot_flap" pos="-0.25 1.0 -0.1" rot="0.0 -90.0 -90.0" type="hinge" limits="0 160"/>
+			</vox>
+		</vox>
+	</group>
+</prefab>
+

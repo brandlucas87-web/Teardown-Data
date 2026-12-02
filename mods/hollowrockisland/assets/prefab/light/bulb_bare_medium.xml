@@ -1,0 +1,10 @@
+<group id_="532053728" open_="true" name="instance=MOD/prefab/light/bulb_bare_medium.xml" pos="-7.5 4.6 -1.6" rot="0.0 0.0 0.0">
+	<vox id_="436889632" open_="true" pos="0.0 -1.1 0.1" prop="true" file="MOD/assets/vox/lightbulbs.vox" object="on_yellow">
+		<light id_="171845888" pos="0.05 0.0 -0.05" rot="90.0 0.0 0.0" color="1.0 0.99 0.91" angle="130" size=".1" reach="6"/>
+		<rope id_="13304620" open_="true" pos="0.05 0.5 -0.05">
+			<location id_="875417792" pos="0.0 -0.3 0.0" rot="0.0 0.0 0.0"/>
+			<location id_="645503488" pos="0.0 0.5 0.0" rot="0.0 0.0 0.0"/>
+		</rope>
+	</vox>
+</group>
+

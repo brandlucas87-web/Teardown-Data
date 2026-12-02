@@ -1,0 +1,26 @@
+<prefab version="1.4.0">
+	<group name="instance=MOD/prefab/platforms-8x8/goal-sides-nes.xml" pos="0.0 6.0 0.0" rot="0.0 -90.0 0.0">
+		<compound pos="0.0 0.0 0.0">
+			<group name="base" pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0">
+				<voxbox name="top" pos="-3.8 2.0 -3.8" size="75 1 76" brush="MOD/vox/platform-parts.vox" object="grid - green">
+					<voxbox name="top" pos="-0.10001 0.0 7.4" rot="0.0 0.0 0.0" size="78 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+					<voxbox name="top" pos="7.69999 0.0 0.2" rot="0.0 -180.0 0.0" size="78 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+					<voxbox name="top" pos="7.39999 0.0 7.7" rot="0.0 90.0 0.0" size="78 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+					<voxbox name="top" pos="0.19998 0.0 -0.10001" rot="0.0 -90.0 0.0" size="78 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+				</voxbox>
+				<group name="framework">
+					<voxbox pos="-3.9 1.6 3.6" rot="0.0 0.0 0.0" size="78 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+					<voxbox pos="-3.9 1.6 -3.9" rot="0.0 0.0 0.0" size="78 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+					<voxbox pos="-3.9 1.6 -3.6" rot="0.0 90.0 -90.0" size="16 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+					<voxbox pos="-3.9 1.6 3.9" rot="0.0 90.0 -90.0" size="16 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+					<voxbox pos="3.6 1.6 3.9" rot="0.0 90.0 -90.0" size="16 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+					<voxbox pos="3.6 1.6 -3.6" rot="0.0 90.0 -90.0" size="16 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+				</group>
+				<voxbox name="north-side" pos="-3.8 2.0 3.9" rot="90.0 0.0 0.0" size="76 1 20" brush="MOD/vox/platform-parts.vox" object="grid"/>
+				<voxbox name="north-side" pos="-3.8 2.0 -4.0" rot="90.0 0.0 0.0" size="76 1 20" brush="MOD/vox/platform-parts.vox" object="grid"/>
+				<voxbox name="north-side" pos="-4.0 2.0 3.8" rot="90.0 90.0 0.0" size="76 1 20" brush="MOD/vox/platform-parts.vox" object="grid"/>
+			</group>
+		</compound>
+	</group>
+</prefab>
+

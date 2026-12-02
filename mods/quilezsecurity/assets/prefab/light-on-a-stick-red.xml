@@ -1,0 +1,9 @@
+<prefab version="0.9.0">
+	<group id_="646224384" open_="true" name="instance=MOD/assets/prefab/light-on-a-stick-red.xml" pos="0.0 0.0 0.8" rot="0.0 0.0 0.0">
+		<voxbox id_="474837312" pos="0.0 0.9 0.0" rot="0.0 0.0 0.0" size="1 3 1" material="metal" color="0.33 0.32 0.32"/>
+		<voxbox id_="1284846208" open_="true" pos="0.0 1.2 0.0" size="1 1 1" material="plastic" color="0.83 0.13 0.06" pbr="0 0 0 4">
+			<light id_="227292720" tags="night" pos="0.05 0.05 0.05" color="0.92 0.05 0.05" scale="2" unshadowed="0.3"/>
+		</voxbox>
+	</group>
+</prefab>
+

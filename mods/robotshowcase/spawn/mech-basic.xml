@@ -1,0 +1,8 @@
+<prefab version="0.9.0">
+	<group id_="390290688" open_="true" pos="0.0 0.0 -0.1" rot="0.0 0.0 0.0">
+		<script file="robot.lua" param0="type=investigate chase">
+			<instance file="MOD/robot/mech-basic.xml"/>
+		</script>
+	</group>
+</prefab>
+

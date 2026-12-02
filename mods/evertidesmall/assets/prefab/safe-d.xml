@@ -1,0 +1,15 @@
+<prefab version="0.9.0">
+	<group id_="476672416" open_="true" name="instance=MOD/assets/prefab/safe-d.xml" pos="5.4 4.9 -9.7" rot="0.0 -33.0 0.0">
+		<group id_="476410272" open_="true" name="safe b" pos="0.0 -0.1 0.0" prop0="texture=17 0.66" prop1="blendtexture=7 0.1">
+			<vox id_="2090529408" open_="true" pos="0.0 0.1 0.0" rot="0.0 0.0 0.0" density="4" prop="true" file="MOD/assets/vox/safes1.vox" object="safe d - box">
+				<voxbox id_="479752800" pos="-0.4 0.3 0.2" size="1 6 1" brush="MOD/assets/vox/safes1.vox" object="door stop"/>
+				<voxbox id_="37226720" pos="0.3 0.2 0.1" size="1 8 1" brush="MOD/assets/vox/safes1.vox" object="door stop"/>
+			</vox>
+			<vox id_="707635392" open_="true" pos="-0.05 0.35 0.4" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/safes1.vox" object="safe d - door">
+				<joint id_="1791273728" pos="0.4 0.6 -0.1" rotstrength="0.1" rotspring="0" sound="true"/>
+				<joint id_="1993726848" pos="0.4 0.1 -0.1" rotstrength="0.1" rotspring="0" sound="true"/>
+			</vox>
+		</group>
+	</group>
+</prefab>
+

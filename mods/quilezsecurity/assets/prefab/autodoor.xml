@@ -1,0 +1,21 @@
+<prefab version="0.9.0">
+	<group id_="593988992" open_="true" name="instance=MOD/assets/prefab/autodoor.xml" pos="-0.1 0.0 0.0" rot="0.0 0.0 0.0">
+		<trigger id_="1440896896" name="Sensor for automatic door" tags="sensor" pos="0.05 0.1 0.0" rot="0.0 0.0 0.0" type="box" size="3.5 2.6 4.5"/>
+		<voxbox id_="744403328" name="Joint connector" pos="-0.9 0.0 -0.1" rot="0.0 0.0 0.0" size="19 1 2" material="metal" color="0.28 0.28 0.28"/>
+		<vox id_="1685230080" open_="true" tags="door nonav" pos="0.0 0.15 0.05" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/factory_doors.vox" object="Door_Slide">
+			<joint id_="854969280" name="motor" tags="motor" pos="-0.8 0.0 -0.05" rot="0.0 -90.0 0.0" type="prismatic" size="0.15" rotspring="0" limits="0 1.7"/>
+			<voxbox id_="2073489024" open_="true" name="red indicator" tags="redemit" pos="-0.1 2.4 0.0" rot="0.0 0.0 0.0" texture="0" blendtexture="0" size="3 1 1" material="plastic" color="0.84 0.14 0.14" pbr="0 0 0 8">
+				<light id_="1690407680" tags="statelight" pos="0.15 0.05 0.0" rot="0.0 0.0 0.0" type="area" scale="0.5" size="0.3 0.1" unshadowed="0.5"/>
+				<light id_="1689752320" tags="statelight" pos="0.15 0.05 -0.1" rot="0.0 180.0 0.0" type="area" scale="0.5" size="0.3 0.1" unshadowed="0.5"/>
+			</voxbox>
+			<voxbox id_="1500341632" open_="true" name="green indicator" tags="greenemit" pos="-0.1 2.4 -0.2" rot="0.0 0.0 0.0" texture="0" blendtexture="0" size="3 1 1" material="plastic" color="0.14 0.84 0.25" pbr="0 0 0 8">
+				<light id_="1483235712" tags="statelight" pos="0.15 0.05 0.2" rot="0.0 0.0 0.0" type="area" scale="0.5" size="0.3 0.1" unshadowed="0.5"/>
+				<light id_="1420251776" tags="statelight" pos="0.15 0.05 0.1" rot="0.0 180.0 0.0" type="area" scale="0.5" size="0.3 0.1" unshadowed="0.5"/>
+			</voxbox>
+			<voxbox id_="350245760" name="grey indicator" tags="greyemit" pos="-0.1 2.4 -0.1" rot="0.0 0.0 0.0" texture="0" blendtexture="0" size="3 1 1" color="0.47 0.47 0.47"/>
+		</vox>
+		<voxbox id_="16974860" name="Door cutout" pos="-0.8 0.1 -0.4" rot="0.0 0.0 0.0" size="17 26 8" brush="hole"/>
+		<voxbox id_="913168832" name="Hole for sliding door" pos="-2.6 0.1 -0.1" rot="0.0 0.0 0.0" size="35 27 2" brush="hole"/>
+	</group>
+</prefab>
+

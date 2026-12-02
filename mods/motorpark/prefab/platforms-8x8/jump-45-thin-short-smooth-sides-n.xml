@@ -1,0 +1,97 @@
+<prefab version="1.4.0">
+	<group name="instance=MOD/prefab/platforms-8x8/jump-45-thin-short-smooth-sides-n.xml" pos="0.0 -1.5 3.0" rot="0.0 0.0 0.0">
+		<compound pos="0.0 0.0 0.7">
+			<group name="base" pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0">
+				<group name="framework">
+					<voxbox pos="-3.7 1.2 2.1" rot="0.0 0.0 0.0" size="74 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+					<voxbox pos="-3.6 -1.8 2.1" rot="0.0 0.0 0.0" size="72 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+					<voxbox pos="-3.6 1.2 -3.9" rot="0.0 0.0 0.0" size="72 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+					<voxbox pos="-3.6 2.9 -3.9" rot="0.0 0.0 0.0" size="72 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+					<voxbox pos="-3.9 4.5 -3.9" rot="0.0 0.0 0.0" size="78 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+					<voxbox pos="3.9 1.2 -3.9" rot="0.0 -90.0 0.0" size="63 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+					<voxbox pos="-3.6 1.2 -3.9" rot="0.0 -90.0 0.0" size="63 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+					<voxbox pos="-3.6 1.2 2.0" rot="0.0 -90.0 -90.0" size="32 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+					<voxbox pos="3.9 1.2 2.0" rot="0.0 -90.0 -90.0" size="32 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+					<voxbox pos="-3.6 4.5 -3.9" rot="0.0 -90.0 -90.0" size="29 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+					<voxbox pos="3.9 4.5 -3.9" rot="0.0 -90.0 -90.0" size="29 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+				</group>
+			</group>
+		</compound>
+		<group name="Jump 22 degrees" pos="0.0 1.9 -0.5" prop0="rot=5.2 0 0">
+			<group name="jump 45" pos="0.0 0.2 3.6">
+				<compound pos="0.0 -0.0724 -1.10783" rot="5.2 0.0 0.0">
+					<voxbox name="top" pos="3.8 0.0 0.3" rot="0.0 180.0 0.0" size="75 1 8" brush="MOD/vox/platform-parts.vox" object="grid">
+						<voxbox name="frame" pos="7.39999 0.0 0.8" rot="0.0 90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+						<voxbox name="frame" pos="0.19998 0.0 -0.10001" rot="0.0 -90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+					</voxbox>
+				</compound>
+				<compound pos="0.0 0.0283 -1.90983" rot="10.4 0.0 0.0">
+					<voxbox name="top" pos="3.8 0.0 0.3" rot="0.0 180.0 0.0" size="75 1 8" brush="MOD/vox/platform-parts.vox" object="grid">
+						<voxbox name="frame" pos="7.39999 0.0 0.8" rot="0.0 90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+						<voxbox name="frame" pos="0.19998 0.0 -0.10001" rot="0.0 -90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+					</voxbox>
+				</compound>
+				<compound pos="0.0 0.20128 -2.69941" rot="15.6 0.0 0.0">
+					<voxbox name="top" pos="3.8 0.0 0.3" rot="0.0 180.0 0.0" size="75 1 8" brush="MOD/vox/platform-parts.vox" object="grid">
+						<voxbox name="frame" pos="7.39999 0.0 0.8" rot="0.0 90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+						<voxbox name="frame" pos="0.19998 0.0 -0.10001" rot="0.0 -90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+					</voxbox>
+				</compound>
+				<compound pos="0.0 0.44511 -3.47005" rot="20.8 0.0 0.0">
+					<voxbox name="top" pos="3.8 0.0 0.3" rot="0.0 180.0 0.0" size="75 1 8" brush="MOD/vox/platform-parts.vox" object="grid">
+						<voxbox name="frame" pos="7.39999 0.0 0.8" rot="0.0 90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+						<voxbox name="frame" pos="0.19998 0.0 -0.10001" rot="0.0 -90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+					</voxbox>
+				</compound>
+				<compound pos="0.0 0.75777 -4.21543" rot="26.0 0.0 0.0">
+					<voxbox name="top" pos="3.8 0.0 0.3" rot="0.0 180.0 0.0" size="75 1 8" brush="MOD/vox/platform-parts.vox" object="grid">
+						<voxbox name="frame" pos="7.39999 0.0 0.8" rot="0.0 90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+						<voxbox name="frame" pos="0.19998 0.0 -0.10001" rot="0.0 -90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+					</voxbox>
+				</compound>
+				<compound pos="0.0 1.13671 -4.9294" rot="31.2 0.0 0.0">
+					<voxbox name="top" pos="3.8 0.0 0.3" rot="0.0 180.0 0.0" size="75 1 8" brush="MOD/vox/platform-parts.vox" object="grid">
+						<voxbox name="frame" pos="7.39999 0.0 0.8" rot="0.0 90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+						<voxbox name="frame" pos="0.19998 0.0 -0.10001" rot="0.0 -90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+					</voxbox>
+				</compound>
+				<compound pos="0.0 1.5788 -5.60609" rot="36.4 0.0 0.0">
+					<voxbox name="top" pos="3.8 0.0 0.3" rot="0.0 180.0 0.0" size="75 1 8" brush="MOD/vox/platform-parts.vox" object="grid">
+						<voxbox name="frame" pos="7.39999 0.0 0.8" rot="0.0 90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+						<voxbox name="frame" pos="0.19998 0.0 -0.10001" rot="0.0 -90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+					</voxbox>
+				</compound>
+				<compound pos="0.0 2.34597 -6.53905" rot="41.6 0.0 0.0">
+					<voxbox name="top" pos="3.8 0.0 0.7" rot="0.0 180.0 0.0" size="75 1 6" brush="MOD/vox/platform-parts.vox" object="grid">
+						<voxbox name="frame" pos="7.39999 0.0 0.8" rot="0.0 90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+						<voxbox name="frame" pos="0.19998 0.0 -0.10001" rot="0.0 -90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+						<voxbox name="frame" pos="-0.1 -0.0 0.5" rot="0.0 0.0 0.0" size="78 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+					</voxbox>
+				</compound>
+				<group pos="-0.1 0.0 -0.8" rot="84.8 -180.0 0.0" prop0="rot=-8 0 0">
+					<compound pos="-3.8 0.0 0.0" rot="90.0 0.0 0.0">
+						<voxbox name="south-side" pos="0.0 -0.0 0.0" rot="0.0 0.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="1 0 3">
+							<voxbox name="frame" pos="7.29999 0.1 -0.0" rot="-180.0 -90.0 0.0" size="2 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+						</voxbox>
+					</compound>
+					<compound pos="-3.8 -0.2 0.0" rot="82.0 0.0 0.0">
+						<voxbox name="south-side" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="1 0 5">
+							<voxbox name="frame" pos="7.29999 0.1 -0.02" rot="-180.0 -90.0 0.0" size="2 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+						</voxbox>
+					</compound>
+					<voxbox name="south-side" pos="-3.8 -0.39805 0.02783" rot="74.0 0.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="1 0 7"/>
+					<voxbox name="south-side" pos="-3.8 -0.59031 0.08296" rot="66.0 0.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="1 0 9"/>
+					<voxbox name="south-side" pos="-3.8 -0.77302 0.16431" rot="58.0 0.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="1 0 11"/>
+					<voxbox name="south-side" pos="-3.8 -0.94262 0.27029" rot="50.0 0.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="1 0 13"/>
+					<voxbox name="south-side" pos="-3.8 -1.09583 0.39885" rot="42.0 0.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="1 0 15"/>
+					<voxbox name="south-side" pos="-3.8 -1.22966 0.54748" rot="34.0 0.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="1 0 17"/>
+					<voxbox name="south-side" pos="-3.8 -1.3415 0.71329" rot="26.0 0.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="1 0 19"/>
+					<voxbox name="south-side" pos="-3.80001 -1.42917 0.89305" rot="18.0 0.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="1 0 21"/>
+					<voxbox name="south-side" pos="-3.80001 -1.49098 1.08326" rot="10.0 0.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="1 0 23"/>
+					<voxbox name="south-side" pos="-3.80001 -1.526 1.28001" rot="0.0 0.0 0.0" size="76 1 25" brush="MOD/vox/platform-parts.vox" object="grid" offset="1 0 25"/>
+				</group>
+			</group>
+		</group>
+	</group>
+</prefab>
+

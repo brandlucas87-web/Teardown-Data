@@ -1,0 +1,6 @@
+<group id_="465465088" open_="true" name="instance=MOD/assets/prefab/wall_lightning.xml" pos="0.6 0.8 20.4" rot="0.0 0.0 0.0">
+	<vox id_="1966527744" open_="true" pos="-0.00001 0.1 0.2" rot="0.0 0.0 0.0" file="MOD/assets/vox/wall_lightning.vox">
+		<light id_="1200365056" pos="0.0 1.25 -0.15" scale=".4" reach="1.5" unshadowed=".1"/>
+	</vox>
+</group>
+

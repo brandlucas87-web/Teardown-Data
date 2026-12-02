@@ -1,0 +1,10 @@
+<group id_="993193152" open_="true" name="instance=MOD/assets/prefab/revolving_door.xml" pos="47.1 5.1 13.5" rot="0.0 -90.0 0.0">
+	<group id_="1328495744" open_="true" name="Entrance" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" prop0="material=plaster">
+		<vox id_="471888000" pos="-0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/revolvingdoor.vox" object="cutout"/>
+		<vox id_="570722304" pos="0.0 0.26 0.0" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/revolvingdoor.vox" object="door"/>
+		<vox id_="1282158976" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" prop="false" file="MOD/assets/vox/revolvingdoor.vox" object="frame"/>
+		<joint id_="535068544" pos="0.05 3.23 -0.05" rot="90.0 90.0 0.0" size=".2" rotstrength="0.01" rotspring="0.2"/>
+		<joint id_="26347080" pos="0.05 0.3 -0.05" rot="0.0 90.0 0.0" size=".2" rotstrength="0.01" rotspring="0.2"/>
+	</group>
+</group>
+

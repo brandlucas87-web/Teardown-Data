@@ -1,0 +1,18 @@
+<prefab version="0.9.6">
+	<group id_="210776640" open_="true" name="instance=MOD/assets/prefab/gate_metal_large.xml" pos="24.6 0.205 2.1" rot="0.0 90.0 0.0">
+		<vox id_="905304000" open_="true" file="MOD/assets/building/door/metal_gate_large.vox" object="frame">
+			<vox id_="1879687168" pos="-0.0 0.1 -0.3" file="MOD/assets/building/door/metal_gate_large.vox" object="innerframe"/>
+			<vox id_="69341320" open_="true" pos="-1.3 0.1 -0.1" prop="true" file="MOD/assets/building/door/metal_gate_large.vox" object="door_left">
+				<joint id_="267337664" pos="-1.3 4.7 0.0" rot="0.0 0.0 0.0" rotstrength="0" rotspring="0" sound="true"/>
+				<joint id_="393895392" pos="-1.3 2.5 0.0" rot="0.0 0.0 0.0" rotstrength="0" rotspring="0" sound="true"/>
+				<joint id_="225654224" pos="-1.3 0.3 0.0" rot="0.0 0.0 0.0" rotstrength="0" rotspring="0" sound="true"/>
+			</vox>
+			<vox id_="1679003776" open_="true" pos="1.3 0.1 -0.1" prop="true" file="MOD/assets/building/door/metal_gate_large.vox" object="door_right">
+				<joint id_="1988745728" pos="1.3 2.5 0.0" rot="0.0 0.0 0.0" rotstrength="0" rotspring="0" sound="true"/>
+				<joint id_="2119301376" pos="1.3 0.3 0.0" rot="0.0 0.0 0.0" rotstrength="0" rotspring="0" sound="true"/>
+				<joint id_="2123627136" pos="1.3 4.7 0.0" rot="0.0 0.0 0.0" rotstrength="0" rotspring="0" sound="true"/>
+			</vox>
+		</vox>
+	</group>
+</prefab>
+

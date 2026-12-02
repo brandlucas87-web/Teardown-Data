@@ -1,0 +1,6 @@
+<group id_="536838144" open_="true" name="instance=MOD/assets/prefab/small_wall_lamp.xml" pos="-22.3 2.9 10.9" rot="0.0 -180.0 0.0">
+	<vox id_="1146097920" open_="true" pos="-0.2 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/wall_lamp.vox">
+		<light id_="947249600" pos="-0.1 0.35 -0.15" rot="0.0 90 0.0" type="sphere" color="0.92 0.83 0.7" size=".2 .1"/>
+	</vox>
+</group>
+

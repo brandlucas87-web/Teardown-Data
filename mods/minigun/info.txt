@@ -1,0 +1,27 @@
+en_name = Minigun
+ru_name = Миниган
+de_name = Minigun
+es_name = Ametralladora
+it_name = Minigun
+fr_name = Mitrailleuse
+jp_name = ミニガン
+pl_name = Minigun
+sc_name = 机枪/机关枪
+
+author = Tuxedo Labs
+
+en_description = Custom tool example mod. Minigun with rotating barrels.
+ru_description = Демонстрационный инструмент. Миниган с вращающимися стволами.
+de_description = Individuelles Werkzeug-Beispiel-Mod. Minigun mit rotierenden Läufen.
+es_description = Mod de ejemplo de herramienta personalizada. Ametralladora con barriles giratorios.
+it_description = Esempio di mod di un attrezzo personalizzato: una minigun con canne rotanti.
+fr_description = Mod d'exemple d'outil personnalisé. Canon-mitrailleur à plusieurs canons.
+jp_description = カスタムツールのサンプルMOD。銃身が回転するミニガン。
+pl_description = Przykładowy mod z niestandardowymi narzędziami. Minigun z obracającymi się lufami.
+sc_description = 自定义工具模组示例。带旋转枪管的机枪/机关枪。
+
+tags = Tool
+
+preview = minigun_thumb.jpg
+
+version = 2
