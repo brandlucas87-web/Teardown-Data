@@ -1,0 +1,11 @@
+<prefab version="1.2.0">
+	<group name="instance=BUILT-IN/prefab/door/inner_wood_brown_right.xml" pos="0.3 -0.4 -1.1" rot="0.0 0.0 0.0">
+		<vox pos="0.0 0.0 -0.1" rot="0.0 -180.0 0.0" file="BUILT-IN/vox/building/door/inner_wood_brown_left.vox" object="frame_inner"/>
+		<vox pos="0.0 0.0 0.1" rot="0.0 -180.0 0.0" file="BUILT-IN/vox/building/door/inner_wood_brown_left.vox" object="frame_outer"/>
+		<vox pos="0.0 0.1 0.0" rot="0.0 -180.0 0.0" prop="true" file="BUILT-IN/vox/building/door/inner_wood_brown_left.vox" object="blade">
+			<joint pos="-0.6 1.9 -0.1" rotstrength="0.005" rotspring="0" sound="true"/>
+			<joint pos="-0.6 0.3 -0.1" rotstrength="0.005" rotspring="0" sound="true"/>
+		</vox>
+	</group>
+</prefab>
+

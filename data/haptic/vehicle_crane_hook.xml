@@ -1,0 +1,9 @@
+<haptic_effect>
+<lifetime>0.2</lifetime>
+	<keypoints index="0" type="motor">
+		<point pos="1 1"/>
+	</keypoints>
+	<keypoints index="1" type="motor">
+		<point pos="1 1"/>
+	</keypoints>
+</haptic_effect>

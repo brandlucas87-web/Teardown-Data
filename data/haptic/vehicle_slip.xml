@@ -1,0 +1,18 @@
+<haptic_effect>
+<lifetime>0.1</lifetime>
+<keypoints type="motor" index="0">
+	<point pos="0 1"/>
+	<point pos="0.1 0.75"/>
+	<point pos="0.2 0.5"/>
+	<point pos="1 0.3"/>
+</keypoints>
+<keypoints type="motor" index="1">
+	<point pos="0 1"/>
+	<point pos="0.1 0.75"/>
+	<point pos="0.2 0.5"/>
+	<point pos="1 0.3"/>
+</keypoints>
+<advanced_vibration>
+	<file src="advanced/vehicles/classic1-turnoff.wav"/>
+</advanced_vibration>
+</haptic_effect>

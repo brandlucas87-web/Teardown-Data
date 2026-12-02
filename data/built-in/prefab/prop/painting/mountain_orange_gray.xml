@@ -1,0 +1,8 @@
+<prefab version="1.5.2">
+	<group name="instance=BUILT-IN/prefab/prop/painting/mountain_orange_gray.xml" pos="61.6 0.0 3.5" rot="0.0 0.0 0.0">
+		<vox pos="0.0 0.0 0.2" prop="true" file="BUILT-IN/vox/prop/painting/mountain_orange_gray.vox">
+			<joint pos="0.0 1.1 -0.2" collide="true"/>
+		</vox>
+	</group>
+</prefab>
+

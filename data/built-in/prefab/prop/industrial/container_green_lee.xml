@@ -1,0 +1,21 @@
+<prefab version="1.5.2">
+	<group name="container_green_lee" pos="11.4 0.0 -0.3" rot="0.0 0.0 0.0">
+		<body pos="0.0 0.6 0.1" rot="0.0 -180.0 0.0" dynamic="true">
+			<vox pos="0.0 -0.6 0.1" rot="0.0 0.0 0.0" density="1" strength="2" file="BUILT-IN/vox/prop/industrial/container_green_lee.vox" object="body"/>
+			<vox pos="0.0 -0.6 -2.9" rot="0.0 0.0 0.0" density="1" strength="2" file="BUILT-IN/vox/prop/industrial/container_green_lee.vox" object="frame"/>
+		</body>
+		<body pos="0.6 1.3 3.10001" rot="0.0 -180.0 0.0" dynamic="true">
+			<vox pos="1.1 -1.2 0.0" rot="0.0 0.0 0.0" density="1" strength="2" file="BUILT-IN/vox/prop/industrial/container_green_lee.vox" object="door_left">
+				<joint pos="0.6 0.1 0.0" rot="0.0 0.0 0.0" rotstrength="0.01" rotspring="0" sound="true"/>
+				<joint pos="0.6 2.3 0.0" rot="0.0 0.0 0.0" rotstrength="0.01" rotspring="0" sound="true"/>
+			</vox>
+		</body>
+		<body pos="-0.5 -0.8 -1.60001" rot="0.0 -180.0 0.0" dynamic="true">
+			<vox pos="-1.1 0.9 -4.7" rot="0.0 0.0 0.0" density="1" strength="2" file="BUILT-IN/vox/prop/industrial/container_green_lee.vox" object="door_right">
+				<joint pos="-0.5 0.1 0.0" rot="0.0 0.0 0.0" rotstrength="0.01" rotspring="0" sound="true"/>
+				<joint pos="-0.5 2.3 0.0" rot="0.0 0.0 0.0" rotstrength="0.01" rotspring="0" sound="true"/>
+			</vox>
+		</body>
+	</group>
+</prefab>
+

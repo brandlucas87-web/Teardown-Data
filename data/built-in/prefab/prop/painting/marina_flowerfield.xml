@@ -1,0 +1,8 @@
+<prefab version="1.5.2">
+	<group name="instance=BUILT-IN/prefab/prop/painting/marina_flowerfield.xml" pos="38.2 0.0 2.6" rot="0.0 0.0 0.0">
+		<vox pos="0.0 0.0 0.1" prop="true" file="BUILT-IN/vox/prop/painting/marina_set.vox" object="flowerfield">
+			<joint pos="0.0 0.9 -0.1" collide="true"/>
+		</vox>
+	</group>
+</prefab>
+
