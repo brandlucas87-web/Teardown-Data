@@ -1,0 +1,15 @@
+<prefab version="0.7.2">
+	<group id_="1524460416" open_="true" pos="-26.9 -0.2 0.10002">
+		<instance id_="303712352" pos="-0.1 -0.2 0.0" rot="0.0 0.0 0.0" file="MOD/assets/prefab/chainlink-section.xml"/>
+		<instance id_="1428903040" pos="1.6 -0.2 0.0" rot="0.0 0.0 0.0" file="MOD/assets/prefab/chainlink-section.xml"/>
+		<instance id_="482702112" pos="3.3 -0.2 0.0" rot="0.0 0.0 0.0" file="MOD/assets/prefab/chainlink-section.xml"/>
+		<instance id_="919001856" pos="5.0 -0.2 0.0" rot="0.0 0.0 0.0" file="MOD/assets/prefab/chainlink-section.xml"/>
+		<voxbox id_="858115200" name="corner pole" pos="-1.20001 0.3 -0.2" rot="0.0 0.0 0.0" size="3 55 3" material="metal" color="0.34 0.34 0.34">
+			<joint id_="848546368" pos="0.3 4.6 0.2" size="0.2" rotstrength="0.05"/>
+			<joint id_="1662815360" pos="0.3 3.5 0.2" size="0.2" rotstrength="0.05"/>
+			<joint id_="1554739840" pos="0.3 2.3 0.2" size="0.2" rotstrength="0.05"/>
+			<joint id_="452291552" pos="0.3 1.2 0.2" size="0.2" rotstrength="0.05"/>
+		</voxbox>
+	</group>
+</prefab>
+

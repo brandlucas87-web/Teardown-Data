@@ -1,0 +1,27 @@
+en_name = Castle
+ru_name = Замок
+de_name = Burg
+es_name = Castillo
+it_name = Castello
+fr_name = Château
+jp_name = 城
+pl_name = Zamek
+sc_name = 城堡
+
+author = Niklas Mäckle
+
+en_description = A large sandbox scene with a medieval castle, built as a single vox file.
+ru_description = Большая сцена-песочница со средневековым замком, созданная в виде одного вокс-файла.
+de_description = Eine große Sandbox-Szene mit einer mittelalterlichen Burg, gebaut als einzelne Vox-Datei.
+es_description = Una gran escena sandbox con un castillo medieval creada como un solo archivo vox.
+it_description = Un grande scenario sandbox con un castello medievale costruito come un unico file vox.
+fr_description = Un grand niveau Bac à sable avec un château médiéval, construit en un seul fichier vox.
+jp_description = 中世の城がある大きなサンドボックスのシーンは、1つのvoxファイルとして構築されています。
+pl_description = Duża scena typu sandbox ze średniowiecznym zamkiem, zbudowana jako pojedynczy plik vox.
+sc_description = 带有中世纪城堡的大型沙盒场景，整个场景为单个VOX文件。
+
+tags = Map
+
+preview = preview.png
+
+version = 2

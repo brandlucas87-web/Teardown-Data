@@ -1,0 +1,12 @@
+<prefab version="3">
+	<group id_="1610121216" open_="true" name="balcony-03" pos="24.9 8.3 5.5" rot="0.0 90.0 0.0">
+		<compound id_="257375584" open_="true" pos="3.7 0.1 -0.7">
+			<vox id_="1880080384" pos="-8.0 0.8 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window-wide"/>
+			<vox id_="471756928" pos="-2.0 0.8 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window"/>
+			<vox id_="1270296320" pos="1.5 0.8 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window"/>
+			<vox id_="744731008" pos="3.7 0.8 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window-narrow"/>
+			<vox id_="1343766656" pos="10.0 0.8 0.00001" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window-wide"/>
+		</compound>
+	</group>
+</prefab>
+

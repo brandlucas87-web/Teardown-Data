@@ -1,0 +1,70 @@
+<prefab version="1.2.0">
+	<group name="instance=MOD/prefab/temp_prefabs/citywalls_upper_B.xml" pos="38.5 -4.1 0.8" rot="0.0 0.0 0.0">
+		<group name="Section B" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+			<group name="wall" pos="-22.17804 10.5 -9.61274" rot="0.0 -179.0 0.0">
+				<compound pos="-7.7 -6.7 0.9" rot="0.0 0.0 0.0">
+					<voxbox name="castle wall" pos="7.7 -3.8 -0.3" rot="0.0 -180.0 0.0" size="176 120 7" brush="MOD/vox/wall/stones_old_big_extruded.vox" object="wall_castle_x7" offset="223 16">
+						<voxbox name="top" pos="0.2 11.9 -0.2" rot="0.0 0.0 0.0" size="11 6 11" brush="MOD/vox/wall/stones_old_trim_01.vox" object="stone_trim_x11" offset="38">
+							<voxbox name="grout" pos="-0.3 0.0 0.3" rot="0.0 0.0 0.0" size="3 3 6" brush="MOD/vox/wall/stones_old_trim_01.vox" object="grout_x11"/>
+						</voxbox>
+						<group name="end stone" pos="2.2 11.9 0.40001">
+							<voxbox name="top" pos="-0.8 0.0 -0.6" rot="0.0 0.0 0.0" size="163 6 11" brush="MOD/vox/wall/stones_old_trim_01.vox" object="stone_trim_x11" offset="39"/>
+							<voxbox name="grout" pos="-0.9 0.0 -0.5" rot="0.0 0.0 0.0" size="1 6 10" brush="MOD/vox/wall/stones_old_trim_01.vox" object="grout_x11"/>
+						</group>
+					</voxbox>
+				</compound>
+				<group name="wall" pos="-17.6 0.0 0.6" rot="0.0 0.0 0.0">
+					<compound pos="-7.7 -6.7 0.3" rot="0.0 0.0 0.0">
+						<voxbox name="castle wall" pos="7.7 -3.8 -0.3" rot="0.0 -180.0 0.0" size="113 114 7" brush="MOD/vox/wall/stones_old_big_extruded.vox" object="wall_castle_x7" offset="143 16"/>
+					</compound>
+					<group name="wall" pos="-11.3 0.0 0.0" rot="0.0 -16.89 0.0">
+						<compound pos="-7.7 -6.7 0.3" rot="0.0 0.0 0.0">
+							<voxbox name="castle wall" pos="7.7 -3.8 -0.3" rot="-0.1 173.0 0.0" size="82 120 7" brush="MOD/vox/wall/stones_old_big_extruded.vox" object="wall_castle_x7" offset="256 16">
+								<voxbox name="top" pos="-0.1 11.9 -0.2" rot="0.0 0.0 0.0" size="59 6 11" brush="MOD/vox/wall/stones_old_trim_01.vox" object="stone_trim_x11" offset="39"/>
+								<group name="end stone" pos="6.7 11.9 0.40001">
+									<voxbox name="top" pos="-0.8 0.0 -0.6" rot="0.0 0.0 0.0" size="17 6 11" brush="MOD/vox/wall/stones_old_trim_01.vox" object="stone_trim_x11" offset="39"/>
+									<voxbox name="grout" pos="-0.9 0.0 -0.5" rot="0.0 0.0 0.0" size="1 6 10" brush="MOD/vox/wall/stones_old_trim_01.vox" object="grout_x11"/>
+								</group>
+							</voxbox>
+						</compound>
+					</group>
+				</group>
+			</group>
+			<group name="wall" pos="14.26985 10.5 -7.54473" rot="0.0 132.0 0.0">
+				<compound pos="-7.7 -6.7 0.3" rot="0.0 0.0 0.0">
+					<voxbox name="castle wall" pos="7.7 -3.8 -0.3" rot="0.0 -180.0 0.0" size="83 120 7" brush="MOD/vox/wall/stones_old_big_extruded.vox" object="wall_castle_x7" offset="82 16">
+						<voxbox name="top" pos="-0.1 11.9 -0.2" rot="0.0 0.0 0.0" size="66 6 11" brush="MOD/vox/wall/stones_old_trim_01.vox" object="stone_trim_x11" offset="39">
+							<voxbox name="grout" pos="-0.52184 0.0 0.41173" rot="0.0 11.0 0.0" size="6 6 7" brush="MOD/vox/wall/stones_old_trim_01.vox" object="grout_x11"/>
+						</voxbox>
+						<group name="end stone" pos="7.4 11.9 0.40001">
+							<voxbox name="top" pos="-0.8 0.0 -0.6" rot="0.0 0.0 0.0" size="14 6 11" brush="MOD/vox/wall/stones_old_trim_01.vox" object="stone_trim_x11" offset="39"/>
+							<voxbox name="grout" pos="-0.9 0.0 -0.5" rot="0.0 0.0 0.0" size="1 6 10" brush="MOD/vox/wall/stones_old_trim_01.vox" object="grout_x11"/>
+						</group>
+					</voxbox>
+				</compound>
+			</group>
+			<group name="wall" pos="19.82365 10.5 -1.37664" rot="0.0 104.0 0.0">
+				<compound pos="-7.7 -6.7 0.3" rot="0.0 0.0 0.0">
+					<voxbox name="castle wall" pos="4.3 5.2 -0.3" rot="0.0 -180.0 0.0" size="56 30 7" brush="MOD/vox/wall/stones_old_big_extruded.vox" object="wall_castle_x7" offset="199 106"/>
+					<voxbox name="castle wall" pos="7.7 -3.8 -0.3" rot="0.0 -180.0 0.0" size="34 120 7" brush="MOD/vox/wall/stones_old_big_extruded.vox" object="wall_castle_x7" offset="165 16">
+						<voxbox name="top" pos="0.3 11.9 -0.2" rot="0.0 0.0 0.0" size="69 6 11" brush="MOD/vox/wall/stones_old_trim_01.vox" object="stone_trim_x11" offset="39">
+							<voxbox name="grout" pos="-0.67494 0.0 0.31993" rot="0.0 13.0 0.0" size="7 6 7" brush="MOD/vox/wall/stones_old_trim_01.vox" object="grout_x11"/>
+						</voxbox>
+						<group name="end stone" pos="8.1 11.9 0.40001">
+							<voxbox name="top" pos="-0.8 0.0 -0.6" rot="0.0 0.0 0.0" size="17 6 11" brush="MOD/vox/wall/stones_old_trim_01.vox" object="stone_trim_x11" offset="39"/>
+							<voxbox name="grout" pos="-0.9 0.0 -0.5" rot="0.0 0.0 0.0" size="1 6 10" brush="MOD/vox/wall/stones_old_trim_01.vox" object="grout_x11"/>
+						</group>
+					</voxbox>
+				</compound>
+			</group>
+			<group name="wall" pos="22.00093 10.5 7.35602" rot="0.0 63.0 0.0">
+				<compound pos="-7.7 -6.7 0.3" rot="0.0 0.0 0.0">
+					<voxbox name="castle wall" pos="7.7 5.2 -0.3" rot="0.0 180.0 0.0" size="38 30 7" brush="MOD/vox/wall/stones_old_big_extruded.vox" object="wall_castle_x7" offset="255 106">
+						<voxbox name="top" pos="-0.1 2.9 -0.2" rot="0.0 0.0 0.0" size="25 6 11" brush="MOD/vox/wall/stones_old_trim_01.vox" object="stone_trim_x11" offset="39"/>
+					</voxbox>
+				</compound>
+			</group>
+		</group>
+	</group>
+</prefab>
+

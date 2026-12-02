@@ -1,0 +1,8 @@
+<prefab version="0.7.0">
+	<group id_="1990384256" open_="true" name="instance=MOD/assets/prefab/lamp_decor_blue.xml" pos="8.2 0.1 21.0" rot="0.0 90.0 0.0">
+		<vox id_="1629652096" open_="true" pos="0.2 0.6 0.0" rot="0.0 90.0 0.0" file="MOD/assets/vox/lamp_decor_blue.vox">
+			<light id_="1447123200" pos="0.05 1.55 0.05" color="0.93 0.77 0.7" scale="0.25" size="-.2" reach="5" unshadowed=".5" fogscale="0.1"/>
+		</vox>
+	</group>
+</prefab>
+

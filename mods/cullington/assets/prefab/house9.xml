@@ -1,0 +1,306 @@
+<prefab version="0.7.2">
+	<group id_="1501390336" open_="true" name="instance=LEVEL/prefab/house9.xml" pos="26.9 4.1 4.0" rot="0.0 -90.0 0.0">
+		<voxscript id_="1212948736" pos="-8.8 0.0 -4.8" rot="0.0 0.0 0.0" file="bfoundation.lua">
+			<parameters floor="floor/hardwood.vox" size="173 5 118"/>
+		</voxscript>
+		<group id_="1345863936" open_="true" pos="8.0 5.0 3.9" rot="0.0 0.0 0.0">
+			<voxagon id_="1759421312" pos="-16.6 0.7 -8.2" rot="-90.0 -90.0 0.0" brush="outerwall/brick.vox" axis="x" extrude="170">
+				<vertex pos="-0.2 -0.2"/>
+				<vertex pos="-0.6 -0.2"/>
+				<vertex pos="-0.6 -0.4"/>
+				<vertex pos="-0.4 -0.4"/>
+				<vertex pos="-0.45 -0.7"/>
+				<vertex pos="-0.3 -0.7"/>
+				<vertex pos="-0.3 -1.0"/>
+				<vertex pos="0.0 -1.0"/>
+				<vertex pos="0.0 -0.2"/>
+			</voxagon>
+			<voxagon id_="551125888" pos="0.0 0.7 -8.5" rot="-90.0 -180.0 0.0" brush="outerwall/brick.vox" axis="x" extrude="116">
+				<vertex pos="-0.2 -0.2"/>
+				<vertex pos="-0.6 -0.2"/>
+				<vertex pos="-0.6 -0.4"/>
+				<vertex pos="-0.4 -0.4"/>
+				<vertex pos="-0.45 -0.7"/>
+				<vertex pos="-0.3 -0.7"/>
+				<vertex pos="-0.3 -1.0"/>
+				<vertex pos="0.0 -1.0"/>
+				<vertex pos="0.0 -0.2"/>
+			</voxagon>
+			<voxagon id_="2039277056" pos="0.4 0.7 2.6" rot="-90.0 90.0 0.0" brush="outerwall/brick.vox" axis="x" extrude="170">
+				<vertex pos="-0.2 -0.2"/>
+				<vertex pos="-0.6 -0.2"/>
+				<vertex pos="-0.6 -0.4"/>
+				<vertex pos="-0.4 -0.4"/>
+				<vertex pos="-0.45 -0.7"/>
+				<vertex pos="-0.3 -0.7"/>
+				<vertex pos="-0.3 -1.0"/>
+				<vertex pos="0.0 -1.0"/>
+				<vertex pos="0.0 -0.2"/>
+			</voxagon>
+			<voxagon id_="440035552" pos="-16.2 0.7 3.0" rot="-90.0 0.0 0.0" brush="outerwall/brick.vox" axis="x" extrude="116">
+				<vertex pos="-0.2 -0.2"/>
+				<vertex pos="-0.6 -0.2"/>
+				<vertex pos="-0.6 -0.4"/>
+				<vertex pos="-0.4 -0.4"/>
+				<vertex pos="-0.45 -0.7"/>
+				<vertex pos="-0.3 -0.7"/>
+				<vertex pos="-0.3 -1.0"/>
+				<vertex pos="0.0 -1.0"/>
+				<vertex pos="0.0 -0.2"/>
+			</voxagon>
+		</group>
+		<group id_="1909245696" open_="true" pos="8.0 8.8 3.9" rot="0.0 0.0 0.0">
+			<voxagon id_="1349337472" pos="-16.6 0.7 -8.2" rot="-90.0 -90.0 0.0" brush="outerwall/brick.vox" axis="x" extrude="170">
+				<vertex pos="-0.2 -0.2"/>
+				<vertex pos="-0.6 -0.2"/>
+				<vertex pos="-0.6 -0.4"/>
+				<vertex pos="-0.4 -0.4"/>
+				<vertex pos="-0.45 -0.7"/>
+				<vertex pos="-0.3 -0.7"/>
+				<vertex pos="-0.3 -1.0"/>
+				<vertex pos="0.0 -1.0"/>
+				<vertex pos="0.0 -0.2"/>
+			</voxagon>
+			<voxagon id_="234698736" pos="0.0 0.7 -8.5" rot="-90.0 -180.0 0.0" brush="outerwall/brick.vox" offset="4" axis="x" extrude="116">
+				<vertex pos="-0.2 -0.2"/>
+				<vertex pos="-0.6 -0.2"/>
+				<vertex pos="-0.6 -0.4"/>
+				<vertex pos="-0.4 -0.4"/>
+				<vertex pos="-0.45 -0.7"/>
+				<vertex pos="-0.3 -0.7"/>
+				<vertex pos="-0.3 -1.0"/>
+				<vertex pos="0.0 -1.0"/>
+				<vertex pos="0.0 -0.2"/>
+			</voxagon>
+			<voxagon id_="1822274176" pos="0.4 0.7 2.6" rot="-90.0 90.0 0.0" brush="outerwall/brick.vox" axis="x" extrude="170">
+				<vertex pos="-0.2 -0.2"/>
+				<vertex pos="-0.6 -0.2"/>
+				<vertex pos="-0.6 -0.4"/>
+				<vertex pos="-0.4 -0.4"/>
+				<vertex pos="-0.45 -0.7"/>
+				<vertex pos="-0.3 -0.7"/>
+				<vertex pos="-0.3 -1.0"/>
+				<vertex pos="0.0 -1.0"/>
+				<vertex pos="0.0 -0.2"/>
+			</voxagon>
+			<voxagon id_="1606254336" pos="-16.2 0.7 3.0" rot="-90.0 0.0 0.0" brush="outerwall/brick.vox" axis="x" extrude="116">
+				<vertex pos="-0.2 -0.2"/>
+				<vertex pos="-0.6 -0.2"/>
+				<vertex pos="-0.6 -0.4"/>
+				<vertex pos="-0.4 -0.4"/>
+				<vertex pos="-0.45 -0.7"/>
+				<vertex pos="-0.3 -0.7"/>
+				<vertex pos="-0.3 -1.0"/>
+				<vertex pos="0.0 -1.0"/>
+				<vertex pos="0.0 -0.2"/>
+			</voxagon>
+		</group>
+		<voxscript id_="702719872" pos="-8.5 0.5 -4.6" file="bwalls.lua">
+			<parameters outside="outerwall/plaster_cracked_yellow.vox" inside="innerwall/plaster_white.vox" size="168 50 114"/>
+		</voxscript>
+		<voxscript id_="120069280" pos="-8.5 5.5 -4.6" file="bwalls.lua">
+			<parameters inside="innerwall/plaster_white.vox" size="168 41 114"/>
+		</voxscript>
+		<instance id_="765638272" pos="-2.5 0.6 6.7" rot="0.0 0.0 0.0" file="door/outer_metal_regular_locked.xml"/>
+		<group id_="196947696" open_="true" name="walls" pos="-1.2 0.5 1.6">
+			<compound id_="1223172992" open_="true" pos="0.1 0.0 0.0">
+				<voxbox id_="1086784256" pos="-0.0 0.0 -5.7" rot="0.0 -90.0 0.0" size="104 43 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="1912784896" pos="0.2 -0.0 -5.7" rot="0.0 -90.0 0.0" size="104 43 2" brush="innerwall/wood_framework.vox"/>
+				<voxbox id_="1593277440" pos="0.3 -0.0 -5.7" rot="0.0 -90.0 0.0" size="104 43 1" brush="innerwall/plaster_white.vox"/>
+			</compound>
+			<compound id_="1956369024" open_="true" pos="-2.2 0.0 0.0" rot="0.0 90.0 0.0">
+				<voxbox id_="1121586048" pos="-0.1 0.0 -4.6" rot="0.0 -90.0 0.0" size="68 43 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="2089349632" pos="0.1 0.0 -4.6" rot="0.0 -90.0 0.0" size="68 43 2" brush="innerwall/wood_framework.vox"/>
+				<voxbox id_="745058688" pos="0.2 0.0 -4.6" rot="0.0 -90.0 0.0" size="68 43 1" brush="innerwall/plaster_white.vox"/>
+			</compound>
+			<compound id_="1736089088" open_="true" pos="4.6 0.0 0.6" rot="0.0 90.0 0.0">
+				<voxbox id_="1910425472" pos="-0.1 0.0 -4.2" rot="0.0 -90.0 0.0" size="86 43 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="215757680" pos="0.1 0.0 -4.2" rot="0.0 -90.0 0.0" size="86 43 2" brush="innerwall/wood_framework.vox"/>
+				<voxbox id_="109713960" pos="0.2 0.0 -4.2" rot="0.0 -90.0 0.0" size="86 43 1" brush="innerwall/plaster_white.vox"/>
+			</compound>
+			<voxbox id_="233781184" pos="-6.8 4.4 -5.7" size="158 6 104" brush="floor/wood_planks_beams.vox"/>
+			<voxbox id_="1562342528" pos="-6.8 4.3 -5.7" size="158 1 104" brush="innerwall/plaster_white.vox"/>
+			<voxbox id_="700098304" pos="-6.8 4.3 0.9" rot="0.0 0.0 0.0" size="15 7 38" brush="hole.vox"/>
+		</group>
+		<vox id_="929750464" pos="-6.4 3.4 -6.0" rot="0.0 90.0 0.0" file="LEVEL/vox/tabac.vox" object="tabac"/>
+		<group id_="690791616" open_="true" name="big windows" pos="5.5 1.0 -1.7">
+			<group id_="157361536" open_="true" pos="-0.1 0.1 -0.1" rot="0.0 0.0 0.0">
+				<voxbox id_="1644398592" pos="-2.5 2.7 -3.0" size="54 2 5" brush="outerwall/brick.vox"/>
+				<voxbox id_="1599110400" pos="-2.5 0.0 -3.0" size="54 2 5" brush="outerwall/brick.vox"/>
+				<voxbox id_="956949568" pos="3.1 0.0 -3.0" rot="0.0 -90.0 0.0" size="55 2 5" brush="outerwall/brick.vox" offset="1"/>
+				<voxbox id_="1097729408" pos="3.1 2.7 -3.0" rot="0.0 -90.0 0.0" size="55 2 5" brush="outerwall/brick.vox" offset="1"/>
+				<voxbox id_="138354944" pos="3.1 0.0 2.5" rot="0.0 -90.0 0.0" size="5 29 5" brush="outerwall/brick.vox" offset="1"/>
+				<voxbox id_="1908262656" pos="-3.0 0.0 -3.0" rot="0.0 0.0 0.0" size="5 29 5" brush="outerwall/brick.vox" offset="1"/>
+			</group>
+			<voxbox id_="563840640" pos="2.3 0.4 -2.9" rot="0.0 0.0 0.0" size="5 23 52" brush="hole"/>
+			<voxbox id_="1660521472" pos="-2.5 0.4 -2.9" rot="0.0 0.0 0.0" size="53 23 5" brush="hole"/>
+			<voxbox id_="443509184" open_="true" pos="2.4 0.3 -2.9" rot="0.0 0.0 0.0" size="4 25 53" material="wood" color="0.32 0.19 0.06">
+				<voxbox id_="1850521856" pos="0.0 0.1 0.4" rot="0.0 0.0 0.0" size="4 23 48" brush="hole"/>
+			</voxbox>
+			<voxbox id_="1889256064" open_="true" pos="2.8 0.3 -2.9" rot="0.0 -90.0 0.0" size="4 25 54" material="wood" color="0.32 0.19 0.06">
+				<voxbox id_="87233744" pos="0.0 0.1 0.4" rot="0.0 0.0 0.0" size="4 23 49" brush="hole"/>
+			</voxbox>
+			<voxbox id_="1967904000" open_="true" pos="2.4 0.4 -2.8" rot="0.0 -90.0 0.0" size="1 23 48" brush="LEVEL/brush/glass.vox">
+				<vox id_="1511417984" pos="0.1 1.1 2.3" rot="90.0 -90.0 0.0" file="LEVEL/vox/bar-glass-sign.vox" object="bar"/>
+			</voxbox>
+			<voxbox id_="276054464" open_="true" pos="2.6 0.4 -2.5" rot="0.0 0.0 0.0" size="1 23 48" brush="LEVEL/brush/glass.vox">
+				<vox id_="1934216448" pos="0.0 1.1 2.3" rot="90.0 90.0 0.0" file="LEVEL/vox/bar-glass-sign.vox" object="bar"/>
+			</voxbox>
+		</group>
+		<group id_="1550217600" open_="true" name="doors and windows" pos="-0.1 0.4 1.1">
+			<compound id_="1756603136" open_="true" pos="0.0 0.6 -5.5">
+				<vox id_="1838331520" pos="5.9 4.9 0.1" file="building/window/brick_clear.vox" object="1"/>
+				<vox id_="1494246400" pos="2.5 4.9 0.1" file="building/window/brick_clear.vox" object="1"/>
+				<vox id_="1641777024" pos="-2.6 4.9 0.1" file="building/window/brick_clear.vox" object="1"/>
+				<vox id_="32704460" pos="-6.0 4.9 0.1" file="building/window/brick_clear.vox" object="1"/>
+				<vox id_="1106446336" pos="-3.1 0.1 0.1" file="building/window/brick_clear.vox" object="3"/>
+			</compound>
+			<instance id_="830916096" pos="-6.5 0.2 -5.7" rot="0.0 -180.0 0.0" file="door/outer_wood_fansy_dark.xml"/>
+			<instance id_="730246656" pos="1.0 0.2 -5.7" rot="0.0 -180.0 0.0" file="door/outer_wood_fansy_dark.xml"/>
+			<vox id_="476082560" pos="-8.1 0.7 -3.6" rot="0.0 90.0 0.0" file="building/window/brick_clear.vox" object="4"/>
+			<vox id_="1615757568" pos="8.2 5.5 -3.2" rot="0.0 90.0 0.0" file="building/window/brick_clear.vox" object="1"/>
+			<vox id_="1937362432" pos="8.2 5.5 2.7" rot="0.0 90.0 0.0" file="building/window/brick_clear.vox" object="2"/>
+			<compound id_="28837600" open_="true" pos="0.0 5.5 5.4">
+				<vox id_="421160032" pos="5.9 0.0 0.1" file="building/window/brick_clear.vox" object="1"/>
+				<vox id_="819249984" pos="2.5 0.0 0.1" file="building/window/brick_clear.vox" object="1"/>
+				<vox id_="812302784" pos="-2.6 0.0 0.1" file="building/window/brick_clear.vox" object="1"/>
+				<vox id_="646486528" pos="-6.0 0.0 0.1" file="building/window/brick_clear.vox" object="1"/>
+			</compound>
+			<instance id_="1198726656" pos="1.8 0.2 5.6" rot="0.0 0.0 0.0" file="door/outer_wood_double.xml"/>
+			<instance id_="613716544" pos="-2.9 0.1 0.6" rot="0.0 90.0 0.0" file="door/inner_wood_regular_left.xml"/>
+			<instance id_="1973671552" pos="0.7 0.1 1.2" rot="0.0 90.0 0.0" file="door/inner_wood_regular_left.xml"/>
+		</group>
+		<vox id_="644454848" pos="-0.1 7.8 -5.1" rot="0.0 180.0 0.0" file="prop/industrial/powerlinetower.vox" object="house_connectors_small"/>
+		<group id_="747942464" open_="true" name="bar" pos="5.0 0.0 -23.3" prop0="texture=4">
+			<vox id_="798867072" pos="-1.8 2.2 25.0" rot="0.0 -180.0 0.0" file="LEVEL/vox/barset.vox" object="shelf_25"/>
+			<vox id_="330518208" pos="1.20001 2.3 25.0" rot="0.0 -180.0 0.0" file="LEVEL/vox/barset.vox" object="shelf_15"/>
+			<vox id_="77468280" pos="-2.6 2.3 25.0" rot="0.0 0.0 0.0" prop="true" file="LEVEL/vox/barset.vox" object="bottle_1"/>
+			<vox id_="1665502464" pos="0.9 2.4 25.0" rot="0.0 0.0 0.0" prop="true" file="LEVEL/vox/barset.vox" object="bottle_1"/>
+			<vox id_="1481466112" pos="-5.40174 1.90004 23.07351" rot="-0.1 -26.6 -0.1" prop="true" file="LEVEL/vox/barset.vox" object="beer_1"/>
+			<vox id_="1064435136" pos="0.1 1.9 22.95" rot="0.0 24.0 0.0" prop="true" file="LEVEL/vox/barset.vox" object="beer_2"/>
+			<vox id_="2087055744" pos="-0.6 1.6 23.4" rot="0.0 180.0 0.0" prop="false" file="LEVEL/vox/barset.vox" object="beer_tap"/>
+			<vox id_="201142256" pos="-3.5 1.6 23.4" rot="0.0 180.0 0.0" prop="false" file="LEVEL/vox/barset.vox" object="beer_tap"/>
+			<vox id_="1539665664" pos="-4.4 1.6 23.4" rot="0.0 180.0 0.0" prop="false" file="LEVEL/vox/barset.vox" object="beer_tap"/>
+			<vox id_="680895040" pos="-5.9 2.3 25.3" rot="0.0 0.0 0.0" prop="true" file="LEVEL/vox/barset.vox" object="bottle_2"/>
+			<vox id_="1201806976" pos="-1.6 2.3 25.0" rot="0.0 0.0 0.0" prop="true" file="LEVEL/vox/barset.vox" object="bottle_3"/>
+			<vox id_="1815195904" pos="-1.1 2.3 25.0" rot="0.0 0.0 0.0" prop="true" file="LEVEL/vox/barset.vox" object="bottle_4"/>
+			<vox id_="47778660" open_="true" pos="-1.4 0.5 24.9" rot="0.0 -180.0 0.0" file="LEVEL/vox/barset.vox" object="barcounter">
+				<voxbox id_="1420448384" name="hole" pos="2.2 0.0 -0.4" rot="0.0 0.0 0.0" size="21 11 7" brush="hole.vox"/>
+			</vox>
+			<vox id_="1435588096" pos="-2.2 0.5 22.4" rot="0.0 -180.0 0.0" file="LEVEL/vox/barset.vox" object="barstool"/>
+			<vox id_="1850456320" pos="-0.6 0.5 22.4" rot="0.0 -180.0 0.0" file="LEVEL/vox/barset.vox" object="barstool"/>
+			<vox id_="909367488" pos="-5.1 0.5 22.4" rot="0.0 -180.0 0.0" file="LEVEL/vox/barset.vox" object="barstool"/>
+			<vox id_="1883947264" pos="-3.7 0.5 22.4" rot="0.0 -180.0 0.0" file="LEVEL/vox/barset.vox" object="barstool"/>
+			<vox id_="1133383168" open_="true" pos="-1.5 0.5 23.2" rot="0.0 -180.0 0.0" file="LEVEL/vox/barset.vox" object="bar">
+				<voxbox id_="1528327296" name="hole" pos="-4.3 0.0 -0.5" size="13 14 10" brush="hole.vox"/>
+				<vox id_="843958592" pos="0.6 1.1 -1.8" rot="0.0 90.0 0.0" prop="true" file="LEVEL/vox/gas_station_assets.vox" object="cash_register"/>
+				<vox id_="1992088320" pos="2.6 -0.6 5.1" rot="0.0 270.0 0.0" prop="false" file="LEVEL/vox/stone_stairs.vox" object="stair_2_step"/>
+				<vox id_="1758765952" pos="10.1 -0.6 5.1" rot="0.0 270.0 0.0" prop="false" file="LEVEL/vox/stone_stairs.vox" object="stair_2_step"/>
+			</vox>
+			<vox id_="1007611968" pos="-1.1 0.3 20.7" rot="0.0 -90.0 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="903075648" pos="-0.9 0.3 19.7" rot="0.0 -82.0 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="835569472" pos="-1.70737 0.29998 20.20169" rot="0.0 89.5 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="large_table"/>
+			<vox id_="1668517376" pos="-2.2001 0.30048 19.99997" rot="-0.1 90.0 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="2038097408" pos="-2.21463 0.30006 20.7965" rot="0.0 90.3 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="594513344" pos="-1.90216 1.10022 20.8" rot="-0.1 14.0 -0.1" prop="true" file="LEVEL/vox/barset.vox" object="beer_1"/>
+			<vox id_="1995168640" pos="-3.0 1.9 23.0" rot="-0.1 -10.0 -0.1" prop="true" file="LEVEL/vox/barset.vox" object="beer_1"/>
+			<vox id_="1520003712" pos="-1.6022 1.1001 19.7" rot="-0.1 -30.0 -0.1" prop="true" file="LEVEL/vox/barset.vox" object="beer_2"/>
+			<vox id_="1785637248" pos="2.08218 0.5 21.02064" rot="0.0 -92.0 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="1571649152" pos="2.10661 0.5 20.02106" rot="0.0 -86.0 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="329731744" pos="1.48332 0.50006 20.36863" rot="0.0 88.9 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="large_table"/>
+			<vox id_="448621312" pos="0.88427 0.50004 20.08307" rot="0.0 88.2 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="1104611200" pos="0.83583 0.50036 21.01484" rot="-0.1 90.4 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="825083072" pos="1.21119 1.30062 19.9107" rot="-0.2 5.6 -0.4" prop="true" file="LEVEL/vox/barset.vox" object="beer_2"/>
+			<vox id_="1855896192" pos="0.8 0.5 27.5" rot="0.0 180.0 0.0" file="interior/kitchen1.vox"/>
+			<vox id_="556237952" pos="-0.2 0.5 26.1" rot="0.0 180.0 0.0" file="furniture/industrial.vox" object="cabinet"/>
+			<vox id_="1627816960" pos="-2.3 0.5 26.0" rot="0.0 180.0 0.0" file="furniture/industrial.vox" object="shelf"/>
+		</group>
+		<group id_="854444992" open_="true" name="tabac" pos="-4.0 0.5 0.1" rot="0.0 0.0 0.0">
+			<vox id_="1675071360" pos="2.7 0.0 -2.6" rot="0.0 180.0 0.0" file="LEVEL/vox/gas_station_assets.vox" object="sign_bluepop"/>
+			<compound id_="1448499584" open_="true" pos="-2.5 -0.1 0.9">
+				<vox id_="1018688192" pos="0.0 0.4 -0.0" rot="0.0 90.0 0.0" file="LEVEL/vox/gas_station_assets.vox" object="bread"/>
+				<vox id_="2144075520" pos="0.0 0.9 0.1" rot="0.0 270.0 0.0" file="LEVEL/vox/gas_station_assets.vox" object="bread"/>
+				<vox id_="1982978304" pos="0.0 1.9 -0.0" rot="0.0 90.0 0.0" file="LEVEL/vox/gas_station_assets.vox" object="softdrinks"/>
+				<vox id_="757445760" pos="0.0 0.1 0.1" rot="0.0 90.0 0.0" file="LEVEL/vox/gas_station_assets.vox" object="empty_store_shelf_low"/>
+			</compound>
+			<compound id_="1883095296" open_="true" pos="-3.7 -0.1 3.6">
+				<vox id_="1602911744" pos="0.0 0.9 0.0" rot="0.0 0.0 0.0" file="LEVEL/vox/gas_station_assets.vox" object="bread"/>
+				<vox id_="623219840" pos="0.0 0.1 -0.0" rot="0.0 0.0 0.0" file="LEVEL/vox/gas_station_assets.vox" object="empty_store_shelf_low"/>
+				<vox id_="1337212672" pos="0.0 1.9 -0.0" rot="0.0 180.0 0.0" file="LEVEL/vox/gas_station_assets.vox" object="bread"/>
+			</compound>
+			<vox id_="904845248" pos="2.4 0.0 0.1" rot="0.0 180.0 0.0" file="LEVEL/vox/gas_station_assets.vox" object="freezer_shelf_bluepop"/>
+			<compound id_="1110247552" open_="true" pos="-2.2 -0.1 2.0">
+				<vox id_="50531340" pos="0.0 1.4 0.1" rot="0.0 270.0 0.0" file="LEVEL/vox/gas_station_assets.vox" object="softdrinks"/>
+				<vox id_="1715640576" pos="0.1 0.1 0.0" rot="0.0 270.0 0.0" file="LEVEL/vox/gas_station_assets.vox" object="empty_store_shelf_low"/>
+			</compound>
+			<compound id_="1097467264" open_="true" pos="2.4 -0.1 3.2">
+				<vox id_="1280061696" pos="-0.0 0.4 -0.0" rot="0.0 180.0 0.0" file="LEVEL/vox/gas_station_assets.vox" object="softdrinks"/>
+				<vox id_="237385888" pos="0.1 0.1 0.0" rot="0.0 180.0 0.0" file="LEVEL/vox/gas_station_assets.vox" object="empty_store_shelf_low"/>
+				<vox id_="413098624" pos="0.1 1.4 -0.0" rot="0.0 180.0 0.0" file="LEVEL/vox/gas_station_assets.vox" object="bread"/>
+			</compound>
+			<vox id_="1301427840" pos="2.3 0.0 -3.1" rot="0.0 90.0 0.0" prop="true" file="LEVEL/vox/gas_station_assets.vox" object="bluepop_freezer"/>
+			<vox id_="1736416768" pos="-0.3 1.0 -0.4" rot="0.0 -90.0 0.0" prop="true" file="LEVEL/vox/gas_station_assets.vox" object="slushie_machine"/>
+			<vox id_="366237504" pos="-3.4 1.0 -1.9" rot="0.0 90.0 0.0" prop="true" file="LEVEL/vox/gas_station_assets.vox" object="more_stuff"/>
+			<vox id_="1797893248" pos="-1.5 1.0 -1.7" rot="0.0 90.0 0.0" prop="true" file="LEVEL/vox/gas_station_assets.vox" object="cash_register"/>
+			<vox id_="2012405760" pos="-1.8 0.0 -1.0" rot="0.0 90.0 0.0" file="LEVEL/vox/gas_station_assets.vox" object="store_counter"/>
+			<voxbox id_="1417171456" pos="0.2 0.0 4.7" rot="0.0 270.0 0.0" size="15 27 28" brush="stair/wood_simple_15.vox"/>
+			<voxbox id_="890819712" pos="-2.5 2.6 4.4" rot="0.0 270.0 0.0" size="18 1 15" brush="floor/wood_planks_nogaps.vox"/>
+			<voxbox id_="112335560" pos="-2.5 2.6 4.7" rot="0.0 180.0 0.0" size="15 23 28" brush="stair/wood_simple_15.vox"/>
+		</group>
+		<voxscript id_="1960891264" pos="8.5 9.3 -4.8" rot="0.0 -90.0 0.0" file="broof.lua">
+			<parameters inside="innerwall/plaster_white.vox" size="120 30 166"/>
+		</voxscript>
+		<group id_="366958464" open_="true" name="upstairs">
+			<vox id_="71438600" pos="6.5 5.5 2.6" rot="0.0 0.0 0.0" file="furniture/bedroom_ikea.vox" object="wardrobe"/>
+			<vox id_="1586788992" pos="4.9 5.5 4.7" rot="0.0 90.0 0.0" prop="true" file="furniture/bedroom_ikea.vox" object="bed"/>
+			<vox id_="1147015552" pos="7.5 5.5 0.6" rot="0.0 -90.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="large_display_unit"/>
+			<vox id_="818266880" pos="4.6 5.5 -3.6" rot="0.0 -90.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="chair_1"/>
+			<vox id_="940433472" pos="4.6 5.5 -2.8" rot="0.0 -100.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="chair_1"/>
+			<vox id_="352736288" pos="4.1 5.5 -3.1" rot="0.0 -90.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="large_table"/>
+			<vox id_="1211375872" pos="-3.9 6.0 -2.5" rot="0.0 0.0 0.0" prop="true" file="furniture/livingroom_cosy.vox" object="vase_1"/>
+			<vox id_="1492673536" pos="-2.1 5.5 3.9" rot="0.0 0.0 0.0" file="furniture/livingroom_cosy.vox" object="fireplace"/>
+			<vox id_="102963344" pos="-5.4 5.5 4.0" rot="0.0 0.0 0.0" prop="true" file="furniture/livingroom_cosy.vox" object="small_table"/>
+			<vox id_="363681472" pos="-4.0 5.5 -0.4" rot="0.0 0.0 0.0" prop="true" file="furniture/livingroom_cosy.vox" object="seat_cushion"/>
+			<vox id_="485913568" pos="-3.8 5.5 -2.4" rot="0.0 90.0 0.0" prop="true" file="furniture/livingroom_cosy.vox" object="table"/>
+			<vox id_="1260465280" pos="-4.9 5.5 5.2" rot="0.0 -170.0 0.0" prop="true" file="furniture/livingroom_cosy.vox" object="armchair"/>
+			<vox id_="1447909632" pos="-4.9 5.5 2.8" rot="0.0 150.0 0.0" prop="true" file="furniture/livingroom_cosy.vox" object="armchair"/>
+			<vox id_="1897448576" pos="-2.2 5.5 -2.2" rot="0.0 0.0 0.0" prop="true" file="furniture/livingroom_cosy.vox" object="couch"/>
+			<vox id_="1193942144" pos="-7.3 5.5 -2.4" rot="0.0 180.0 0.0" prop="true" file="furniture/livingroom_cosy.vox" object="couch"/>
+			<vox id_="1460689920" pos="-0.4 5.5 4.3" rot="0.0 0.0 0.0" file="interior/bathroom1.vox"/>
+			<vox id_="1425691648" pos="1.0 5.5 -2.1" rot="0.0 90.0 0.0" file="interior/kitchen1.vox"/>
+			<compound id_="1892270848" open_="true" pos="-1.2 5.5 0.6" rot="0.0 180.0 0.0">
+				<voxbox id_="1475895296" pos="-0.0 0.0 -5.7" rot="0.0 -90.0 0.0" size="104 43 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="1385384576" pos="0.2 -0.0 -5.7" rot="0.0 -90.0 0.0" size="104 43 2" brush="innerwall/wood_framework.vox"/>
+				<voxbox id_="1392135168" pos="0.3 -0.0 -5.7" rot="0.0 -90.0 0.0" size="104 43 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="313936608" pos="-0.2 0.0 -1.2" size="6 43 15" brush="hole.vox"/>
+			</compound>
+			<compound id_="288834784" open_="true" pos="3.5 5.5 1.9" rot="0.0 270.0 0.0">
+				<voxbox id_="418866144" pos="0.0 0.0 -4.29999" rot="0.0 -90.0 0.0" size="92 43 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="1093665920" pos="0.2 0.0 -4.29999" rot="0.0 -90.0 0.0" size="90 43 2" brush="innerwall/wood_framework.vox"/>
+				<voxbox id_="684630848" pos="0.3 0.0 -4.29999" rot="0.0 -90.0 0.0" size="90 43 1" brush="innerwall/plaster_white.vox"/>
+			</compound>
+			<compound id_="2097017856" open_="true" pos="3.5 5.5 1.6" rot="0.0 0.0 0.0">
+				<voxbox id_="440297728" pos="0.0 0.0 0.60001" rot="0.0 -90.0 0.0" size="41 43 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="456617184" pos="0.2 0.0 0.60001" rot="0.0 -90.0 0.0" size="41 43 2" brush="innerwall/wood_framework.vox"/>
+				<voxbox id_="2118252800" pos="0.3 0.0 0.60001" rot="0.0 -90.0 0.0" size="41 43 1" brush="innerwall/plaster_white.vox"/>
+			</compound>
+			<compound id_="1184635520" open_="true" pos="3.5 5.5 -0.0" rot="0.0 270.0 0.0">
+				<voxbox id_="231421744" pos="0.0 0.0 -0.39999" rot="0.0 -90.0 0.0" size="51 43 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="797294080" pos="0.0 0.0 -0.39999" rot="0.0 360.0 0.0" size="2 43 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="204681424" pos="0.2 0.0 -0.3" rot="0.0 -90.0 0.0" size="50 43 2" brush="innerwall/wood_framework.vox"/>
+				<voxbox id_="298141472" pos="0.3 0.0 -0.39999" rot="0.0 -90.0 0.0" size="53 43 1" brush="innerwall/plaster_white.vox"/>
+			</compound>
+			<instance id_="897701376" pos="2.0 5.5 2.0" rot="0.0 270.0 0.0" file="door/inner_wood_simple_white_6thick.xml"/>
+			<instance id_="2142174848" pos="4.7 5.5 2.0" rot="0.0 90.0 0.0" file="door/inner_wood_simple_white_6thick.xml"/>
+			<vox id_="1057684544" pos="3.7 5.5 -2.7" rot="0.0 110.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="chair_1"/>
+			<vox id_="1712101376" pos="3.62638 5.5 -3.45175" rot="0.0 80.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="chair_1"/>
+		</group>
+		<instance id_="1727634432" pos="3.4 9.0 -2.0" rot="0.0 0.0 0.0" file="LEVEL/prefab/standard_globe_roof_lamp.xml"/>
+		<instance id_="969139968" pos="-5.0 9.0 0.5" rot="0.0 0.0 0.0" file="LEVEL/prefab/standard_globe_roof_lamp.xml"/>
+		<instance id_="1445877888" pos="5.8 9.0 3.9" rot="0.0 0.0 0.0" file="LEVEL/prefab/standard_globe_roof_lamp.xml"/>
+		<instance id_="623219840" pos="3.4 4.8 -1.0" rot="0.0 0.0 0.0" file="LEVEL/prefab/standard_globe_roof_lamp.xml"/>
+		<instance id_="1821356544" pos="-5.0 4.8 -1.5" rot="0.0 0.0 0.0" file="LEVEL/prefab/standard_globe_roof_lamp.xml"/>
+		<instance id_="1989859968" pos="4.7 4.8 4.2" rot="0.0 0.0 0.0" file="LEVEL/prefab/standard_globe_roof_lamp.xml"/>
+	</group>
+</prefab>
+

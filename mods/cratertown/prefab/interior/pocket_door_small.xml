@@ -1,0 +1,20 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/interior/pocket_door_small.xml" pos="1.9 0.1 6.8" rot="0.0 90.0 0.0">
+		<group name="Frame" pos="0.0 -0.1 0.0" rot="0 180 0">
+			<voxbox name="Filler" pos="-0.9 -0.2 0.1" size="18 31 2" offset="-0.0 0.0 3.0" color="0.76 0.76 0.76"/>
+			<vox pos="0.0 -0.1 0.0" rot="0.0 0.0 0.0" file="MOD/vox/furniture/mayor/small-pocket-door.vox" object="frame_front"/>
+			<vox pos="0.0 -0.1 0.4" rot="0.0 0.0 0.0" file="MOD/vox/furniture/mayor/small-pocket-door.vox" object="frame_front" mirrory="true" mirrorz="false"/>
+		</group>
+		<script pos="-0.6 0.0 -0.4" rot="0.0 0.0 0.0" file="MOD/script/doors.lua">
+			<voxbox name="hole" pos="1.2 0.0 0.6" rot="0.0 180.0 0.0" size="12 25 6" brush="BUILT-IN/brush/hole.vox" offset="3.0 1.0 0.0"/>
+			<voxbox name="hole" pos="1.3 -0.1 0.3" rot="0.0 180.0 0.0" size="28 27 1" brush="BUILT-IN/brush/hole.vox" offset="4.0 0.0 -0.0"/>
+			<voxscript pos="1.3 -0.1 0.3" rot="0.0 -180.0 0.0" prop="true" file="MOD/voxscript/window.lua">
+				<parameters size="14 27 1" frameColor=".7 .7 .7" frameThickness="1"/>
+			</voxscript>
+			<joint tags="motor" pos="0.6 2.6 0.25" rot="0.0 -90.0 0.0" type="prismatic" limits="0 1.4"/>
+			<joint tags="motor" pos="0.6 -0.1 0.25" rot="0.0 -90.0 0.0" type="prismatic" limits="0 1.4"/>
+			<trigger tags="open" pos="0.7 0.0 0.0" type="box" size="6 3 6"/>
+		</script>
+	</group>
+</prefab>
+

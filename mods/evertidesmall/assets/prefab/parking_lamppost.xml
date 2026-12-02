@@ -1,0 +1,11 @@
+<scene id_="780188160" version="2">
+	<body id_="636983232" open_="true" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<vox id_="1055587264" open_="true" pos="0.00001 0.00002 0.09999" rot="0.0 0.0 0.0" file="lamp/lamppost1.vox">
+			<light id_="1135414912" pos="-0.05 3.55 -0.15" rot="0.0 0.0 0.0" color="1 .8 .6" scale="8" unshadowed="0.3"/>
+		</vox>
+	</body>
+	<layers>
+		<layer name="removed" visible="false"/>
+	</layers>
+</scene>
+

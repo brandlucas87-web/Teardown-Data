@@ -1,0 +1,11 @@
+<group id_="37161180" open_="true" name="instance=MOD/assets/prefab/neon_sign_yellow.xml" pos="0.91 -4.4 1.76" rot="0.0 0.0 0.0">
+	<compound id_="694330752" open_="true" pos="0.1 0.0 0.0">
+		<vox id_="1120733952" open_="true" pos="-0.07377 0.1 -0.04223" rot="0.0 0.0 0.0" density="-1" prop="false" file="MOD/assets/vox/neon_sign.vox" object="frame">
+			<voxbox id_="1112410368" open_="true" pos="-0.5 0.2 0.0" rot="0.0 90.0 0.0" size="1 35 10" material="glass" color="0.2 0.19 0.03" pbr="0 0 0 16">
+				<voxbox id_="2008145664" pos="-0.0 0.1 0.2" size="1 29 6" brush="hole"/>
+			</voxbox>
+		</vox>
+		<light id_="27788960" pos="-0.07377 0.3 -0.04223" rot="0.0 90.0 0.0" color="0.96 0.93 0.41" scale=".2"/>
+	</compound>
+</group>
+

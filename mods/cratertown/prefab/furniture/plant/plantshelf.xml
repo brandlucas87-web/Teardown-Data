@@ -1,0 +1,10 @@
+<prefab version="1.2.0">
+	<group pos="-2.9 0.3 -20.7">
+		<vox pos="0.0 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/furniture/plant/plantshelf.vox">
+			<light pos="0.0 3.8 -0.1" rot="90.0 0.0 0.0" type="area" scale="3" size="4.6 .2" fogscale=".1"/>
+			<light pos="0.0 2.6 -0.1" rot="90.0 0.0 0.0" type="area" scale="3" size="4.6 .2" fogscale=".1"/>
+			<light pos="0.0 1.4 -0.1" rot="90.0 0.0 0.0" type="area" scale="3" size="4.6 .2" fogscale=".1"/>
+		</vox>
+	</group>
+</prefab>
+

@@ -1,0 +1,102 @@
+<prefab version="1.2.0">
+	<group name="instance=MOD/prefab/temp_prefabs/platform_1.5.xml" pos="-107.2 2.4 59.5" rot="0.0 0.0 0.0">
+		<group name="platform 1.5" pos="-1.6 3.2 -7.9">
+			<voxagon pos="7.8 2.2 -7.9" rot="0.0 0.0 0.0" brush="MOD/vox/cobblewall03.vox" extrude="-4" color="0.88 0.88 0.88">
+				<vertex pos="-9.6 11.8"/>
+				<vertex pos="-11.8 13.4"/>
+				<vertex pos="-18.9 13.4"/>
+				<vertex pos="-19.9 8.4"/>
+				<vertex pos="-21.1 7.9"/>
+				<vertex pos="-27.0 9.1"/>
+				<vertex pos="-27.8 4.9"/>
+				<vertex pos="-26.1 4.5"/>
+				<vertex pos="-21.4 3.4"/>
+				<vertex pos="-15.0 6.3"/>
+				<vertex pos="-11.9 5.9"/>
+				<vertex pos="-9.6 4.4"/>
+				<vertex pos="-5.8 8.2"/>
+			</voxagon>
+			<group pos="-5.2 7.4 80.3" layer="palette-platform">
+				<voxagon pos="-0.2 1.0 -0.2" rot="0.0 0.0 0.0" brush="MOD/vox/cobblewall03.vox" extrude="-10" color="0.88 0.88 0.88">
+					<vertex pos="1.9 1.9"/>
+					<vertex pos="-1.5 1.9"/>
+					<vertex pos="-1.5 -1.5"/>
+					<vertex pos="1.9 -1.5"/>
+				</voxagon>
+			</group>
+			<group name="mainland bridge" pos="22.6 5.0 -57.3" rot="0.0 0.0 0.0">
+				<voxbox pos="-5.2 0.8 -9.0" rot="0.0 0.0 0.0" size="111 2 193" brush="MOD/vox/ground/paving_irregular_grey_01.vox" object="paving_extruded" offset="-15 0 -39"/>
+				<voxbox pos="-5.2 0.3 -9.0" rot="0.0 0.0 0.0" size="111 5 189" brush="MOD/brush/floor/planks_beams_aged.vox" offset="-2"/>
+				<group name="east railing" pos="5.9 0.6 8.1">
+					<voxbox pos="-0.2 0.5 1.5" rot="0.0 90.0 0.0" size="185 9 4" brush="MOD/vox/building/wooden_plank.vox"/>
+					<voxbox pos="-0.2 0.0 1.5" rot="0.0 90.0 0.0" size="185 9 4" brush="MOD/vox/building/wooden_plank.vox"/>
+				</group>
+				<group name="west railing" pos="-5.2 0.6 -7.2" rot="0 180">
+					<voxbox pos="-0.2 0.5 1.7" rot="0.0 90.0 0.0" size="187 9 4" brush="MOD/vox/building/wooden_plank.vox"/>
+					<voxbox pos="-0.2 0.0 1.7" rot="0.0 90.0 0.0" size="187 9 4" brush="MOD/vox/building/wooden_plank.vox"/>
+				</group>
+			</group>
+			<voxagon pos="-11.4 2.2 4.3" rot="2.1 -0.5 17.0" brush="MOD/vox/cobblewall03.vox" extrude="-10" color="0.88 0.88 0.88">
+				<vertex pos="-0.47129 -3.7"/>
+				<vertex pos="0.2 0.6"/>
+				<vertex pos="0.3 1.0"/>
+				<vertex pos="-0.3 1.1"/>
+				<vertex pos="-0.9 1.1"/>
+				<vertex pos="-6.9 3.3"/>
+				<vertex pos="-8.4 0.8"/>
+				<vertex pos="-12.07129 3.0"/>
+				<vertex pos="-13.87129 0.6"/>
+				<vertex pos="-14.7 -0.2"/>
+				<vertex pos="-7.3 -2.8"/>
+				<vertex pos="-7.5 -3.3"/>
+				<vertex pos="-1.87129 -4.2"/>
+			</voxagon>
+			<group name="wide stairs" pos="0.4 1.5 -1.7" rot="0.0 135.0 0.0" layer="-hide_citywalls">
+				<compound pos="0.0 0.0 4.7">
+					<voxbox pos="-2.7 0.3 -5.1" rot="0.0 0.0 0.0" size="54 7 11" brush="MOD/vox/cobblewall03.vox"/>
+					<voxbox pos="-2.7 0.3 -4.5" rot="0.0 0.0 0.0" size="54 10 11" brush="MOD/vox/cobblewall03.vox"/>
+					<voxbox pos="-2.7 0.6 -3.9" rot="0.0 0.0 0.0" size="54 10 11" brush="MOD/vox/cobblewall03.vox"/>
+					<voxbox pos="-2.7 0.9 -3.29999" rot="0.0 0.0 0.0" size="54 10 11" brush="MOD/vox/cobblewall03.vox"/>
+				</compound>
+			</group>
+			<group name="wide stairs" pos="1.7 2.9 -38.6" rot="0.0 -144.0 0.0" layer="-hide_citywalls">
+				<compound pos="-5.56461 1.8 1.0914" rot="0.0 -90.0 0.0">
+					<voxbox pos="-2.7 0.0 -5.1" rot="0.0 0.0 0.0" size="31 10 11" brush="MOD/vox/cobblewall03.vox"/>
+					<voxbox pos="-2.7 -0.3 -5.7" rot="0.0 0.0 0.0" size="31 10 11" brush="MOD/vox/cobblewall03.vox" offset="3 -6"/>
+					<voxbox pos="-2.7 -0.6 -6.3" rot="0.0 0.0 0.0" size="32 10 11" brush="MOD/vox/cobblewall03.vox" offset="-9"/>
+					<voxbox pos="-2.7 -0.9 -6.9" rot="0.0 0.0 0.0" size="32 10 11" brush="MOD/vox/cobblewall03.vox" offset="-3 4"/>
+					<voxbox pos="-2.7 -1.2 -7.5" rot="0.0 0.0 0.0" size="32 10 11" brush="MOD/vox/cobblewall03.vox" offset="5 2"/>
+					<voxbox pos="-2.7 -1.5 -8.1" rot="0.0 0.0 0.0" size="32 10 11" brush="MOD/vox/cobblewall03.vox" offset="-3"/>
+					<voxbox pos="-2.7 -1.8 -8.7" rot="0.0 0.0 0.0" size="32 10 11" brush="MOD/vox/cobblewall03.vox" offset="3"/>
+					<voxbox pos="-2.7 -2.1 -9.3" rot="0.0 0.0 0.0" size="32 10 11" brush="MOD/vox/cobblewall03.vox"/>
+				</compound>
+			</group>
+		</group>
+		<group name="wide stairs" pos="-15.3 4.5 -35.9" rot="0.0 85.0 0.0" layer="-hide_citywalls">
+			<compound pos="0.0 0.0 4.7">
+				<voxbox pos="-2.7 0.0 -5.1" rot="0.0 0.0 0.0" size="42 10 11" brush="MOD/vox/cobblewall03.vox"/>
+				<voxbox pos="-2.7 -0.3 -5.7" rot="0.0 0.0 0.0" size="42 10 11" brush="MOD/vox/cobblewall03.vox"/>
+				<voxbox pos="-2.70001 -0.6 -9.1" rot="0.0 0.0 0.0" size="42 10 39" brush="MOD/vox/cobblewall03.vox"/>
+				<voxbox pos="-2.7 0.3 -4.5" rot="0.0 0.0 0.0" size="42 10 11" brush="MOD/vox/cobblewall03.vox"/>
+				<voxbox pos="-2.7 0.6 -3.9" rot="0.0 0.0 0.0" size="42 10 11" brush="MOD/vox/cobblewall03.vox"/>
+				<voxbox pos="-2.7 0.9 -3.29999" rot="0.0 0.0 0.0" size="42 10 11" brush="MOD/vox/cobblewall03.vox"/>
+			</compound>
+			<compound pos="-1.2 -1.8 -2.0" rot="0.0 -90.0 0.0">
+				<voxbox pos="-2.7 0.0 -5.1" rot="0.0 0.0 0.0" size="42 10 11" brush="MOD/vox/cobblewall03.vox"/>
+				<voxbox pos="-2.7 -0.3 -5.7" rot="0.0 0.0 0.0" size="42 10 11" brush="MOD/vox/cobblewall03.vox"/>
+				<voxbox pos="-2.7 -0.6 -6.3" rot="0.0 0.0 0.0" size="42 10 11" brush="MOD/vox/cobblewall03.vox"/>
+				<voxbox pos="-2.7 -0.9 -6.9" rot="0.0 0.0 0.0" size="42 10 11" brush="MOD/vox/cobblewall03.vox"/>
+				<voxbox pos="-2.7 -1.2 -7.5" rot="0.0 0.0 0.0" size="42 10 11" brush="MOD/vox/cobblewall03.vox"/>
+				<voxbox pos="-2.7 -1.5 -8.1" rot="0.0 0.0 0.0" size="42 10 11" brush="MOD/vox/cobblewall03.vox"/>
+				<voxbox pos="-2.7 -1.8 -8.7" rot="0.0 0.0 0.0" size="42 10 11" brush="MOD/vox/cobblewall03.vox"/>
+				<voxbox pos="-2.7 0.3 -4.5" rot="0.0 0.0 0.0" size="42 10 11" brush="MOD/vox/cobblewall03.vox"/>
+				<voxbox pos="-2.7 0.6 -3.9" rot="0.0 0.0 0.0" size="42 10 11" brush="MOD/vox/cobblewall03.vox"/>
+				<voxbox pos="-2.7 0.9 -3.29999" rot="0.0 0.0 0.0" size="42 10 11" brush="MOD/vox/cobblewall03.vox"/>
+			</compound>
+			<group pos="-0.6 -2.8 -1.6">
+				<compound pos="5.4 0.0 -3.2"/>
+			</group>
+		</group>
+	</group>
+</prefab>
+

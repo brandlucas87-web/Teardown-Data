@@ -1,0 +1,63 @@
+<prefab version="0.9.0">
+	<group id_="1942146816" open_="true" name="instance=MOD/assets/prefab/decorationtarget.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<group id_="580094528" open_="true" name="Decoration" pos="-0.1 0.0 0.0" prop0="rotstrength=0.001" prop1="unshadowed=0.4">
+			<body id_="19793080" open_="true" tags="unbreakable" pos="0.1 0.0 -3.0" dynamic="true">
+				<compound id_="1926679424" open_="true" pos="-0.1 0.0 0.0">
+					<voxbox id_="1605533440" pos="0.1 0.0 -0.5" size="3 8 10" brush="MOD/assets/vox/decorations.vox" object="green_deco1"/>
+					<voxbox id_="1260596352" pos="0.1 0.0 0.5" rot="0.0 180.0 0.0" size="3 8 10" brush="MOD/assets/vox/decorations.vox" object="green_deco1"/>
+					<light id_="1697682560" pos="0.1 0.3 0.0" size="0.2"/>
+				</compound>
+				<joint id_="1065811456" pos="0.0 0.3 0.5" rot="0.0 0.0 0.0"/>
+			</body>
+			<body id_="1842722688" open_="true" tags="unbreakable" pos="0.1 0.0 -2.0" dynamic="true">
+				<compound id_="1755947648" open_="true" pos="-0.1 0.0 0.0">
+					<voxbox id_="2014634112" pos="0.1 0.0 -0.5" size="3 8 10" brush="MOD/assets/vox/decorations.vox" object="green_deco1"/>
+					<voxbox id_="308234624" pos="0.1 0.0 0.5" rot="0.0 180.0 0.0" size="3 8 10" brush="MOD/assets/vox/decorations.vox" object="green_deco1"/>
+					<light id_="897897984" pos="0.1 0.3 0.0" size="0.2"/>
+				</compound>
+				<joint id_="26216000" pos="0.0 0.3 0.5" rot="0.0 0.0 0.0"/>
+			</body>
+			<body id_="1502701056" open_="true" tags="unbreakable" pos="0.1 0.0 -1.0" dynamic="true">
+				<compound id_="1310668928" open_="true" pos="-0.1 0.0 0.0">
+					<voxbox id_="425682304" pos="0.1 0.0 -0.5" size="3 8 10" brush="MOD/assets/vox/decorations.vox" object="green_deco1"/>
+					<voxbox id_="629118464" pos="0.1 0.0 0.5" rot="0.0 180.0 0.0" size="3 8 10" brush="MOD/assets/vox/decorations.vox" object="green_deco1"/>
+					<light id_="2010242816" pos="0.1 0.3 0.0" size="0.2"/>
+				</compound>
+				<joint id_="1974130304" pos="0.0 0.3 0.5" rot="0.0 0.0 0.0"/>
+			</body>
+			<body id_="1884537216" open_="true" tags="unbreakable target=heavy optional nooutline" pos="0.1 0.3 0.0" dynamic="true">
+				<compound id_="18613360" open_="true" pos="-0.1 0.0 0.0">
+					<voxbox id_="1730976896" pos="0.1 -0.3 -0.5" size="3 8 10" brush="MOD/assets/vox/decorations.vox" object="green_deco1"/>
+					<voxbox id_="2053237120" pos="0.1 -0.3 0.5" rot="0.0 180.0 0.0" size="3 8 10" brush="MOD/assets/vox/decorations.vox" object="green_deco1"/>
+					<light id_="1225925760" pos="0.1 0.0 0.0" size="0.2"/>
+				</compound>
+				<joint id_="1588886272" pos="0.0 0.0 0.5" rot="0.0 0.0 0.0"/>
+			</body>
+			<body id_="2038359552" open_="true" tags="unbreakable" pos="0.1 0.0 1.0" dynamic="true">
+				<compound id_="1433753088" open_="true" pos="-0.1 0.0 0.0">
+					<voxbox id_="2077486976" pos="0.1 0.0 -0.5" size="3 8 10" brush="MOD/assets/vox/decorations.vox" object="green_deco1"/>
+					<voxbox id_="1886831104" pos="0.1 0.0 0.5" rot="0.0 180.0 0.0" size="3 8 10" brush="MOD/assets/vox/decorations.vox" object="green_deco1"/>
+					<light id_="1178212608" pos="0.1 0.3 0.0" size="0.2"/>
+				</compound>
+				<joint id_="315968352" pos="0.0 0.3 0.5" rot="0.0 0.0 0.0"/>
+			</body>
+			<body id_="1122438016" open_="true" tags="unbreakable" pos="0.1 0.0 2.0" dynamic="true">
+				<compound id_="170010752" open_="true" pos="-0.1 0.0 0.0">
+					<voxbox id_="777173312" pos="0.1 0.0 -0.5" size="3 8 10" brush="MOD/assets/vox/decorations.vox" object="green_deco1"/>
+					<voxbox id_="1095107840" pos="0.1 0.0 0.5" rot="0.0 180.0 0.0" size="3 8 10" brush="MOD/assets/vox/decorations.vox" object="green_deco1"/>
+					<light id_="1779607680" pos="0.1 0.3 0.0" size="0.2"/>
+				</compound>
+				<joint id_="704227328" pos="0.0 0.3 0.5" rot="0.0 0.0 0.0"/>
+			</body>
+			<body id_="76943960" open_="true" tags="unbreakable" pos="0.1 0.0 3.0" dynamic="true">
+				<compound id_="1619624448" open_="true" pos="-0.1 0.0 0.0">
+					<voxbox id_="899864192" pos="0.1 0.0 -0.5" size="3 8 10" brush="MOD/assets/vox/decorations.vox" object="green_deco1"/>
+					<voxbox id_="427320800" pos="0.1 0.0 0.5" rot="0.0 180.0 0.0" size="3 8 10" brush="MOD/assets/vox/decorations.vox" object="green_deco1"/>
+					<light id_="440559872" pos="0.1 0.3 0.0" size="0.2"/>
+				</compound>
+				<joint id_="716942080" pos="0.0 0.3 0.5" rot="0.0 0.0 0.0"/>
+			</body>
+		</group>
+	</group>
+</prefab>
+

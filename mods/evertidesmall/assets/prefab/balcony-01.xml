@@ -1,0 +1,16 @@
+<prefab version="3">
+	<group id_="1352942208" open_="true" name="instance=MOD/assets/brush/balcony-01.xml" pos="17.3 18.4 -13.2" rot="0.0 180.0 0.0">
+		<vox id_="385571808" pos="-0.7 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="balcony"/>
+		<compound id_="2046420992" pos="6.0 0.1 -0.7">
+			<vox id_="856607808" pos="-10.2 0.8 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window-wide"/>
+			<vox id_="2011422592" pos="-3.9 0.8 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window"/>
+			<vox id_="1722391168" pos="-2.2 0.8 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window-narrow"/>
+			<vox id_="1866382592" pos="2.2 0.1 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="door-and-window"/>
+			<vox id_="979822976" pos="6.2 0.8 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window"/>
+			<vox id_="1405177600" pos="10.0 0.8 0.00001" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window-wide"/>
+			<vox id_="1011937600" pos="-7.1 0.1 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="door"/>
+		</compound>
+		<vox id_="2556060" pos="8.2 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="balcony-wide"/>
+	</group>
+</prefab>
+

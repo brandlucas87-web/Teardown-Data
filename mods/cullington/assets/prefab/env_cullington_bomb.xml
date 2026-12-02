@@ -1,0 +1,8 @@
+<prefab version="0.9.0">
+	<group id_="2047141888" open_="true" name="instance=MOD/assets/prefab/env_cullington_bomb.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<environment id_="1142755456" open_="true" name="env_cullington_bomb" skybox="cold_wispy_sky.dds" skyboxtint="0.35 0.75 1.0" skyboxbrightness="0.075" skyboxrot="110" constant="0.00275 0.003 0.00325" ambient="2.5" ambientexponent="1" fogColor="0.025 0.0425 0.05" fogParams="1 200 1 0.5" sunColorTint="0.35 0.7 1" sunSpread="0.025" sunGlare="0.35" exposure="0.25 5" nightlight="true" ambience="outdoor/winter.ogg" fogscale="1.5" snowamount="0.3" snowonground="true">
+			<postprocessing id_="1648920832" name="pp_cullington_bomb" saturation="0.95" colorbalance="0.7 0.85 1.0" gamma="0.75" bloom="1.5"/>
+		</environment>
+	</group>
+</prefab>
+

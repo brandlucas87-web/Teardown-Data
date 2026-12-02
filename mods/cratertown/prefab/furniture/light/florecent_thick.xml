@@ -1,0 +1,8 @@
+<prefab version="1.2.0">
+	<group name="instance=MOD/prefab/furniture/light/florecent_thick.xml" pos="7.5 5.8 -45.9" rot="0.0 0.0 0.0">
+		<vox pos="0.0 0.0 0.0" rot="0.0 -90.0 0.0" file="MOD/vox/furniture/light/florecentbulb_lengths.vox" object="straight_tile">
+			<light pos="0.0 0.0 0.0" rot="90.0 0.0 0.0" type="area" color="1.0 0.96 0.93" scale="5" size="5.4 1.6" reach="10" fogscale=".1"/>
+		</vox>
+	</group>
+</prefab>
+

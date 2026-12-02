@@ -1,0 +1,21 @@
+en_name = Debug Info
+ru_name = Информация об отладке
+de_name = Debug-Info
+es_name = Información de depuración
+it_name = Informazioni di debug
+fr_name = Infos Debug
+jp_name = デバッグ情報
+pl_name = Informacje debugowania
+sc_name = 调试信息
+
+author = Tuxedo Labs
+
+en_description = Scene queries and debug info.
+ru_description = Запросы к сцене и информация об отладке.
+de_description = Szenen-Anfragen und Debug-Info.
+es_description = Consultas de escena e información de depuración.
+it_description = Query di scenario e informazioni di debug.
+fr_description = Questions sur la scène et informations de débogage.
+jp_description = シーンクエリとデバッグ情報。
+pl_description = Zapytania o sceny i informacje o debugowaniu.
+sc_description = 场景查询和调试信息。

@@ -1,0 +1,6 @@
+prefabs/wreckingball.xml : R0113R
+prefabs/wreckingball_yellow.xml : WREKINGBALL_COLOR_YELLOW
+prefabs/wreckingball_blue.xml : WREKINGBALL_COLOR_BLUE
+prefabs/wreckingball_red.xml : WREKINGBALL_COLOR_RED
+prefabs/wreckingball_white.xml : WREKINGBALL_COLOR_WHITE
+prefabs/wreckingball_violet.xml : WREKINGBALL_COLOR_VIOLET

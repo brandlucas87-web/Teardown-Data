@@ -1,0 +1,15 @@
+<prefab version="0.6.0">
+	<group id_="562464256" open_="true" name="instance=MOD/assets/prefab/garage_lamp.xml" pos="7.3 13.5 -1.1" rot="0.0 -90.0 0.0">
+		<group id_="1846458368" open_="true" name="on" pos="0.0 -0.4 -0.05" rot="0.0 0.0 0.0">
+			<vox id_="1254173440" open_="true" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" prop="false" file="MOD/assets/vox/mall_lamp.vox" object="lamp">
+				<light id_="796048832" pos="0.0 0.0 -0.05" rot="90.0 0.0 0.0" type="area" scale="5" size="3.2 0.3"/>
+			</vox>
+		</group>
+		<group id_="925097088" open_="true" name="on" pos="0.0 -0.4 -0.05" rot="0.0 0.0 0.0" layer="mall_ceiling_light_on">
+			<vox id_="947511808" open_="true" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/mall_lamp.vox" object="lamp_off">
+				<light id_="925359232" pos="0.0 0.0 -0.05" rot="90.0 0.0 0.0" type="area" scale="5" size="3.2 0.3"/>
+			</vox>
+		</group>
+	</group>
+</prefab>
+

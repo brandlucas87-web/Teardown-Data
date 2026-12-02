@@ -1,0 +1,13 @@
+<prefab version="0.6.2">
+	<group id_="354243712" open_="true" name="instance=MOD/assets/prefab/mall_lamp.xml" pos="27.80001 0.49999 -5.95001" rot="0.0 90.0 0.0">
+		<group id_="338972864" open_="true" name="off" pos="0.0 -0.4 -0.05" rot="0.0 0.0 0.0" layer="mall_ceiling_light_off">
+			<vox id_="274940288" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/mall_lamp.vox" object="lamp_off"/>
+		</group>
+		<group id_="1472290560" open_="true" name="on" pos="0.0 -0.4 -0.05" rot="0.0 0.0 0.0" layer="mall_ceiling_light_on">
+			<vox id_="1399541120" open_="true" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" prop="false" file="MOD/assets/vox/mall_lamp.vox" object="lamp">
+				<light id_="1325874176" pos="0.0 0.0 -0.05" rot="90.0 0.0 0.0" type="area" scale="5" size="3.2 0.3"/>
+			</vox>
+		</group>
+	</group>
+</prefab>
+

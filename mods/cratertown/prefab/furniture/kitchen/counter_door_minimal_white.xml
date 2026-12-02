@@ -1,0 +1,9 @@
+<prefab version="1.2.0">
+	<group pos="0.2 0.1 0.6">
+		<voxbox pos="-0.2 0.0 -0.5" rot="0.0 0.0 0.0" prop="true" size="2 8 9" brush="MOD/vox/furniture/kitchen/minimal_white.vox" object="counter_door">
+			<joint pos="0.2 0.1 0.9" rot="-90.0 90.0 0.0" type="hinge" collide="false" limits="0 140"/>
+			<joint pos="0.2 0.6 0.9" rot="-90.0 90.0 0.0" type="hinge" collide="false" limits="0 140"/>
+		</voxbox>
+	</group>
+</prefab>
+

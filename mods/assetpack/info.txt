@@ -1,0 +1,23 @@
+en_name = Assetpack
+ru_name = Набор ресурсов
+de_name = Asset-Paket
+es_name = Pack de recursos
+it_name = Pacchetto risorse
+fr_name = Assetpack
+jp_name = アセットパック
+pl_name = Pakiet zasobów
+sc_name = 资源包
+
+author = Tuxedo Labs
+
+en_description = Assortment of assets to use in your level building.
+ru_description = Набор ресурсов для использования на вашем уровне.
+de_description = Diverse Assets für deine Levels.
+es_description = Una variedad de recursos que te ayudarán a construir niveles.
+it_description = Assortimento di risorse utili per costruire il tuo livello.
+fr_description = Assortiment de ressources à utiliser pour construire un niveau.
+jp_description = レベル構築で使用するアセットの詰め合わせ。
+pl_description = Wybór zasobów do użycia przy budowie swoich poziomów.
+sc_description = 用于创建关卡的各种资源。
+
+tags = Asset, Vehicle

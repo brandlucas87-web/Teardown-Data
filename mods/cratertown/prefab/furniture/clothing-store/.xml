@@ -1,0 +1,32 @@
+<prefab version="1.2.0">
+	<group name="t-shirt rack_red-yellow" pos="-2.1 1.0 7.8">
+		<vox pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/furniture/clothingstore/t-shirt_store.vox" object="rack_on-wheels">
+			<compound pos="-0.7 0.8 -0.1" prop="true">
+				<vox pos="0.0 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/vox/furniture/clothingstore/t-shirt_store.vox" object="t-shirt_1"/>
+				<vox pos="-0.1 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/vox/furniture/clothingstore/t-shirt_store.vox" object="t-shirt_2"/>
+			</compound>
+			<compound pos="-0.3 0.8 -0.1" prop="true">
+				<vox pos="-0.2 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/vox/furniture/clothingstore/t-shirt_store.vox" object="t-shirt_3"/>
+				<vox pos="-0.1 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/vox/furniture/clothingstore/t-shirt_store.vox" object="t-shirt_4"/>
+				<vox pos="0.0 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/vox/furniture/clothingstore/t-shirt_store.vox" object="t-shirt_1"/>
+				<vox pos="0.1 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/vox/furniture/clothingstore/t-shirt_store.vox" object="t-shirt_2"/>
+			</compound>
+			<compound pos="0.1 0.8 -0.1" prop="true"/>
+			<compound pos="0.7 0.8 -0.1" prop="true">
+				<vox pos="-0.1 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/vox/furniture/clothingstore/t-shirt_store.vox" object="t-shirt_3"/>
+				<vox pos="0.0 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/vox/furniture/clothingstore/t-shirt_store.vox" object="t-shirt_4"/>
+			</compound>
+			<compound pos="0.4 0.8 -0.1" prop="true">
+				<vox pos="-0.1 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/vox/furniture/clothingstore/t-shirt_store.vox" object="t-shirt_2"/>
+				<vox pos="-0.0 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/vox/furniture/clothingstore/t-shirt_store.vox" object="t-shirt_1"/>
+				<vox pos="-0.3 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/vox/furniture/clothingstore/t-shirt_store.vox" object="t-shirt_4"/>
+				<vox pos="-0.2 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/vox/furniture/clothingstore/t-shirt_store.vox" object="t-shirt_3"/>
+			</compound>
+			<joint pos="0.7 1.4 -0.05" rot="0.0 90.0 0.0" type="hinge"/>
+			<joint pos="0.3 1.4 -0.05" rot="0.0 90.0 0.0" type="hinge"/>
+			<joint pos="-0.3 1.4 -0.05" rot="0.0 90.0 0.0" type="hinge"/>
+			<joint pos="-0.7 1.4 -0.05" rot="0.0 90.0 0.0" type="hinge"/>
+		</vox>
+	</group>
+</prefab>
+

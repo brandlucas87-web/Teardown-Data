@@ -1,0 +1,21 @@
+en_name = Editor Showcase
+ru_name = Демонстрация редактора
+de_name = Editor-Showcase
+es_name = Demostración del editor
+it_name = Vetrina editor
+fr_name = Démonstration éditeur
+jp_name = エディターショーケース
+pl_name = Demonstracja edytora
+sc_name = 编辑器使用示例
+
+author = Tuxedo Labs
+
+en_description = A level demonstrating editor properties as well as properties in MagicaVoxel.
+ru_description = Уровень, демонстрирующий свойства редактора, а также свойства инструмента MagicaVoxel.
+de_description = Ein Level, der die Editor-Eigenschaften demonstriert sowie die Eigenschaften in MagicaVoxel.
+es_description = Un nivel que muestra las propiedades del editor, así como las propiedades de MagicaVoxel.
+it_description = Un livello che dimostra le proprietà dell'editor e quelle di MagicaVoxel.
+fr_description = Un niveau montrant les propriétés de l'éditeur ainsi que les propriétés de MagicaVoxel.
+jp_description = エディターのプロパティとMagicaVoxelのプロパティを実演するレベル。
+pl_description = Poziom demonstrujący właściwości edytora oraz właściwości w MagicaVoxel.
+sc_description = 用于展示编辑器属性和MagicaVoxel属性的关卡。

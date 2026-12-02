@@ -1,0 +1,13 @@
+<group id_="553550848" open_="true" name="instance=LEVEL/storeEntranceFenceOpen_small.xml" pos="6.9 0.0 0.1" rot="0.0 -90.0 0.0">
+	<vox id_="664510080" pos="0.5 0.1 3.0" rot="0.0 0.0 0.0" file="LEVEL/vox/storeEntranceAlarmPillar.vox"/>
+	<vox id_="1659931520" pos="0.5 0.1 0.0" rot="0.0 0.0 0.0" file="LEVEL/vox/storeEntranceAlarmPillar.vox"/>
+	<compound id_="1272393600" open_="true" pos="-0.1 0.0 1.3">
+		<voxbox id_="1908393728" name="hole" pos="0.4 0.1 1.3" rot="0.00001 180.0 -0.00001" size="5 27 25" brush="hole"/>
+		<voxbox id_="2125462144" pos="-0.3 0.1 -1.1" rot="0.0 0.0 0.0" size="6 26 23" brush="hole"/>
+		<voxbox id_="1643022208" pos="-0.1 0.1 -1.2" rot="0.0 0.0 0.0" size="5 26 1" brush="LEVEL/brush/wall_dark_wood_corner.vox"/>
+		<voxbox id_="1362773248" pos="-0.1 0.1 1.2" rot="0.0 0.0 0.0" size="5 26 1" brush="LEVEL/brush/wall_dark_wood_corner.vox"/>
+		<voxbox id_="1525377920" pos="0.0 2.7 -1.2" rot="0.0 0.0 0.0" size="4 1 25" brush="LEVEL/brush/wall_dark_wood_corner.vox"/>
+		<vox id_="252132384" pos="0.0 0.1 -0.1" rot="0.0 -180.0 0.0" file="LEVEL/vox/storeEntranceFenceOpen_small.vox"/>
+	</compound>
+</group>
+

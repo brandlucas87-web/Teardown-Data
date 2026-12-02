@@ -1,0 +1,8 @@
+<prefab version="0.9.0">
+	<group id_="1770956288" open_="true" name="env_mall_decorations">
+		<environment id_="37161180" open_="true" name="env_mall_decorations" skybox="cold_wispy_sky.dds" skyboxtint="0.35 0.6 1.0" skyboxbrightness="0.05" skyboxrot="110" constant="0.00275 0.003 0.00325" ambient="1.25" ambientexponent="1" fogColor="0.0225 0.035 0.05" fogParams="10 250 1 0.5" sunColorTint="0.35 0.7 1.0" sunSpread="0.025" sunGlare="0.35" exposure="0.25 5" ambience="outdoor/winter.ogg" fogscale="1.5" snowamount="0.3" snowonground="true">
+			<postprocessing id_="611619264" name="pp_mall_decorations" gamma="0.75" bloom="1.5"/>
+		</environment>
+	</group>
+</prefab>
+

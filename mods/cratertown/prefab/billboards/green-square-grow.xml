@@ -1,0 +1,10 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/billboards/green-square-grow.xml" pos="-16.0 12.6 4.0" rot="0.0 0.0 0.0">
+		<compound name="PosterCompound" pos="-0.2 -4.1 0.2" prop="true">
+			<voxbox name="Back" pos="0.1 0.1 1.9" rot="0.0 90.0 0.0" prop="false" size="41 46 1" brush="MOD/vox/billboards/blue.vox" object="metal" offset="1.0 1.0 0.0"/>
+			<voxbox name="Poster" pos="0.0 0.0 2.0" rot="0.0 90.0 0.0" prop="false" size="43 48 1" brush="MOD/vox/billboards/green.vox" object="square-handshake"/>
+		</compound>
+		<joint name="joint" pos="0.0" rot="0.0 90.0 0.0" collide="true"/>
+	</group>
+</prefab>
+

@@ -1,0 +1,10 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/plaza/tree-and-base.xml" pos="-0.6 3.1 12.4" rot="0.0 0.0 0.0">
+		<compound pos="0.6 0.0 0.3">
+			<vox pos="0.0 0.0 -0.0" rot="0.0 -90.0 0.0" file="MOD/vox/exterior/statue_plaza.vox" object="tree-base-and-bench"/>
+			<vox pos="-0.1 0.4 -0.1" rot="0.0 -90.0 0.0" file="MOD/vox/exterior/statue_plaza.vox" object="tree-base-and-bench-plant"/>
+		</compound>
+		<vox pos="0.6 0.5 0.5" file="BUILT-IN/vox/nature/tree/tree_blossom.vox"/>
+	</group>
+</prefab>
+

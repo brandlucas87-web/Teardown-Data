@@ -1,0 +1,36 @@
+<group id_="1121651584" open_="true" name="instance=MOD/assets/prefab/cliff.xml" pos="-38.80001 10.39999 -2.09999" rot="0.0 0.0 0.0">
+	<script id_="1112869248" pos="-6.5 0.5 -2.8" rot="0.0 90.0 0.0" file="rocks.lua">
+		<parameters Shape="MOD/assets/cliffs/cliff01.png" Displacement="32" Depth="48" Offset="20" AlphaInfluence="0"/>
+	</script>
+	<script id_="1389316864" pos="0.2 18.8 -1.5" rot="-90.0 90.0 0.0" file="rocks.lua">
+		<parameters Shape="MOD/assets/cliffs/cliff10.png" Displacement="32" Depth="54" Offset="20" AlphaInfluence="0"/>
+	</script>
+	<script id_="45288140" pos="-16.7 18.3 -0.6" rot="-90.0 90.0 0.0" file="rocks.lua">
+		<parameters Shape="MOD/assets/cliffs/cliff11.png" Displacement="32" Depth="54" Offset="20" AlphaInfluence="0"/>
+	</script>
+	<script id_="1613201536" pos="-1.3 -0.1 -19.4" rot="0.0 180.0 0.0" file="rocks.lua">
+		<parameters Shape="MOD/assets/cliffs/cliff03.png" Displacement="32" Depth="32" Offset="20" AlphaInfluence="0"/>
+	</script>
+	<script id_="2010439552" pos="-8.7 0.5 -19.0" rot="0.0 180.0 0.0" file="rocks.lua">
+		<parameters Shape="MOD/assets/cliffs/cliff04.png" Displacement="32" Depth="32" Offset="20" AlphaInfluence="0"/>
+	</script>
+	<script id_="1313093888" pos="-27.4 0.5 -25.1" rot="0.0 -90.0 0.0" file="rocks.lua">
+		<parameters Shape="MOD/assets/cliffs/cliff05.png" Displacement="32" Depth="16" Offset="10" AlphaInfluence="0"/>
+	</script>
+	<script id_="1396002048" pos="-30.5 3.6 -19.2" rot="0.0 -90.0 0.0" file="rocks.lua">
+		<parameters Shape="MOD/assets/cliffs/cliff07.png" Displacement="24" Depth="32" Offset="0" AlphaInfluence="0.2"/>
+	</script>
+	<script id_="1217274368" pos="-31.9 0.5 -5.0" rot="0.0 0.0 0.0" file="rocks.lua">
+		<parameters Shape="MOD/assets/cliffs/cliff08.png" Displacement="24" Depth="48" Offset="0" AlphaInfluence="0"/>
+	</script>
+	<script id_="534347616" pos="-30.8 0.5 -2.1" rot="0.0 0.0 0.0" file="rocks.lua">
+		<parameters Shape="MOD/assets/cliffs/cliff09.png" Displacement="24" Depth="48" Offset="0" AlphaInfluence="0"/>
+	</script>
+	<script id_="260718112" pos="-23.9 0.5 -7.6" rot="0.0 0.0 0.0" file="rocks.lua">
+		<parameters Shape="MOD/assets/cliffs/cliff02.png" Displacement="32" Depth="24" Offset="20" AlphaInfluence="0"/>
+	</script>
+	<script id_="1164383616" pos="-31.8 -0.1 -7.6" rot="0.0 0.0 0.0" file="rocks.lua">
+		<parameters Shape="MOD/assets/cliffs/cliff06.png" Displacement="32" Depth="24" Offset="20" AlphaInfluence="0"/>
+	</script>
+</group>
+

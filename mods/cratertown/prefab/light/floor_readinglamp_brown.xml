@@ -1,0 +1,8 @@
+<prefab version="2.0.0">
+	<group pos="0.2 0.0 4.8">
+		<vox pos="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/livingroom/livingroom_modern_dark_set.vox" object="lamp_2">
+			<light pos="0.45 2.5 -0.05" rot="90.0 0.0 0.0" type="cone" color="1.0 0.92 0.72" size=".3"/>
+		</vox>
+	</group>
+</prefab>
+

@@ -1,0 +1,10 @@
+<scene id_="65343380" version="1">
+	<vox id_="670867456" pos="0.0 2.4 0.0" rot="-180.0 90.0 0.0" file="BUILT-IN/vox/building/door/inner_wood_brown_left.vox" object="frame_inner"/>
+	<vox id_="16843780" pos="0.2 0.0 0.0" rot="0.0 -90.0 0.0" file="BUILT-IN/vox/building/door/inner_wood_brown_left.vox" object="frame_outer"/>
+	<vox id_="1635223040" open_="true" pos="0.2 0.1 0.0" rot="0.0 90.0 0.0" prop="true" file="BUILT-IN/vox/building/door/inner_wood_brown_left.vox" object="blade">
+		<joint id_="1719310848" pos="-0.6 1.9 0.0" rotstrength="0.01" rotspring="0"/>
+		<joint id_="1770104320" pos="-0.6 0.3 0.0" rotstrength="0.01" rotspring="0"/>
+	</vox>
+	<layers/>
+</scene>
+

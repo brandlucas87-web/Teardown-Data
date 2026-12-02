@@ -1,0 +1,16 @@
+name = Content Game Mode Example
+author = Tuxedo Labs
+description = Simple car racing game mode
+tags = gameplay map
+version = 2
+preview = preview.jpg
+
+multiplayer_menu = false
+
+# If description contains [noupload] the description on Steam workshop will not be overwritten.
+# Available tags (comma-separated):
+# Map      - A custom map with no particular gameplay
+# Gameplay - Mod has a mission, objective or other gameplay
+# Asset    - A collection of assets for others to use
+# Vehicle  - Mod contains drivable, custom vehicles
+# Tool     - Mod adds a custom weapon or other tool

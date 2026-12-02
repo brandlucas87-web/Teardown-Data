@@ -1,0 +1,27 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/door/slidingdoor_double.xml" pos="19.1 -0.1 0.1" rot="0.0 0.0 0.0">
+		<script pos="-0.3 0.2 0.0" rot="0.0 90.0 0.0" file="MOD/script/doors.lua">
+			<voxscript pos="2.1 0.0 0.3" rot="0.0 180.0 0.0" file="MOD/voxscript/doorframe.lua">
+				<parameters size="40 40 2" verticalDividers="1" frameThickness="1"/>
+				<voxbox name="hole" pos="0.0 0.1 0.1" rot="0.0 0.0 0.0" size="40 38 1" brush="hole"/>
+				<body pos="2.0 0.1 0.1" dynamic="true">
+					<voxscript pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/voxscript/window.lua">
+						<parameters size="19 38 1" frameThickness="1"/>
+					</voxscript>
+					<joint tags="motor" pos="1.0 3.8 0.05" rot="0.0 90.0 0.0" type="prismatic" limits="0 1.9"/>
+				</body>
+			</voxscript>
+			<trigger tags="open" pos="-0.8 -0.2 0.3" type="box" size="6 5 8"/>
+		</script>
+		<script pos="-0.3 0.2 -1.9" rot="0.0 90.0 0.0" file="MOD/script/doors.lua">
+			<body pos="0.1 0.1 0.2" rot="0.0 -180.0 0.0" dynamic="true">
+				<voxscript pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/voxscript/window.lua">
+					<parameters size="19 38 1" frameThickness="1"/>
+				</voxscript>
+				<joint tags="motor" pos="1.0 3.8 0.05" rot="0.0 -90.0 0.0" type="prismatic" limits="0 1.9"/>
+			</body>
+			<trigger tags="open" pos="-0.8 -0.2 0.3" type="box" size="6 5 8"/>
+		</script>
+	</group>
+</prefab>
+

@@ -1,0 +1,43 @@
+<prefab version="1.2.0">
+	<group pos="0.6 -9.9 0.0">
+		<compound pos="0.0 9.4 0.0" rot="0 0 0">
+			<voxbox pos="-0.3 0.0 0.0" rot="-90.0 0.0 0.0" size="6 31 6" brush="MOD/vox/fattrack.vox" object="Pillar small" offset="0 -5"/>
+			<voxbox pos="0.3 0.0 0.0" rot="-90.0 180.0 0.0" size="6 31 6" brush="MOD/vox/fattrack.vox" object="Pillar small" offset="0 -5"/>
+		</compound>
+		<compound pos="0.0 8.8 0.0" rot="0 0 0">
+			<voxagon pos="-0.4 1.0 -0.8" rot="0.0 180.0 90.0" brush="MOD/vox/fattrack.vox" object="Pillar" offset="2 3 0" axis="x" extrude="4">
+				<vertex pos="-1.0 -1.9"/>
+				<vertex pos="-0.875 -2.2"/>
+				<vertex pos="-0.7 -2.4"/>
+				<vertex pos="-0.4 -2.6"/>
+				<vertex pos="0.1 -2.7"/>
+				<vertex pos="0.2 -2.6"/>
+				<vertex pos="0.2 -1.4"/>
+				<vertex pos="0.2 1.0"/>
+				<vertex pos="0.1 1.1"/>
+				<vertex pos="-0.4 1.0"/>
+				<vertex pos="-0.625 0.8"/>
+				<vertex pos="-0.85 0.7"/>
+				<vertex pos="-0.9 0.6"/>
+				<vertex pos="-1.0 0.3"/>
+			</voxagon>
+			<voxagon pos="0.4 1.0 0.8" rot="0.0 0.0 90.0" brush="MOD/vox/fattrack.vox" object="Pillar" offset="2 4 0" axis="x" extrude="4">
+				<vertex pos="-1.0 -1.9"/>
+				<vertex pos="-0.9 -2.2"/>
+				<vertex pos="-0.7 -2.4"/>
+				<vertex pos="-0.4 -2.6"/>
+				<vertex pos="0.1 -2.7"/>
+				<vertex pos="0.2 -2.6"/>
+				<vertex pos="0.2 -1.4"/>
+				<vertex pos="0.2 1.0"/>
+				<vertex pos="0.1 1.1"/>
+				<vertex pos="-0.4 1.0"/>
+				<vertex pos="-0.7 0.8"/>
+				<vertex pos="-0.9 0.6"/>
+				<vertex pos="-1.0 0.3"/>
+			</voxagon>
+		</compound>
+		<voxbox pos="-0.6 0.0 -0.6" rot="0.0 0.0 0.0" size="12 100 12" brush="MOD/vox/fattrack.vox" object="Pillar"/>
+	</group>
+</prefab>
+

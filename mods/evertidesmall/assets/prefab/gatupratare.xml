@@ -1,0 +1,8 @@
+<prefab version="3">
+	<group id_="1338392320" open_="true" name="instance=MOD/assets/prefab/gatupratare.xml" pos="-13.94 0.1 -10.49" rot="0.0 -170.0 0.0">
+		<vox id_="865848960" pos="-0.0 0.1 -0.3" rot="10.0 0.0 0.0" prop="true" file="MOD/assets/vox/gatupratare.vox" object="frame"/>
+		<vox id_="1563063424" pos="-0.0 0.1 0.23" rot="10.0 180.0 0.0" prop="true" file="MOD/assets/vox/gatupratare.vox" object="frame"/>
+		<joint id_="2023481984" pos="0.01 1.56 -0.04" rot="0.0 90.0 0.0" type="hinge" collide="true" limits="0 75"/>
+	</group>
+</prefab>
+

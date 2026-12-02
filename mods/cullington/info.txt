@@ -1,0 +1,27 @@
+en_name = Cullington
+ru_name = Каллингтон
+de_name = Cullington
+es_name = Cullington
+it_name = Cullington
+fr_name = Abattown
+jp_name = カリングトン
+pl_name = Cullington
+sc_name = 卡林顿
+
+author = Tuxedo Labs
+
+en_description = Cliffside home town of Tracy and Löckelle Teardown Services HQ
+ru_description = Расположенный на побережье родной город Трейси, в котором базируется компания «Демонтажные услуги в Лёкелле»
+de_description = Auf den Klippen gelegene Heimatstadt von Tracy und der Firmenzentrale der Löckelle Abrissgesellschaft
+es_description = Ciudad natal de Tracy, situada sobre un acantilado y sede de Löckelle Teardown Services.
+it_description = Cittadina natale di Tracy e QG di Löckelle Teardown Services
+fr_description = Ce village perché sur une falaise est le foyer de Tracy et le QG des Services de Destruction de Löckelle.
+jp_description = 崖の側の町。トレーシーの自宅、そしてルーケレー解体サービス本社がある。
+pl_description = Położone przy ścianie klifu miasteczko rodzinne Tracy i siedziba Teardown Services Löckelle.
+sc_description = 毗邻悬崖，特蕾西的家乡，洛克勒拆迁服务公司的总部
+
+preview = preview.png
+
+tags=Map
+
+version = 2

@@ -1,0 +1,8 @@
+<prefab version="0.9.0">
+	<group id_="1027339520" open_="true" name="env_mall_shipping">
+		<environment id_="1198202240" open_="true" name="env_mall_shipping" skybox="cold_dramatic_clouds.dds" skyboxtint="0.65 0.85 1.0" skyboxbrightness="0.15" skyboxrot="110" constant="0.00275 0.003 0.00325" ambient="1.25" fogColor="0.075 0.085 0.1" fogParams="10 250 1 0.5" sunColorTint="0.65 0.85 1.0" sunSpread="0.025" sunGlare="0.35" exposure="0.25 5" nightlight="true" ambience="outdoor/wind.ogg 0.5" fogscale="1.5" slippery="0.3" snowdir="0.1 -1 0.1 0.4" snowamount="0.4 0.8" snowonground="true">
+			<postprocessing id_="1604812416" name="pp_mall_shipping" saturation="0.85" gamma="0.75" bloom="1.5"/>
+		</environment>
+	</group>
+</prefab>
+

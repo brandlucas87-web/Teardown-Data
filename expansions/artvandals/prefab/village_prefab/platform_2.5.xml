@@ -1,0 +1,384 @@
+<prefab version="1.3.0">
+	<group name="instance=MOD/prefab/temp_prefabs/platform_2.5.xml" pos="-91.4 10.9 14.9" rot="0.0 0.0 0.0">
+		<group name="platform 2.5" pos="1.5 -0.3 -0.3">
+			<compound name="right" pos="-20.2 0.8 -5.0">
+				<voxagon name="concrete" pos="26.6 0.2 11.6" rot="0.0 0.0 0.0" brush="MOD/vox/ground/concrete_floor_dirty.vox" object="concrete_dirty_01" extrude="-2">
+					<vertex pos="-19.2 -13.8"/>
+					<vertex pos="-19.2 -5.6"/>
+					<vertex pos="-22.8 -5.6"/>
+					<vertex pos="-23.3 -6.1"/>
+					<vertex pos="-21.7 -7.3"/>
+					<vertex pos="-23.6 -9.9"/>
+					<vertex pos="-27.2 -7.3"/>
+					<vertex pos="-28.2 -8.7"/>
+					<vertex pos="-31.0 -8.9"/>
+					<vertex pos="-33.2 -10.7"/>
+					<vertex pos="-33.9 -13.5"/>
+					<vertex pos="-33.6 -13.9"/>
+					<vertex pos="-33.2 -14.1"/>
+					<vertex pos="-32.5 -13.9"/>
+					<vertex pos="-32.3 -13.7"/>
+					<vertex pos="-32.3 -13.3"/>
+					<vertex pos="-31.9 -13.6"/>
+					<vertex pos="-31.2 -13.3"/>
+					<vertex pos="-30.7 -12.8"/>
+					<vertex pos="-30.6 -12.2"/>
+					<vertex pos="-30.9 -11.9"/>
+					<vertex pos="-30.2 -11.6"/>
+					<vertex pos="-29.9 -11.4"/>
+					<vertex pos="-29.4 -11.5"/>
+					<vertex pos="-28.5 -11.6"/>
+					<vertex pos="-27.9 -11.4"/>
+					<vertex pos="-27.6 -10.9"/>
+					<vertex pos="-27.5 -10.5"/>
+					<vertex pos="-26.9 -10.7"/>
+					<vertex pos="-26.4 -11.1"/>
+					<vertex pos="-25.7 -11.1"/>
+					<vertex pos="-25.2 -10.8"/>
+					<vertex pos="-25.0 -10.6"/>
+					<vertex pos="-25.0 -10.1"/>
+					<vertex pos="-25.1 -9.5"/>
+					<vertex pos="-24.7 -10.1"/>
+					<vertex pos="-24.5 -11.0"/>
+					<vertex pos="-24.1 -11.7"/>
+					<vertex pos="-23.6 -12.2"/>
+					<vertex pos="-23.3 -12.2"/>
+					<vertex pos="-23.2 -12.0"/>
+					<vertex pos="-23.4 -11.7"/>
+					<vertex pos="-23.1 -11.8"/>
+					<vertex pos="-22.9 -12.0"/>
+					<vertex pos="-22.4 -12.5"/>
+					<vertex pos="-22.0 -13.6"/>
+					<vertex pos="-21.5 -14.2"/>
+					<vertex pos="-21.1 -14.4"/>
+					<vertex pos="-20.6 -14.4"/>
+					<vertex pos="-19.9 -14.2"/>
+				</voxagon>
+				<voxagon name="cobbles" pos="26.6 0.2 11.6" rot="0.0 0.0 0.0" brush="MOD/vox/ground/paving_irregular_grey_01.vox" object="paving_extruded" extrude="-2" color="0.95 0.92 0.88">
+					<vertex pos="-19.2 -5.6"/>
+					<vertex pos="-20.8 -5.6"/>
+					<vertex pos="-21.3 -5.9"/>
+					<vertex pos="-21.4 -6.4"/>
+					<vertex pos="-21.1 -7.1"/>
+					<vertex pos="-20.7 -8.2"/>
+					<vertex pos="-20.3 -8.6"/>
+					<vertex pos="-20.1 -9.1"/>
+					<vertex pos="-19.7 -9.3"/>
+					<vertex pos="-20.1 -9.8"/>
+					<vertex pos="-20.2 -10.4"/>
+					<vertex pos="-20.6 -10.4"/>
+					<vertex pos="-20.9 -10.7"/>
+					<vertex pos="-21.4 -10.8"/>
+					<vertex pos="-21.5 -11.0"/>
+					<vertex pos="-21.8 -10.8"/>
+					<vertex pos="-22.2 -10.9"/>
+					<vertex pos="-22.4 -10.3"/>
+					<vertex pos="-23.3 -10.4"/>
+					<vertex pos="-23.6 -9.9"/>
+					<vertex pos="-24.2 -9.7"/>
+					<vertex pos="-24.6 -9.1"/>
+					<vertex pos="-27.2 -7.3"/>
+					<vertex pos="-28.2 -8.7"/>
+					<vertex pos="-31.0 -8.9"/>
+					<vertex pos="-33.2 -10.7"/>
+					<vertex pos="-33.9 -13.5"/>
+					<vertex pos="-32.9 -16.2"/>
+					<vertex pos="-30.5 -17.7"/>
+					<vertex pos="-27.7 -17.7"/>
+					<vertex pos="-25.5 -16.2"/>
+					<vertex pos="-19.2 -16.2"/>
+				</voxagon>
+				<voxbox name="manhole" pos="6.5 0.0 2.5" rot="0.0 -90.0 0.0" size="13 2 13" brush="MOD/vox/ground/cobble_trim.vox" object="manhole" color="0.75 0.75 0.75"/>
+			</compound>
+			<compound name="middle" pos="-1.7 0.8 -3.2">
+				<voxagon name="concrete" pos="8.1 0.2 9.8" rot="0.0 0.0 0.0" brush="MOD/vox/ground/concrete_floor_dirty.vox" object="concrete_dirty_01" extrude="-2">
+					<vertex pos="2.4 -8.3"/>
+					<vertex pos="0.7 -8.3"/>
+					<vertex pos="-0.8 -6.9"/>
+					<vertex pos="-1.3 -4.8"/>
+					<vertex pos="-12.4 -4.8"/>
+					<vertex pos="-15.7 -3.4"/>
+					<vertex pos="-18.7 -5.6"/>
+					<vertex pos="-18.7 -10.6"/>
+					<vertex pos="-17.7 -11.4"/>
+					<vertex pos="-16.7 -11.7"/>
+					<vertex pos="-15.9 -11.9"/>
+					<vertex pos="-14.9 -11.8"/>
+					<vertex pos="-13.9 -12.6"/>
+					<vertex pos="-13.2 -13.4"/>
+					<vertex pos="-12.4 -13.9"/>
+					<vertex pos="-11.7 -13.7"/>
+					<vertex pos="-10.4 -12.9"/>
+					<vertex pos="-9.3 -12.8"/>
+					<vertex pos="-8.3 -12.6"/>
+					<vertex pos="-7.4 -12.1"/>
+					<vertex pos="-6.7 -12.1"/>
+					<vertex pos="-6.0 -11.7"/>
+					<vertex pos="-5.9 -11.1"/>
+					<vertex pos="-5.5 -11.5"/>
+					<vertex pos="-4.9 -11.5"/>
+					<vertex pos="-3.8 -11.9"/>
+					<vertex pos="-3.2 -12.7"/>
+					<vertex pos="-2.4 -13.0"/>
+					<vertex pos="-1.7 -12.5"/>
+					<vertex pos="-1.9 -13.1"/>
+					<vertex pos="-1.8 -13.5"/>
+					<vertex pos="-1.4 -14.2"/>
+					<vertex pos="-0.5 -14.3"/>
+					<vertex pos="0.3 -14.8"/>
+					<vertex pos="-0.5 -14.6"/>
+					<vertex pos="-1.0 -14.8"/>
+					<vertex pos="-1.2 -15.2"/>
+					<vertex pos="-1.6 -15.6"/>
+					<vertex pos="-3.0 -16.2"/>
+					<vertex pos="2.4 -16.2"/>
+				</voxagon>
+				<voxagon name="cobbles" pos="8.1 0.2 9.8" rot="0.0 0.0 0.0" brush="MOD/vox/ground/paving_irregular_grey_01.vox" object="paving_extruded" extrude="-2" color="0.95 0.92 0.88">
+					<vertex pos="2.4 -14.4"/>
+					<vertex pos="2.1 -14.1"/>
+					<vertex pos="1.5 -13.6"/>
+					<vertex pos="1.3 -13.7"/>
+					<vertex pos="1.3 -13.4"/>
+					<vertex pos="1.2 -13.2"/>
+					<vertex pos="1.3 -12.9"/>
+					<vertex pos="1.1 -12.6"/>
+					<vertex pos="1.4 -12.5"/>
+					<vertex pos="1.5 -12.2"/>
+					<vertex pos="1.1 -12.0"/>
+					<vertex pos="1.0 -12.1"/>
+					<vertex pos="0.8 -12.1"/>
+					<vertex pos="0.4 -12.0"/>
+					<vertex pos="0.0 -11.8"/>
+					<vertex pos="-0.2 -12.2"/>
+					<vertex pos="-0.5 -12.2"/>
+					<vertex pos="-0.4 -11.6"/>
+					<vertex pos="-0.7 -11.2"/>
+					<vertex pos="-0.6 -11.0"/>
+					<vertex pos="-0.4 -10.8"/>
+					<vertex pos="-0.6 -10.5"/>
+					<vertex pos="-0.4 -10.2"/>
+					<vertex pos="-0.3 -9.7"/>
+					<vertex pos="0.0 -9.7"/>
+					<vertex pos="0.2 -9.3"/>
+					<vertex pos="0.6 -9.0"/>
+					<vertex pos="1.6 -9.2"/>
+					<vertex pos="2.4 -8.9"/>
+					<vertex pos="2.4 -8.3"/>
+					<vertex pos="0.7 -8.3"/>
+					<vertex pos="-0.8 -6.9"/>
+					<vertex pos="-1.3 -4.8"/>
+					<vertex pos="-1.9 -5.7"/>
+					<vertex pos="-2.3 -6.0"/>
+					<vertex pos="-1.8 -6.5"/>
+					<vertex pos="-2.2 -7.0"/>
+					<vertex pos="-2.1 -7.4"/>
+					<vertex pos="-1.5 -7.7"/>
+					<vertex pos="-1.6 -8.1"/>
+					<vertex pos="-1.6 -8.4"/>
+					<vertex pos="-1.7 -8.7"/>
+					<vertex pos="-1.9 -8.6"/>
+					<vertex pos="-2.3 -8.6"/>
+					<vertex pos="-2.4 -9.0"/>
+					<vertex pos="-2.6 -9.2"/>
+					<vertex pos="-2.9 -9.2"/>
+					<vertex pos="-3.4 -8.8"/>
+					<vertex pos="-3.9 -8.8"/>
+					<vertex pos="-4.2 -9.2"/>
+					<vertex pos="-4.4 -9.2"/>
+					<vertex pos="-4.7 -9.0"/>
+					<vertex pos="-5.1 -9.2"/>
+					<vertex pos="-5.6 -10.0"/>
+					<vertex pos="-5.7 -10.8"/>
+					<vertex pos="-5.7 -11.0"/>
+					<vertex pos="-6.0 -11.4"/>
+					<vertex pos="-6.3 -11.2"/>
+					<vertex pos="-6.6 -11.3"/>
+					<vertex pos="-7.4 -11.3"/>
+					<vertex pos="-7.9 -11.0"/>
+					<vertex pos="-8.2 -11.2"/>
+					<vertex pos="-8.3 -11.5"/>
+					<vertex pos="-8.7 -11.6"/>
+					<vertex pos="-8.8 -12.0"/>
+					<vertex pos="-9.3 -12.3"/>
+					<vertex pos="-9.8 -11.7"/>
+					<vertex pos="-10.1 -11.7"/>
+					<vertex pos="-10.3 -11.9"/>
+					<vertex pos="-10.9 -11.9"/>
+					<vertex pos="-11.3 -11.6"/>
+					<vertex pos="-11.7 -11.7"/>
+					<vertex pos="-11.7 -11.1"/>
+					<vertex pos="-12.2 -10.8"/>
+					<vertex pos="-11.6 -10.4"/>
+					<vertex pos="-11.4 -9.7"/>
+					<vertex pos="-11.1 -9.4"/>
+					<vertex pos="-10.8 -8.4"/>
+					<vertex pos="-10.1 -8.1"/>
+					<vertex pos="-10.0 -7.4"/>
+					<vertex pos="-10.7 -7.3"/>
+					<vertex pos="-10.9 -7.1"/>
+					<vertex pos="-11.2 -7.2"/>
+					<vertex pos="-11.5 -7.0"/>
+					<vertex pos="-11.7 -7.2"/>
+					<vertex pos="-12.1 -7.1"/>
+					<vertex pos="-11.8 -6.0"/>
+					<vertex pos="-12.3 -5.7"/>
+					<vertex pos="-12.3 -5.0"/>
+					<vertex pos="-15.7 -3.4"/>
+					<vertex pos="-16.1 -4.1"/>
+					<vertex pos="-15.2 -4.5"/>
+					<vertex pos="-15.2 -5.0"/>
+					<vertex pos="-16.2 -5.3"/>
+					<vertex pos="-16.7 -6.1"/>
+					<vertex pos="-17.9 -6.4"/>
+					<vertex pos="-18.7 -5.6"/>
+					<vertex pos="-18.7 -7.6"/>
+					<vertex pos="-18.2 -8.1"/>
+					<vertex pos="-17.3 -8.3"/>
+					<vertex pos="-17.2 -8.1"/>
+					<vertex pos="-16.8 -8.4"/>
+					<vertex pos="-16.8 -9.1"/>
+					<vertex pos="-16.6 -9.4"/>
+					<vertex pos="-16.6 -9.6"/>
+					<vertex pos="-17.0 -9.4"/>
+					<vertex pos="-17.5 -9.8"/>
+					<vertex pos="-17.8 -9.9"/>
+					<vertex pos="-18.0 -9.6"/>
+					<vertex pos="-18.7 -9.6"/>
+					<vertex pos="-18.7 -16.2"/>
+					<vertex pos="2.4 -16.2"/>
+				</voxagon>
+				<voxbox name="trim" pos="10.5 -0.0 -6.4" rot="0.0 0.0 0.0" size="5 2 79" brush="MOD/vox/ground/cobble_trim.vox" object="trim_x3" offset="0 0 4" color="0.85 0.85 0.85"/>
+				<voxbox name="trim" pos="0.5 -0.0 -6.4" rot="0.0 0.0 0.0" size="5 2 113" brush="MOD/vox/ground/cobble_trim.vox" object="trim_x3" offset="0 0 4" color="0.85 0.85 0.85"/>
+				<voxbox name="trim" pos="0.5 -0.0 -3.8" rot="0.0 -90.0 0.0" size="5 2 112" brush="MOD/vox/ground/cobble_trim.vox" object="trim_x3" offset="0 0 4" color="0.85 0.85 0.85"/>
+				<voxbox name="trim" pos="-11.1 -0.0 -6.4" rot="0.0 0.0 0.0" size="5 2 106" brush="MOD/vox/ground/cobble_trim.vox" object="trim_x3" offset="0 0 4" color="0.85 0.85 0.85"/>
+				<voxbox name="manhole" pos="2.9 0.0 1.2" rot="0.0 -90.0 0.0" size="13 2 13" brush="MOD/vox/ground/cobble_trim.vox" object="manhole" color="0.75 0.75 0.75"/>
+				<voxbox name="manhole" pos="4.1 0.0 2.4" rot="0.0 -90.0 0.0" size="13 2 13" brush="MOD/vox/ground/cobble_trim.vox" object="manhole" color="0.75 0.75 0.75"/>
+			</compound>
+			<compound name="left" pos="17.0 0.8 1.0">
+				<voxagon name="concrete" pos="-10.6 0.2 5.6" rot="0.0 0.0 0.0" brush="MOD/vox/ground/concrete_floor_dirty.vox" object="concrete_dirty_01" extrude="-2">
+					<vertex pos="16.0 2.8"/>
+					<vertex pos="13.9 -1.0"/>
+					<vertex pos="12.0 -1.8"/>
+					<vertex pos="8.8 0.4"/>
+					<vertex pos="4.2 -3.1"/>
+					<vertex pos="4.4 -7.4"/>
+					<vertex pos="2.9 -8.3"/>
+					<vertex pos="2.9 -16.2"/>
+					<vertex pos="3.3 -16.2"/>
+					<vertex pos="4.0 -15.1"/>
+					<vertex pos="4.1 -14.6"/>
+					<vertex pos="4.5 -14.4"/>
+					<vertex pos="4.5 -14.2"/>
+					<vertex pos="4.1 -13.8"/>
+					<vertex pos="3.8 -13.4"/>
+					<vertex pos="4.6 -12.9"/>
+					<vertex pos="5.8 -12.5"/>
+					<vertex pos="6.3 -12.4"/>
+					<vertex pos="6.8 -11.9"/>
+					<vertex pos="6.9 -11.3"/>
+					<vertex pos="6.6 -11.0"/>
+					<vertex pos="7.3 -11.0"/>
+					<vertex pos="8.1 -10.7"/>
+					<vertex pos="8.7 -10.1"/>
+					<vertex pos="9.0 -9.4"/>
+					<vertex pos="8.8 -8.9"/>
+					<vertex pos="8.3 -8.6"/>
+					<vertex pos="7.7 -8.5"/>
+					<vertex pos="7.0 -8.4"/>
+					<vertex pos="6.5 -8.1"/>
+					<vertex pos="7.3 -8.1"/>
+					<vertex pos="7.7 -7.8"/>
+					<vertex pos="8.4 -7.6"/>
+					<vertex pos="8.7 -7.2"/>
+					<vertex pos="8.4 -6.2"/>
+					<vertex pos="8.9 -6.9"/>
+					<vertex pos="9.3 -7.1"/>
+					<vertex pos="10.1 -6.7"/>
+					<vertex pos="10.9 -6.4"/>
+					<vertex pos="11.8 -5.6"/>
+					<vertex pos="12.2 -4.8"/>
+					<vertex pos="12.6 -4.5"/>
+					<vertex pos="12.7 -4.0"/>
+					<vertex pos="13.3 -4.3"/>
+					<vertex pos="13.8 -4.0"/>
+					<vertex pos="14.3 -3.9"/>
+					<vertex pos="14.4 -4.4"/>
+					<vertex pos="14.7 -4.6"/>
+					<vertex pos="15.0 -4.3"/>
+					<vertex pos="15.4 -3.6"/>
+					<vertex pos="15.8 -4.2"/>
+					<vertex pos="15.8 -4.9"/>
+					<vertex pos="16.1 -5.6"/>
+					<vertex pos="16.1 -7.4"/>
+					<vertex pos="18.2 1.0"/>
+					<vertex pos="16.2 5.0"/>
+				</voxagon>
+				<voxagon name="cobbles" pos="-10.6 0.2 5.6" rot="0.0 0.0 0.0" brush="MOD/vox/ground/paving_irregular_grey_01.vox" object="paving_extruded" extrude="-2" color="0.95 0.92 0.88">
+					<vertex pos="16.0 -0.5"/>
+					<vertex pos="15.8 -1.1"/>
+					<vertex pos="15.5 -0.8"/>
+					<vertex pos="15.2 -0.9"/>
+					<vertex pos="14.9 -1.2"/>
+					<vertex pos="15.0 -1.8"/>
+					<vertex pos="14.7 -2.2"/>
+					<vertex pos="14.1 -2.2"/>
+					<vertex pos="13.5 -2.6"/>
+					<vertex pos="13.0 -2.6"/>
+					<vertex pos="12.0 -1.8"/>
+					<vertex pos="8.8 0.4"/>
+					<vertex pos="4.2 -3.1"/>
+					<vertex pos="4.4 -7.4"/>
+					<vertex pos="2.9 -8.3"/>
+					<vertex pos="2.9 -9.1"/>
+					<vertex pos="3.6 -9.1"/>
+					<vertex pos="4.0 -9.0"/>
+					<vertex pos="4.6 -9.0"/>
+					<vertex pos="4.8 -8.6"/>
+					<vertex pos="5.1 -8.6"/>
+					<vertex pos="5.2 -9.0"/>
+					<vertex pos="5.5 -9.2"/>
+					<vertex pos="6.0 -9.1"/>
+					<vertex pos="6.4 -9.4"/>
+					<vertex pos="6.2 -9.7"/>
+					<vertex pos="6.5 -10.1"/>
+					<vertex pos="6.8 -9.9"/>
+					<vertex pos="6.9 -10.2"/>
+					<vertex pos="6.5 -10.3"/>
+					<vertex pos="6.3 -10.5"/>
+					<vertex pos="6.4 -10.8"/>
+					<vertex pos="6.0 -11.0"/>
+					<vertex pos="6.1 -11.3"/>
+					<vertex pos="4.9 -11.6"/>
+					<vertex pos="4.8 -11.8"/>
+					<vertex pos="4.3 -12.0"/>
+					<vertex pos="4.1 -12.6"/>
+					<vertex pos="3.6 -12.6"/>
+					<vertex pos="3.5 -12.3"/>
+					<vertex pos="2.9 -12.3"/>
+					<vertex pos="2.9 -16.2"/>
+					<vertex pos="3.3 -16.2"/>
+					<vertex pos="10.4 -13.7"/>
+					<vertex pos="16.1 -7.4"/>
+					<vertex pos="17.2 -2.9"/>
+					<vertex pos="16.8 -1.5"/>
+					<vertex pos="16.3 -0.5"/>
+				</voxagon>
+				<voxbox name="manhole" pos="-3.8 0.0 -2.9" rot="0.0 -90.0 0.0" size="13 2 13" brush="MOD/vox/ground/cobble_trim.vox" object="manhole" color="0.75 0.75 0.75"/>
+				<voxbox name="manhole" pos="5.7 0.0 3.7" rot="0.0 -90.0 0.0" size="13 2 13" brush="MOD/vox/ground/cobble_trim.vox" object="manhole" color="0.75 0.75 0.75"/>
+			</compound>
+			<group name="stairs" pos="13.9 0.8 -0.6" rot="0.0 -39.0 0.0" prop0="texture=17 0.75" prop1="blendtexture=3 0.25" prop2="color=0.875 0.865 0.85">
+				<compound name="stairs" pos="2.8 0.0 2.5">
+					<voxbox name="stairs" pos="-2.8 0.2 -2.5" size="55 24 50" brush="MOD/vox/wall/stone_stairs.vox" object="stairs_3x6" offset="35 0 0"/>
+					<voxbox name="stairs" pos="-2.8 0.0 -2.5" size="55 2 13" brush="MOD/vox/wall/stone_stairs.vox" object="stairs_3x6" offset="16 0 0"/>
+				</compound>
+			</group>
+		</group>
+		<group name="castle_car_park_props" pos="2.1 0.7 0.1" rot="0.0 0.0 0.0" prop0="texture=12 0.75" prop1="blendtexture=3 0.25">
+			<group name="bus_stops" pos="0.0 0.0 0.1" rot="0.0 0.0 0.0">
+				<vox pos="-1.7 0.0 0.0" rot="0.0 0.0 0.0" blendtexture="3 0.2" file="MOD/vox/prop/tg_props.vox" object="bus_stop"/>
+				<vox pos="1.5 0.0 0.0" rot="0.0 0.0 0.0" blendtexture="3 0.2" file="MOD/vox/prop/tg_props.vox" object="bus_stop"/>
+			</group>
+		</group>
+	</group>
+</prefab>
+

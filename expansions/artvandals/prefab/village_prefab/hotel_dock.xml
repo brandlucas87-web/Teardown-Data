@@ -1,0 +1,15 @@
+<prefab version="1.2.0">
+	<group name="instance=MOD/prefab/temp_prefabs/hotel_dock.xml" pos="-14.7 -8.5 17.7">
+		<group name="Hotel dock" pos="0.0 7.8 0.0">
+			<compound name="Hotel docks" pos="-3.1 0.3 1.2" rot="0.0 -56.0 0.0" desc="loc@HOTEL_DOCKS_DESC">
+				<voxbox pos="-11.6018 -0.3 -5.26484" rot="0.0 1.0 0.0" size="246 6 44" brush="MOD/brush/floor/wood_planks_beams.vox" material="wood"/>
+			</compound>
+			<group name="poles">
+				<voxbox pos="-8.25359 1.3 -8.01951" rot="0.0 -55.0 -90.0" size="91 4 4" brush="MOD/brush/beam/wood_4x4.vox"/>
+				<voxbox pos="4.59451 1.3 10.32951" rot="0.0 -55.0 -90.0" size="91 4 4" brush="MOD/brush/beam/wood_4x4.vox"/>
+				<voxbox pos="-1.94426 1.3 0.99117" rot="0.0 -55.0 -90.0" size="91 4 4" brush="MOD/brush/beam/wood_4x4.vox"/>
+			</group>
+		</group>
+	</group>
+</prefab>
+
