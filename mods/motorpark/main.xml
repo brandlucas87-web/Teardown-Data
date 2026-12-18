@@ -1,0 +1,2451 @@
+<scene version="2.0.0" shadowVolume="320 36.5 280">
+	<group name="Scripts" pos="14.0 0.0 -2.0">
+		<script file="main.lua"/>
+		<script file="sandbox.lua"/>
+	</group>
+	<group name="Terrain" pos="14.0 0.7 -2.0" prop0="texture=6 1" prop1="blendtexture=3 0.25">
+		<voxscript pos="-172.0 -0.7 -102.0" texture="13 1" file="MOD/voxscript/ground.lua">
+			<parameters file="MOD/heightmap_smaller_2.png" scale="255"/>
+		</voxscript>
+		<water pos="-21.7 0.3 0.0" size="220 140" depth="3" color="0.035 0.03 0.005" visibility="1.5"/>
+		<group name="pine_trees" pos="0.0 -0.2 0.0">
+			<group pos="71.6 1.8 -45.3">
+				<voxscript pos="12.3 3.2 -11.4" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters/>
+				</voxscript>
+				<voxscript pos="16.5 3.4 5.0" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="2"/>
+				</voxscript>
+				<voxscript pos="33.3 3.8 -15.3" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="20"/>
+				</voxscript>
+				<voxscript pos="-8.2 2.9 -11.3" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="3"/>
+				</voxscript>
+				<voxscript pos="30.2 2.7 -24.0" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="23"/>
+				</voxscript>
+				<voxscript pos="15.7 3.6 -2.7" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.2" random="4" size="1.6"/>
+				</voxscript>
+				<voxscript pos="34.5 4.0 -26.8" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.2" random="21" size="1.6"/>
+				</voxscript>
+				<voxscript pos="-3.4 0.8 -3.8" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="9" size="1.4"/>
+				</voxscript>
+				<voxscript pos="27.2 3.3 -31.4" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="22" size="1.4"/>
+				</voxscript>
+				<voxscript pos="-15.3 2.8 -11.0" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="10" size="1.4"/>
+				</voxscript>
+				<voxscript pos="2.2 1.2 7.0" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="11" size="1.4"/>
+				</voxscript>
+				<voxscript pos="-9.0 1.6 -6.4" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="6"/>
+				</voxscript>
+				<voxscript pos="23.0 2.6 -29.5" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.2" random="24" size="0.8"/>
+				</voxscript>
+				<voxscript pos="1.2 0.4 18.0" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="8"/>
+				</voxscript>
+			</group>
+			<group pos="-129.60001 1.8 -45.3">
+				<voxscript pos="11.7 0.5 -33.9" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters/>
+				</voxscript>
+				<voxscript pos="-23.2 2.3 -32.3" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="2"/>
+				</voxscript>
+				<voxscript pos="36.6 -0.4 -15.0" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="20"/>
+				</voxscript>
+				<voxscript pos="-6.8 -0.1 -14.9" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="3"/>
+				</voxscript>
+				<voxscript pos="19.1 -0.2 -18.2" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="23"/>
+				</voxscript>
+				<voxscript pos="-6.6 0.9 -30.9" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.2" random="4" size="1.6"/>
+				</voxscript>
+				<voxscript pos="26.3 -0.5 -23.9" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.2" random="21" size="1.6"/>
+				</voxscript>
+				<voxscript pos="-11.7 1.1 -37.2" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="9" size="1.4"/>
+				</voxscript>
+				<voxscript pos="3.8 0.7 -30.7" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="22" size="1.4"/>
+				</voxscript>
+				<voxscript pos="-22.5 2.8 -20.4" rot="0.0 -180.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="10" size="1.5"/>
+				</voxscript>
+				<voxscript pos="-16.0 0.5 -27.2" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="11" size="1.4"/>
+				</voxscript>
+				<voxscript pos="-10.7 0.0 -21.7" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="6"/>
+				</voxscript>
+				<voxscript pos="0.2 0.2 -22.3" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.2" random="24" size="0.8"/>
+				</voxscript>
+				<voxscript pos="33.2 -0.7 -28.8" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="7"/>
+				</voxscript>
+			</group>
+			<group pos="-25.10001 1.8 -24.7">
+				<voxscript pos="1.6 0.6 -44.9" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters/>
+				</voxscript>
+				<voxscript pos="37.9 1.9 -43.4" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="20"/>
+				</voxscript>
+				<voxscript pos="-26.9 1.4 -32.1" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="3"/>
+				</voxscript>
+				<voxscript pos="-25.8 0.0 -21.7" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="75"/>
+				</voxscript>
+				<voxscript pos="-21.2 0.9 -34.4" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="80"/>
+				</voxscript>
+				<voxscript pos="62.0 3.7 -34.1" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="71"/>
+				</voxscript>
+				<voxscript pos="51.7 2.9 -30.6" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="72"/>
+				</voxscript>
+				<voxscript pos="-17.8 0.5 -51.3" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="70"/>
+				</voxscript>
+				<voxscript pos="27.2 0.7 -41.9" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="23"/>
+				</voxscript>
+				<voxscript pos="32.6 2.8 -53.9" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.2" random="4" size="1.6"/>
+				</voxscript>
+				<voxscript pos="18.7 1.9 -52.2" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.2" random="21" size="1.6"/>
+				</voxscript>
+				<voxscript pos="42.7 2.7 -52.0" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="5" size="1.4"/>
+				</voxscript>
+				<voxscript pos="3.8 1.4 -56.4" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="9" size="1.4"/>
+				</voxscript>
+				<voxscript pos="-8.4 0.8 -53.9" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="22" size="1.4"/>
+				</voxscript>
+				<voxscript pos="-5.7 0.8 -46.7" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="10" size="1.4"/>
+				</voxscript>
+				<voxscript pos="9.6 1.0 -48.9" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="11" size="1.4"/>
+				</voxscript>
+				<voxscript pos="18.1 0.8 -44.7" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="6"/>
+				</voxscript>
+				<voxscript pos="9.0 0.8 -41.1" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.2" random="24" size="0.8"/>
+				</voxscript>
+				<voxscript pos="26.0 2.7 -51.1" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="7"/>
+				</voxscript>
+				<voxscript pos="70.3 2.1 -31.8" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="8"/>
+				</voxscript>
+			</group>
+			<group pos="61.8 1.8 43.40001">
+				<voxscript pos="18.4 0.7 2.9" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters/>
+				</voxscript>
+				<voxscript pos="35.7 0.1 -15.5" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="27"/>
+				</voxscript>
+				<voxscript pos="9.7 1.7 9.8" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="2"/>
+				</voxscript>
+				<voxscript pos="18.4 1.1 10.9" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="3"/>
+				</voxscript>
+				<voxscript pos="33.2 0.9 8.8" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.2" random="4" size="1.6"/>
+				</voxscript>
+				<voxscript pos="24.6 0.9 15.1" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.2" random="30" size="1.6"/>
+				</voxscript>
+				<voxscript pos="26.5 1.0 25.2" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.2" random="25" size="1.6"/>
+				</voxscript>
+				<voxscript pos="18.6 0.3 23.5" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="5" size="1.4"/>
+				</voxscript>
+				<voxscript pos="34.9 0.5 -6.6" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="9" size="1.4"/>
+				</voxscript>
+				<voxscript pos="5.1 0.2 25.1" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="10" size="1.4"/>
+				</voxscript>
+				<voxscript pos="12.4 0.5 29.0" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="26" size="1.4"/>
+				</voxscript>
+				<voxscript pos="27.4 0.5 0.1" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="11" size="1.4"/>
+				</voxscript>
+				<voxscript pos="23.7 0.2 -8.1" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="6"/>
+				</voxscript>
+				<voxscript pos="31.7 0.3 -21.9" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="28"/>
+				</voxscript>
+				<voxscript pos="-13.6 0.1 29.6" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="29"/>
+				</voxscript>
+				<voxscript pos="9.2 1.3 18.2" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="7"/>
+				</voxscript>
+				<voxscript pos="-2.8 0.7 22.9" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="8"/>
+				</voxscript>
+				<voxscript pos="-3.5 0.5 31.2" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="32"/>
+				</voxscript>
+				<voxscript pos="2.7 0.9 16.7" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="33"/>
+				</voxscript>
+			</group>
+			<group pos="3.4 1.8 14.30001">
+				<voxscript pos="46.4 -0.6 26.1" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters/>
+				</voxscript>
+				<voxscript pos="-51.3 3.6 45.6" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="27"/>
+				</voxscript>
+				<voxscript pos="-63.4 2.7 44.6" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="41"/>
+				</voxscript>
+				<voxscript pos="-64.0 3.5 53.8" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="42"/>
+				</voxscript>
+				<voxscript pos="-74.7 2.4 46.7" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="43"/>
+				</voxscript>
+				<voxscript pos="-89.9 0.2 52.2" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="45"/>
+				</voxscript>
+				<voxscript pos="-103.7 1.4 58.5" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="46"/>
+				</voxscript>
+				<voxscript pos="-142.2 1.9 57.2" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="61"/>
+				</voxscript>
+				<voxscript pos="-148.89999 3.4 57.4" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="62"/>
+				</voxscript>
+				<voxscript pos="-115.2 -0.1 36.9" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="47"/>
+				</voxscript>
+				<voxscript pos="-120.9 0.2 40.0" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.3" random="47" size="0.75"/>
+				</voxscript>
+				<voxscript pos="-125.3 0.1 35.6" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="48"/>
+				</voxscript>
+				<voxscript pos="-105.9 0.6 34.9" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="46"/>
+				</voxscript>
+				<voxscript pos="-116.8 0.5 57.4" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="47"/>
+				</voxscript>
+				<voxscript pos="54.2 -0.8 26.1" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="2"/>
+				</voxscript>
+				<voxscript pos="13.6 0.5 42.7" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="3"/>
+				</voxscript>
+				<voxscript pos="4.5 2.3 35.6" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.2" random="4" size="1.6"/>
+				</voxscript>
+				<voxscript pos="-10.0 3.3 39.6" rot="0.0 90.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.2" random="30" size="1.6"/>
+				</voxscript>
+				<voxscript pos="24.0 0.1 36.9" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.2" random="25" size="1.6"/>
+				</voxscript>
+				<voxscript pos="40.1 0.7 35.6" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="5" size="1.4"/>
+				</voxscript>
+				<voxscript pos="-5.3 2.7 32.7" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="9" size="1.4"/>
+				</voxscript>
+				<voxscript pos="5.1 -0.7 25.1" rot="0.0 180.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="10" size="1.4"/>
+				</voxscript>
+				<voxscript pos="12.4 0.5 29.0" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="26" size="1.4"/>
+				</voxscript>
+				<voxscript pos="-46.3 4.2 50.8" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="11" size="1.4"/>
+				</voxscript>
+				<voxscript pos="-74.0 2.6 55.0" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="44" size="1.4"/>
+				</voxscript>
+				<voxscript pos="-98.7 1.3 52.8" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="48" size="1.4"/>
+				</voxscript>
+				<voxscript pos="-138.40001 2.2 63.4" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters branchlength="1.1" random="60" size="1.4"/>
+				</voxscript>
+				<voxscript pos="-28.7 3.0 36.1" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="6"/>
+				</voxscript>
+				<voxscript pos="-40.8 4.9 57.3" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="28"/>
+				</voxscript>
+				<voxscript pos="-55.2 4.9 52.2" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="40"/>
+				</voxscript>
+				<voxscript pos="-13.6 0.3 29.6" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="29"/>
+				</voxscript>
+				<voxscript pos="32.9 0.1 34.1" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="7"/>
+				</voxscript>
+				<voxscript pos="5.0 1.6 43.4" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="8"/>
+				</voxscript>
+				<voxscript pos="46.1 0.5 33.4" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="32"/>
+				</voxscript>
+				<voxscript pos="-1.6 3.1 41.8" rot="0.0 0.0 0.0" file="MOD/voxscript/pine.lua">
+					<parameters random="33"/>
+				</voxscript>
+			</group>
+		</group>
+		<group name="bushes" prop0="texture=12 0.85" prop1="blendtexture=4 0.5">
+			<group name="water_line" pos="64.0 -0.2 -31.9">
+				<compound name="bushes" pos="-1.0 -0.1 -2.6" rot="0.0 0.0 0.0">
+					<voxscript name="bush" pos="-0.7 0.1 -1.5" rot="0.0 90.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters wide="0.75" spread="0.75" size="0.35" iterations="9" twisted="0.5" trunksize="1.5" leaves="0.5" gravity="0.1"/>
+					</voxscript>
+					<voxscript name="bush" pos="-1.5 0.2 2.1" rot="0.0 90.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters randomseed="18" wide="1" spread="1" size="0.3" iterations="9" twisted="0.25" trunksize="1.5" leaves="0.75" gravity="0.5"/>
+					</voxscript>
+					<voxscript name="bush" pos="1.4 0.2 1.2" rot="0.0 0.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters randomseed="20" wide="1" spread="0.5" size="0.35" iterations="9" twisted="0.25" trunksize="1.5" leaves="0.75" gravity="0.5"/>
+					</voxscript>
+				</compound>
+				<compound name="bushes" pos="0.9 -0.1 2.5" rot="0.0 180.0 0.0">
+					<voxscript name="bush" pos="-0.7 0.1 -1.5" rot="0.0 90.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters wide="0.75" spread="0.75" size="0.35" iterations="9" twisted="0.5" trunksize="1.5" leaves="0.5" gravity="0.1"/>
+					</voxscript>
+					<voxscript name="bush" pos="-1.5 0.2 2.1" rot="0.0 90.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters randomseed="18" wide="1" spread="1" size="0.3" iterations="9" twisted="0.25" trunksize="1.5" leaves="0.75" gravity="0.5"/>
+					</voxscript>
+					<voxscript name="bush" pos="1.4 0.2 1.2" rot="0.0 0.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters randomseed="20" wide="1" spread="0.5" size="0.35" iterations="9" twisted="0.25" trunksize="1.5" leaves="0.75" gravity="0.5"/>
+					</voxscript>
+				</compound>
+				<compound name="bushes" pos="-8.0 5.6 -47.1" rot="0.0 -90.0 0.0">
+					<voxscript name="bush" pos="-1.4 -0.3 -1.8" rot="0.0 90.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters wide="0.75" spread="0.75" size="0.35" iterations="9" twisted="0.5" trunksize="1.5" leaves="0.5" gravity="0.1"/>
+					</voxscript>
+					<voxscript name="bush" pos="-1.5 0.2 2.1" rot="0.0 90.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters randomseed="18" wide="1" spread="1" size="0.3" iterations="9" twisted="0.25" trunksize="1.5" leaves="0.75" gravity="0.5"/>
+					</voxscript>
+				</compound>
+				<compound name="bushes" pos="-13.1 4.6 -45.9" rot="0.0 -90.0 0.0">
+					<voxscript name="bush" pos="-0.2 0.1 1.6" rot="0.0 0.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters randomseed="18" wide="1" spread="1" size="0.3" iterations="9" twisted="0.25" trunksize="1.5" leaves="0.75" gravity="0.5"/>
+					</voxscript>
+					<voxscript name="bush" pos="-0.6 0.2 -1.2" rot="0.0 -90.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters randomseed="20" wide="1" spread="0.5" size="0.35" iterations="9" twisted="0.25" trunksize="1.5" leaves="0.75" gravity="0.5"/>
+					</voxscript>
+				</compound>
+				<compound name="bushes" pos="-2.8 0.2 -8.6" rot="0.0 90.0 0.0">
+					<voxscript name="bush" pos="-0.7 0.1 -1.5" rot="0.0 90.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters wide="0.75" spread="0.75" size="0.35" iterations="9" twisted="0.5" trunksize="1.5" leaves="0.5" gravity="0.1"/>
+					</voxscript>
+					<voxscript name="bush" pos="-1.5 0.2 2.1" rot="0.0 90.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters randomseed="18" wide="1" spread="1" size="0.3" iterations="9" twisted="0.25" trunksize="1.5" leaves="0.75" gravity="0.5"/>
+					</voxscript>
+					<voxscript name="bush" pos="1.4 0.2 1.2" rot="0.0 0.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters randomseed="20" wide="1" spread="0.5" size="0.35" iterations="9" twisted="0.25" trunksize="1.5" leaves="0.75" gravity="0.5"/>
+					</voxscript>
+				</compound>
+			</group>
+			<group name="start_side" pos="98.4 1.3 14.6">
+				<compound name="bushes" pos="0.8 -0.0 3.7">
+					<voxscript name="bush" pos="-0.7 0.3 -1.5" rot="0.0 90.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters wide="0.75" spread="0.75" size="0.35" iterations="9" twisted="0.5" trunksize="1.5" leaves="0.5" gravity="0.1"/>
+					</voxscript>
+					<voxscript name="bush" pos="-1.5 0.1 2.1" rot="0.0 90.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters randomseed="18" wide="1" spread="1" size="0.3" iterations="9" twisted="0.25" trunksize="1.5" leaves="0.75" gravity="0.5"/>
+					</voxscript>
+					<voxscript name="bush" pos="1.4 0.2 1.2" rot="0.0 0.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters randomseed="20" wide="1" spread="0.5" size="0.35" iterations="9" twisted="0.25" trunksize="1.5" leaves="0.75" gravity="0.5"/>
+					</voxscript>
+				</compound>
+				<compound name="bushes" pos="-19.8 0.0 -2.9">
+					<voxscript name="bush" pos="1.1 0.3 -0.2" rot="0.0 -90.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters randomseed="26" wide="0.75" spread="0.75" size="0.3" iterations="9" twisted="0.5" trunksize="1.5" leaves="0.5" gravity="0.1"/>
+					</voxscript>
+					<voxscript name="bush" pos="-0.2 0.3 -1.7" rot="0.0 90.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters wide="0.75" spread="0.75" size="0.35" iterations="9" twisted="0.5" trunksize="1.5" leaves="0.5" gravity="0.1"/>
+					</voxscript>
+					<voxscript name="bush" pos="-1.0 0.1 2.3" rot="0.0 90.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters randomseed="18" wide="1" spread="1" size="0.3" iterations="9" twisted="0.25" trunksize="1.5" leaves="0.75" gravity="0.5"/>
+					</voxscript>
+				</compound>
+				<compound name="bushes" pos="-35.3 0.6 10.2" rot="0.0 0.0 0.0">
+					<voxscript name="bush" pos="1.1 -1.5 -0.2" rot="0.0 -90.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters randomseed="26" wide="0.75" spread="0.75" size="0.3" iterations="9" twisted="0.5" trunksize="1.5" leaves="0.5" gravity="0.1"/>
+					</voxscript>
+					<voxscript name="bush" pos="-0.2 -1.7 -1.7" rot="0.0 90.0 0.0" file="MOD/voxscript/tree.lua">
+						<parameters wide="0.75" spread="0.75" size="0.35" iterations="9" twisted="0.5" trunksize="1.5" leaves="0.5" gravity="0.1"/>
+					</voxscript>
+				</compound>
+				<voxscript name="bush" pos="-36.0 -1.2 4.2" rot="0.0 -90.0 0.0" file="MOD/voxscript/tree.lua">
+					<parameters randomseed="18" wide="1" spread="1" size="0.3" iterations="9" twisted="0.25" trunksize="1.5" leaves="0.75" gravity="0.5"/>
+				</voxscript>
+				<voxscript name="bush" pos="-2.5 0.4 -5.1" rot="0.0 90.0 0.0" file="MOD/voxscript/tree.lua">
+					<parameters wide="0.75" spread="0.75" size="0.35" iterations="9" twisted="0.5" trunksize="1.5" leaves="0.5" gravity="0.1"/>
+				</voxscript>
+				<voxscript name="bush" pos="-2.5 0.2 -0.6" rot="0.0 90.0 0.0" file="MOD/voxscript/tree.lua">
+					<parameters randomseed="18" wide="1" spread="1" size="0.3" iterations="9" twisted="0.25" trunksize="1.5" leaves="0.75" gravity="0.5"/>
+				</voxscript>
+				<voxscript name="bush" pos="2.4 0.3 -0.6" rot="0.0 0.0 0.0" file="MOD/voxscript/tree.lua">
+					<parameters randomseed="20" wide="1" spread="0.5" size="0.35" iterations="9" twisted="0.25" trunksize="1.5" leaves="0.75" gravity="0.5"/>
+				</voxscript>
+			</group>
+			<compound name="bushes" pos="-121.10001 2.3 2.1" rot="0.0 0.0 0.0">
+				<voxscript name="bush" pos="-0.7 -0.3 -1.5" rot="0.0 90.0 0.0" file="MOD/voxscript/tree.lua">
+					<parameters wide="0.75" spread="0.75" size="0.35" iterations="9" twisted="0.5" trunksize="1.5" leaves="0.5" gravity="0.1"/>
+				</voxscript>
+				<voxscript name="bush" pos="-1.5 -0.2 2.1" rot="0.0 90.0 0.0" file="MOD/voxscript/tree.lua">
+					<parameters randomseed="18" wide="1" spread="1" size="0.3" iterations="9" twisted="0.25" trunksize="1.5" leaves="0.75" gravity="0.5"/>
+				</voxscript>
+				<voxscript name="bush" pos="1.4 0.2 1.2" rot="0.0 0.0 0.0" file="MOD/voxscript/tree.lua">
+					<parameters randomseed="20" wide="1" spread="0.5" size="0.35" iterations="9" twisted="0.25" trunksize="1.5" leaves="0.75" gravity="0.5"/>
+				</voxscript>
+			</compound>
+		</group>
+	</group>
+	<group name="Environment" pos="-88.8 -14.7 79.5" rot="0.0 0.0 0.0">
+		<environment name="pre-order_sunset" tags="1.0 0.75 0.5" pos="88.8 14.7 -79.5" rot="0.0 0.0 0.0" skybox="MOD/env/sky_vr_001.dds" skyboxrot="345" fogColor="0.125 0.175 0.25" fogParams="50 350 0.95 8" sunBrightness="3.14" sunColorTint="1.0 0.75 0.5" sunSpread="0.025" sunFogScale="0.05" sunGlare="0.25" exposure="5 15" nightlight="false" fogscale="0.25">
+			<postprocessing name="pp" colorbalance="1.0 0.9 0.65" gamma=".9" bloom="0.25"/>
+		</environment>
+	</group>
+	<group name="Jump" pos="98.4 2.4 12.2" rot="0.0 70.0 0.0" prop0="texture=20 0.95" prop1="blendtexture=1 0.5">
+		<group name="jump" pos="-5.1156 -1.18165 -10.17102" rot="-0.4 5.0 4.0" prop0="strength=4">
+			<compound pos="3.4 1.2 0.0">
+				<voxbox pos="1.3 0.1 -2.4" rot="0.0 0.0 90.0" size="18 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-5.0 -0.6 -2.4" rot="0.0 0.0 4.0" size="110 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-3.19999 -0.3 2.00001" rot="0.0 0.0 90.0" size="13 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-3.2 -0.2 -2.4" rot="0.0 0.0 90.0" size="12 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-5.0 -0.6 2.0" rot="0.0 0.0 0.0" size="110 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-5.88033 0.31288 2.0" rot="0.0 0.0 12.0" size="119 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-5.88033 0.31288 -2.4" rot="0.0 0.0 12.0" size="119 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-5.11827 0.57714 -2.1" rot="12.0 -90.0 0.0" size="42 3 3" brush="MOD/vox/3x3Log.vox"/>
+				<voxbox pos="-0.81442 1.49195 -2.1" rot="12.0 -90.0 0.0" size="42 3 3" brush="MOD/vox/3x3Log.vox"/>
+				<voxbox pos="3.48943 2.40676 -2.1" rot="12.0 -90.0 0.0" size="42 3 3" brush="MOD/vox/3x3Log.vox"/>
+				<voxbox pos="5.64136 2.86416 -2.1" rot="12.0 -90.0 0.0" size="42 3 3" brush="MOD/vox/3x3Log.vox"/>
+				<voxbox pos="5.39999 -0.3 1.99999" rot="0.0 0.0 90.0" size="31 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="5.4 0.4 -2.4" rot="0.0 0.0 90.0" size="24 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="1.3 -0.3 2.00001" rot="0.0 0.0 90.0" size="22 4 4" brush="MOD/vox/4x4Log.vox"/>
+			</compound>
+			<group pos="-1.3543 2.26782 -2.50001" rot="14.0 -90.0 0.0">
+				<voxbox pos="0.00001 -0.6 -10.7" rot="0.0 0.0 0.0" size="49 6 107" brush="MOD/vox/wood_planks_beams.vox"/>
+				<voxbox pos="0.00001 1.09734 9.90241" rot="-14.0 0.0 0.0" size="49 1 17" brush="MOD/vox/wood_planks.vox" offset="0 2"/>
+				<voxbox pos="0.00001 -0.29982 0.01047" rot="-5.0 0.0 0.0" size="49 3 59" brush="MOD/vox/wood_planks.vox"/>
+				<voxbox pos="0.00001 0.40404 5.761" rot="-8.0 0.0 0.0" size="49 1 21" brush="MOD/vox/wood_planks.vox" offset="0 2"/>
+				<voxbox pos="0.00001 0.69664 7.84099" rot="-11.0 0.0 0.0" size="49 1 21" brush="MOD/vox/wood_planks.vox" offset="0 2"/>
+			</group>
+		</group>
+	</group>
+	<group name="jump" pos="-30.3 1.5 -53.8" rot="0.0 180.0 0.0" prop0="strength=4" prop1="texture=20 0.75" prop2="blendtexture=8 0.25">
+		<compound pos="3.4 1.2 0.0">
+			<voxbox pos="1.3 -0.2 -2.4" rot="0.0 0.0 90.0" size="25 4 4" brush="MOD/vox/4x4Log.vox"/>
+			<voxbox pos="-10.3 -0.5 -2.4" rot="0.0 0.0 0.0" size="148 4 4" brush="MOD/vox/4x4Log.vox"/>
+			<voxbox pos="-3.19999 -0.2 2.00001" rot="0.0 0.0 90.0" size="12 4 4" brush="MOD/vox/4x4Log.vox"/>
+			<voxbox pos="-3.2 -0.2 -2.4" rot="0.0 0.0 90.0" size="12 4 4" brush="MOD/vox/4x4Log.vox"/>
+			<voxbox pos="-10.0 -0.5 2.0" rot="0.0 0.0 0.0" size="132 4 4" brush="MOD/vox/4x4Log.vox"/>
+			<voxbox pos="-4.88033 0.31288 2.0" rot="0.0 0.0 17.0" size="119 4 4" brush="MOD/vox/4x4Log.vox"/>
+			<voxbox pos="-4.88033 0.31288 -2.4" rot="0.0 0.0 17.0" size="119 4 4" brush="MOD/vox/4x4Log.vox"/>
+			<voxbox pos="-5.11827 0.57714 -2.1" rot="12.0 -90.0 0.0" size="42 3 3" brush="MOD/vox/3x3Log.vox"/>
+			<voxbox pos="-0.81442 1.59195 -2.1" rot="12.0 -90.0 0.0" size="42 3 3" brush="MOD/vox/3x3Log.vox"/>
+			<voxbox pos="3.48943 2.90676 -2.1" rot="12.0 -90.0 0.0" size="42 3 3" brush="MOD/vox/3x3Log.vox"/>
+			<voxbox pos="5.64136 3.56416 -2.1" rot="12.0 -90.0 0.0" size="42 3 3" brush="MOD/vox/3x3Log.vox"/>
+			<voxbox pos="5.39999 -0.2 1.99999" rot="0.0 0.0 90.0" size="38 4 4" brush="MOD/vox/4x4Log.vox"/>
+			<voxbox pos="5.4 -0.2 -2.4" rot="0.0 0.0 90.0" size="38 4 4" brush="MOD/vox/4x4Log.vox"/>
+			<voxbox pos="1.3 -0.2 2.0" rot="0.0 0.0 90.0" size="25 4 4" brush="MOD/vox/4x4Log.vox"/>
+		</compound>
+		<group pos="-1.3 2.2 -2.5" rot="17.0 -90.0 0.0">
+			<voxbox pos="0.00001 -0.6 -11.5" rot="0.0 0.0 0.0" size="49 6 115" brush="MOD/vox/wood_planks_beams.vox"/>
+			<voxbox pos="0.0 -0.29029 0.0724" rot="-8.0 0.0 0.0" size="49 3 59" brush="MOD/vox/wood_planks.vox"/>
+			<voxbox pos="-0.0 1.62267 9.87766" rot="-17.0 0.0 0.0" size="49 1 17" brush="MOD/vox/wood_planks.vox" offset="0 2"/>
+			<voxbox pos="-0.0 1.11463 7.84004" rot="-14.0 0.0 0.0" size="49 1 21" brush="MOD/vox/wood_planks.vox" offset="0 2"/>
+			<voxbox pos="-0.0 0.71357 5.77821" rot="-11.0 0.0 0.0" size="49 1 21" brush="MOD/vox/wood_planks.vox" offset="0 2"/>
+		</group>
+	</group>
+	<group name="Caravan jump" pos="-121.2 1.6 17.8" rot="0.0 -97.0 0.0" prop0="texture=20 0.75" prop1="blendtexture=8 0.25">
+		<group name="motorhomes" pos="-16.86167 1.6 -0.09135">
+			<group name="MOD/prefab/motorhome.xml" pos="-7.4 0.3 0.8" rot="0.0 -90.0 0.0">
+				<vehicle name="motorhome 1" tags="nodrive" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+					<body name="motorhome" tags="awake" pos="-0.00031 -0.55169 -0.00058" rot="-2.3 -0.1 2.8" dynamic="true">
+						<vox file="MOD/vox/motorhome-01.vox" object="body"/>
+						<wheel pos="-0.95 0.35 1.0" rot="0.0 -90.0 0.0">
+							<vox pos="0.2 -0.35 0.05" rot="0.0 90.0 0.0" file="MOD/vox/motorhome-01.vox" object="wheel"/>
+						</wheel>
+						<wheel pos="-0.95 0.35 -1.0" rot="0.0 90.0 0.0">
+							<vox pos="0.2 -0.35 0.05" rot="0.0 90.0 0.0" file="MOD/vox/motorhome-01.vox" object="wheel"/>
+						</wheel>
+					</body>
+				</vehicle>
+			</group>
+			<group name="MOD/prefab/motorhome.xml" pos="9.9 0.3 0.8" rot="0.0 -90.0 0.0">
+				<vehicle name="motorhome 1" tags="nodrive" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+					<body name="motorhome" tags="awake" pos="-0.0036 -0.49681 0.00389" rot="-6.1 0.1 -0.5" dynamic="true">
+						<vox file="MOD/vox/motorhome-01.vox" object="body"/>
+						<wheel pos="-0.95 0.35 1.0" rot="0.0 -90.0 0.0">
+							<vox pos="0.2 -0.35 0.05" rot="0.0 90.0 0.0" file="MOD/vox/motorhome-01.vox" object="wheel"/>
+						</wheel>
+						<wheel pos="-0.95 0.35 -1.0" rot="0.0 90.0 0.0">
+							<vox pos="0.2 -0.35 0.05" rot="0.0 90.0 0.0" file="MOD/vox/motorhome-01.vox" object="wheel"/>
+						</wheel>
+					</body>
+				</vehicle>
+			</group>
+			<group name="MOD/prefab/motorhome.xml" pos="-3.8 0.3 -0.7" rot="0.0 92.0 0.0">
+				<vehicle name="motorhome 1" tags="nodrive" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+					<body name="motorhome" tags="awake" pos="0.1632 -0.66105 0.01236" rot="0.8 1.4 -4.3" dynamic="true">
+						<vox file="MOD/vox/motorhome-01.vox" object="body"/>
+						<wheel pos="-0.95 0.35 1.0" rot="0.0 -90.0 0.0">
+							<vox pos="0.2 -0.35 0.05" rot="0.0 90.0 0.0" file="MOD/vox/motorhome-01.vox" object="wheel"/>
+						</wheel>
+						<wheel pos="-0.95 0.35 -1.0" rot="0.0 90.0 0.0">
+							<vox pos="0.2 -0.35 0.05" rot="0.0 90.0 0.0" file="MOD/vox/motorhome-01.vox" object="wheel"/>
+						</wheel>
+					</body>
+				</vehicle>
+			</group>
+			<group name="MOD/prefab/motorhome.xml" pos="6.4 0.3 -0.7" rot="0.0 92.0 0.0">
+				<vehicle name="motorhome 1" tags="nodrive" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+					<body name="motorhome" tags="awake" pos="0.0041 -0.40104 0.00024" rot="-0.3 -0.2 0.0" dynamic="true">
+						<vox file="MOD/vox/motorhome-01.vox" object="body"/>
+						<wheel pos="-0.95 0.35 1.0" rot="0.0 -90.0 0.0">
+							<vox pos="0.2 -0.35 0.05" rot="0.0 90.0 0.0" file="MOD/vox/motorhome-01.vox" object="wheel"/>
+						</wheel>
+						<wheel pos="-0.95 0.35 -1.0" rot="0.0 90.0 0.0">
+							<vox pos="0.2 -0.35 0.05" rot="0.0 90.0 0.0" file="MOD/vox/motorhome-01.vox" object="wheel"/>
+						</wheel>
+					</body>
+				</vehicle>
+			</group>
+			<group name="MOD/prefab/motorhome.xml" pos="-0.2 0.4 0.8" rot="0.0 -91.0 0.0">
+				<vehicle name="motorhome 1" tags="nodrive" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+					<body name="motorhome" tags="awake" pos="0.01365 -0.4006 -0.02963" rot="7.8 -0.2 2.6" dynamic="true">
+						<vox file="MOD/vox/motorhome-01.vox" object="body"/>
+						<wheel pos="-0.95 0.35 1.0" rot="0.0 -90.0 0.0">
+							<vox pos="0.2 -0.35 0.05" rot="0.0 90.0 0.0" file="MOD/vox/motorhome-01.vox" object="wheel"/>
+						</wheel>
+						<wheel pos="-0.95 0.35 -1.0" rot="0.0 90.0 0.0">
+							<vox pos="0.2 -0.35 0.05" rot="0.0 90.0 0.0" file="MOD/vox/motorhome-01.vox" object="wheel"/>
+						</wheel>
+					</body>
+				</vehicle>
+			</group>
+			<group name="MOD/prefab/motorhome.xml" pos="3.3 0.4 0.60001" rot="0.0 -91.0 0.0">
+				<vehicle name="motorhome 1" tags="nodrive" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+					<body name="motorhome" tags="awake" pos="0.0202 -0.35145 0.02716" rot="-5.6 -1.0 2.5" dynamic="true">
+						<vox file="MOD/vox/motorhome-01.vox" object="body"/>
+						<wheel pos="-0.95 0.35 1.0" rot="0.0 -90.0 0.0">
+							<vox pos="0.2 -0.35 0.05" rot="0.0 90.0 0.0" file="MOD/vox/motorhome-01.vox" object="wheel"/>
+						</wheel>
+						<wheel pos="-0.95 0.35 -1.0" rot="0.0 90.0 0.0">
+							<vox pos="0.2 -0.35 0.05" rot="0.0 90.0 0.0" file="MOD/vox/motorhome-01.vox" object="wheel"/>
+						</wheel>
+					</body>
+				</vehicle>
+			</group>
+		</group>
+		<group name="jump" pos="-35.66167 -0.1 -0.09135" rot="0.0 0.0 0.0" prop0="strength=4">
+			<compound pos="3.4 1.2 0.0">
+				<voxbox pos="1.3 0.4 -2.4" rot="0.0 0.0 90.0" size="15 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-5.0 0.0 -2.4" size="110 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-3.2 0.4 2.0" rot="0.0 0.0 90.0" size="6 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-3.2 0.4 -2.4" rot="0.0 0.0 90.0" size="6 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-5.0 0.0 2.0" rot="0.0 0.0 0.0" size="110 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-5.88033 0.31288 2.0" rot="0.0 0.0 12.0" size="119 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-5.88033 0.31288 -2.4" rot="0.0 0.0 12.0" size="119 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-5.11827 0.57714 -2.1" rot="12.0 -90.0 0.0" size="42 3 3" brush="MOD/vox/3x3Log.vox"/>
+				<voxbox pos="-0.81442 1.49195 -2.1" rot="12.0 -90.0 0.0" size="42 3 3" brush="MOD/vox/3x3Log.vox"/>
+				<voxbox pos="3.48943 2.40676 -2.1" rot="12.0 -90.0 0.0" size="42 3 3" brush="MOD/vox/3x3Log.vox"/>
+				<voxbox pos="5.64136 2.86416 -2.1" rot="12.0 -90.0 0.0" size="42 3 3" brush="MOD/vox/3x3Log.vox"/>
+				<voxbox pos="5.4 0.4 2.0" rot="0.0 0.0 90.0" size="24 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="5.4 0.4 -2.4" rot="0.0 0.0 90.0" size="24 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="1.3 0.4 2.0" rot="0.0 0.0 90.0" size="15 4 4" brush="MOD/vox/4x4Log.vox"/>
+			</compound>
+			<voxbox pos="9.23663 3.90558 -2.5" rot="12.0 -90.0 0.0" size="49 6 107" brush="MOD/vox/wood_planks_beams.vox"/>
+			<voxbox pos="-1.29192 1.97437 -2.5" rot="9.0 -90.0 0.0" size="49 3 59" brush="MOD/vox/wood_planks.vox"/>
+			<voxbox pos="-7.04192 1.26615 -2.5" rot="6.0 -90.0 0.0" size="49 1 21" brush="MOD/vox/wood_planks.vox" offset="0 2"/>
+			<voxbox pos="-9.13091 1.04686 -2.5" rot="3.0 -90.0 0.0" size="49 1 21" brush="MOD/vox/wood_planks.vox" offset="0 2"/>
+			<voxbox pos="-11.22803 0.93696 -2.5" rot="0.0 -90.0 0.0" size="49 1 17" brush="MOD/vox/wood_planks.vox" offset="0 2"/>
+		</group>
+		<group name="jump" pos="3.83833 -0.3 -0.09135" rot="0.0 -180.0 0.0" prop0="strength=4">
+			<compound pos="3.6 1.3 0.0">
+				<voxbox pos="-3.9 -0.0 -2.4" size="86 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-2.1 0.4 2.0" rot="0.0 0.0 90.0" size="6 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-2.1 0.4 -2.4" rot="0.0 0.0 90.0" size="6 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-3.9 -0.0 2.0" rot="0.0 0.0 0.0" size="86 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-4.78033 0.31288 2.0" rot="0.0 0.0 12.0" size="99 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-4.78033 0.31288 -2.4" rot="0.0 0.0 12.0" size="99 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="-4.01827 0.57714 -2.1" rot="12.0 -90.0 0.0" size="42 3 3" brush="MOD/vox/3x3Log.vox"/>
+				<voxbox pos="0.28558 1.49195 -2.1" rot="12.0 -90.0 0.0" size="42 3 3" brush="MOD/vox/3x3Log.vox"/>
+				<voxbox pos="4.58943 2.40676 -2.1" rot="12.0 -90.0 0.0" size="42 3 3" brush="MOD/vox/3x3Log.vox"/>
+				<voxbox pos="4.88288 2.46913 -2.1" rot="12.0 -90.0 0.0" size="42 3 3" brush="MOD/vox/3x3Log.vox"/>
+				<voxbox pos="4.6 0.4 2.0" rot="0.0 0.0 90.0" size="20 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="4.6 0.4 -2.4" rot="0.0 0.0 90.0" size="20 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="2.4 0.4 2.0" rot="0.0 0.0 90.0" size="15 4 4" brush="MOD/vox/4x4Log.vox"/>
+				<voxbox pos="2.4 0.4 -2.4" rot="0.0 0.0 90.0" size="15 4 4" brush="MOD/vox/4x4Log.vox"/>
+			</compound>
+			<voxbox pos="8.58033 3.58976 -2.5" rot="12.0 -90.0 0.0" size="49 6 112" brush="MOD/vox/wood_planks_beams.vox"/>
+			<voxbox pos="-2.33948 1.57538 -2.5" rot="9.0 -90.0 0.0" size="49 3 23" brush="MOD/vox/wood_planks.vox"/>
+			<voxbox pos="-4.53381 1.43033 -2.5" rot="6.0 -90.0 0.0" size="49 1 21" brush="MOD/vox/wood_planks.vox" offset="0 2"/>
+			<voxbox pos="-6.6228 1.21104 -2.5" rot="3.0 -90.0 0.0" size="49 1 21" brush="MOD/vox/wood_planks.vox" offset="0 2"/>
+			<voxbox pos="-8.71992 1.10113 -2.5" rot="0.0 -90.0 0.0" size="49 1 17" brush="MOD/vox/wood_planks.vox" offset="0 2"/>
+		</group>
+	</group>
+	<script name="Parkour" pos="-5.3 0.4 -5.0" file="MOD/script/parkour.lua">
+		<group name="climb" pos="9.8 0.0 -4.0" rot="0 90 0" prop0="texture=13 0.95" prop1="blendtexture=3 0.25" prop2="tags=nocull">
+			<instance pos="-7.99999 0.0 68.2" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/start.xml"/>
+			<group pos="-7.99999 0.0 60.2">
+				<instance pos="0.00001 2.0 -0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-n.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-7.99999 0.0 76.2">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-thin.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-bottomless.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<vox pos="-0.15 7.9 4.3" file="MOD/vox/billboard_sunnymax.vox" object="Start"/>
+			</group>
+			<group pos="0.00001 0.0 76.2">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-15.99999 0.0 76.2">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-7.99999 0.0 52.2">
+				<instance pos="0.00001 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-n.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-7.99999 0.0 44.2">
+				<instance pos="0.0 4.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-n.xml"/>
+				<instance pos="0.00001 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<group name="Arrows" pos="0.1 6.0 0.0">
+					<compound pos="0.0 0.0 -0.1">
+						<group name="Arrow outline" pos="-0.1 0.0 0.1">
+							<vox pos="-1.1 0.1 0.1" rot="180.0 180.0 0.0" file="MOD/vox/platform-parts.vox" object="arrow - outline"/>
+							<vox pos="1.1 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/vox/platform-parts.vox" object="arrow - outline"/>
+						</group>
+						<group name="Colored arrows" pos="-0.1 0.0 0.1">
+							<vox pos="-1.1 0.1 0.1" rot="180.0 180.0 0.0" file="MOD/vox/platform-parts.vox" object="arrow - green"/>
+							<vox pos="1.1 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/vox/platform-parts.vox" object="arrow - red"/>
+						</group>
+					</compound>
+				</group>
+			</group>
+			<group pos="-23.99999 0.0 44.2">
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-15.99999 0.0 44.2">
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-23.99999 0.0 36.2">
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-23.99999 0.0 28.2">
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<group name="Arrows" pos="0.1 4.0 0.2">
+					<compound pos="0.0 0.0 -0.1">
+						<group name="Arrow outline" pos="-0.1 -0.1 0.1">
+							<vox pos="0.0 0.1 -1.0" rot="0.0 0.0 0.0" file="MOD/vox/platform-parts.vox" object="arrow - straight - outline"/>
+							<vox pos="-1.1 0.2 0.8" rot="-180.0 -180.0 0.0" file="MOD/vox/platform-parts.vox" object="arrow - outline"/>
+							<vox pos="1.1 0.1 0.8" rot="0.0 0.0 0.0" file="MOD/vox/platform-parts.vox" object="arrow - outline"/>
+						</group>
+						<group name="Colored arrows" pos="-0.1 0.0 0.1">
+							<vox pos="0.0 0.0 -1.0" rot="0.0 0.0 0.0" file="MOD/vox/platform-parts.vox" object="arrow - straight - yellow"/>
+							<vox pos="1.1 0.0 0.8" rot="0.0 0.0 0.0" file="MOD/vox/platform-parts.vox" object="arrow - red"/>
+							<vox pos="-1.1 0.1 0.8" rot="180.0 180.0 0.0" file="MOD/vox/platform-parts.vox" object="arrow - green"/>
+						</group>
+					</compound>
+				</group>
+			</group>
+			<group pos="-23.99999 0.0 12.2">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-n.xml"/>
+				<instance pos="0.0 12.0 0.0" rot="0.0 90.0 0.0" file="MOD/prefab/platforms-8x8/framework-sides-n.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams-sides-n.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams-sides-n.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams-sides-n.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams-sides-n.xml"/>
+				<instance pos="0.0 10.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 14.0 0.0" rot="0.0 90.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-n.xml"/>
+			</group>
+			<group pos="-31.99999 0.0 20.2" rot="0.0 0.0 0.0">
+				<instance pos="-0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+			</group>
+			<group pos="-31.99999 0.0 28.2" rot="0.0 0.0 0.0">
+				<instance pos="0.0 0.0 0.0" rot="0.0 -180.0 0.0" file="MOD/prefab/platforms-8x8/jump-22.xml"/>
+			</group>
+			<group pos="-31.99999 0.0 12.2" rot="0.0 0.0 0.0">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-45.xml"/>
+			</group>
+			<group pos="-31.99999 0.0 4.2" rot="0.0 0.0 0.0">
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-31.99999 0.0 -3.8" rot="0.0 0.0 0.0">
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-31.99999 0.0 -11.8" rot="0.0 0.0 0.0">
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-22.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+			</group>
+			<group pos="-31.99999 0.0 -67.8" rot="0.0 0.0 0.0">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-n.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/ground-support-sides-n.xml"/>
+			</group>
+			<group pos="-31.99999 0.0 -43.8" rot="0.0 0.0 0.0">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-22.xml"/>
+			</group>
+			<group pos="-31.99999 0.0 -35.8" rot="0.0 0.0 0.0">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-n.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/ground-support-sides-n.xml"/>
+			</group>
+			<group pos="-31.99999 0.0 -75.8" rot="0.0 0.0 0.0">
+				<instance pos="0.0 0.0 0.0" rot="0.0 90.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-n.xml"/>
+			</group>
+			<group pos="-15.99999 0.0 -75.8" rot="0.0 0.0 0.0">
+				<instance pos="0.0 0.0 0.0" rot="0.0 90.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 90.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 90.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+			</group>
+			<group pos="-31.99999 0.0 -83.8" rot="0.0 0.0 0.0">
+				<instance pos="0.0 0.0 0.0" rot="0.0 -180.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-ne.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 90.0 0.0" file="MOD/prefab/platforms-8x8/ground-support-sides-ne.xml"/>
+			</group>
+			<group pos="-23.99999 0.0 -83.8" rot="0.0 0.0 0.0">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+			</group>
+			<group pos="-23.99999 2.0 -75.8" rot="0.0 0.0 0.0">
+				<instance pos="0.0 -2.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/base-25-smooth-flat_to-flat.xml"/>
+			</group>
+			<group pos="-15.79999 0.0 -83.8" rot="0.0 0.0 0.0">
+				<instance pos="-0.2 0.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/jump-22.xml"/>
+			</group>
+			<group pos="-23.99999 0.0 4.2">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-22.xml"/>
+			</group>
+			<group pos="-23.99999 0.0 -19.8">
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-22.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-23.99999 0.0 -27.8">
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-22.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.00001 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-23.99999 0.0 -35.8">
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-45.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.00001 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-23.99999 0.0 -43.8">
+				<instance pos="0.0 10.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-45.xml"/>
+				<instance pos="0.00001 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.00001 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-23.99999 0.0 -59.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-thin.xml"/>
+			</group>
+			<group pos="-15.99999 0.0 -59.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/jump-45.xml"/>
+			</group>
+			<group pos="-23.99999 0.0 -67.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-90.xml"/>
+				<instance pos="0.0 32.0 0.0" rot="0.0 -180.0 0.0" file="MOD/prefab/platforms-8x8/jump-90-upsidedown.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams-sides-nes.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 -180.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams-sides-n.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 20.0 0.0" rot="0.0 180.0 0.0" file="MOD/prefab/platforms-8x8/inside-sides-n.xml"/>
+				<instance pos="0.0 18.0 0.0" rot="0.0 -180.0 0.0" file="MOD/prefab/platforms-8x8/inside-sides-n.xml"/>
+			</group>
+			<group pos="-23.99999 0.0 -51.8">
+				<instance pos="0.0 14.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+				<instance pos="0.0 12.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 10.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-bottomless-no_side_n.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 180.0 0.0" file="MOD/prefab/platforms-8x8/jump-100.xml"/>
+			</group>
+			<group pos="-15.99999 0.0 20.2">
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-7.99999 0.0 20.2">
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="0.00001 0.0 20.2">
+				<instance pos="0.0 2.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/jump-45.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="16.00001 0.0 20.2">
+				<instance pos="0.0 2.0 0.0" rot="0.0 90.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-ns.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="24.00001 0.0 12.2">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-22.xml"/>
+			</group>
+			<group pos="24.00001 0.0 -27.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 90.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-nes.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 90.0 0.0" file="MOD/prefab/platforms-8x8/ground-support-side-nes.xml"/>
+				<voxbox pos="-3.9 0.0 -3.9" rot="0.0 0.0 0.0" size="78 20 78" material="masonry"/>
+			</group>
+			<group pos="24.00001 0.0 -35.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-n.xml"/>
+			</group>
+			<group pos="24.00001 0.0 -43.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-45.xml"/>
+			</group>
+			<group pos="24.00001 0.0 -51.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-nes.xml"/>
+			</group>
+			<group pos="0.00001 0.0 -51.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 -180.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-nes.xml"/>
+			</group>
+			<group pos="-7.99999 0.0 -51.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 90.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-n.xml"/>
+			</group>
+			<group pos="-15.99999 0.0 -67.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 12.0 0.0" rot="0.0 180.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 10.0 0.0" rot="0.0 180.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 180.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-22-sides-n.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 180.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 14.0 0.0" rot="0.0 180.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams-sides-ns.xml"/>
+				<instance pos="0.0 16.0 0.0" rot="0.0 -180.0 0.0" file="MOD/prefab/platforms-8x8/framework-sides-nesw.xml"/>
+				<instance pos="0.0 18.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-nesw.xml"/>
+				<instance pos="0.0 18.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-nesw.xml"/>
+			</group>
+			<group pos="-7.99999 0.0 -43.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-n.xml"/>
+			</group>
+			<group pos="-7.99999 0.0 -35.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-45.xml"/>
+			</group>
+			<group pos="-7.99999 0.0 -27.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-n.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/ground-support-sides-n.xml"/>
+			</group>
+			<group pos="-7.99999 0.0 -67.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-nes.xml"/>
+			</group>
+			<group pos="-7.99999 0.0 -75.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 -180.0 0.0" file="MOD/prefab/platforms-8x8/base-25-smooth-flat_to-flat.xml"/>
+			</group>
+			<group pos="-7.99999 0.0 -83.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 -180.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+			</group>
+			<group pos="-7.99999 0.0 -91.8">
+				<instance pos="0.0 2.0 0.0" rot="0.0 180.0 0.0" file="MOD/prefab/platforms-8x8/goal.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 -180.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<location tags="confettispawner" pos="-4.0 4.0 -4.0" rot="90.0 0.0 0.0"/>
+				<location tags="confettispawner" pos="4.0 4.0 -4.0" rot="90.0 0.0 0.0"/>
+				<location tags="confettispawner" pos="4.0 4.0 4.0" rot="90.0 0.0 0.0"/>
+				<location tags="confettispawner" pos="-4.0 4.0 4.0" rot="90.0 0.0 0.0"/>
+			</group>
+			<group pos="-7.99999 0.0 -59.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-nes.xml"/>
+			</group>
+			<group pos="16.00001 0.0 -51.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 -180.0 0.0" file="MOD/prefab/platforms-8x8/jump-22-sides-s.xml"/>
+			</group>
+			<group pos="8.00001 0.0 -43.8">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-22-sides-s.xml"/>
+			</group>
+			<group pos="24.00001 0.0 20.2">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+			</group>
+			<group pos="24.00001 0.0 28.2">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+			</group>
+			<group pos="24.00001 0.0 36.2">
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-n.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/ground-support-sides-n.xml"/>
+			</group>
+			<group pos="0.00001 0.0 44.2">
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-ns.xml"/>
+				<instance pos="0.00001 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="8.00001 0.0 44.2">
+				<instance pos="0.0 6.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/framework-sides-n.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-n.xml"/>
+				<instance pos="0.0 8.0 -8.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/bridge.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.00001 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+			</group>
+			<group pos="8.00001 0.0 28.2">
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-45.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+			</group>
+			<group pos="8.00001 0.0 12.2">
+				<instance pos="0.0 10.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 12.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-sides-nesw.xml"/>
+				<instance pos="0.0 14.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-nesw.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<group name="Arrows" pos="0.3 16.0 0.0">
+					<compound pos="0.0 0.0 -0.1">
+						<group name="Arrow outline" pos="-0.1 0.0 0.1">
+							<vox pos="0.0 0.0 -0.7" rot="0.0 0.0 0.0" file="MOD/vox/platform-parts.vox" object="arrow - straight - outline"/>
+							<vox pos="-1.1 0.1 1.1" rot="180.0 180.0 0.0" file="MOD/vox/platform-parts.vox" object="arrow - outline"/>
+						</group>
+						<group name="Colored arrows" pos="-0.1 0.0 0.1">
+							<vox pos="0.0 0.0 -0.7" rot="0.0 0.0 0.0" file="MOD/vox/platform-parts.vox" object="arrow - straight - red"/>
+							<vox pos="-1.1 0.1 1.1" rot="180.0 180.0 0.0" file="MOD/vox/platform-parts.vox" object="arrow - yellow"/>
+						</group>
+					</compound>
+				</group>
+			</group>
+			<group pos="8.00001 0.0 -3.8">
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 -180.0 0.0" file="MOD/prefab/platforms-8x8/jump-22.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 -180.0 0.0" file="MOD/prefab/platforms-8x8/custom-lip.xml"/>
+				<instance pos="0.0 8.0 -8.0" rot="0.0 -180.0 0.0" file="MOD/prefab/platforms-8x8/custom-lip-2.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="16.00001 0.0 -19.8">
+				<instance pos="0.0 32.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-t_top-90.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 10.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 12.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 14.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 16.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 18.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 20.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 22.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 24.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 26.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 28.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 30.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-base.xml"/>
+			</group>
+			<group pos="0.00001 0.0 -19.8">
+				<instance pos="0.0 32.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-t_top-90.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 10.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 12.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 14.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 16.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 18.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 20.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 22.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 24.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 26.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 28.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 30.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-base.xml"/>
+			</group>
+			<group pos="8.00001 0.0 -19.8">
+				<body pos="0.0 29.2 -0.5" dynamic="true">
+					<group pos="0.1 -1.7 -3.8" rot="0.0 0.0 0.0">
+						<instance pos="0.0 -1.5 3.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-45-thin-short-smooth-sides-n.xml"/>
+					</group>
+					<group name="Ropes" pos="0.1 -1.7 -0.1" prop0="strength=100" prop1="color=0.25 0.1 0.01">
+						<rope pos="3.9 0.1 3.7" rot="0.0 0.0 0.0">
+							<location pos="0.0 0.0 -1.5" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 5.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="-3.9 0.1 3.70002" rot="0.0 180.0 0.0">
+							<location pos="-0.0 0.0 1.5" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 5.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="-3.9 0.1 -2.9" rot="0.0 180.0 0.0">
+							<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 5.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="3.9 0.1 -2.89998" rot="0.0 0.0 0.0">
+							<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 5.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+				</body>
+			</group>
+			<group pos="8.00001 0.0 -11.8">
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-90.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-7.99999 0.0 12.2">
+				<instance pos="0.0 6.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/jump-45.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-7.99999 0.0 4.2">
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+			</group>
+			<group pos="8.00001 0.0 -75.8">
+				<instance pos="0.0 12.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-sides-ns.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 10.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-sides-ns.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="8.00001 0.0 -91.8">
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-15.99999 0.0 -91.8">
+				<instance pos="0.0 8.0 0.0" rot="0.0 -180.0 0.0" file="MOD/prefab/platforms-8x8/jump-45.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="8.00001 0.0 -99.8">
+				<group name="instance=MOD/prefab/platforms-8x8/base-25-smooth-down.xml" pos="0.0 8.0 0.0" rot="0.0 0.0 0.0">
+					<compound pos="0.0 0.0 0.0">
+						<group name="base" pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0">
+							<group name="framework">
+								<voxbox pos="-3.9 1.6 3.6" rot="0.0 0.0 0.0" size="78 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+								<voxbox pos="-3.9 1.6 -3.9" rot="0.0 0.0 0.0" size="78 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+								<voxbox pos="-3.9 5.4 -3.9" rot="0.0 0.0 0.0" size="78 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+								<voxbox pos="-3.6 1.6 -3.6" rot="0.0 -90.0 0.0" size="72 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+								<voxbox pos="3.9 1.6 -3.6" rot="0.0 -90.0 0.0" size="72 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+								<voxbox pos="-3.9 1.6 -3.6" rot="0.0 90.0 -90.0" size="16 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+								<voxbox pos="-3.9 1.6 3.9" rot="0.0 90.0 -90.0" size="16 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+								<voxbox pos="3.6 1.6 3.9" rot="0.0 90.0 -90.0" size="16 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+								<voxbox pos="3.6 1.6 -3.6" rot="0.0 90.0 -90.0" size="16 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+								<voxbox pos="-3.9 5.4 -3.6" rot="0.0 90.0 -90.0" size="34 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+								<voxbox pos="3.6 5.4 -3.6" rot="0.0 90.0 -90.0" size="34 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+							</group>
+						</group>
+					</compound>
+					<group pos="0.00001 2.0 4.0" rot="8.0 0.0 0.0">
+						<voxbox name="top" pos="-3.8 0.0 -0.7" rot="0.0 0.0 0.0" size="75 1 5" brush="MOD/vox/platform-parts.vox" object="grid" offset="0 0 1">
+							<voxbox name="top" pos="0.19998 0.00001 -0.10001" rot="0.0 -90.0 0.0" size="7 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+							<voxbox name="top" pos="7.39999 0.0 0.6" rot="0.0 90.0 0.0" size="7 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+							<voxbox name="top" pos="-0.10001 -0.0 0.3" rot="0.0 0.0 0.0" size="78 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+						</voxbox>
+						<group pos="0.0 0.1 -0.7" rot="9">
+							<voxbox name="top" pos="-3.8 -0.1 -0.5" rot="0.0 0.0 0.0" size="75 1 5" brush="MOD/vox/platform-parts.vox" object="grid">
+								<voxbox name="top" pos="0.19998 0.00001 -0.10001" rot="0.0 -90.0 0.0" size="6 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+								<voxbox name="top" pos="7.39999 0.0 0.50001" rot="0.0 90.0 0.0" size="6 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+							</voxbox>
+							<group pos="0.0 0.0 -0.5" rot="12 0.0 0.0">
+								<voxbox name="top" pos="-3.8 -0.1 -7.5" rot="0.0 0.0 0.0" size="75 1 75" brush="MOD/vox/platform-parts.vox" object="grid">
+									<voxbox name="top" pos="7.39999 -0.0 7.5" rot="0.0 90.0 0.0" size="76 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+									<voxbox name="top" pos="0.19998 0.0 -0.10001" rot="0.0 -90.0 0.0" size="76 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+									<voxbox name="top" pos="7.69998 0.0 0.19999" rot="0.0 180.0 0.0" size="78 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+								</voxbox>
+							</group>
+						</group>
+					</group>
+				</group>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+			</group>
+			<group pos="-15.99999 0.0 -99.8">
+				<group name="instance=MOD/prefab/platforms-8x8/base-25-smooth.xml" pos="0.0 8.0 0.0" rot="0.0 0.0 0.0">
+					<compound pos="0.0 0.0 0.0">
+						<group name="base" pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0">
+							<group name="framework">
+								<voxbox pos="-3.9 1.6 3.6" rot="0.0 0.0 0.0" size="78 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+								<voxbox pos="-3.9 1.6 -3.9" rot="0.0 0.0 0.0" size="78 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+								<voxbox pos="-3.9 5.4 -3.9" rot="0.0 0.0 0.0" size="78 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+								<voxbox pos="-3.6 1.6 -3.6" rot="0.0 -90.0 0.0" size="72 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+								<voxbox pos="3.9 1.6 -3.6" rot="0.0 -90.0 0.0" size="72 4 3" brush="MOD/vox/platform-parts.vox" object="3x4"/>
+								<voxbox pos="-3.9 1.6 -3.6" rot="0.0 90.0 -90.0" size="16 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+								<voxbox pos="-3.9 1.6 3.9" rot="0.0 90.0 -90.0" size="16 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+								<voxbox pos="3.6 1.6 3.9" rot="0.0 90.0 -90.0" size="16 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+								<voxbox pos="3.6 1.6 -3.6" rot="0.0 90.0 -90.0" size="16 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+								<voxbox pos="-3.9 5.4 -3.6" rot="0.0 90.0 -90.0" size="34 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+								<voxbox pos="3.6 5.4 -3.6" rot="0.0 90.0 -90.0" size="34 3 3" brush="MOD/vox/platform-parts.vox" object="3x3"/>
+							</group>
+						</group>
+					</compound>
+					<group pos="0.00001 2.0 4.0" rot="8.0 0.0 0.0">
+						<voxbox name="top" pos="-3.8 0.0 -0.7" rot="0.0 0.0 0.0" size="75 1 5" brush="MOD/vox/platform-parts.vox" object="grid" offset="0 0 1">
+							<voxbox name="top" pos="0.19998 0.00001 -0.10001" rot="0.0 -90.0 0.0" size="7 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+							<voxbox name="top" pos="7.39999 0.0 0.6" rot="0.0 90.0 0.0" size="7 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+							<voxbox name="top" pos="-0.10001 -0.0 0.3" rot="0.0 0.0 0.0" size="78 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+						</voxbox>
+						<group pos="0.0 0.1 -0.7" rot="9">
+							<voxbox name="top" pos="-3.8 -0.1 -0.5" rot="0.0 0.0 0.0" size="75 1 5" brush="MOD/vox/platform-parts.vox" object="grid">
+								<voxbox name="top" pos="0.19998 0.00001 -0.10001" rot="0.0 -90.0 0.0" size="6 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+								<voxbox name="top" pos="7.39999 0.0 0.50001" rot="0.0 90.0 0.0" size="6 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+							</voxbox>
+							<group pos="0.0 0.0 -0.5" rot="9.65">
+								<voxbox name="top" pos="-3.8 -0.1 -6.4" rot="0.0 0.0 0.0" size="75 1 64" brush="MOD/vox/platform-parts.vox" object="grid">
+									<voxbox name="top" pos="7.39999 -0.0 6.5" rot="0.0 90.0 0.0" size="66 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+									<voxbox name="top" pos="0.19998 0.0 -0.10001" rot="0.0 -90.0 0.0" size="65 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+								</voxbox>
+								<group pos="0.0 0.0 -6.4" rot="8">
+									<voxbox name="top" pos="-3.8 -0.1 -0.5" rot="0.0 0.0 0.0" size="75 1 5" brush="MOD/vox/platform-parts.vox" object="grid">
+										<voxbox name="top" pos="7.39999 -0.00002 0.59999" rot="0.0 90.0 0.0" size="7 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+										<voxbox name="top" pos="0.19998 0.0 -0.10001" rot="0.0 -90.0 0.0" size="7 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+									</voxbox>
+									<group pos="0.0 0.0 -0.5" rot="8">
+										<voxbox name="top" pos="-3.8 -0.1 -0.4" rot="0.0 0.0 0.0" size="75 1 4" brush="MOD/vox/platform-parts.vox" object="grid">
+											<voxbox name="top" pos="7.39999 -0.00002 0.59999" rot="0.0 90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+											<voxbox name="top" pos="0.19998 -0.0 -0.30001" rot="0.0 -90.0 0.0" size="9 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+										</voxbox>
+										<voxbox name="top" pos="3.89999 -0.1 -0.4" rot="0.0 180.0 0.0" size="78 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+									</group>
+								</group>
+							</group>
+						</group>
+					</group>
+				</group>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.00001 0.5 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="8.00001 0.0 -115.8">
+				<instance pos="0.0 12.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-bottomless.xml"/>
+				<instance pos="0.0 16.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 14.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+			</group>
+			<group pos="-15.99999 0.0 -115.8">
+				<instance pos="0.0 12.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-bottomless.xml"/>
+				<instance pos="0.0 16.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 14.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+			</group>
+			<group pos="8.00001 0.0 -107.8">
+				<instance pos="0.0 12.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-45.xml"/>
+				<instance pos="0.0 10.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-bottomless.xml"/>
+			</group>
+			<group pos="-15.99999 0.0 -107.8">
+				<instance pos="0.0 12.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-45.xml"/>
+				<instance pos="0.0 10.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-bottomless.xml"/>
+			</group>
+			<group pos="0.00001 0.0 -115.8">
+				<instance pos="0.0 18.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-45.xml"/>
+				<instance pos="0.0 16.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 14.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-bottomless.xml"/>
+			</group>
+			<group pos="-7.99999 0.0 -115.8">
+				<instance pos="0.0 18.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-45.xml"/>
+				<instance pos="0.0 16.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 14.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-bottomless.xml"/>
+			</group>
+			<group pos="-7.99999 0.0 -3.8">
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/jump-22.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<group pos="-15.99999 0.0 12.2" rot="0.0 180.0 0.0">
+				<instance pos="0.0 6.0 0.0" rot="0.0 -90.0 0.0" file="MOD/prefab/platforms-8x8/jump-90.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework-no_crossbeams.xml"/>
+				<instance pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/framework.xml"/>
+			</group>
+			<spawnpoint pos="-8.5 3.3 103.0" rot="0.0 -180.0 0.0"/>
+			<group pos="0.00001 0.0 -27.8">
+				<instance pos="0.0 32.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-t_top-90.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 10.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 12.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 14.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 16.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 18.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 20.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 22.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 24.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 26.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 28.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 30.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-base.xml"/>
+			</group>
+			<group pos="8.00001 0.0 -27.8">
+				<body pos="0.0 27.2 0.1" dynamic="true">
+					<instance pos="0.1 -3.2 -0.8" rot="0.0 180.0 0.0" file="MOD/prefab/platforms-8x8/jump-22-thin-short.xml"/>
+					<group name="Ropes" pos="0.1 -1.7 -0.1" prop0="strength=100" prop1="color=0.125 0.005 0.025">
+						<rope pos="3.9 0.1 3.70005" rot="0.0 0.0 0.0">
+							<location pos="0.0 0.0 -1.5" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 7.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="-3.9 0.1 3.70002" rot="0.0 180.0 0.0">
+							<location pos="-0.0 0.0 1.5" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 7.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="-3.9 0.1 -3.7" rot="0.0 180.0 0.0">
+							<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 7.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="3.9 0.1 -3.69998" rot="0.0 0.0 0.0">
+							<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 7.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+				</body>
+			</group>
+			<group pos="16.00001 0.0 -27.8">
+				<instance pos="0.0 32.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-t_top-90.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 10.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 12.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 14.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 16.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 18.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 20.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 22.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 24.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 26.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 28.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 30.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-base.xml"/>
+			</group>
+			<group pos="16.00001 0.0 -35.8">
+				<instance pos="0.0 32.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-t_top-90.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 10.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 12.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 14.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 16.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 18.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 20.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 22.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 24.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 26.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 28.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 30.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-base.xml"/>
+			</group>
+			<group pos="8.00001 -4.0 -35.8">
+				<body pos="0.0 31.2 0.1" dynamic="true">
+					<instance pos="0.1 -3.2 -0.9" rot="8.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-thin-short.xml"/>
+					<group name="Ropes" pos="0.1 -1.7 -0.1" prop0="strength=100" prop1="color=0.125 0.005 0.025">
+						<rope pos="3.9 0.1 3.70005" rot="0.0 0.0 0.0">
+							<location pos="0.0 -0.5 -1.3" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 7.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="-3.9 0.1 3.70002" rot="0.0 180.0 0.0">
+							<location pos="0.0 -0.5 1.3" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 7.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="-3.9 0.1 -3.7" rot="0.0 180.0 0.0">
+							<location pos="0.0 0.5 -0.2" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 7.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="3.9 0.1 -3.69998" rot="0.0 0.0 0.0">
+							<location pos="0.0 0.5 0.2" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 7.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+				</body>
+			</group>
+			<group pos="0.00001 0.0 -35.8">
+				<instance pos="0.0 32.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-t_top-90.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 10.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 12.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 14.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 16.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 18.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 20.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 22.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 24.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 26.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 28.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 30.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-base.xml"/>
+			</group>
+			<group pos="0.00001 0.0 -43.8">
+				<instance pos="0.0 32.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-t_top-90.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 10.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 12.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 14.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 16.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 18.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 20.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 22.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 24.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 26.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 28.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 30.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-base.xml"/>
+			</group>
+			<group pos="8.00001 -4.0 -43.8">
+				<body pos="0.0 31.2 0.1" dynamic="true">
+					<instance pos="0.1 -3.2 -0.8" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-thin-short.xml"/>
+					<group name="Ropes" pos="0.1 -1.7 -0.1" prop0="strength=100" prop1="color=0.125 0.005 0.025">
+						<rope pos="3.9 0.1 3.70005" rot="0.0 0.0 0.0">
+							<location pos="0.0 0.0 -1.5" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 7.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="-3.9 0.1 3.70002" rot="0.0 180.0 0.0">
+							<location pos="-0.0 0.0 1.5" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 7.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="-3.9 0.1 -3.7" rot="0.0 180.0 0.0">
+							<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 7.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="3.9 0.1 -3.69998" rot="0.0 0.0 0.0">
+							<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 7.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+				</body>
+			</group>
+			<group pos="16.00001 0.0 -43.8">
+				<instance pos="0.0 32.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-t_top-90.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 10.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 12.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 14.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 16.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 18.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 20.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 22.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 24.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 26.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 28.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 30.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-base.xml"/>
+			</group>
+			<group pos="0.00001 0.0 -59.8">
+				<instance pos="0.0 32.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-t_top-90.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 10.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 12.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 14.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 16.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 18.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 20.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 22.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 24.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-cross.xml"/>
+				<instance pos="0.0 26.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 28.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 30.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-base.xml"/>
+			</group>
+			<group pos="8.00001 -4.0 -59.8">
+				<body pos="0.0 21.2 -0.9" dynamic="true">
+					<instance pos="0.1 -1.6 -0.5" rot="-25.0 180.0 0.0" file="MOD/prefab/platforms-8x8/jump-90-bottomless.xml"/>
+					<instance pos="0.1 -3.98 -2.75" rot="18.0 0.0 0.0" file="MOD/prefab/platforms-8x8/custom-lip.xml"/>
+					<group name="Ropes" pos="0.1 0.2 -0.1" prop0="strength=100" prop1="color=0.125 0.005 0.025">
+						<rope pos="3.9 0.1 3.70005" rot="0.0 0.0 0.0">
+							<location pos="-0.0 3.9 1.5" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 7.8 1.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="-3.9 0.1 3.70002" rot="0.0 180.0 0.0">
+							<location pos="0.0 3.9 -1.5" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 7.8 -1.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="-3.9 0.1 -3.7" rot="0.0 180.0 0.0">
+							<location pos="0.0 0.5 1.2" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 7.8 -1.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="3.9 0.1 -3.69998" rot="0.0 0.0 0.0">
+							<location pos="0.0 0.5 -1.2" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 7.8 1.0" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+				</body>
+			</group>
+			<group pos="16.00001 0.0 -59.8">
+				<instance pos="0.0 32.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-t_top-90.xml"/>
+				<instance pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 2.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 6.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 8.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 10.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 12.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 14.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 16.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 18.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 20.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 22.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 24.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-cross.xml"/>
+				<instance pos="0.0 26.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 28.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 30.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar.xml"/>
+				<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/pillar-base.xml"/>
+			</group>
+			<group pos="16.00001 0.0 -51.8">
+				<instance pos="0.0 32.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/t_top-90.xml"/>
+			</group>
+			<group pos="0.00001 0.0 -51.8">
+				<instance pos="0.0 32.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/t_top-90.xml"/>
+			</group>
+			<group pos="8.00001 -4.0 -51.8">
+				<body pos="0.0 29.2 0.1" dynamic="true">
+					<group name="Ropes" pos="0.1 -1.7 -0.1" prop0="strength=50" prop1="color=0.125 0.005 0.025">
+						<rope pos="3.9 0.1 3.70005" rot="0.0 0.0 0.0">
+							<location pos="0.0 0.0 -1.5" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 9.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="-3.9 0.1 3.70002" rot="0.0 180.0 0.0">
+							<location pos="-0.0 0.0 1.5" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 9.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="-3.9 0.1 -3.7" rot="0.0 180.0 0.0">
+							<location pos="0.0 0.0 -1.5" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 9.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="3.9 0.1 -3.59998" rot="0.0 0.0 0.0">
+							<location pos="0.0 0.0 1.5" rot="0.0 0.0 0.0"/>
+							<location pos="3.8 9.8 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+					<instance pos="0.0 -3.2 -0.1" rot="0.0 0.0 0.0" file="MOD/prefab/platforms-8x8/base-thin-short.xml"/>
+				</body>
+			</group>
+			<trigger name="track_bounds" tags="track_bounds" pos="-5.3 0.0 -20.0" type="box" size="80 100 200"/>
+		</group>
+		<group name="Powerups">
+			<trigger name="15 sec" tags="powerup=15" pos="22.0 15.7 -12.0" rot="0.0 90.0 0.0" type="box" size="8 8 8">
+				<body tags="powerup" pos="0.0 1.5 0.0" dynamic="false">
+					<vox tags="nocull" pos="-0.05 0.0 0.0" collide="false" file="MOD/vox/pickups.vox" object="t15"/>
+				</body>
+			</trigger>
+			<trigger name="15 sec" tags="powerup=15" pos="30.0 3.7 -20.0" rot="0.0 90.0 0.0" type="box" size="8 8 8">
+				<body tags="powerup" pos="0.0 1.5 0.0" dynamic="false">
+					<vox tags="nocull" pos="-0.05 0.0 0.0" collide="false" file="MOD/vox/pickups.vox" object="t15"/>
+				</body>
+			</trigger>
+			<trigger name="15 sec" tags="powerup=15" pos="-42.0 5.7 -28.0" rot="0.0 90.0 0.0" type="box" size="8 8 8">
+				<body tags="powerup" pos="0.0 1.5 0.0" dynamic="false">
+					<vox tags="nocull" pos="-0.05 0.0 0.0" collide="false" file="MOD/vox/pickups.vox" object="t15"/>
+				</body>
+			</trigger>
+			<trigger name="15 sec" tags="powerup=15" pos="-12.0 27.7 -12.0" rot="0.0 90.0 0.0" type="box" size="8 8 8">
+				<body tags="powerup" pos="-0.0 2.0 1.4" dynamic="false">
+					<vox tags="nocull" pos="-0.05 0.0 0.0" collide="false" file="MOD/vox/pickups.vox" object="t15"/>
+				</body>
+			</trigger>
+			<trigger name="10 sec" tags="powerup=10" pos="-66.0 5.7 12.0" rot="0.0 90.0 0.0" type="box" size="8 8 8">
+				<body tags="powerup" pos="0.0 1.5 0.0" dynamic="false">
+					<vox tags="nocull" pos="-0.05 0.0 0.0" collide="false" file="MOD/vox/pickups.vox" object="t10"/>
+				</body>
+			</trigger>
+			<trigger name="10 sec" tags="powerup=10" pos="54.0 9.7 -12.0" rot="0.0 90.0 0.0" type="box" size="8 8 8">
+				<body tags="powerup" pos="0.0 1.5 0.0" dynamic="false">
+					<vox tags="nocull" pos="-0.05 0.0 0.0" collide="false" file="MOD/vox/pickups.vox" object="t10"/>
+				</body>
+			</trigger>
+			<trigger name="15 sec" tags="powerup=15" pos="22.0 15.7 20.0" rot="0.0 90.0 0.0" type="box" size="8 8 8">
+				<body tags="powerup" pos="0.0 1.5 0.0" dynamic="false">
+					<vox tags="nocull" pos="-0.05 0.0 0.0" collide="false" file="MOD/vox/pickups.vox" object="t15"/>
+				</body>
+			</trigger>
+			<trigger name="10 sec" tags="powerup=10" pos="-18.0 1.7 4.0" rot="0.0 90.0 0.0" type="box" size="8 8 8">
+				<body tags="powerup" pos="0.0 1.5 0.0" dynamic="false">
+					<vox tags="nocull" pos="-0.05 0.0 0.0" collide="false" file="MOD/vox/pickups.vox" object="t10"/>
+				</body>
+			</trigger>
+			<trigger name="20 sec" tags="powerup=20" pos="-18.0 13.7 4.0" rot="0.0 90.0 0.0" type="box" size="8 8 8">
+				<body tags="powerup" pos="0.0 1.5 0.0" dynamic="false">
+					<vox tags="nocull" pos="-0.05 0.0 0.0" collide="false" file="MOD/vox/pickups.vox" object="t20"/>
+				</body>
+			</trigger>
+			<trigger name="25 sec" tags="powerup=25" pos="-66.0 13.7 -12.0" rot="0.0 90.0 0.0" type="box" size="8 8 8">
+				<body tags="powerup" pos="0.0 1.5 0.0" dynamic="false">
+					<vox tags="nocull" pos="-0.05 0.0 0.0" collide="false" file="MOD/vox/pickups.vox" object="t25"/>
+				</body>
+			</trigger>
+			<trigger name="25 sec" tags="powerup=25" pos="-58.0 19.7 12.0" rot="0.0 90.0 0.0" type="box" size="8 8 8">
+				<body tags="powerup" pos="0.0 1.5 0.0" dynamic="false">
+					<vox tags="nocull" pos="-0.05 0.0 0.0" collide="false" file="MOD/vox/pickups.vox" object="t25"/>
+				</body>
+			</trigger>
+			<trigger name="10 sec" tags="powerup=10" pos="-42.0 15.7 20.0" rot="0.0 90.0 0.0" type="box" size="8 8 8">
+				<body tags="powerup" pos="0.0 1.5 0.0" dynamic="false">
+					<vox tags="nocull" pos="-0.05 0.0 0.0" collide="false" file="MOD/vox/pickups.vox" object="t10"/>
+				</body>
+			</trigger>
+			<trigger name="10 sec" tags="powerup=10" pos="-42.0 7.7 20.0" rot="0.0 90.0 0.0" type="box" size="8 8 8">
+				<body tags="powerup" pos="0.0 1.5 0.0" dynamic="false">
+					<vox tags="nocull" pos="-0.05 0.0 0.0" collide="false" file="MOD/vox/pickups.vox" object="t10"/>
+				</body>
+			</trigger>
+		</group>
+	</script>
+	<group name="Player vehicle" pos="80.8 2.5 -0.9" prop0="texture=20 0.66" prop1="blendtexture=7 0.25">
+		<instance pos="14.4 0.4 5.7" rot="-2.0 34.1 2.0" file="MOD/prefab/vehicle/pickup_monster_musclecar.xml"/>
+		<instance pos="-188.7 0.05 -17.4" rot="-2.8 -1.4 -5.6" file="MOD/prefab/vehicle/pickup_monster_musclecar_lime.xml"/>
+	</group>
+	<boundary>
+		<vertex pos="-146.0 -94.0"/>
+		<vertex pos="134.0 -94.0"/>
+		<vertex pos="134.0 84.0"/>
+		<vertex pos="-146.0 84.0"/>
+	</boundary>
+	<group name="house_red_01" pos="97.0 7.9 -28.9" prop0="strength=0.25">
+		<voxbox name="hole" tags="unbreakable" pos="-4.7 0.0 -6.8" rot="0.0 0.0 0.0" size="92 19 137" brush="hole"/>
+		<voxbox name="hole_step_platform" tags="unbreakable" pos="1.5 -0.1 6.9" rot="0.0 0.0 0.0" texture="13 0.75" blendtexture="4 0.5" size="17 9 11" brush="hole"/>
+		<voxbox name="foundation_block" tags="unbreakable" pos="-4.7 -2.8 -6.8" rot="0.0 0.0 0.0" texture="13 0.95" blendtexture="4 0.85" size="92 28 137" brush="MOD/vox/conc_foundation_block.vox" object="conc_foundation_cracked"/>
+		<voxbox name="foundation_block" tags="unbreakable" pos="1.5 -1.7 6.9" rot="0.0 0.0 0.0" texture="13 0.75" blendtexture="4 0.5" size="17 16 11" brush="MOD/vox/conc_foundation_block.vox" object="conc_foundation_cracked"/>
+		<group name="walls" pos="-0.1 0.0 0.1" prop0="texture=12 0.75" prop1="blendtexture=3 0.15">
+			<compound name="end" pos="0.0 0.0 6.4">
+				<vox pos="0.0 0.0 0.1" file="MOD/vox/red_house.vox" object="house_end">
+					<vox name="door_frame" pos="2.4 0.2 0.0" rot="0.0 0.0 0.0" file="MOD/vox/red_house.vox" object="door_frame"/>
+					<vox name="window" pos="0.0 0.8 -0.1" rot="0.0 0.0 0.0" file="MOD/vox/red_house.vox" object="window_04"/>
+					<vox name="window" pos="-2.5 0.8 -0.1" rot="0.0 0.0 0.0" file="MOD/vox/red_house.vox" object="window_04"/>
+					<vox name="window" pos="0.0 4.5 -0.1" rot="0.0 0.0 0.0" file="MOD/vox/red_house.vox" object="window_03"/>
+					<vox name="curtains" pos="0.0 1.0 -0.3" rot="0.0 0.0 0.0" file="MOD/vox/red_house.vox" object="curains"/>
+					<vox name="curtains" pos="-2.5 1.0 -0.3" rot="0.0 0.0 0.0" file="MOD/vox/red_house.vox" object="curains"/>
+				</vox>
+			</compound>
+			<compound name="end" pos="0.0 0.0 -6.4">
+				<vox pos="0.0 0.0 -0.1" file="MOD/vox/red_house.vox" object="house_end_flipped">
+					<vox name="window" pos="0.0 4.5 0.0" rot="0.0 180.0 0.0" file="MOD/vox/red_house.vox" object="window_03"/>
+					<vox name="window" pos="0.0 0.8 0.0" rot="0.0 180.0 0.0" file="MOD/vox/red_house.vox" object="window_04"/>
+					<vox name="curtains" pos="0.0 1.0 0.2" rot="0.0 180.0 0.0" file="MOD/vox/red_house.vox" object="curains"/>
+				</vox>
+			</compound>
+			<compound name="side" pos="4.1 0.0 0.0">
+				<vox pos="0.1 0.0 0.0" file="MOD/vox/red_house.vox" object="house_side">
+					<vox name="window" pos="0.0 0.8 4.2" rot="0.0 90.0 0.0" file="MOD/vox/red_house.vox" object="window_04"/>
+					<vox name="window" pos="0.0 0.8 1.4" rot="0.0 90.0 0.0" file="MOD/vox/red_house.vox" object="window_04"/>
+					<vox name="curtains" pos="-0.2 1.0 1.4" rot="0.0 90.0 0.0" file="MOD/vox/red_house.vox" object="curains"/>
+					<vox name="curtains" pos="-0.2 1.0 4.2" rot="0.0 90.0 0.0" file="MOD/vox/red_house.vox" object="curains"/>
+				</vox>
+			</compound>
+			<compound name="side" pos="-4.1 0.0 -0.1">
+				<vox pos="-0.1 0.0 0.0" rot="0.0 -180.0 0.0" file="MOD/vox/red_house.vox" object="house_side">
+					<vox name="window" pos="0.0 0.8 4.2" rot="0.0 90.0 0.0" file="MOD/vox/red_house.vox" object="window_04"/>
+					<vox name="window" pos="0.0 0.8 1.4" rot="0.0 90.0 0.0" file="MOD/vox/red_house.vox" object="window_04"/>
+					<vox name="curtains" pos="-0.2 1.0 4.2" rot="0.0 90.0 0.0" file="MOD/vox/red_house.vox" object="curains"/>
+					<vox name="curtains" pos="-0.2 1.0 1.4" rot="0.0 90.0 0.0" file="MOD/vox/red_house.vox" object="curains"/>
+				</vox>
+			</compound>
+			<vox name="door" pos="2.4 0.3 6.3" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/red_house.vox" object="door">
+				<joint name="joint" pos="0.6 0.35 -0.1" rotspring="0.01" collide="true"/>
+				<joint name="joint" pos="0.6 1.85 -0.1" rotspring="0.01" collide="true"/>
+			</vox>
+		</group>
+		<group name="roofs" pos="2.2 3.6 0.0" prop0="texture=12 0.75" prop1="blendtexture=3 0.15">
+			<group name="roof_rot" pos="-2.3 4.8 -6.5" rot="0.0 0.0 -45.0">
+				<compound name="roof" pos="0.0 0.0 -0.0">
+					<voxbox name="roof_supports" pos="-0.0 -0.2 0.0" size="60 3 131" brush="MOD/vox/red_house.vox" object="roof_supports"/>
+					<voxbox name="roof_supports_ext" pos="6.0 -0.0 0.0" size="6 1 131" brush="MOD/vox/red_house.vox" object="roof"/>
+					<voxbox name="roof_supports_ext" pos="-0.0 0.0 13.1" size="66 1 5" brush="MOD/vox/red_house.vox" object="roof" offset="0 0 10"/>
+					<voxbox name="roof_supports_ext" pos="-0.0 0.0 -0.5" size="66 1 5" brush="MOD/vox/red_house.vox" object="roof" offset="0 0 6"/>
+				</compound>
+			</group>
+			<group name="roof_rot" pos="-2.3 4.8 -6.5" rot="0.0 0.0 45.0">
+				<compound name="roof" pos="0.0 0.0 13.1" rot="0.0 180.0 ">
+					<voxbox name="roof_supports" pos="-0.0 -0.2 0.0" size="60 3 131" brush="MOD/vox/red_house.vox" object="roof_supports"/>
+					<voxbox name="roof_supports_ext" pos="6.0 -0.0 0.0" size="6 1 131" brush="MOD/vox/red_house.vox" object="roof"/>
+					<voxbox name="roof_supports_ext" pos="-0.0 0.0 13.1" size="66 1 5" brush="MOD/vox/red_house.vox" object="roof" offset="0 0 10"/>
+					<voxbox name="roof_supports_ext" pos="-0.0 0.0 -0.5" size="66 1 5" brush="MOD/vox/red_house.vox" object="roof" offset="0 0 6"/>
+				</compound>
+			</group>
+			<group name="roof_apex_rot" pos="-2.3 4.8 -6.5" rot="0.0 0.0 45.0">
+				<voxbox name="roof_apex" pos="-0.3 -0.3 -0.5" size="5 5 141" brush="MOD/vox/red_house.vox" object="roof_apex"/>
+			</group>
+		</group>
+		<voxbox name="floor" pos="4.0 0.1 6.4" rot="0.0 -180.0 0.0" texture="12 0.75" blendtexture="3 0.25" size="82 1 127" brush="MOD/vox/exterior_wood_furniture.vox" object="br_planks_joined"/>
+		<voxbox name="floor" pos="4.05 3.9 6.6" rot="0.0 -180.0 0.0" texture="12 0.75" blendtexture="3 0.25" size="83 2 131" brush="MOD/vox/red_house.vox" object="roof_supports" offset="8 0 0"/>
+	</group>
+	<group name="house_red_02" pos="-69.8 4.7 -68.1" rot="0.0 180.0 0.0" prop0="strength=0.25">
+		<voxbox name="hole" tags="unbreakable" pos="-6.1 0.0 -6.8" rot="0.0 0.0 0.0" size="106 19 137" brush="hole"/>
+		<voxbox name="hole_step_platform" tags="unbreakable" pos="1.5 -0.1 6.9" rot="0.0 0.0 0.0" texture="13 0.75" blendtexture="4 0.5" size="17 9 11" brush="hole"/>
+		<voxbox name="hole_platform" tags="unbreakable" pos="-6.1 -0.2 -1.70001" rot="0.0 -90.0 0.0" size="86 21 64" brush="hole"/>
+		<voxbox name="foundation_block" tags="unbreakable" pos="-6.1 -2.8 -6.8" rot="0.0 0.0 0.0" texture="13 0.95" blendtexture="4 0.85" size="106 28 137" brush="MOD/vox/conc_foundation_block.vox" object="conc_foundation_cracked"/>
+		<voxbox name="foundation_block" tags="unbreakable" pos="-6.1 -2.8 -1.69999" rot="0.0 -90.0 0.0" texture="13 0.95" blendtexture="4 0.85" size="86 26 64" brush="MOD/vox/conc_foundation_block.vox" object="conc_foundation_cracked"/>
+		<voxbox name="foundation_block" tags="unbreakable" pos="1.5 -1.7 6.9" rot="0.0 0.0 0.0" texture="13 0.75" blendtexture="4 0.5" size="17 16 11" brush="MOD/vox/conc_foundation_block.vox" object="conc_foundation_cracked"/>
+		<group name="fences_white" pos="-9.2 -0.2 2.6" prop0="texture=13 0.85" prop1="blendtexture=4 0.25">
+			<voxbox name="fence_white" tags="unbreakable" pos="-2.9 0.0 -4.1" rot="0.0 0.0 0.0" size="60 11 2" brush="MOD/vox/red_house.vox" object="fence_white_flipped"/>
+			<voxbox name="fence_white" tags="unbreakable" pos="3.1 0.0 4.1" rot="0.0 -180.0 0.0" size="60 11 2" brush="MOD/vox/red_house.vox" object="fence_white"/>
+			<voxbox name="fence_white" tags="unbreakable" pos="-3.1 0.0 4.1" rot="0.0 90.0 0.0" size="82 11 2" brush="MOD/vox/red_house.vox" object="fence_white"/>
+		</group>
+		<group name="walls" pos="-0.1 0.0 0.1" prop0="texture=12 0.75" prop1="blendtexture=3 0.15">
+			<compound name="end" pos="0.0 0.0 6.4">
+				<vox pos="0.0 0.0 0.1" file="MOD/vox/red_house.vox" object="house_end">
+					<vox name="door_frame" pos="2.4 0.2 0.0" rot="0.0 0.0 0.0" file="MOD/vox/red_house.vox" object="door_frame"/>
+					<vox name="window" pos="0.0 0.8 -0.1" rot="0.0 0.0 0.0" file="MOD/vox/red_house.vox" object="window_04"/>
+					<vox name="window" pos="-2.5 0.8 -0.1" rot="0.0 0.0 0.0" file="MOD/vox/red_house.vox" object="window_04"/>
+					<vox name="window" pos="0.0 4.5 -0.1" rot="0.0 0.0 0.0" file="MOD/vox/red_house.vox" object="window_03"/>
+					<vox name="curtains" pos="0.0 1.0 -0.3" rot="0.0 0.0 0.0" file="MOD/vox/red_house.vox" object="curains"/>
+					<vox name="curtains" pos="-2.5 1.0 -0.3" rot="0.0 0.0 0.0" file="MOD/vox/red_house.vox" object="curains"/>
+				</vox>
+			</compound>
+			<compound name="end" pos="0.0 0.0 -6.4">
+				<vox pos="0.0 0.0 -0.1" file="MOD/vox/red_house.vox" object="house_end_flipped">
+					<vox name="window" pos="0.0 4.5 0.0" rot="0.0 180.0 0.0" file="MOD/vox/red_house.vox" object="window_03"/>
+					<vox name="window" pos="0.0 0.8 0.0" rot="0.0 180.0 0.0" file="MOD/vox/red_house.vox" object="window_04"/>
+					<vox name="curtains" pos="0.0 1.0 0.2" rot="0.0 180.0 0.0" file="MOD/vox/red_house.vox" object="curains"/>
+				</vox>
+			</compound>
+			<compound name="side" pos="4.1 0.0 0.0">
+				<vox pos="0.1 0.0 0.0" file="MOD/vox/red_house.vox" object="house_side">
+					<vox name="window" pos="0.0 0.8 4.2" rot="0.0 90.0 0.0" file="MOD/vox/red_house.vox" object="window_04"/>
+					<vox name="window" pos="0.0 0.8 1.4" rot="0.0 90.0 0.0" file="MOD/vox/red_house.vox" object="window_04"/>
+					<vox name="curtains" pos="-0.2 1.0 1.4" rot="0.0 90.0 0.0" file="MOD/vox/red_house.vox" object="curains"/>
+					<vox name="curtains" pos="-0.2 1.0 4.2" rot="0.0 90.0 0.0" file="MOD/vox/red_house.vox" object="curains"/>
+				</vox>
+			</compound>
+			<compound name="side" pos="-4.1 0.0 -0.1">
+				<vox pos="-0.1 0.0 0.0" rot="0.0 -180.0 0.0" file="MOD/vox/red_house.vox" object="house_side">
+					<vox name="window" pos="0.0 0.8 4.2" rot="0.0 90.0 0.0" file="MOD/vox/red_house.vox" object="window_04"/>
+					<vox name="window" pos="0.0 0.8 1.4" rot="0.0 90.0 0.0" file="MOD/vox/red_house.vox" object="window_04"/>
+					<vox name="curtains" pos="-0.2 1.0 4.2" rot="0.0 90.0 0.0" file="MOD/vox/red_house.vox" object="curains"/>
+					<vox name="curtains" pos="-0.2 1.0 1.4" rot="0.0 90.0 0.0" file="MOD/vox/red_house.vox" object="curains"/>
+					<vox name="door_frame" pos="-0.1 0.2 -3.3" rot="0.0 -90.0 0.0" file="MOD/vox/red_house.vox" object="door_frame"/>
+				</vox>
+			</compound>
+			<vox name="door" pos="2.4 0.3 6.3" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/red_house.vox" object="door">
+				<joint name="joint" pos="0.6 0.35 -0.1" rotspring="0.01" collide="true"/>
+				<joint name="joint" pos="0.6 1.85 -0.1" rotspring="0.01" collide="true"/>
+			</vox>
+			<vox name="door" pos="-4.1 0.3 3.1" rot="0.0 -90.0 0.0" prop="true" file="MOD/vox/red_house.vox" object="door">
+				<joint name="joint" pos="0.6 0.35 -0.1" rotspring="0.01" collide="true"/>
+				<joint name="joint" pos="0.6 1.85 -0.1" rotspring="0.01" collide="true"/>
+			</vox>
+		</group>
+		<group name="roofs" pos="2.2 3.6 0.0" prop0="texture=12 0.75" prop1="blendtexture=3 0.15">
+			<group name="roof_rot" pos="-2.3 4.8 -6.5" rot="0.0 0.0 -45.0">
+				<compound name="roof" pos="0.0 0.0 -0.0">
+					<voxbox name="roof_supports" pos="-0.0 -0.2 0.0" size="60 3 131" brush="MOD/vox/red_house.vox" object="roof_supports"/>
+					<voxbox name="roof_supports_ext" pos="6.0 -0.0 0.0" size="6 1 131" brush="MOD/vox/red_house.vox" object="roof"/>
+					<voxbox name="roof_supports_ext" pos="-0.0 0.0 13.1" size="66 1 5" brush="MOD/vox/red_house.vox" object="roof" offset="0 0 10"/>
+					<voxbox name="roof_supports_ext" pos="-0.0 0.0 -0.5" size="66 1 5" brush="MOD/vox/red_house.vox" object="roof" offset="0 0 6"/>
+				</compound>
+			</group>
+			<group name="roof_rot" pos="-2.3 4.8 -6.5" rot="0.0 0.0 45.0">
+				<compound name="roof" pos="0.0 0.0 13.1" rot="0.0 180.0 ">
+					<voxbox name="roof_supports" pos="-0.0 -0.2 0.0" size="60 3 131" brush="MOD/vox/red_house.vox" object="roof_supports"/>
+					<voxbox name="roof_supports_ext" pos="6.0 -0.0 0.0" size="6 1 131" brush="MOD/vox/red_house.vox" object="roof"/>
+					<voxbox name="roof_supports_ext" pos="-0.0 0.0 13.1" size="66 1 5" brush="MOD/vox/red_house.vox" object="roof" offset="0 0 10"/>
+					<voxbox name="roof_supports_ext" pos="-0.0 0.0 -0.5" size="66 1 5" brush="MOD/vox/red_house.vox" object="roof" offset="0 0 6"/>
+				</compound>
+			</group>
+			<group name="roof_apex_rot" pos="-2.3 4.8 -6.5" rot="0.0 0.0 45.0">
+				<voxbox name="roof_apex" pos="-0.3 -0.3 -0.5" size="5 5 141" brush="MOD/vox/red_house.vox" object="roof_apex"/>
+			</group>
+		</group>
+		<voxbox name="floor" pos="4.0 0.1 6.4" rot="0.0 -180.0 0.0" texture="12 0.75" blendtexture="3 0.25" size="82 1 127" brush="MOD/vox/exterior_wood_furniture.vox" object="br_planks_joined"/>
+		<voxbox name="floor" pos="4.05 3.9 6.6" rot="0.0 -180.0 0.0" texture="12 0.75" blendtexture="3 0.25" size="83 2 131" brush="MOD/vox/red_house.vox" object="roof_supports" offset="8 0 0"/>
+		<group name="props" pos="-9.5 -0.2 2.6" prop0="texture=12 0.75" prop1="blendtexture=3 0.25">
+			<vox name="bench" pos="0.0 0.0 2.0" rot="0.0 95.0 0.0" prop="true" file="MOD/vox/exterior_wood_furniture.vox" object="food_bench_parasol"/>
+			<vox name="plant" pos="4.0 0.2 -8.6" rot="0.0 -105.0 0.0" prop="true" file="MOD/vox/potted_plants.vox" object="big_leaf_white"/>
+			<vox name="plant" pos="4.5 0.2 -1.3" rot="0.0 -90.0 0.0" prop="true" file="MOD/vox/potted_plants.vox" object="box_plant_white"/>
+			<vox name="plant" pos="4.5 0.2 2.6" rot="0.0 -90.0 0.0" prop="true" file="MOD/vox/potted_plants.vox" object="box_plant_white"/>
+			<vox name="plant" pos="2.6 0.0 3.2" rot="0.0 -90.0 0.0" prop="true" file="MOD/vox/potted_plants.vox" object="short_round_white"/>
+			<vox name="plant" pos="-2.0 0.0 -3.3" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/potted_plants.vox" object="short_round_white"/>
+			<vox name="bench" pos="0.0 0.0 -1.8" rot="0.0 80.0 0.0" prop="true" file="MOD/vox/exterior_wood_furniture.vox" object="food_bench_parasol"/>
+		</group>
+	</group>
+	<group name="props">
+		<group name="track_side_props" pos="-116.0 2.1 49.0" rot="0.0 0.0 0.0" prop0="texture=12 0.75" prop1="blendtexture=3 0.1">
+			<group name="corner_fences_ads_eating" pos="-7.2 -0.2 3.1">
+				<group name="tyres" pos="0.9 0.3 -10.7" prop0="texture=12 0.75" prop1="blendtexture=4 0.5">
+					<vox name="tyre" pos="4.35794 -0.01966 1.74166" rot="49.7 144.7 9.5" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_slim_damaged"/>
+					<vox name="tyre" pos="4.30864 0.99944 -0.74875" rot="89.9 -175.7 0.0" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_slim"/>
+					<vox name="tyre" pos="5.11787 1.60285 -1.93288" rot="-90.0 124.6 0.5" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_hub_alt_badly_damaged"/>
+					<vox name="tyre" pos="2.74538 0.13429 -0.20432" rot="49.4 107.5 3.5" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_hub_alt_damaged"/>
+					<vox name="tyre" pos="4.08551 1.4674 -4.49511" rot="121.2 173.7 -19.1" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_small_damaged"/>
+					<vox name="tyre" pos="4.90794 1.99902 -4.14465" rot="-135.8 -97.4 1.7" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_hub_alt"/>
+					<vox name="tyre" pos="4.01535 0.9338 -3.96453" rot="87.0 95.1 -5.5" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_small"/>
+					<vox name="tyre" pos="3.85154 1.10861 -3.04547" rot="-40.0 -156.60001 -37.4" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor"/>
+				</group>
+				<group name="fences" pos="5.1 0.1 16.4" rot="0.0 -180.0 0.0" prop0="texture=12 0.75" prop1="blendtexture=4 0.5" prop2="strength=0.1">
+					<group name="fence" pos="-15.8 0.0 0.1">
+						<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+						<group name="fence" pos="6.3 0.0 0.0" rot="0.0 -5.0 0.0">
+							<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+							<group name="fence" pos="6.30001 0.0 0.0" rot="0.0 -10.0 0.0">
+								<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+								<group name="fence" pos="6.29999 0.0 0.0" rot="0.0 -15.0 0.0">
+									<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+									<group name="fence" pos="6.3 0.0 0.0" rot="0.0 -15.0 0.0">
+										<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+										<group name="fence" pos="6.3 0.0 0.00002" rot="0.0 -15.0 0.0">
+											<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+											<group name="fence" pos="6.3 0.0 0.0" rot="0.0 -15.0 0.0">
+												<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+												<vox name="bluetide" tags="nocull" pos="3.8 0.5 0.20001" rot="0.0 0.0 0.0" file="MOD/vox/billboard_sunnymax.vox" object="SunnyMax_Billboard_Flipped"/>
+											</group>
+										</group>
+										<vox name="bluetide" tags="nocull" pos="3.1 0.5 0.19999" rot="0.0 0.0 0.0" file="MOD/vox/billboard_dark_moon.vox" object="Dark_Moon_small_banner"/>
+									</group>
+									<compound name="bottles" pos="3.0 0.5 0.1">
+										<vox name="bluetide" tags="nocull" pos="1.2 0.0 0.09999" rot="0.0 0.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle"/>
+										<vox name="bluetide" tags="nocull" pos="-0.1 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle"/>
+										<vox name="bluetide" tags="nocull" pos="-1.4 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle"/>
+									</compound>
+								</group>
+								<vox name="bluetide" tags="nocull" pos="2.9 0.3 0.2" rot="0.0 0.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Small"/>
+								<vox name="bluetide" tags="nocull" pos="2.9 0.3 0.2" rot="0.0 0.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Small"/>
+							</group>
+							<vox name="bluetide" tags="nocull" pos="2.9 0.3 0.2" rot="0.0 0.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Small"/>
+						</group>
+						<vox name="bluetide" tags="nocull" pos="3.3 0.5 0.2" rot="0.0 0.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_X_Small"/>
+					</group>
+				</group>
+				<group name="eating_props" pos="9.2 0.2 -1.5">
+					<vox name="bench_parasol" pos="-5.2 0.0 -2.1" rot="0.0 -165.0 0.0" prop="true" file="MOD/vox/exterior_wood_furniture.vox" object="food_bench_parasol"/>
+					<vox name="seating" pos="1.7 0.0 -0.2" rot="0.0 100.0 0.0" prop="true" file="MOD/vox/frustrum_props.vox" object="bus_stop"/>
+					<vox name="salad" pos="-1.3 0.0 -5.0" rot="0.0 125.0 0.0" prop="true" file="MOD/vox/kiosk_stands_ads.vox" object="salad_stand_collapsed"/>
+					<vox name="salad" pos="5.9 0.0 5.75" rot="0.0 -168.0 0.0" prop="true" file="MOD/vox/kiosk_stands_ads.vox" object="sauce_stand"/>
+					<vox name="bench" pos="-1.4 0.0 0.3" rot="0.0 125.0 0.0" prop="true" file="MOD/vox/exterior_wood_furniture.vox" object="food_bench"/>
+					<vox name="bench" pos="-4.5 0.0 -4.9" rot="0.0 65.0 0.0" prop="true" file="MOD/vox/exterior_wood_furniture.vox" object="food_bench"/>
+				</group>
+				<group name="sandwich_boards" pos="8.8 0.2 -1.9">
+					<instance pos="-1.7 -0.1 4.0" rot="0.0 -25.0 0.0" file="MOD/prefab/sandwich_board_salad.xml"/>
+					<instance pos="-6.8 -0.1 -0.3" rot="0.0 -55.0 0.0" file="MOD/prefab/sandwich_board_salad.xml"/>
+					<instance pos="1.2 -0.1 5.0" rot="0.0 -10.0 0.0" file="MOD/prefab/sandwich_board_saucy.xml"/>
+					<instance pos="-4.5 -0.1 2.2" rot="0.0 -40.0 0.0" file="MOD/prefab/sandwich_board_saucy.xml"/>
+					<instance pos="-8.8 0.0 -4.7" rot="0.0 -75.0 0.0" file="MOD/prefab/sandwich_board_saucy.xml"/>
+					<instance pos="1.2 -0.1 -2.8" rot="0.0 -60.0 0.0" file="MOD/prefab/sandwich_scurvy.xml"/>
+					<instance pos="8.4 0.0 4.8" rot="0.0 55.0 0.0" file="MOD/prefab/sandwich_scurvy.xml"/>
+				</group>
+			</group>
+			<group name="corner_fences_ads" pos="33.9 -0.2 -134.39999">
+				<group name="fences" pos="-5.9 0.0 8.00001" rot="0.0 0.0 0.0" prop0="texture=12 0.75" prop1="blendtexture=4 0.5">
+					<group name="fence" pos="-15.8 0.0 0.1" rot="0.0 42.0 0.0">
+						<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+						<group name="fence" pos="6.3 0.0 0.0" rot="0.0 -6.0 0.0">
+							<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+							<group name="fence" pos="6.3 0.0 0.0" rot="0.0 -7.0 0.0">
+								<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+								<group name="fence" pos="6.29999 0.0 0.0" rot="0.0 -9.0 0.0">
+									<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+									<group name="fence" pos="6.3 0.0 0.0" rot="0.0 -10.0 0.0">
+										<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+										<group name="fence" pos="6.3 0.0 0.00002" rot="0.0 -8.0 0.0">
+											<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+											<group name="fence" pos="6.3 0.0 0.00004" rot="0.0 -6.0 0.0">
+												<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+												<vox name="bluetide" tags="nocull" pos="2.9 0.5 0.2" rot="0.0 0.0 0.0" file="MOD/vox/kiosk_props.vox" object="Tosa_Grill_Billboard_Flipped"/>
+											</group>
+											<vox name="bluetide" tags="nocull" pos="2.9 0.5 0.2" rot="0.0 0.0 0.0" file="MOD/vox/kiosk_props.vox" object="Tosa_Grill_Billboard_Flipped"/>
+										</group>
+										<vox name="bluetide" tags="nocull" pos="2.9 0.6 0.2" rot="0.0 -180.0 0.0" file="MOD/vox/frustrum_props.vox" object="woofing_wolf"/>
+									</group>
+									<vox name="bluetide" tags="nocull" pos="2.9 0.6 0.2" rot="0.0 -180.0 0.0" file="MOD/vox/frustrum_props.vox" object="woofing_wolf"/>
+								</group>
+								<vox name="bluetide" tags="nocull" pos="2.9 0.6 0.2" rot="0.0 -180.0 0.0" file="MOD/vox/frustrum_props.vox" object="woofing_wolf"/>
+							</group>
+							<vox name="bluetide" tags="nocull" pos="2.9 0.5 0.2" rot="0.0 -180.0 0.0" file="MOD/vox/frustrum_props.vox" object="scurvy_tom_small"/>
+						</group>
+						<vox name="bluetide" tags="nocull" pos="2.9 0.5 0.2" rot="0.0 -180.0 0.0" file="MOD/vox/frustrum_props.vox" object="scurvy_tom_small"/>
+					</group>
+				</group>
+				<group name="wooden_billboard" pos="-1.7 2.5 -5.29999" rot="0.0 -75.0 0.0" prop0="texture=12 0.65" prop1="blendtexture=3 0.25" prop2="strength=0.5">
+					<compound name="stand" pos="0.1 -2.4 0.0">
+						<vox pos="-0.1 2.4 0.0" file="MOD/vox/billboard_stand_wood.vox" object="billboard_stand">
+							<voxbox name="billboard_beam" tags="unbreakable" pos="0.4 0.0 4.3" rot="180.0 180.0 0.0" size="7 24 7" brush="MOD/vox/conc_foundation_block.vox" object="conc_foundation_cracked"/>
+							<voxbox name="billboard_beam" tags="unbreakable" pos="0.39999 0.0 -5.0" rot="180.0 180.0 0.0" size="7 24 7" brush="MOD/vox/conc_foundation_block.vox" object="conc_foundation_cracked"/>
+						</vox>
+					</compound>
+					<vox name="dark_moon" pos="0.3 1.2 0.0" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/billboard_dark_moon.vox" object="Dark_Moon">
+						<joint name="joint" pos="4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+						<joint name="joint" pos="-4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+					</vox>
+				</group>
+			</group>
+			<group name="straight_fences_ads" pos="158.89999 0.4 16.9">
+				<group name="fences" pos="-0.20001 0.0 -2.6" rot="0.0 -180.0 0.0" prop0="texture=12 0.75" prop1="blendtexture=4 0.5">
+					<group name="fence" pos="-15.8 0.0 0.1" rot="0.0 5.0 0.0">
+						<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+						<group name="fence" pos="6.3 0.0 0.0" rot="0.0 8.0 0.0">
+							<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+							<group name="fence" pos="6.3 0.0 0.0" rot="0.0 -3.0 0.0">
+								<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+								<group name="fence" pos="6.29999 0.0 0.0" rot="0.0 4.0 0.0">
+									<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+									<group name="fence" pos="6.3 0.0 0.0" rot="0.0 -6.0 0.0">
+										<voxbox name="fence" pos="0.0 0.0 -0.3" size="63 18 4" brush="MOD/vox/exterior_wood_furniture.vox" object="fence_01"/>
+										<compound name="woofing_wolf" pos="2.7 0.5 0.2">
+											<vox name="bluetide" tags="nocull" pos="0.0 0.1 0.0" rot="0.0 -180.0 0.0" file="MOD/vox/frustrum_props.vox" object="woofing_wolf_small"/>
+											<vox name="bluetide" tags="nocull" pos="-1.6 0.0 -0.0" rot="0.0 -180.0 0.0" file="MOD/vox/frustrum_props.vox" object="woofing_wolf_small"/>
+											<vox name="bluetide" tags="nocull" pos="1.6 0.0 -0.0" rot="0.0 -180.0 0.0" file="MOD/vox/frustrum_props.vox" object="woofing_wolf_small"/>
+										</compound>
+									</group>
+									<vox name="bluetide" tags="nocull" pos="2.9 0.5 0.2" rot="0.0 -180.0 0.0" file="MOD/vox/frustrum_props.vox" object="scurvy_tom_small"/>
+								</group>
+								<vox name="bluetide" tags="nocull" pos="2.9 0.5 0.2" rot="0.0 -180.0 0.0" file="MOD/vox/frustrum_props.vox" object="scurvy_tom_small"/>
+							</group>
+							<vox name="bluetide" tags="nocull" pos="3.1 0.5 0.2" rot="0.0 0.0 0.0" file="MOD/vox/billboard_dark_moon.vox" object="Dark_Moon_small_banner"/>
+						</group>
+						<vox name="bluetide" tags="nocull" pos="2.9 0.5 0.20001" rot="0.0 0.0 0.0" file="MOD/vox/billboard_sunnymax.vox" object="SunnyMax_Billboard_Flipped"/>
+					</group>
+				</group>
+				<group name="wooden_billboard" pos="2.09999 2.3 4.5" rot="0.0 105.0 0.0" prop0="texture=12 0.65" prop1="blendtexture=3 0.25" prop2="strength=0.5">
+					<compound name="stand" pos="0.1 -2.4 0.0">
+						<vox pos="-0.1 2.4 0.0" file="MOD/vox/billboard_stand_wood.vox" object="billboard_stand">
+							<voxbox name="billboard_beam" pos="0.3 0.0 4.4" rot="180.0 180.0 0.0" size="5 24 5" brush="MOD/vox/billboard_stand_wood.vox" object="br_wood_beam"/>
+							<voxbox name="billboard_beam" pos="0.3 0.0 -4.9" rot="180.0 180.0 0.0" size="5 24 5" brush="MOD/vox/billboard_stand_wood.vox" object="br_wood_beam"/>
+						</vox>
+					</compound>
+					<vox name="city_lights" pos="0.3 1.2 0.0" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/billboard_city_lights.vox" object="city_lights">
+						<joint name="joint" pos="4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+						<joint name="joint" pos="-4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+					</vox>
+				</group>
+			</group>
+			<group name="water_crossing_tyres_ad" pos="200.5 -1.6 -18.0">
+				<group name="tyres" pos="-3.10001 2.8 -13.9" prop0="texture=13 0.95" prop1="blendtexture=4 0.75">
+					<vox name="tyre" pos="-4.72124 -2.3229 11.06745" rot="92.4 91.8 4.4" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_slim_damaged"/>
+					<vox name="tyre" pos="-0.45298 -1.41326 2.67295" rot="84.5 159.89999 12.0" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_slim"/>
+					<vox name="tyre" pos="-1.96149 -1.95195 9.5742" rot="-105.2 154.2 -1.4" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_hub_alt_badly_damaged"/>
+					<vox name="tyre" pos="-3.97155 -1.97565 18.88856" rot="109.4 158.0 18.1" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_hub_alt_damaged"/>
+					<vox name="tyre" pos="-2.24113 -2.33475 11.31658" rot="62.3 -124.9 -26.1" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_small_damaged"/>
+					<vox name="tyre" pos="-4.78745 -2.29077 15.47671" rot="-82.8 24.5 7.2" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_hub_alt"/>
+					<vox name="tyre" pos="0.31898 -1.5092 3.59675" rot="78.8 158.0 25.8" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_small"/>
+					<vox name="tyre" pos="-1.88567 -1.05568 4.02507" rot="-94.3 -48.2 -7.8" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor"/>
+				</group>
+				<group name="tyres" pos="7.79999 1.1 -3.8" prop0="texture=13 0.95" prop1="blendtexture=4 0.75">
+					<vox name="tyre" pos="0.24258 0.16932 6.01901" rot="84.3 15.1 -0.4" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_slim_damaged"/>
+					<vox name="tyre" pos="-4.6906 -0.5873 12.88169" rot="87.7 152.5 -12.6" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_slim"/>
+					<vox name="tyre" pos="-7.39388 -0.09494 17.32858" rot="-103.9 32.9 4.0" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_hub_alt_badly_damaged"/>
+					<vox name="tyre" pos="-0.35631 -0.31574 7.60258" rot="94.6 179.39999 -17.3" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_hub_alt_damaged"/>
+					<vox name="tyre" pos="-1.91902 -0.49874 8.79679" rot="88.0 -8.1 17.8" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_small_damaged"/>
+					<vox name="tyre" pos="-0.49783 -0.43877 5.91312" rot="-83.3 -64.2 12.7" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_hub_alt"/>
+					<vox name="tyre" pos="-4.59399 0.08431 12.50295" rot="125.1 -47.3 5.3" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor_small"/>
+					<vox name="tyre" pos="-3.25854 0.48035 -10.01956" rot="-94.1 165.7 -6.3" prop="true" file="MOD/vox/scrap_tyres.vox" object="tyre_tractor"/>
+				</group>
+				<group name="wooden_billboard" pos="6.2 2.8 8.4" rot="0.0 145.0 0.0" prop0="texture=12 0.65" prop1="blendtexture=3 0.25" prop2="strength=0.5">
+					<compound name="stand" pos="0.1 -2.4 0.0">
+						<vox pos="-0.1 2.4 0.0" file="MOD/vox/billboard_stand_wood.vox" object="billboard_stand">
+							<voxbox name="billboard_beam" pos="0.3 0.0 4.4" rot="180.0 180.0 0.0" size="5 12 5" brush="MOD/vox/billboard_stand_wood.vox" object="br_wood_beam"/>
+							<voxbox name="billboard_beam" pos="0.3 0.0 -4.9" rot="180.0 180.0 0.0" size="5 12 5" brush="MOD/vox/billboard_stand_wood.vox" object="br_wood_beam"/>
+						</vox>
+					</compound>
+					<vox name="bluetide" pos="0.3 1.2 0.0" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/billboard_bluetide.vox" object="BlueTide">
+						<joint name="joint" pos="4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+						<joint name="joint" pos="-4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+					</vox>
+				</group>
+			</group>
+		</group>
+		<group name="mud_billboards" pos="-47.8 1.2 40.5" prop0="texture=12 0.75" prop1="blendtexture=4 0.5">
+			<group name="wooden_billboard" pos="8.0 2.4 -2.3" rot="0.0 -90.0 0.0" prop0="texture=12 0.65" prop1="blendtexture=4 0.5" prop2="strength=0.5">
+				<compound name="stand" pos="0.1 -2.4 0.0">
+					<vox pos="-0.1 2.4 0.0" file="MOD/vox/billboard_stand_wood.vox" object="billboard_stand">
+						<voxbox name="billboard_beam" pos="0.3 0.0 4.4" rot="180.0 180.0 0.0" size="5 24 5" brush="MOD/vox/billboard_stand_wood.vox" object="br_wood_beam"/>
+						<voxbox name="billboard_beam" pos="0.3 0.0 -4.9" rot="180.0 180.0 0.0" size="5 24 5" brush="MOD/vox/billboard_stand_wood.vox" object="br_wood_beam"/>
+					</vox>
+				</compound>
+				<vox name="dark_moon" pos="0.3 1.2 0.0" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/billboard_dark_moon.vox" object="Dark_Moon">
+					<joint name="joint" pos="4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+					<joint name="joint" pos="-4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+				</vox>
+			</group>
+			<group name="wooden_billboard" pos="-8.1 2.4 0.9" rot="0.0 -75.0 0.0" prop0="texture=12 0.65" prop1="blendtexture=4 0.5" prop2="strength=0.5">
+				<compound name="stand" pos="0.1 -2.4 0.0">
+					<vox pos="-0.1 2.4 0.0" file="MOD/vox/billboard_stand_wood.vox" object="billboard_stand">
+						<voxbox name="billboard_beam" pos="0.3 0.0 4.4" rot="180.0 180.0 0.0" size="5 13 5" brush="MOD/vox/billboard_stand_wood.vox" object="br_wood_beam"/>
+						<voxbox name="billboard_beam" pos="0.3 0.0 -4.9" rot="180.0 180.0 0.0" size="5 16 5" brush="MOD/vox/billboard_stand_wood.vox" object="br_wood_beam"/>
+					</vox>
+				</compound>
+				<vox name="sunnymax_fan" pos="0.3 1.2 0.0" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/billboard_sunnymax.vox" object="SunnyMax">
+					<joint name="joint" pos="4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+					<joint name="joint" pos="-4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+				</vox>
+			</group>
+		</group>
+		<group name="jointed_billboard" pos="-76.6 5.0 -49.9" rot="0.0 -173.0 0.0" prop0="texture=12 0.65" prop1="blendtexture=3 0.25" prop2="strength=0.25" prop3="rotstrength=0">
+			<vox pos="0.0 0.7 0.0" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/billboard_stand_wood.vox" object="billboard_stand_middle">
+				<joint name="joint" pos="0.05 4.7 4.4" rot="0.0 90.0 0.0" collide="true"/>
+				<joint name="joint" pos="0.05 -5.15 4.65" rot="0.0 90.0 0.0" rotstrength="1" rotspring="0" collide="true"/>
+				<joint name="joint" pos="0.05 -5.2 -4.65" rot="0.0 90.0 0.0" rotstrength="1" rotspring="0" collide="true"/>
+				<joint name="joint" pos="0.05 4.7 -4.4" rot="0.0 90.0 0.0" collide="true"/>
+			</vox>
+			<voxbox name="billboard_beam" pos="0.3 6.4 4.4" rot="-180.0 -180.0 0.0" prop="true" size="5 108 5" brush="MOD/vox/billboard_stand_wood.vox" object="br_wood_beam"/>
+			<voxbox name="billboard_beam" pos="0.3 6.4 -4.9" rot="-180.0 -180.0 0.0" prop="true" size="5 109 5" brush="MOD/vox/billboard_stand_wood.vox" object="br_wood_beam"/>
+			<vox name="dark_moon" pos="0.3 1.2 0.0" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/billboard_dark_moon.vox" object="Dark_Moon">
+				<joint name="joint" pos="4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+				<joint name="joint" pos="-4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+			</vox>
+		</group>
+		<group name="frame_ads_central" pos="-3.3 3.1 -20.9" prop0="texture=12 0.65" prop1="blendtexture=3 0.25">
+			<group name="ads_large" pos="-24.0 1.8 -4.7" prop0="texture=12 0.35" prop1="blendtexture=3 0.1">
+				<compound name="dark_moon" pos="0.0 18.0 0.0" prop="true">
+					<vox name="dark_moon" pos="-0.05 0.0 -0.2" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_dark_moon.vox" object="Dark_Moon">
+						<voxbox name="wood_panel" pos="-4.2 4.9 -0.1" rot="0.0 90.0 -90.0" size="48 1 84" brush="MOD/vox/exterior_wood_furniture.vox" object="br_planks_joined">
+							<joint name="joint" pos="0.25 0.1 0.3" rot="90.0 -90.0 0.0"/>
+							<joint name="joint" pos="0.25 0.1 8.1" rot="90.0 -90.0 0.0"/>
+						</voxbox>
+					</vox>
+				</compound>
+				<compound name="city_lights" pos="0.0 12.0 0.0" prop="true">
+					<vox name="city_lights" pos="-0.05 0.0 -0.2" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_city_lights.vox" object="city_lights">
+						<voxbox name="wood_panel" pos="-4.2 4.9 -0.1" rot="0.0 90.0 -90.0" size="48 1 84" brush="MOD/vox/exterior_wood_furniture.vox" object="br_planks_joined">
+							<joint name="joint" pos="0.25 0.1 0.3" rot="90.0 -90.0 0.0"/>
+							<joint name="joint" pos="0.25 0.1 8.1" rot="90.0 -90.0 0.0"/>
+						</voxbox>
+					</vox>
+				</compound>
+				<compound name="sunnymax" pos="0.0 6.0 0.0" prop="true">
+					<vox name="sunnymax" pos="-0.05 0.0 -0.2" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_sunnymax.vox" object="SunnyMax">
+						<voxbox name="wood_panel" pos="-4.2 4.9 -0.1" rot="0.0 90.0 -90.0" size="48 1 84" brush="MOD/vox/exterior_wood_furniture.vox" object="br_planks_joined">
+							<joint name="joint" pos="0.25 0.1 0.3" rot="90.0 -90.0 0.0"/>
+							<joint name="joint" pos="0.25 0.1 8.1" rot="90.0 -90.0 0.0"/>
+						</voxbox>
+					</vox>
+				</compound>
+				<compound name="bluetide" pos="0.0 0.0 0.0" prop="true">
+					<vox name="bluetide" pos="-0.05 0.0 -0.2" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide">
+						<voxbox name="wood_panel" pos="-4.2 4.9 -0.1" rot="0.0 90.0 -90.0" size="48 1 84" brush="MOD/vox/exterior_wood_furniture.vox" object="br_planks_joined">
+							<joint name="joint" pos="0.25 0.1 0.3" rot="90.0 -90.0 0.0"/>
+							<joint name="joint" pos="0.25 0.1 8.1" rot="90.0 -90.0 0.0"/>
+						</voxbox>
+					</vox>
+				</compound>
+			</group>
+			<group name="ads_large" pos="-24.1 1.8 12.3" rot="0.0 180.0 0.0" prop0="texture=12 0.35" prop1="blendtexture=3 0.1">
+				<compound name="dark_moon" pos="0.0 18.0 0.0" prop="true">
+					<vox name="dark_moon" pos="-0.05 0.0 -0.2" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_dark_moon.vox" object="Dark_Moon">
+						<voxbox name="wood_panel" pos="-4.2 4.9 -0.1" rot="0.0 90.0 -90.0" size="48 1 84" brush="MOD/vox/exterior_wood_furniture.vox" object="br_planks_joined">
+							<joint name="joint" pos="0.25 0.1 0.3" rot="90.0 -90.0 0.0"/>
+							<joint name="joint" pos="0.25 0.1 8.1" rot="90.0 -90.0 0.0"/>
+						</voxbox>
+					</vox>
+				</compound>
+				<compound name="city_lights" pos="0.0 12.0 0.0" prop="true">
+					<vox name="city_lights" pos="-0.05 0.0 -0.2" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_city_lights.vox" object="city_lights">
+						<voxbox name="wood_panel" pos="-4.2 4.9 -0.1" rot="0.0 90.0 -90.0" size="48 1 84" brush="MOD/vox/exterior_wood_furniture.vox" object="br_planks_joined">
+							<joint name="joint" pos="0.25 0.1 0.3" rot="90.0 -90.0 0.0"/>
+							<joint name="joint" pos="0.25 0.1 8.1" rot="90.0 -90.0 0.0"/>
+						</voxbox>
+					</vox>
+				</compound>
+				<compound name="sunnymax" pos="0.0 6.0 0.0" prop="true">
+					<vox name="sunnymax" pos="-0.05 0.0 -0.2" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_sunnymax.vox" object="SunnyMax">
+						<voxbox name="wood_panel" pos="-4.2 4.9 -0.1" rot="0.0 90.0 -90.0" size="48 1 84" brush="MOD/vox/exterior_wood_furniture.vox" object="br_planks_joined">
+							<joint name="joint" pos="0.25 0.1 0.3" rot="90.0 -90.0 0.0"/>
+							<joint name="joint" pos="0.25 0.1 8.1" rot="90.0 -90.0 0.0"/>
+						</voxbox>
+					</vox>
+				</compound>
+				<compound name="bluetide" pos="0.0 0.0 0.0" prop="true">
+					<vox name="bluetide" pos="-0.05 0.0 -0.2" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide">
+						<voxbox name="wood_panel" pos="-4.2 4.9 -0.1" rot="0.0 90.0 -90.0" size="48 1 84" brush="MOD/vox/exterior_wood_furniture.vox" object="br_planks_joined">
+							<joint name="joint" pos="0.25 0.1 0.3" rot="90.0 -90.0 0.0"/>
+							<joint name="joint" pos="0.25 0.1 8.1" rot="90.0 -90.0 0.0"/>
+						</voxbox>
+					</vox>
+				</compound>
+			</group>
+			<group name="blue_bottles" pos="-12.0 1.2 3.8">
+				<group name="blue_bottles" pos="0.0 0.0 -8.5">
+					<vox name="bluetide_bottle" pos="-0.05 12.2 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+					<vox name="bluetide_bottle" pos="-0.05 0.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+					<vox name="bluetide_bottle" pos="-0.05 6.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+				</group>
+				<group name="blue_bottles" pos="0.0 0.0 -7.4">
+					<vox name="bluetide_bottle" pos="-0.05 12.2 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+					<vox name="bluetide_bottle" pos="-0.05 0.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+					<vox name="bluetide_bottle" pos="-0.05 6.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+				</group>
+				<group name="blue_bottles" pos="0.0 0.0 7.5">
+					<vox name="bluetide_bottle" pos="-0.05 12.2 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+					<vox name="bluetide_bottle" pos="-0.05 0.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+					<vox name="bluetide_bottle" pos="-0.05 6.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+				</group>
+				<group name="blue_bottles" pos="0.0 0.0 8.6">
+					<vox name="bluetide_bottle" pos="-0.05 12.2 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+					<vox name="bluetide_bottle" pos="-0.05 0.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+					<vox name="bluetide_bottle" pos="-0.05 6.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+				</group>
+			</group>
+			<group name="blue_bottles" pos="-52.0 1.2 3.8">
+				<group name="blue_bottles" pos="0.0 0.0 -8.5">
+					<vox name="bluetide_bottle" pos="-0.05 12.2 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+					<vox name="bluetide_bottle" pos="-0.05 0.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+					<vox name="bluetide_bottle" pos="-0.05 6.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+				</group>
+				<group name="blue_bottles" pos="0.0 0.0 -7.4">
+					<vox name="bluetide_bottle" pos="-0.05 12.2 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+					<vox name="bluetide_bottle" pos="-0.05 0.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+					<vox name="bluetide_bottle" pos="-0.05 6.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+				</group>
+				<group name="blue_bottles" pos="0.0 0.0 7.5">
+					<vox name="bluetide_bottle" pos="-0.05 12.2 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+					<vox name="bluetide_bottle" pos="-0.05 0.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+					<vox name="bluetide_bottle" pos="-0.05 6.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+				</group>
+				<group name="blue_bottles" pos="0.0 0.0 8.6">
+					<vox name="bluetide_bottle" pos="-0.05 12.2 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+					<vox name="bluetide_bottle" pos="-0.05 0.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+					<vox name="bluetide_bottle" pos="-0.05 6.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle_Big"/>
+				</group>
+			</group>
+			<group name="sunnymax_fans" pos="-52.1 22.5 3.8" rot="0.0 0.0 0.0">
+				<vox name="sunnymax_fan" pos="0.0 0.0 8.6" rot="0.0 0.0 0.0" file="MOD/vox/billboard_sunnymax.vox" object="SunnyMax_Stage"/>
+				<vox name="sunnymax_fan" pos="0.0 0.0 -8.6" rot="0.0 180.0 0.0" file="MOD/vox/billboard_sunnymax.vox" object="SunnyMax_Stage"/>
+			</group>
+		</group>
+		<group name="frame_ads_start" pos="49.5 4.1 -17.8" rot="0.0 90.0 0.0" prop0="texture=12 0.65" prop1="blendtexture=3 0.25">
+			<compound name="bluetide" pos="3.1 0.0 -0.8">
+				<voxbox name="bluetide" pos="0.0 0.0 -0.2" rot="0.0 90.0 0.0" size="23 42 1" brush="MOD/vox/billboard_bluetide.vox" object="BlueTide_Stage" color="1.0 1.0 1.0"/>
+				<voxbox name="bluetide" pos="0.0 0.0 2.5" rot="0.0 90.0 0.0" size="23 42 1" brush="MOD/vox/billboard_bluetide.vox" object="BlueTide_Stage" color="1.0 1.0 1.0"/>
+			</compound>
+			<compound name="bluetide" pos="-0.8 0.0 3.1" rot="0.0 -90.0 0.0">
+				<voxbox name="bluetide" pos="0.0 0.0 -0.2" rot="0.0 90.0 0.0" size="23 42 1" brush="MOD/vox/billboard_bluetide.vox" object="BlueTide_Stage" color="1.0 1.0 1.0"/>
+				<voxbox name="bluetide" pos="0.0 0.0 2.5" rot="0.0 90.0 0.0" size="23 42 1" brush="MOD/vox/billboard_bluetide.vox" object="BlueTide_Stage" color="1.0 1.0 1.0"/>
+			</compound>
+		</group>
+		<group name="sunnymax_sponsored_start" pos="80.7 3.8 -0.9" rot="0.0 0.0 0.0" prop0="texture=12 0.75" prop1="blendtexture=3 0.25">
+			<compound name="sunnymax_panel" pos="0.0 0.0 12.0" prop="true">
+				<vox name="sunnymax_fan" pos="0.0 0.0 0.2" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/billboard_sunnymax.vox" object="SunnyMax">
+					<voxbox name="wood_panel" pos="-4.2 4.9 -0.1" rot="0.0 90.0 -90.0" size="48 1 84" brush="MOD/vox/exterior_wood_furniture.vox" object="br_planks_joined">
+						<joint name="joint" pos="0.3 0.1 7.6" rot="90.0 -90.0 0.0"/>
+						<joint name="joint" pos="0.3 0.1 0.8" rot="90.0 -90.0 0.0"/>
+					</voxbox>
+				</vox>
+			</compound>
+			<compound name="sunnymax_panel" pos="0.0 0.0 -12.2" rot="0.0 180.0 0.0" prop="true">
+				<vox name="sunnymax_fan" pos="0.0 0.0 0.2" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/billboard_sunnymax.vox" object="SunnyMax">
+					<voxbox name="wood_panel" pos="-4.2 4.9 -0.1" rot="0.0 90.0 -90.0" size="48 1 84" brush="MOD/vox/exterior_wood_furniture.vox" object="br_planks_joined">
+						<joint name="joint" pos="0.3 0.1 7.6" rot="90.0 -90.0 0.0"/>
+						<joint name="joint" pos="0.3 0.1 0.8" rot="90.0 -90.0 0.0"/>
+					</voxbox>
+				</vox>
+			</compound>
+			<vox name="sunnymax_fan" pos="4.2 4.0 -9.85" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/billboard_sunnymax.vox" object="SunnyMax_Sunbed">
+				<joint name="joint" pos="1.7 2.4 -0.1" rot="0.0 0.0 0.0" type="hinge"/>
+			</vox>
+			<vox name="sunnymax_fan" pos="4.2 4.0 9.95" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/billboard_sunnymax.vox" object="SunnyMax_Sunbed_Flipped">
+				<joint name="joint" pos="-1.4 2.4 -0.1" rot="0.0 0.0 0.0" type="hinge"/>
+			</vox>
+			<vox name="sunnymax_fan" pos="4.2 4.0 0.05" rot="0.0 90.0 0.0" file="MOD/vox/billboard_sunnymax.vox" object="SunnyMax_BG_Start"/>
+			<vox name="sunnymax_fan" pos="3.8 6.6 -0.05" rot="0.0 90.0 0.0" file="MOD/vox/billboard_sunnymax.vox" object="SunnyMax_Stage">
+				<vox name="light_extension" tags="nocull" pos="0.0 3.9 1.8" rot="0.0 0.0 0.0" file="MOD/vox/billboard_sunnymax.vox" object="light_frame">
+					<group name="light" pos="-0.05 0.05 1.85" rot="0.0 -90.0 70.0">
+						<vox name="light_fitting" tags="nocull" pos="-0.1 -0.2 -0.05" rot="0.0 90.0 0.0" file="MOD/vox/billboard_sunnymax.vox" object="light">
+							<light name="light" pos="0.0 0.2 -0.1" rot="0.0 -180.0 0.0" type="area" color="1 0.75 0.5" scale="8" size=".4 .2"/>
+						</vox>
+					</group>
+				</vox>
+			</vox>
+			<group name="bunting" pos="0.8 -3.4 -0.1" rot="0.0 0.0 0.0">
+				<group name="bunting" pos="-4.65 4.7 -4.25" rot="0.0 135.0 0.0">
+					<script pos="4.55 0.0 0.2" file="awake.lua">
+						<group name="bunting" pos="-0.15 0.0 -0.25" prop0="texture=12 0.85" prop1="blendtexture=4 0.5" prop2="tags=awake nocull" prop3="density=0.5">
+							<vox pos="2.7 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="2.2 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".9 .65 0.1">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="1.7 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="1.2 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".9 .65 0.1">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="0.7 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="0.2 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".9 .65 0.1">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="-0.3 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="-0.8 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".9 .65 0.1">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="-1.3 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="-1.8 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".9 .65 0.1">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="-2.3 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85"/>
+							<rope name="rope" pos="3.0 0.45 0.05" color=".95 .94 .925" slack="-0.5" strength=".5" maxstretch="1">
+								<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+								<location pos="2.05 -1.6 0.0" rot="0.0 0.0 0.0"/>
+							</rope>
+							<rope name="rope" pos="-2.5 0.45 0.05" color=".95 .94 .925" slack="-0.5" strength=".5" maxstretch="1">
+								<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+								<location pos="-1.9 0.0 0.0" rot="0.0 0.0 0.0"/>
+							</rope>
+						</group>
+					</script>
+					<vox name="stick" pos="9.45 -4.7 0.05" texture="12 0.75" blendtexture="3 0.25" file="MOD/vox/kiosk_stands_ads.vox" object="wooden_stick"/>
+				</group>
+				<group name="bunting" pos="-4.65 4.7 4.25" rot="0.0 -135.0 0.0">
+					<script pos="4.55 0.0 0.2" file="awake.lua">
+						<group name="bunting" pos="-0.15 0.0 -0.25" prop0="texture=12 0.85" prop1="blendtexture=4 0.5" prop2="tags=awake nocull" prop3="density=0.5">
+							<vox pos="2.7 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="2.2 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".9 .65 0.1">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="1.7 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="1.2 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".9 .65 0.1">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="0.7 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="0.2 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".9 .65 0.1">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="-0.3 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="-0.8 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".9 .65 0.1">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="-1.3 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="-1.8 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".9 .65 0.1">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="-2.3 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85"/>
+							<rope name="rope" pos="3.0 0.45 0.05" color=".95 .94 .925" slack="-0.5" strength=".5" maxstretch="1">
+								<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+								<location pos="2.05 -1.6 0.0" rot="0.0 0.0 0.0"/>
+							</rope>
+							<rope name="rope" pos="-2.5 0.45 0.05" color=".95 .94 .925" slack="-0.5" strength=".5" maxstretch="1">
+								<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+								<location pos="-1.9 0.0 0.0" rot="0.0 0.0 0.0"/>
+							</rope>
+						</group>
+					</script>
+					<vox name="stick" pos="9.45 -4.7 0.05" texture="12 0.75" blendtexture="3 0.25" file="MOD/vox/kiosk_stands_ads.vox" object="wooden_stick"/>
+				</group>
+				<group name="bunting" pos="3.05 6.6 -4.25" rot="0.0 30.0 0.0">
+					<script pos="4.55 0.0 0.2" file="awake.lua">
+						<group name="bunting" pos="-0.15 0.0 -0.25" prop0="texture=12 0.85" prop1="blendtexture=4 0.5" prop2="tags=awake nocull" prop3="density=0.5">
+							<vox pos="2.7 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="2.2 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".9 .65 0.1">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="1.7 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="1.2 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".9 .65 0.1">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="0.7 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="0.2 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".9 .65 0.1">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="-0.3 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="-0.8 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".9 .65 0.1">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="-1.3 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="-1.8 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".9 .65 0.1">
+								<joint pos="-0.2 0.5 -0.05"/>
+							</vox>
+							<vox pos="-2.3 0.0 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/bunting_01.vox" object="bunting" color=".85 .85 .85"/>
+							<rope name="rope" pos="3.0 0.45 0.05" color=".95 .94 .925" slack="-0.5" strength=".5" maxstretch="1">
+								<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+								<location pos="2.05 -1.6 0.0" rot="0.0 0.0 0.0"/>
+							</rope>
+							<rope name="rope" pos="-2.5 0.45 0.05" color=".95 .94 .925" slack="-0.5" strength=".5" maxstretch="1">
+								<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+								<location pos="-1.9 0.0 0.0" rot="0.0 0.0 0.0"/>
+							</rope>
+						</group>
+					</script>
+					<vox name="stick" pos="9.45 -4.7 0.05" texture="12 0.75" blendtexture="3 0.25" file="MOD/vox/kiosk_stands_ads.vox" object="wooden_stick"/>
+				</group>
+			</group>
+		</group>
+		<group name="frame_conc_support" pos="-111.1 2.5 -5.0" prop0="texture=13 0.75" prop1="blendtexture=4 0.75">
+			<vox name="conc_support" tags="unbreakable" pos="0.0 0.7 0.0" rot="0.0 90.0 0.0" file="MOD/vox/conc_support.vox" object="example">
+				<voxbox name="conc_base" tags="unbreakable" pos="-5.9 -0.7 -2.0" size="118 7 39" brush="MOD/vox/conc_foundation_block.vox" object="conc_foundation_cracked"/>
+			</vox>
+			<vox name="conc_support" tags="unbreakable" pos="-0.2 13.4 0.0" rot="0.0 90.0 0.0" file="MOD/vox/conc_support.vox" object="girder_plate"/>
+		</group>
+		<group name="caravan_props" pos="-135.3 2.5 -42.6" prop0="texture=12 0.75" prop1="blendtexture=3 0.25">
+			<group name="wooden_billboard" pos="2.0 2.4 -8.4" rot="0.0 -35.0 0.0" prop0="texture=12 0.65" prop1="blendtexture=3 0.25" prop2="strength=0.5">
+				<compound name="stand" pos="0.1 -2.4 0.0">
+					<vox pos="-0.1 2.4 0.0" file="MOD/vox/billboard_stand_wood.vox" object="billboard_stand">
+						<voxbox name="billboard_beam" pos="0.3 0.0 4.4" rot="180.0 180.0 0.0" size="5 17 5" brush="MOD/vox/billboard_stand_wood.vox" object="br_wood_beam"/>
+						<voxbox name="billboard_beam" pos="0.3 0.0 -4.9" rot="180.0 180.0 0.0" size="5 24 5" brush="MOD/vox/billboard_stand_wood.vox" object="br_wood_beam"/>
+					</vox>
+				</compound>
+				<vox name="sunnymax" pos="0.3 1.2 0.0" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/billboard_sunnymax.vox" object="SunnyMax">
+					<joint name="joint" pos="4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+					<joint name="joint" pos="-4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+				</vox>
+			</group>
+			<group name="wooden_billboard" pos="-4.09999 2.4 7.6" rot="0.0 -10.0 0.0" prop0="texture=12 0.65" prop1="blendtexture=3 0.25" prop2="strength=0.5">
+				<compound name="stand" pos="0.1 -2.4 0.0">
+					<vox pos="-0.1 2.4 0.0" file="MOD/vox/billboard_stand_wood.vox" object="billboard_stand">
+						<voxbox name="billboard_beam" pos="0.3 0.0 4.4" rot="180.0 180.0 0.0" size="5 14 5" brush="MOD/vox/billboard_stand_wood.vox" object="br_wood_beam"/>
+						<voxbox name="billboard_beam" pos="0.3 0.0 -4.9" rot="180.0 180.0 0.0" size="5 22 5" brush="MOD/vox/billboard_stand_wood.vox" object="br_wood_beam"/>
+					</vox>
+				</compound>
+				<vox name="city_lights" pos="0.3 1.2 0.0" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/billboard_city_lights.vox" object="city_lights">
+					<joint name="joint" pos="4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+					<joint name="joint" pos="-4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+				</vox>
+			</group>
+			<group name="ramp_props" pos="19.3 -0.4 5.4" rot="0.0 0.0 0.0">
+				<instance pos="-7.6 0.2 7.5" rot="0.0 -85.0 0.0" file="MOD/prefab/sandwich_board_salad.xml"/>
+				<instance pos="-6.2 0.2 -1.2" rot="0.0 -110.0 0.0" file="MOD/prefab/sandwich_board_salad.xml"/>
+				<instance pos="-7.6 0.2 10.2" rot="0.0 -95.0 0.0" file="MOD/prefab/sandwich_board_saucy.xml"/>
+				<instance pos="-6.9 0.2 4.5" rot="0.0 -105.0 0.0" file="MOD/prefab/sandwich_board_saucy.xml"/>
+				<instance pos="-5.1 0.1 -4.2" rot="0.0 -135.0 0.0" file="MOD/prefab/sandwich_board_saucy.xml"/>
+				<instance pos="5.4 0.2 12.7" rot="0.0 -150.0 0.0" file="MOD/prefab/sandwich_scurvy.xml"/>
+				<vox name="salad" pos="8.4 0.4 9.85" rot="0.0 64.0 0.0" prop="true" file="MOD/vox/kiosk_stands_ads.vox" object="sauce_stand"/>
+			</group>
+		</group>
+		<group name="sponsors_stand" pos="52.9 0.5 34.4" rot="0.0 0.0 0.0" prop0="texture=12 0.75" prop1="blendtexture=3 0.15">
+			<group name="concrete_stand" pos="0.1 0.0 -0.5" rot="0.0 0.0 0.0" prop0="texture=12 0.75" prop1="blendtexture=3 0.2">
+				<compound name="concrete_stand" tags="unbreakable" pos="-0.1 0.0 0.6">
+					<voxbox name="foundation_block" tags="unbreakable" pos="-6.8 0.0 5.2" rot="0.0 90.0 0.0" texture="13 0.95" blendtexture="4 0.85" size="104 12 137" brush="MOD/vox/conc_foundation_block.vox" object="conc_foundation_cracked"/>
+					<voxbox name="hole" tags="unbreakable" pos="6.1 0.2 -2.8" rot="0.0 90.0 0.0" texture="13 0.95" blendtexture="4 0.85" size="25 7 5" brush="hole"/>
+					<voxbox name="hole" tags="unbreakable" pos="5.3 0.2 -2.8" rot="0.0 90.0 0.0" texture="13 0.95" blendtexture="4 0.85" size="25 7 5" brush="hole"/>
+					<voxbox name="hole" tags="unbreakable" pos="-6.5 0.2 -2.8" rot="0.0 90.0 0.0" texture="13 0.95" blendtexture="4 0.85" size="25 7 5" brush="hole"/>
+					<voxbox name="hole" tags="unbreakable" pos="-5.7 0.2 -2.8" rot="0.0 90.0 0.0" texture="13 0.95" blendtexture="4 0.85" size="25 7 5" brush="hole"/>
+				</compound>
+				<group name="benches_plants" pos="0.2 1.2 -0.8">
+					<vox name="bench" pos="3.3 0.0 -2.3" rot="0.0 95.0 0.0" prop="true" file="MOD/vox/exterior_wood_furniture.vox" object="food_bench_parasol"/>
+					<vox name="bench" pos="3.6 0.0 0.8" rot="0.0 5.0 0.0" prop="true" file="MOD/vox/exterior_wood_furniture.vox" object="food_bench"/>
+					<vox name="bench" pos="-0.2 0.0 -2.2" rot="0.0 85.0 0.0" prop="true" file="MOD/vox/exterior_wood_furniture.vox" object="food_bench"/>
+					<vox name="plant" pos="5.8 0.0 -2.5" rot="0.0 -93.0 0.0" prop="true" file="MOD/vox/potted_plants.vox" object="box_plant_white"/>
+					<vox name="plant" pos="5.9 0.0 0.0" rot="0.0 -87.0 0.0" prop="true" file="MOD/vox/potted_plants.vox" object="box_plant_white"/>
+					<vox name="plant" pos="-6.0 0.0 0.3" rot="0.0 -87.0 0.0" prop="true" file="MOD/vox/potted_plants.vox" object="box_plant_white"/>
+					<vox name="plant" pos="5.3 0.0 3.2" rot="0.0 -87.0 0.0" prop="true" file="MOD/vox/potted_plants.vox" object="short_round_white"/>
+				</group>
+				<group name="cable_drums" pos="-3.5 1.2 1.7" rot="0.0 90.0 0.0">
+					<vox name="cable_drum_stand" pos="-1.1 0.0 -0.1" rot="0.0 90.0 0.0" file="MOD/vox/kiosk_stands_ads.vox" object="cable_drum_stand"/>
+					<vox name="cable_drum" pos="-1.1 0.3 -0.75" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/kiosk_stands_ads.vox" object="cable_drum"/>
+					<vox name="cable_drum" pos="1.0 0.05 0.9" rot="0.0 116.0 0.0" prop="true" file="MOD/vox/kiosk_stands_ads.vox" object="cable_drum"/>
+				</group>
+			</group>
+			<group name="sponsors_billboard" pos="-2.6 1.2 -2.0" rot="0.0 90.0 0.0">
+				<group name="entrance_billboard" pos="2.1 0.0 -1.6" rot="0.0 0.0 0.0" prop0="texture=12 0.5" prop1="blendtexture=3 0.25">
+					<compound name="ads" pos="-0.1 -0.1 -0.1">
+						<vox name="shopping_ads" pos="0.0 0.1 0.0" rot="0.0 -90.0 0.0" file="MOD/vox/kiosk_stands_ads.vox" object="billboard_stand">
+							<voxbox name="onafect" pos="1.6 7.3 -0.1" rot="0.0 -180.0 0.0" size="31 11 1" brush="MOD/vox/mall_neons.vox" object="onafect_billboard" color="1.0 1.0 1.0"/>
+							<voxbox name="fancy_ladies" pos="1.6 6.1 -0.1" rot="0.0 -180.0 0.0" size="31 11 1" brush="MOD/vox/mall_neons_pink.vox" object="neon_billboard" color="1.0 1.0 1.0"/>
+							<voxbox name="bt" pos="1.6 4.9 -0.1" rot="0.0 -180.0 0.0" size="31 11 1" brush="MOD/vox/billboard_bluetide.vox" object="BlueTide_X_Small" color="1.0 1.0 1.0"/>
+							<voxbox name="tosa_grill" pos="-1.5 3.7 -0.3" rot="0.0 0.0 0.0" size="31 11 2" brush="MOD/vox/kiosk_props.vox" object="Tosa_Grill_Billboard" color="1.0 1.0 1.0"/>
+							<voxbox name="sunny_max" pos="-1.5 2.5 -0.3" rot="0.0 0.0 0.0" size="31 11 2" brush="MOD/vox/billboard_sunnymax.vox" object="SunnyMax_Billboard" color="1.0 1.0 1.0"/>
+							<voxbox name="quilez" pos="1.6 1.3 -0.1" rot="0.0 -180.0 0.0" size="31 11 1" brush="MOD/vox/billboard_roboboss.vox" object="Quilez_Billboard" color="1.0 1.0 1.0"/>
+						</vox>
+					</compound>
+				</group>
+				<group name="electricity_box" pos="-3.9 0.0 2.6" rot="0.0 0.0 0.0" prop0="texture=12 0.5" prop1="blendtexture=3 0.25">
+					<vox name="electricity_box" pos="0.1 0.0 0.1" rot="0.0 90.0 0.0" file="MOD/vox/kiosk_stands_ads.vox" object="electricity_box"/>
+					<vox name="electricity_box_door" pos="0.5 0.5 -0.3" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/kiosk_stands_ads.vox" object="electricity_box_door">
+						<joint pos="0.6 0.3 -0.2" rot="-90.0 -180.0 0.0" type="hinge" limits="0 135"/>
+						<joint pos="0.6 0.8 -0.2" rot="-90.0 -180.0 0.0" type="hinge" limits="0 135"/>
+					</vox>
+					<rope name="electricity_cable" pos="-0.25 1.35 -0.9" color="0.25 0.05 0.05" slack="0.5">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="6.05 8.1 -1.75" rot="0.0 0.0 0.0"/>
+					</rope>
+				</group>
+			</group>
+		</group>
+		<group name="sponsor_stand_big" pos="93.4 4.6 -76.8" rot="0.0 0.0 0.0" prop0="texture=12 0.75" prop1="blendtexture=3 0.2">
+			<voxbox name="foundation_block" tags="unbreakable" pos="-17.4 0.0 -5.1" rot="0.0 0.0 0.0" texture="17 0.95" blendtexture="4 0.85" size="115 11 15" brush="MOD/vox/conc_foundation_block.vox" object="conc_foundation_cracked"/>
+			<voxbox name="foundation_block" tags="unbreakable" pos="-17.4 0.0 -7.0" rot="0.0 0.0 0.0" texture="17 0.95" blendtexture="4 0.85" size="115 24 19" brush="MOD/vox/conc_foundation_block.vox" object="conc_foundation_cracked"/>
+			<group name="cable_drums" pos="-15.3 2.4 -7.2" rot="0.0 90.0 0.0">
+				<vox name="cable_drum_stand" pos="-1.1 0.0 -0.1" rot="0.0 90.0 0.0" file="MOD/vox/kiosk_stands_ads.vox" object="cable_drum_stand"/>
+				<vox name="cable_drum" pos="-1.1 0.3 -0.75" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/kiosk_stands_ads.vox" object="cable_drum"/>
+				<vox name="cable_drum" pos="-2.23022 -0.5106 -0.2531" rot="-133.8 115.5 81.1" prop="true" file="MOD/vox/kiosk_stands_ads.vox" object="cable_drum"/>
+				<vox name="cable_drum" pos="-3.74305 -1.136 0.58464" rot="-135.10001 128.60001 72.1" prop="true" file="MOD/vox/kiosk_stands_ads.vox" object="cable_drum"/>
+				<vox name="cable_drum" pos="-4.43873 -1.41269 -2.68858" rot="-82.4 123.6 7.6" prop="true" file="MOD/vox/kiosk_stands_ads.vox" object="cable_drum"/>
+			</group>
+			<compound name="sponsor_stand_big" pos="-11.6 1.1 -4.3">
+				<vox name="shopping_ads" pos="0.0 -0.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/vox/kiosk_stands_ads.vox" object="entrance_stand">
+					<voxbox name="onafect" pos="1.6 6.1 -0.1" rot="0.0 -180.0 0.0" size="31 11 1" brush="MOD/vox/mall_neons.vox" object="onafect_billboard" color="1.0 1.0 1.0"/>
+					<voxbox name="fancy_ladies" pos="1.6 4.9 -0.1" rot="0.0 -180.0 0.0" size="31 11 1" brush="MOD/vox/mall_neons_pink.vox" object="neon_billboard" color="1.0 1.0 1.0"/>
+					<voxbox name="bt" pos="-1.9 6.1 -0.1" rot="0.0 -180.0 0.0" size="31 11 1" brush="MOD/vox/billboard_bluetide.vox" object="BlueTide_X_Small" color="1.0 1.0 1.0"/>
+					<voxbox name="bt" pos="-2.3 8.2 -0.1" rot="0.0 180.0 -30.0" size="9 23 1" brush="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle" color="1.0 1.0 1.0"/>
+					<voxbox name="bt" pos="2.4 8.2 -0.2" rot="0.0 0.0 -30.0" size="9 23 1" brush="MOD/vox/billboard_bluetide.vox" object="BlueTide_Bottle" color="1.0 1.0 1.0"/>
+					<voxbox name="tosa_grill" pos="-5.0 4.9 -0.3" rot="0.0 0.0 0.0" size="31 11 2" brush="MOD/vox/kiosk_props.vox" object="Tosa_Grill_Billboard" color="1.0 1.0 1.0"/>
+					<voxbox name="sunny_max" pos="2.0 6.1 -0.3" rot="0.0 0.0 0.0" size="31 11 2" brush="MOD/vox/billboard_sunnymax.vox" object="SunnyMax_Billboard" color="1.0 1.0 1.0"/>
+					<voxbox name="quilez" pos="5.1 4.9 -0.1" rot="0.0 -180.0 0.0" size="31 11 1" brush="MOD/vox/billboard_roboboss.vox" object="Quilez_Billboard" color="1.0 1.0 1.0"/>
+				</vox>
+			</compound>
+			<group name="electricity_box" pos="-9.1 2.4 -6.1" rot="0.0 -90.0 0.0" prop0="texture=12 0.5" prop1="blendtexture=3 0.25">
+				<vox name="electricity_box" pos="0.1 0.0 0.1" rot="0.0 90.0 0.0" file="MOD/vox/kiosk_stands_ads.vox" object="electricity_box_flipped"/>
+				<rope name="electricity_cable" pos="-0.25 1.35 -0.9" color="0.25 0.05 0.05" slack="0.5">
+					<location pos="0.0 0.0 1.9" rot="0.0 0.0 0.0"/>
+					<location pos="1.85 5.6 7.55" rot="0.0 0.0 0.0"/>
+				</rope>
+			</group>
+			<instance pos="-8.4 1.0 -4.2" rot="0.0 -175.0 0.0" file="MOD/prefab/sandwich_board_saucy.xml"/>
+			<instance pos="10.6 0.6 1.4" rot="0.0 160.0 0.0" file="MOD/prefab/sandwich_board_saucy.xml"/>
+			<instance pos="17.7 0.6 6.1" rot="0.0 134.0 0.0" file="MOD/prefab/sandwich_board_saucy.xml"/>
+			<instance pos="14.3 0.6 3.1" rot="0.0 150.0 0.0" file="MOD/prefab/sandwich_board_salad.xml"/>
+			<instance pos="-11.5 1.0 -4.2" rot="0.0 175.0 0.0" file="MOD/prefab/sandwich_board_salad.xml"/>
+			<group name="wooden_billboard" pos="5.1 3.1 -4.8" rot="0.0 -101.0 0.0" prop0="texture=12 0.65" prop1="blendtexture=3 0.25" prop2="strength=0.5">
+				<compound name="stand" pos="0.1 -2.4 0.0">
+					<vox pos="-0.1 2.4 0.0" file="MOD/vox/billboard_stand_wood.vox" object="billboard_stand">
+						<voxbox name="billboard_beam" pos="0.3 0.0 4.4" rot="180.0 180.0 0.0" size="5 24 5" brush="MOD/vox/billboard_stand_wood.vox" object="br_wood_beam"/>
+						<voxbox name="billboard_beam" pos="0.3 0.0 -4.9" rot="180.0 180.0 0.0" size="5 24 5" brush="MOD/vox/billboard_stand_wood.vox" object="br_wood_beam"/>
+					</vox>
+				</compound>
+				<vox name="sunnymax" pos="0.3 1.2 0.0" rot="0.0 90.0 0.0" prop="true" file="MOD/vox/billboard_sunnymax.vox" object="SunnyMax">
+					<joint name="joint" pos="4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+					<joint name="joint" pos="-4.05 4.75 -0.1" rot="0.0 0.0 0.0" collide="true"/>
+				</vox>
+			</group>
+		</group>
+		<group name="ads_onafect_water" pos="61.5 2.0 -37.8" prop0="texture=12 0.75" prop1="blendtexture=3 0.15">
+			<voxbox name="foundation_block" tags="unbreakable" pos="-10.5 -0.3 -11.3" rot="0.0 0.0 0.0" texture="17 0.95" blendtexture="4 0.85" size="29 15 21" brush="MOD/vox/conc_foundation_block.vox" object="conc_foundation_cracked"/>
+			<compound name="onafect" pos="-0.4 -1.4 1.5" rot="0.0 0.0 0.0">
+				<vox name="shopping_ads" pos="0.6 0.1 -3.0" rot="0.0 -180.0 0.0" file="MOD/vox/kiosk_stands_ads.vox" object="water_stand"/>
+				<vox name="onafect" pos="3.1 2.3 -2.9" rot="0.0 -180.0 0.0" file="MOD/vox/mall_neons.vox" object="neon_pink_19x19"/>
+				<vox name="onafect" pos="0.5 2.3 -2.8" rot="0.0 0.0 0.0" file="MOD/vox/mall_neons.vox" object="neon_onafect_19x19"/>
+				<vox name="onafect" pos="-2.0 2.3 -2.8" rot="0.0 0.0 0.0" file="MOD/vox/mall_neons.vox" object="neon_pink_19x19"/>
+				<light name="light" pos="0.55 3.25 -2.8" rot="0.0 0.0 0.0" type="area" color="0.45 0.65 1.0" scale="5" size="6.9 1.9"/>
+			</compound>
+			<group name="electricity_box" pos="-9.0 1.2 -10.3" rot="0.0 -90.0 0.0" prop0="texture=12 0.5" prop1="blendtexture=3 0.25">
+				<vox name="electricity_box" pos="0.1 0.0 0.1" rot="0.0 90.0 0.0" file="MOD/vox/kiosk_stands_ads.vox" object="electricity_box"/>
+				<rope name="electricity_cable" pos="-0.25 1.35 -0.9" color="0.25 0.05 0.05" slack="0.5">
+					<location pos="-0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location pos="8.95 -0.4 -5.05" rot="0.0 0.0 0.0"/>
+				</rope>
+			</group>
+		</group>
+	</group>
+	<group name="Terrain fixes for prefabs sticking through ground" prop0="color=0.41569 0.40784 0.37647">
+		<voxbox pos="-98.5 1.7 -21.4" rot="180.0 180.0 0.0" size="12 14 12"/>
+		<voxbox pos="-98.5 1.7 -13.9" rot="180.0 180.0 0.0" size="12 14 12"/>
+		<voxbox pos="-91.10001 0.6 -21.2" rot="-180.0 -180.0 0.0" size="12 6 12"/>
+		<voxbox pos="-91.10001 0.7 -13.9" rot="180.0 180.0 0.0" size="12 7 12"/>
+		<voxbox pos="-98.5 2.3 2.6" rot="-180.0 -180.0 0.0" size="12 20 12"/>
+		<voxbox pos="-98.5 2.1 10.1" rot="-180.0 -180.0 0.0" size="12 18 12"/>
+		<voxbox pos="-91.10001 0.7 2.8" rot="180.0 180.0 0.0" size="12 7 12"/>
+		<voxbox pos="-91.10001 0.8 10.1" rot="-180.0 -180.0 0.0" size="12 8 12"/>
+		<voxbox pos="77.60001 2.3 2.6" rot="-180.0 -180.0 0.0" size="12 19 12"/>
+		<voxbox pos="77.60001 2.1 10.1" rot="-180.0 -180.0 0.0" size="12 16 12"/>
+		<voxbox pos="84.89999 1.8 2.7" rot="180.0 180.0 0.0" size="12 15 12"/>
+		<voxbox pos="84.89999 1.3 -5.8" rot="-180.0 -180.0 0.0" size="12 10 12"/>
+		<voxbox pos="84.69999 1.4 -13.0" rot="180.0 180.0 0.0" size="5 11 5"/>
+		<compound pos="84.4 1.6 7.8">
+			<voxbox pos="0.59999 0.7 -3.5" rot="180.0 180.0 0.0" size="4 7 4"/>
+			<voxbox pos="0.29999 0.5 -3.5" rot="180.0 180.0 0.0" size="9 5 7"/>
+			<voxbox pos="0.59999 0.8 -2.8" rot="180.0 180.0 0.0" size="12 8 63"/>
+			<voxbox pos="0.59999 0.0 2.5" rot="-180.0 -180.0 0.0" size="12 13 10"/>
+			<voxbox pos="-0.60001 1.0 2.5" rot="180.0 180.0 0.0" size="25 10 10"/>
+			<voxbox pos="-3.10001 0.8 2.5" rot="-180.0 -180.0 0.0" size="4 8 10"/>
+		</compound>
+	</group>
+</scene>
+

@@ -1,0 +1,3 @@
+#Cars
+prefab/vehicle/pickup_monster_musclecar.xml : Fiery Frances
+prefab/vehicle/pickup_monster_musclecar_lime.xml : Toxic Tony

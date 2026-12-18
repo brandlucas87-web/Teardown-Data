@@ -1,0 +1,24 @@
+<prefab version="0.9.0">
+	<group id_="1442994176" open_="true" name="instance=MOD/assets/prefab\warehouse_warm_tube_light.xml" pos="0.5 -0.1 14.1" rot="0.0 0.0 0.0">
+		<vox id_="699508416" open_="true" name="ceiling_attachments" pos="0.0 1.2 0.1" rot="0.0 90.0 0.0" texture="19 0.5" blendtexture="3 0.5" file="MOD/assets/vox/light_fittings.vox" object="ceiling_attachments">
+			<group id_="1686016512" name="cables" pos="0.0 -1.0 0.0" rot="0.0 0.0 0.0">
+				<rope id_="1118243456" open_="true" name="light_cable" pos="0.05 1.0 0.55" rot="0.0 0.0 0.0" size="0.1" color="0.05 0.05 0.05" strength="-1">
+					<location id_="234633200" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="1203183360" pos="0.0 -0.9 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="533036832" open_="true" name="light_cable" pos="0.05 1.0 -0.55" rot="0.0 0.0 0.0" size="0.1" color="0.05 0.05 0.05" strength="-1">
+					<location id_="1049688640" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="154936560" pos="0.0 -0.9 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+			</group>
+			<compound id_="1204166400" open_="true" name="tube_light" pos="0.0 -0.9 0.0" rot="0.0 0.0 0.0" density="0.5" prop="true">
+				<vox id_="1005252544" open_="true" name="light_attachments" pos="0.0 -0.1 0.0" rot="0.0 0.0 0.0" texture="19 0.5" blendtexture="3 0.5" prop="true" file="MOD/assets/vox/light_fittings.vox" object="light_attachments">
+					<voxbox id_="1473273600" open_="true" name="cave_strip_light" tags="nocull" pos="0.0 0.0 1.0" rot="-180.0 0.0 0.0" prop="true" size="1 1 20" material="glass" color="1.0 0.6 0.3" pbr="0 0 0 6">
+						<light id_="747614784" name="capsule_strip" pos="0.05 0.05 1.0" rot="0.0 0.0 0.0" type="capsule" color="1.0 0.6 0.3" scale="5" size="1.9 .05" unshadowed="0.15" glare="0.15"/>
+					</voxbox>
+				</vox>
+			</compound>
+		</vox>
+	</group>
+</prefab>
+

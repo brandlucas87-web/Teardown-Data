@@ -1,0 +1,10 @@
+<prefab version="0.7.2">
+	<group id_="1690997504" open_="true" name="server_standing_grey" pos="0.2 0.0 5.2">
+		<vox id_="2074537600" open_="true" pos="0.0 0.1 -0.0" rot="0.0 0.0 0.0" texture="13 0.35" file="MOD/assets/vox/server_machines.vox" object="server_standing">
+			<vox id_="197603104" open_="true" pos="0.0 0.8 0.4" rot="0.0 0.0 0.0" texture="13 0.35" prop="true" file="MOD/assets/vox/server_machines.vox" object="server_standing_door">
+				<joint id_="279921344" name="j_server_door" pos="0.5 0.5 0.0" rot="-90.0 -180.0 0.0" type="hinge" rotstrength="0.002" rotspring="0.05" limits="0 170"/>
+			</vox>
+		</vox>
+	</group>
+</prefab>
+

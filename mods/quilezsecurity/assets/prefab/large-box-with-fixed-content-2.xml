@@ -1,0 +1,19 @@
+<prefab version="0.9.6">
+	<group id_="2099377280" open_="true" name="Large box with fixed content 2" pos="15.145 0.0 -2.691" rot="0.0 128.0 0.0">
+		<group id_="18089040" open_="true" name="Large box with fixed content 2" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+			<compound id_="337596544" open_="true" pos="0.00701 0.19913 0.13126" rot="-0.3 -0.1 0.0">
+				<vox id_="1563849984" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="large">
+					<vox id_="1661176832" pos="0.0 0.6 0.4" rot="-90.0 90.0 0.0" prop="true" file="MOD/assets/vox/keycard.vox"/>
+					<vox id_="929291648" pos="-0.0 0.6 -0.1" rot="-90.0 90.0 0.0" prop="true" file="MOD/assets/vox/keycard.vox"/>
+					<vox id_="773437568" pos="0.8 0.6 -0.4" rot="-90.0 90.0 0.0" prop="true" file="MOD/assets/vox/keycard.vox"/>
+					<vox id_="1054538624" pos="0.8 0.6 0.1" rot="-90.0 90.0 0.0" prop="true" file="MOD/assets/vox/keycard.vox"/>
+					<vox id_="2090594944" pos="0.8 1.0 0.1" rot="-90.0 90.0 0.0" prop="true" file="MOD/assets/vox/keycard.vox"/>
+					<vox id_="1195252992" pos="0.0 1.0 0.4" rot="-90.0 90.0 0.0" prop="true" file="MOD/assets/vox/keycard.vox"/>
+					<vox id_="534478688" pos="0.0 1.0 -0.1" rot="-90.0 90.0 0.0" prop="true" file="MOD/assets/vox/keycard.vox"/>
+					<vox id_="1608613760" pos="0.8 1.0 -0.4" rot="-90.0 90.0 0.0" prop="true" file="MOD/assets/vox/keycard.vox"/>
+				</vox>
+			</compound>
+		</group>
+	</group>
+</prefab>
+

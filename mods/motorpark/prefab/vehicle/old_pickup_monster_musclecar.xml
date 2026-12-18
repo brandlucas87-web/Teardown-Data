@@ -1,0 +1,36 @@
+<prefab version="1.4.0">
+	<group name="instance=MOD/prefab/vehicle/pickup_monster_musclecar.xml" pos="80.9 2.5 -1.3" rot="0.0 90.0 0.0">
+		<vehicle tags="autobreak" pos="0.037 0.0 0.237" rot="0.0 0.0 0.0" driven="false" sound="pickup" spring="0.1" damping="0.3" topspeed="90" acceleration="2" strength="14" antispin="1" antiroll="0.8" difflock="1" steerassist="0.5" friction="1.75">
+			<body pos="-0.05 1.3 0.3" rot="0.0 0.0 0.0" dynamic="true">
+				<group pos="0.0 0.6 -0.2" rot="2.0 0.0 0.0" prop0="strength=6">
+					<vox pos="0.05 -1.0 -0.1" rot="0 180 0" density="1.5" file="MOD/vox/pickup_monster_musclecar.vox" object="body">
+						<light pos="0.8 1.25 2.5" type="cone" color="1 .9 .8" scale="25" angle="90" penumbra="30" size="0.1" unshadowed="0.2" glare="0.35"/>
+						<light pos="-0.7 1.25 2.5" type="cone" color="1 .9 .8" scale="25" angle="90" penumbra="30" size="0.1" unshadowed="0.2" glare="0.35"/>
+						<light pos="-0.7 1.25 -2.7" rot="-180.0 0.0 -180.0" type="area" color="1 .1 .1" scale="2" size=".2 .1" unshadowed="0.2" glare="0.2"/>
+						<light pos="0.8 1.25 -2.7" rot="-180.0 0.0 -180.0" type="area" color="1 .1 .1" scale="2" size=".2 .1" unshadowed="0.2" glare="0.2"/>
+						<light pos="-0.75 1.15 -2.7" rot="180.0 0.0 180.0" type="area" color="1 1 1" scale="4" size=".1 .1" unshadowed="0.2"/>
+						<light pos="0.85 1.15 -2.7" rot="180.0 0.0 180.0" type="area" color="1 1 1" scale="4" size=".1 .1" unshadowed="0.2"/>
+						<location tags="exhaust=3" pos="0.6 1.1 -2.6" rot="0.0 -180.0 0.0"/>
+						<location tags="vital" pos="0.05186 1.5 1.66641"/>
+						<location tags="player" pos="0.5 1.9 0.05" rot="0.0 0.0 0.0"/>
+					</vox>
+				</group>
+				<group name="Wheels" pos="0.0 -1.3 -0.6" prop0="travel=-0.4 0.1">
+					<wheel name="bl" pos="-0.95 0.95 2.25" drive="1">
+						<vox pos="-0.4 -0.95 0.05" rot="0.0 0.0 0.0" file="MOD/vox/pickup_monster_musclecar.vox" object="wheel 15x5"/>
+					</wheel>
+					<wheel name="br" pos="1.05 0.95 2.25" drive="1">
+						<vox pos="0.3 -0.95 -0.05" rot="0.0 -180.0 0.0" file="MOD/vox/pickup_monster_musclecar.vox" object="wheel 15x5"/>
+					</wheel>
+					<wheel name="fl" pos="-0.95 0.95 -2.05" rot="0.0 0.0 0.0" drive="1" steer="1.25">
+						<vox pos="-0.4 -0.95 0.05" rot="0.0 0.0 0.0" file="MOD/vox/pickup_monster_musclecar.vox" object="wheel 15x5"/>
+					</wheel>
+					<wheel name="fr" pos="1.05 0.95 -2.05" drive="1" steer="1.25">
+						<vox pos="0.3 -0.95 -0.05" rot="0.0 -180.0 0.0" file="MOD/vox/pickup_monster_musclecar.vox" object="wheel 15x5"/>
+					</wheel>
+				</group>
+			</body>
+		</vehicle>
+	</group>
+</prefab>
+

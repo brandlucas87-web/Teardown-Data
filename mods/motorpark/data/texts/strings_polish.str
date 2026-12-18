@@ -1,0 +1,7 @@
+DESC_MOTORPARK_FIERLY_FRANCES				"Furiacka Frances – Pomarańczowy koszmar pożerający przeszkody na śniadanie"
+DESC_MOTORPARK_TOXIC_TONY				"Toksyczny Tony – Korozyjne rozwiązanie problemów dla torów próbnych"
+MOTORPARK_START				"START!"
+MOTORPARK_TRACK_CLEAR				"Trasa ukończona! Pozostałe sekundy: {STRING}!"
+MOTORPARK_BONUS_TIME				"Zdobyte sekundy: {STRING}"
+MOTORPARK_FAILURE_TIME_OUT				"Och, nie! Nie udało się..."
+MOTORPARK_FAILURE_FELL_OFF				"Och, nie! Zjechano z trasy.."

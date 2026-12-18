@@ -1,0 +1,11 @@
+<prefab version="0.7.2">
+	<group id_="503937056" name="instance=MOD/assets/vox/prefab/small-jungle-plant-2.xml" pos="-29.6 0.5 2.4" rot="0.0 20.0 0.0">
+		<compound id_="974514240" open_="true" pos="0.0 0.0 0.0">
+			<vox id_="862965184" pos="0.0 1.0 0.1" rot="0.0 -180.0 0.0" file="MOD/assets/vox/jungleplants.vox" object="fern-small-6"/>
+			<vox id_="127016520" pos="0.0 0.1 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/jungleplants.vox" object="fern-small-0"/>
+			<vox id_="356603136" pos="0.0 0.2 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/jungleplants.vox" object="fern-small-8"/>
+			<voxbox id_="769636224" pos="-0.1 -0.6 -0.1" rot="0.0 0.0 0.0" size="2 16 2" material="wood" color="0.41 0.34 0.1"/>
+		</compound>
+	</group>
+</prefab>
+

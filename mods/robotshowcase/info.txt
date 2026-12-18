@@ -1,0 +1,25 @@
+en_name = Robot Showcase
+ru_name = Демонстрация роботов
+de_name = Roboter-Showcase
+es_name = Demostración de robot
+it_name = Vetrina robot
+fr_name = Démonstration robot
+jp_name = ロボットショーケース
+pl_name = Demonstracja robota
+sc_name = 机器人示例
+
+author = Tuxedo Labs
+
+en_description = Examples of different robot setups that uses the default robot script.
+ru_description = Демонстрация различных настроек роботов с использованием основного сценария роботов.
+de_description = Beispiele verschiedener Roboter-Setups mit dem Standard-Roboter-Skript.
+es_description = Ejemplos de distintos robots que utilizan el script por defecto.
+it_description = Esempio di robot con diverse configurazioni che utilizzano lo script robot predefinito.
+fr_description = Exemples de différentes configurations de robots qui utilisent le script de robot par défaut.
+jp_description = デフォルトのロボットスクリプトを使用した、様々なロボットセットアップ例。
+pl_description = Przykłady różnych konfiguracji robota wykorzystujących domyślny skrypt robota.
+sc_description = 使用默认机器人脚本的不同机器人设置示例。
+
+tags = Map, Asset
+
+preview = preview.png

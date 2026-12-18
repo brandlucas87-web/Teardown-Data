@@ -1,0 +1,7 @@
+DESC_MOTORPARK_FIERLY_FRANCES				"Огненный Френсис — рыжая угроза, поедающая препятствия на завтрак"
+DESC_MOTORPARK_TOXIC_TONY				"Токсичный Тони — средство против коррозии на пробных трассах"
+MOTORPARK_START				"СТАРТ!"
+MOTORPARK_TRACK_CLEAR				"Вы прошли трассу с {STRING} секундами в остатке!"
+MOTORPARK_BONUS_TIME				"Получили еще {STRING} секунд"
+MOTORPARK_FAILURE_TIME_OUT				"О нет! Ничего не вышло..."
+MOTORPARK_FAILURE_FELL_OFF				"О нет! Вы съехали с трассы..."

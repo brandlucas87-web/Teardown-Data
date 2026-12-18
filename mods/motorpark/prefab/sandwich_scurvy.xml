@@ -1,0 +1,8 @@
+<prefab version="0.9.4">
+	<group id_="1039202240" open_="true" name="instance=MOD/prefabs/sandwich_scurvy.xml" pos="2.8 5.5 -15.1" rot="0.0 0.0 0.0">
+		<vox id_="2140012032" name="sandwich_scurvy" pos="0.0 0.1 -0.8" rot="19.47 0.0 0.0" texture="12 0.65" blendtexture="3 0.15" density=".5" prop="true" file="MOD/vox/frustrum_props.vox" object="sandwich_scurvy"/>
+		<vox id_="978053440" name="sandwich_scurvy" pos="0.1 0.1 0.8" rot="19.47 -180.0 0.0" texture="12 0.65" blendtexture="3 0.15" density=".5" prop="true" file="MOD/vox/frustrum_props.vox" object="sandwich_scurvy"/>
+		<joint id_="562923072" pos="0.05 2.35 0.0" rot="0.0 -90.0 -90.0" type="hinge" limits="-35 35"/>
+	</group>
+</prefab>
+

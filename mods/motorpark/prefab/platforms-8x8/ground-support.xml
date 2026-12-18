@@ -1,0 +1,21 @@
+<prefab version="1.4.0">
+	<group name="instance=MOD/prefab/platforms-8x8/ground-support.xml" pos="0.0 0.0 0.0" rot="0.0 90.0 0.0">
+		<compound pos="0.0 0.0 0.0">
+			<group name="base" pos="0.00001 0.0 0.0" rot="0.0 0.0 0.0">
+				<group pos="0.0 0.1 0.0">
+					<voxbox name="top" pos="-4.10002 0.0 -4.40001" rot="0.0 -90.0 0.0" size="88 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+					<voxbox name="top" pos="4.09999 0.0 4.4" rot="0.0 90.0 0.0" size="88 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+					<voxbox name="top" pos="4.39999 0.0 -4.1" rot="0.0 -180.0 0.0" size="88 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+					<voxbox name="top" pos="-4.40001 0.0 4.1" rot="0.0 0.0 0.0" size="88 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+				</group>
+				<group pos="0.0 0.0 0.0">
+					<voxbox name="top" pos="-4.20002 0.0 -4.50001" rot="0.0 -90.0 0.0" size="90 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+					<voxbox name="top" pos="4.19999 0.0 4.5" rot="0.0 90.0 0.0" size="90 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+					<voxbox name="top" pos="4.49999 0.0 -4.2" rot="0.0 180.0 0.0" size="90 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+					<voxbox name="top" pos="-4.50001 0.0 4.2" rot="0.0 0.0 0.0" size="90 2 4" brush="MOD/vox/platform-parts.vox" object="frame"/>
+				</group>
+			</group>
+		</compound>
+	</group>
+</prefab>
+

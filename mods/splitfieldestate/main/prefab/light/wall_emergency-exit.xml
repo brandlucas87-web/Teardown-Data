@@ -1,0 +1,7 @@
+<prefab version="1.5.2">
+	<group pos="0.0 7.2 -26.5">
+		<vox pos="-0.1 0.0 -0.1" file="BUILT-IN/vox/light/wall_emergency_exit.vox"/>
+		<light pos="0.0 0.1 0.1" type="area" color="0.32 0.96 0.27" size=".6 .2"/>
+	</group>
+</prefab>
+

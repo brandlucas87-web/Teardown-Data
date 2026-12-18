@@ -1,0 +1,7 @@
+DESC_MOTORPARK_FIERLY_FRANCES				"Feurige Frances - Eine orangene Gefahr, die Hindernisse zum Frühstück vertilgt"
+DESC_MOTORPARK_TOXIC_TONY				"Toxischer Tony - Ein ätzender Problemlöser für Trial-Strecken"
+MOTORPARK_START				"START!"
+MOTORPARK_TRACK_CLEAR				"Du hast die Strecke mit {STRING} Sekunden übrig geschafft!"
+MOTORPARK_BONUS_TIME				"{STRING} Sekunden eingesammelt"
+MOTORPARK_FAILURE_TIME_OUT				"Oh nein! Du hast es nicht geschafft ..."
+MOTORPARK_FAILURE_FELL_OFF				"Oh nein! Du bist von der Strecke abgekommen ..."

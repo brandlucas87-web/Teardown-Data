@@ -1,0 +1,10 @@
+<prefab version="0.9.1">
+	<group id_="1804906112" open_="true" name="instance=MOD/assets/prefab/laserdirector.xml" pos="7.4 -0.6 11.75" rot="0.0 80.0 0.0">
+		<body id_="1765057792" open_="true" tags="mirror2 unbreakable" pos="0.05 0.55 0.4" dynamic="true" desc="loc@LASER_DEFLECTOR_DESC">
+			<vox id_="698197632" open_="true" pos="-0.05 0.05 0.1" rot="-90.0 0.0 0.0" density="1.8" file="MOD/assets/vox/laser_director.vox" object="d1">
+				<light id_="2099311744" pos="0.05 0.05 -0.05" color="1 .1 .1" scale="1" size="0.2" glare="0.4"/>
+			</vox>
+		</body>
+	</group>
+</prefab>
+

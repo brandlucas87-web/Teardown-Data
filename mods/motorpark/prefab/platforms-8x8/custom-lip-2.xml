@@ -1,0 +1,19 @@
+<prefab version="1.4.0">
+	<group name="instance=MOD/prefab/platforms-8x8/custom-lip-2.xml" pos="0.0 8.0 -8.0" rot="0.0 -180.0 0.0">
+		<voxbox name="south-side" pos="3.8 10.005 3.771" rot="-99.9 180.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid"/>
+		<voxbox name="south-side" pos="3.8 10.20202 3.80539" rot="-111.9 180.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="0 0 2"/>
+		<voxbox name="south-side" pos="3.8 10.38759 3.87998" rot="-123.9 180.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid"/>
+		<voxbox name="south-side" pos="3.8 10.55359 3.99153" rot="-135.89999 180.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="0 0 2"/>
+		<voxbox name="south-side" pos="3.8 10.69277 4.13516" rot="-147.89999 180.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid"/>
+		<voxbox name="south-side" pos="3.8 10.79905 4.30458" rot="-159.89999 180.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="0 0 2"/>
+		<voxbox name="south-side" pos="3.8 10.86779 4.4924" rot="-171.89999 180.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid"/>
+		<voxbox name="south-side" pos="3.8 10.89597 4.69041" rot="176.10001 180.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="0 0 2"/>
+		<voxbox name="south-side" pos="3.8 10.88236 4.88994" rot="164.10001 180.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid"/>
+		<voxbox name="south-side" pos="3.8 10.82757 5.08229" rot="152.10001 180.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="0 0 2"/>
+		<voxbox name="south-side" pos="3.8 10.73399 5.25904" rot="140.10001 180.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="0 0 2"/>
+		<voxbox name="south-side" pos="3.8 10.6057 5.41248" rot="128.10001 180.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="0 0 2"/>
+		<voxbox name="south-side" pos="3.8 10.44831 5.53588" rot="116.1 180.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="0 0 2"/>
+		<voxbox name="south-side" pos="3.8 10.2687 5.62387" rot="104.1 180.0 0.0" size="76 1 2" brush="MOD/vox/platform-parts.vox" object="grid" offset="0 0 2"/>
+	</group>
+</prefab>
+

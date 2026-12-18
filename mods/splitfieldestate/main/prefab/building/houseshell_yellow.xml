@@ -1,0 +1,246 @@
+<prefab version="2.0.0">
+	<group name="instance=LEVEL/prefab/building/houseshell_yellow.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<compound name="outside facade" pos="-56.1 10.2 -3.9">
+			<voxagon name="wall" pos="1.9 0.1 0.4" rot="-90.0 0.0 0.0" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" axis="y" extrude="1" color="1 1 1">
+				<vertex pos="-3.0 -0.1"/>
+				<vertex pos="2.1 -0.1"/>
+				<vertex pos="-3.0 5.1"/>
+			</voxagon>
+			<voxbox name="wall" pos="-1.1 0.0 0.4" rot="0.0 -180.0 0.0" size="29 51 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 -1.0 0.0" color="1 1 1"/>
+			<voxbox name="trim" pos="-3.9 0.0 -0.1" rot="0.0 0.0 0.0" size="4 45 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner_inner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-3.1 4.5 0.3" rot="0.0 -180.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner_inner" offset="0.0 0.0 0.0"/>
+			<voxagon name="trim" pos="-1.2 4.5 0.3" rot="-90.0 0.0 0.0" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="0 0 4" axis="y" extrude="2">
+				<vertex pos="0.8 0.0"/>
+				<vertex pos="0.1 0.6"/>
+				<vertex pos="-1.9 0.6"/>
+				<vertex pos="-1.9 0.0"/>
+			</voxagon>
+		</compound>
+		<compound name="outside facade" pos="-83.5 10.3 10.0">
+			<voxagon name="wall" pos="-1.8 1.6 -0.2" rot="-90.0 180.0 0.0" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0 16 0" axis="y" extrude="1" color="1 1 1">
+				<vertex pos="0.5 -1.5"/>
+				<vertex pos="0.7 -1.6"/>
+				<vertex pos="0.7 3.4"/>
+				<vertex pos="-4.3 3.4"/>
+			</voxagon>
+			<voxagon name="trim" pos="-1.2 4.4 -0.1" rot="-90.0 -180.0 0.0" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="0 0 4" axis="y" extrude="2">
+				<vertex pos="0.6995 0.0"/>
+				<vertex pos="0.6995 0.6"/>
+				<vertex pos="-3.6 0.6"/>
+				<vertex pos="-3.0 0.0"/>
+			</voxagon>
+		</compound>
+		<compound name="outside facade" pos="-77.3 10.3 18.8">
+			<voxagon name="wall" pos="-6.5 0.0 0.1" rot="-90.0 180.0 0.0" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" axis="y" extrude="1" color="1 1 1">
+				<vertex pos="-3.0 0.0"/>
+				<vertex pos="2.0 0.0"/>
+				<vertex pos="-3.0 5.1"/>
+			</voxagon>
+			<voxbox name="wall" pos="-3.5 0.0 0.1" rot="0.0 0.0 0.0" size="118 50 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" color="1 1 1"/>
+			<voxagon name="trim" pos="-2.8 4.4 0.2" rot="-90.0 180.0 0.0" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="0 0 4" axis="y" extrude="2">
+				<vertex pos="1.3 0.0"/>
+				<vertex pos="0.6995 0.6"/>
+				<vertex pos="-10.5 0.6"/>
+				<vertex pos="-10.5 0.0"/>
+			</voxagon>
+			<voxbox name="trim" pos="8.0 0.0 0.3" rot="0.0 90.0 0.0" size="4 44 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="7.7 4.4 0.4" rot="0.0 90.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+		</compound>
+		<compound name="outside facade" pos="-60.2 10.2 -6.4">
+			<voxbox name="wall" pos="0.1 0.0 2.8" rot="0.0 90.0 0.0" size="54 51 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 -1.0 0.0" color="1 1 1"/>
+			<voxbox name="trim" pos="0.2 4.5 2.0" rot="0.0 90.0 0.0" size="40 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="3.0 0.0 0.0"/>
+			<voxbox name="trim" pos="0.4 4.5 -2.0" rot="0.0 -180.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="0.3 0.0 -2.3" rot="0.0 -180.0 0.0" size="4 45 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 0.0 0.0"/>
+		</compound>
+		<compound name="outside facade" pos="-62.5 10.2 -9.3">
+			<voxbox name="wall" pos="2.4 0.0 0.4" rot="0.0 180.0 0.0" size="49 51 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 -1.0 0.0" color="1 1 1"/>
+			<voxbox name="trim" pos="1.9 4.5 0.3" rot="0.0 -180.0 0.0" size="36 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="5.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-1.7 4.5 0.3" rot="0.0 -180.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner_inner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-2.5 0.0 -0.1" rot="0.0 0.0 0.0" size="4 45 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner_inner" offset="0.0 0.0 0.0"/>
+		</compound>
+		<compound name="outside facade" pos="-65.2 10.2 -11.0">
+			<voxbox name="wall" pos="0.1 0.0 2.1" rot="0.0 90.0 0.0" size="40 51 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 -1.0 0.0" color="1 1 1"/>
+			<voxbox name="trim" pos="0.2 4.5 1.2" rot="0.0 90.0 0.0" size="26 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-1.0 0.0 0.0"/>
+			<voxbox name="trim" pos="0.3 0.1 -1.7" rot="0.0 -180.0 0.0" size="4 44 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="0.4 4.5 -1.4" rot="0.0 -180.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+		</compound>
+		<compound name="outside facade" pos="-82.7 10.3 -5.3">
+			<voxbox name="wall" pos="-3.2 0.0 -1.8" rot="0.0 0.0 0.0" size="63 50 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" color="1 1 1"/>
+			<voxbox name="wall" pos="3.2 0.0 -1.8" rot="0.0 -90.0 0.0" size="35 50 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" color="1 1 1"/>
+			<voxbox name="wall" pos="3.2 0.0 1.8" rot="0.0 -180.0 0.0" size="64 50 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" color="1 1 1"/>
+			<voxbox name="trim" pos="-2.7 4.4 -1.7" rot="0.0 0.0 0.0" size="50 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-5.0 0.0 0.0"/>
+			<voxbox name="trim" pos="2.3 4.4 -1.7" rot="0.0 0.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner_inner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="3.10001 4.4 -0.9" rot="0.0 -90.0 0.0" size="18 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="2.0 0.0 0.0"/>
+			<voxbox name="trim" pos="3.10001 4.4 0.9" rot="0.0 -90.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner_inner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="2.7 0.5 1.7" rot="0.0 90.0 0.0" size="4 39 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner_inner" offset="0.0 8.0 0.0"/>
+			<voxbox name="trim" pos="2.3 4.4 1.7" rot="0.0 180.0 0.0" size="50 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-5.0 0.0 0.0"/>
+			<voxbox name="trim" pos="3.10001 0.5 -1.3" rot="0.0 -180.0 0.0" size="4 39 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner_inner" offset="0.0 8.0 0.0"/>
+		</compound>
+		<compound name="outside facade" pos="-68.6 10.2 16.9">
+			<voxbox name="wall" pos="-0.5 0.0 2.0" rot="0.0 90.0 0.0" size="40 51 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 -1.0 0.0" color="1 1 1"/>
+			<voxbox name="trim" pos="0.0 0.0 -1.9" rot="0.0 -90.0 0.0" size="4 45 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner_inner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-0.4 4.5 -1.1" rot="0.0 90.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner_inner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-0.4 4.5 1.5" rot="0.0 90.0 0.0" size="26 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-1.0 0.0 0.0"/>
+		</compound>
+		<compound name="outside facade" pos="-64.4 10.2 14.8">
+			<voxbox name="wall" pos="-4.6 0.0 0.1" rot="0.0 0.0 0.0" size="89 51 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 -1.0 0.0" color="1 1 1"/>
+			<voxbox name="trim" pos="4.1 0.0 0.3" rot="0.0 90.0 0.0" size="4 45 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 -1.0 0.0"/>
+			<voxbox name="trim" pos="3.8 4.5 0.4" rot="0.0 90.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-3.8 4.5 0.2" rot="0.0 0.0 0.0" size="76 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-1.0 0.0 0.0"/>
+			<voxbox name="door trim" pos="1.1 0.0 0.3" rot="0.0 90.0 0.0" size="2 28 1" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 -1.0 0.0"/>
+			<voxbox name="door trim" pos="1.2 2.8 0.3" rot="90.0 90.0 0.0" size="2 14 1" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 6.0 0.0"/>
+			<voxbox name="door trim" pos="2.6 0.0 0.3" rot="0.0 90.0 0.0" size="2 28 1" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 -1.0 0.0"/>
+		</compound>
+		<compound name="outside facade" pos="-59.9 10.2 12.3">
+			<voxbox name="wall" pos="-0.2 0.0 2.7" rot="0.0 90.0 0.0" size="54 51 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 -1.0 0.0" color="1 1 1"/>
+			<voxbox name="trim" pos="-0.1 4.5 2.1" rot="0.0 90.0 0.0" size="40 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-9.0 0.0 0.0"/>
+		</compound>
+		<compound name="outside facade" pos="-53.9 4.0 9.6">
+			<voxbox name="wall" pos="-2.0 1.1 -0.1" rot="0.0 0.0 0.0" size="40 51 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 8.0 0.0" color="1 1 1"/>
+			<voxbox name="trim" pos="-1.2 5.7 0.0" rot="0.0 0.0 0.0" size="26 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-128.0 0.0 -0.00001"/>
+			<voxbox name="trim" pos="-1.6 1.1 -0.1" rot="0.0 0.0 0.0" size="33 3 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-132.0 3.0 -0.00001"/>
+			<voxbox name="wall foundation" pos="-2.1 0.0 -0.1" rot="0.0 0.0 0.0" size="41 11 1" brush="LEVEL/brush/outerwall/foundation brick.vox" offset="125.0 20.0 0.00001"/>
+		</compound>
+		<compound name="outside facade" pos="-82.5 5.1 -17.4">
+			<voxbox name="wall" pos="3.4 0.0 -0.5" rot="0.0 180.0 0.0" size="29 47 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 -4.0 0.0" color="1 1 1"/>
+			<voxbox name="wall" pos="0.6 0.0 -0.5" rot="0.0 -90.0 0.0" size="10 47 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 -4.0 0.0" color="1 1 1"/>
+			<voxbox name="wall" pos="0.5 0.0 0.5" rot="0.0 180.0 0.0" size="20 47 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 2.0 0.0" color="1 1 1"/>
+			<voxbox name="wall" pos="-1.6 0.2 0.5" rot="0.0 90.0 0.0" size="10 47 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" color="1 1 1"/>
+			<voxbox name="wall" pos="-1.5 0.0 -0.5" rot="0.0 -180.0 0.0" size="19 47 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 -4.0 0.0" color="1 1 1"/>
+		</compound>
+		<compound name="outside facade" pos="-54.0 4.0 -3.9">
+			<voxbox name="wall" pos="2.0 1.1 0.4" rot="0.0 180.0 0.0" size="41 51 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 -4.0 0.0" color="1 1 1"/>
+			<voxbox name="wall foundation" pos="2.1 0.0 0.4" rot="0.0 -180.0 0.0" size="42 11 1" brush="LEVEL/brush/outerwall/foundation brick.vox" offset="296.0 20.0 0.00001"/>
+			<voxbox name="trim" pos="1.5 5.7 0.3" rot="0.0 180.0 0.0" size="27 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-35.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-1.2 5.7 0.3" rot="0.0 -180.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner_inner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-2.0 1.1 -0.1" rot="0.0 0.0 0.0" size="4 46 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner_inner" offset="0.0 -52.99999 0.0"/>
+			<voxbox name="trim" pos="1.8 1.1 0.4" rot="0.0 180.0 0.0" size="35 3 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-38.0 3.0 0.0"/>
+		</compound>
+		<compound name="outside facade" pos="-52.1 4.0 3.0">
+			<voxbox name="wall" pos="0.1 1.1 6.6" rot="0.0 90.0 0.0" size="132 51 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 -4.0 0.0" color="1 1 1" mirrorx="true" mirrory="true"/>
+			<voxbox name="wall foundation" pos="0.1 0.0 6.6" rot="0.0 90.0 0.0" size="132 11 1" brush="LEVEL/brush/outerwall/foundation brick.vox" offset="165.0 20.0 0.0"/>
+			<voxbox name="trim" pos="-0.1 1.1 6.7" rot="0.0 90.0 0.0" size="4 46 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 -53.99999 0.0"/>
+			<voxbox name="trim" pos="0.1 1.1 6.3" rot="0.0 90.0 0.0" size="126 3 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-131.0 3.0 -0.00001"/>
+			<voxbox name="trim" pos="0.2 5.7 6.0" rot="0.0 90.0 0.0" size="120 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-128.0 0.0 -0.00001"/>
+			<voxbox name="trim" pos="0.3 1.1 -6.3" rot="0.0 -180.0 0.0" size="4 46 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 1.0 0.0"/>
+			<voxbox name="trim" pos="0.4 5.7 -6.0" rot="0.0 180.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-0.4 5.7 6.8" rot="0.0 90.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+		</compound>
+		<compound name="outside facade" pos="-82.5 9.7 -23.0">
+			<voxbox name="wall" pos="3.4 0.0 0.1" rot="0.0 -180.0 0.0" size="69 56 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 0.0 0.0" color="1 1 1"/>
+			<voxbox name="trim" pos="2.9 0.0 0.0" rot="0.0 180.0 0.0" size="58 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-382.0 0.0 -0.00001"/>
+			<voxbox name="trim" pos="2.9 5.0 0.0" rot="0.0 -180.0 0.0" size="58 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-5.0 0.0 0.0"/>
+		</compound>
+		<compound name="outside facade" pos="-79.2 5.1 -18.0">
+			<voxbox name="wall" pos="0.10001 5.2 5.1" rot="0.0 90.0 0.0" size="51 50 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" color="1 1 1"/>
+			<voxbox name="wall" pos="0.10001 4.6 0.0" rot="0.0 90.0 0.0" size="50 56 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 0.0 0.0" color="1 1 1"/>
+			<voxbox name="wall" pos="0.10001 1.2 5.0" rot="0.0 90.0 0.0" size="50 40 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 2.0 0.0" color="1 1 1"/>
+			<voxbox name="wall" pos="0.10001 0.0 5.0" rot="0.0 90.0 0.0" size="50 12 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 -171.99998 0.0" color="1 1 1"/>
+			<voxbox name="trim" pos="0.10001 0.0 4.6" rot="0.0 90.0 0.0" size="43 3 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-370.0 3.0 -0.00001"/>
+			<voxbox name="trim" pos="0.3 0.0 0.3" rot="0.0 180.0 0.0" size="4 46 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 -48.99999 0.0"/>
+			<voxbox name="trim" pos="0.2 4.6 4.2" rot="0.0 90.0 0.0" size="36 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-366.0 0.0 -0.00001"/>
+			<voxbox name="trim" pos="0.2 4.6 0.6" rot="0.0 90.0 0.0" size="8 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_flat" offset="-0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="0.2 4.6 -0.2" rot="0.0 90.0 0.0" size="42 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-366.0 0.0 -0.00001"/>
+			<voxbox name="trim" pos="0.4 4.6 -4.4" rot="0.0 -180.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="0.3 5.2 -4.7" rot="0.0 -180.0 0.0" size="4 44 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 3.0 0.0"/>
+			<voxbox name="trim" pos="0.2 9.6 4.2" rot="0.0 90.0 0.0" size="87 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="0.4 9.6 -4.4" rot="0.0 -180.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+		</compound>
+		<compound name="outside facade" pos="-55.8 4.0 14.4">
+			<voxbox name="wall" pos="-0.2 1.1 4.6" rot="0.0 90.0 0.0" size="94 51 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 -20.0 0.0" color="1 1 1"/>
+			<voxbox name="wall foundation" pos="-0.2 0.0 4.6" rot="0.0 90.0 0.0" size="94 11 1" brush="LEVEL/brush/outerwall/foundation brick.vox" offset="30.0 20.0 0.0"/>
+			<voxbox name="trim" pos="-0.7 5.7 4.8" rot="0.0 90.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-0.2 1.1 4.3" rot="0.0 90.0 0.0" size="87 3 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-185.0 3.0 -0.00001"/>
+			<voxbox name="trim" pos="-0.1 5.7 4.0" rot="0.0 90.0 0.0" size="80 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-182.0 0.0 -0.00001"/>
+			<voxbox name="trim" pos="-0.1 5.7 -4.0" rot="0.0 90.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner_inner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="0.3 1.1 -4.8" rot="0.0 -90.0 0.0" size="4 46 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner_inner" offset="0.0 -53.99999 0.0"/>
+		</compound>
+		<compound name="outside facade" pos="-85.8 2.2 -2.0">
+			<voxbox name="wall" pos="-0.1 8.1 -16.0" rot="0.0 -90.0 0.0" size="110 50 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" color="1 1 1"/>
+			<voxbox name="wall" pos="-0.1 8.1 -1.6" rot="0.0 -90.0 0.0" size="134 50 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" color="1 1 1"/>
+			<voxbox name="wall foundation" pos="-0.1 2.9 -5.0" rot="0.0 -90.0 0.0" size="169 51 1" brush="LEVEL/brush/outerwall/foundation brick.vox" color="1 1 1"/>
+			<voxbox name="wall foundation" pos="-0.1 2.9 -16.0" rot="0.0 -90.0 0.0" size="110 52 1" brush="LEVEL/brush/outerwall/foundation brick.vox" offset="20.0 0 0.0" color="1 1 1"/>
+			<voxbox name="trim" pos="-0.2 7.5 -15.4" rot="0.0 -90.0 0.0" size="98 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-366.0 0.0 -0.00001"/>
+			<voxbox name="trim" pos="-0.2 7.5 -16.2" rot="0.0 -90.0 0.0" size="8 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_flat"/>
+			<voxbox name="trim" pos="0.10001 2.9 -16.1" rot="0.0 -90.0 0.0" size="4 46 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 -48.99999 0.0"/>
+			<voxbox name="trim" pos="-0.39999 12.5 -5.6" rot="0.0 0.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-0.3 7.8 -5.3" rot="0.0 0.0 0.0" size="4 47 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-0.2 7.5 -5.6" rot="0.0 -90.0 0.0" size="8 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_flat"/>
+			<voxbox name="trim" pos="-0.2 7.5 -4.8" rot="0.0 -90.0 0.0" size="30 4 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-298.0 0.0 -0.00001"/>
+			<voxbox name="trim" pos="-0.2 7.5 -1.8" rot="0.0 -90.0 0.0" size="8 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_flat"/>
+			<voxbox name="trim" pos="0.10001 7.8 -1.7" rot="0.0 -90.0 0.0" size="4 47 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-0.2 7.5 -1.0" rot="0.0 -90.0 0.0" size="123 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-298.0 0.0 -0.00001"/>
+			<voxbox name="trim" pos="0.4 12.5 -1.8" rot="0.0 -90.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-0.2 12.5 -1.0" rot="0.0 -90.0 0.0" size="123 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-0.39999 12.5 11.3" rot="0.0 0.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-0.3 8.1 11.6" rot="0.0 0.0 0.0" size="4 44 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 3.0 0.0"/>
+			<voxbox name="trim" pos="-0.2 7.5 11.3" rot="0.0 -90.0 0.0" size="8 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_flat"/>
+		</compound>
+		<voxbox name="wall foundation" pos="-85.9 2.2 -6.9" rot="0.0 -90.0 0.0" size="92 29 1" brush="LEVEL/brush/outerwall/foundation brick.vox" offset="0.0 2.0 0.0"/>
+		<compound name="outside facade" pos="-85.8 9.7 -15.4" rot="0.0 0.0 0.0">
+			<voxbox name="wall" pos="-0.1 0.0 -7.5" rot="0.0 -90.0 0.0" size="49 56 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 -0.0 0.0" color="1 1 1"/>
+			<voxbox name="trim" pos="-0.2 5.0 -7.0" rot="0.0 -90.0 0.0" size="148 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="0.4 5.0 -7.8" rot="0.0 -90.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="0.10001 0.6 -7.7" rot="0.0 -90.0 0.0" size="4 44 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 3.0 0.0"/>
+			<voxbox name="trim" pos="0.4 0.0 -7.8" rot="0.0 -90.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-0.2 0.0 -7.0" rot="0.0 -90.0 0.0" size="42 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-366.0 0.0 -0.00001"/>
+		</compound>
+		<compound name="outside facade" pos="-85.8 5.1 14.5" rot="0.0 0.0 0.0">
+			<voxbox name="wall foundation" pos="-0.1 0.0 -4.6" rot="0.0 -90.0 0.0" size="90 50 1" brush="LEVEL/brush/outerwall/foundation brick.vox" color="1 1 1"/>
+			<voxbox name="trim" pos="-0.39999 4.6 3.9" rot="0.0 0.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-0.2 4.6 -4.4" rot="0.0 -90.0 0.0" size="83 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-258.0 0.0 -0.00001"/>
+		</compound>
+		<compound name="outside facade" pos="-56.0 10.2 10.0">
+			<voxbox name="wall" pos="-4.1 0.0 -0.5" rot="0.0 0.0 0.0" size="32 51 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 -1.0 0.0" color="1 1 1"/>
+			<voxagon name="wall" pos="1.0 0.1 -0.5" rot="-90.0 -180.0 0.0" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" axis="y" extrude="1" color="1 1 1">
+				<vertex pos="-3.1 -0.1"/>
+				<vertex pos="2.0 -0.1"/>
+				<vertex pos="2.0 5.1"/>
+			</voxagon>
+			<voxbox name="trim" pos="-3.2 4.5 0.4" rot="0.0 -180.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner_inner" offset="0.0 0.0 0.0" mirrory="true"/>
+			<voxagon name="trim" pos="-1.3 4.5 -0.2" rot="-90.0 0.0 0.0" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="0 0 4" axis="y" extrude="2" mirrorx="false" mirrory="true">
+				<vertex pos="0.8 0.0"/>
+				<vertex pos="0.1 0.6"/>
+				<vertex pos="-1.9 0.6"/>
+				<vertex pos="-1.9 0.0"/>
+			</voxagon>
+		</compound>
+		<compound name="outside facade" pos="-70.9 2.3 19.0">
+			<voxbox name="wall" pos="-3.9 2.8 -0.1" rot="0.0 0.0 0.0" size="188 51 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="-58.0 -40.0 0.0" color="1 1 1"/>
+			<voxbox name="wall foundation" pos="-15.0 0.0 -0.1" rot="0.0 0.0 0.0" size="300 28 1" brush="LEVEL/brush/outerwall/foundation brick.vox" offset="0.0 3.0 0.0"/>
+			<voxbox name="wall foundation" pos="-15.1 2.8 -0.1" rot="0.0 0.0 0.0" size="112 52 1" brush="LEVEL/brush/outerwall/foundation brick.vox" offset="0.0 0.0 0.0" color="1 1 1"/>
+			<voxbox name="trim" pos="-4.1 2.8 0.0" rot="0.0 0.0 0.0" size="4 46 1" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 17.0 3.0"/>
+			<voxbox name="trim" pos="-14.5 7.4 0.0" rot="0.0 0.0 0.0" size="160 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-260.0 0.0 -0.00001"/>
+			<voxbox name="trim" pos="1.5 7.4 0.0" rot="0.0 0.0 0.0" size="7 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_flat" offset="1.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-4.3 7.4 0.0" rot="0.0 0.0 0.0" size="7 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_flat" offset="1.0 0.0 0.0"/>
+			<voxbox name="trim" pos="2.1 7.4 0.0" rot="0.0 0.0 0.0" size="123 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-225.0 0.0 -0.00001"/>
+			<voxbox name="trim" pos="-3.7 2.8 -0.1" rot="0.0 0.0 0.0" size="184 3 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-282.0 3.0 -0.00001"/>
+			<voxbox name="trim" pos="14.7 2.8 0.1" rot="0.0 90.0 0.0" size="4 46 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 -53.99999 0.0"/>
+		</compound>
+		<compound name="outside facade" pos="-56.2 4.0 -8.3">
+			<voxbox name="wall" pos="0.1 1.1 4.8" rot="0.0 90.0 0.0" size="95 51 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 30 0.0" color="1 1 1"/>
+			<voxbox name="wall foundation" pos="0.1 0.0 4.6" rot="0.0 90.0 0.0" size="93 11 1" brush="LEVEL/brush/outerwall/foundation brick.vox" offset="337.0 20.0 0.00001"/>
+			<voxbox name="trim" pos="0.1 1.1 4.3" rot="0.0 90.0 0.0" size="87 3 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-92.0 3.0 0.0" mirrorx="false" mirrory="false" mirrorz="false"/>
+			<voxbox name="trim" pos="0.2 5.7 3.9" rot="0.0 90.0 0.0" size="80 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-88.0 0.0 0.0" mirrorx="false" mirrory="false" mirrorz="false"/>
+			<voxbox name="trim" pos="0.4 5.7 -4.1" rot="0.0 -180.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="0.3 1.1 -4.4" rot="0.0 180.0 0.0" size="4 46 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner" offset="0.0 -52.99999 0.0"/>
+		</compound>
+		<compound name="outside facade" pos="-67.6 2.3 -13.3">
+			<voxbox name="wall" pos="11.4 2.8 0.4" rot="0.0 -180.0 0.0" size="229 51 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="-88.0 -4.0 0.0" color="1 1 1"/>
+			<voxbox name="wall foundation" pos="11.5 0.0 0.4" rot="0.0 -180.0 0.0" size="230 28 1" brush="LEVEL/brush/outerwall/foundation brick.vox" offset="429.0 3.0 0.00002"/>
+			<voxbox name="trim" pos="11.0 7.4 0.3" rot="0.0 -180.0 0.0" size="82 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset=" 0.0 0.0"/>
+			<voxbox name="trim" pos="2.8 7.4 0.3" rot="0.0 -180.0 0.0" size="8 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_flat" offset="0.0 0.0 6.0"/>
+			<voxbox name="trim" pos="2.0 7.4 0.3" rot="0.0 -180.0 0.0" size="126 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal"/>
+			<voxbox name="trim" pos="-10.6 7.4 0.3" rot="0.0 -180.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner_inner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-11.4 2.9 -0.1" rot="0.0 0.0 0.0" size="4 45 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner_inner" offset="0.0 -46.0 0.0"/>
+			<voxbox name="trim" pos="11.3 2.8 0.4" rot="0.0 -180.0 0.0" size="224 3 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="-3.0 3.0 0.0"/>
+		</compound>
+		<compound name="outside facade" pos="-72.0 10.2 -13.4" rot="0.0 0.0 0.0">
+			<voxbox name="wall" pos="7.0 0.0 0.5" rot="0.0 -180.0 0.0" size="140 50 1" brush="LEVEL/brush/outerwall/Outsidewall.vox" object="Outside-yellow" offset="0.0 5.0 0.0" color="1 1 1"/>
+			<voxbox name="trim" pos="6.4 4.5 0.4" rot="0.0 -180.0 0.0" size="126 6 2" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_horizontal" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-6.2 4.5 0.4" rot="0.0 -180.0 0.0" size="8 6 8" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="trim_corner_inner" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim" pos="-7.0 0.1 0.0" rot="0.0 0.0 0.0" size="4 44 4" brush="LEVEL/brush/outerwall/plaster_cinderblocks_white.vox" object="corner_inner" offset="0.0 0.0 0.0"/>
+		</compound>
+	</group>
+</prefab>
+

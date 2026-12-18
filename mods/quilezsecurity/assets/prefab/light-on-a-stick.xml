@@ -1,0 +1,11 @@
+<prefab version="0.9.1">
+	<group id_="583568128" open_="true" name="instance=MOD/assets/prefab/light-on-a-stick.xml" pos="-10.5 7.4 -23.0" rot="0.0 0.0 0.0">
+		<compound id_="893900032" pos="0.0 0.0 0.0">
+			<voxbox id_="297354976" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" texture="22 1" blendtexture="3 0.5" size="1 20 1" material="metal" color="0.4 0.375 0.325"/>
+			<voxbox id_="1780263040" tags="nocull" pos="0.0 2.0 0.0" size="1 1 1" material="glass" color="1.0 0.5 0.05" pbr="0 0 0 1.5">
+				<light id_="548963072" tags="night" pos="0.05 0.05 0.05" color="1.0 0.65 0.1" scale="1.5" size="0.15" unshadowed="0.15" fogscale="1.5" glare="0.1"/>
+			</voxbox>
+		</compound>
+	</group>
+</prefab>
+

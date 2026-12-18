@@ -1,0 +1,2004 @@
+<prefab version="2.0.0">
+	<group name="instance=LEVEL/prefab/pavement.xml" pos="0.0 0.0 0.0" rot="0.0 -180.0 0.0">
+		<vox pos="-20.0 3.3 -0.1" rot="0.0 180.0 0.0" texture="19 0.75" blendtexture="7 0.1" file="LEVEL/vox/ground/tunnels.vox">
+			<group name="lights_left" pos="7.4 5.8 42.7" prop0="fogscale=0.5">
+				<group name="light_pivot" pos="-0.0 0.1 0.1" rot="-45.0 0.0 0.0" prop0="texture=12 0.75">
+					<vox tags="nocull" pos="0.0 -0.25 -0.2" rot="0.0 180.0 0.0" file="MOD/main/vox/building/light_fixtures.vox" object="light_tunnel_01">
+						<light name="light" pos="0.0 0.25 0.1" type="area" color="1.0 0.65 0.2" scale="8" angle="180" size="1.4 0.1" glare="0.15"/>
+					</vox>
+				</group>
+				<group name="light_pivot" pos="-13.7 0.1 0.1" rot="-45.0 0.0 0.0" prop0="texture=12 0.75">
+					<vox tags="nocull" pos="0.0 -0.25 -0.2" rot="0.0 180.0 0.0" file="MOD/main/vox/building/light_fixtures.vox" object="light_tunnel_01">
+						<light name="light" pos="0.0 0.25 0.1" type="area" color="1.0 0.65 0.2" scale="8" angle="180" size="1.4 0.1" glare="0.15"/>
+					</vox>
+				</group>
+				<group name="light_pivot" pos="-13.7 0.1 -7.7" rot="-45.0 180.0 0.0" prop0="texture=12 0.75">
+					<vox tags="nocull" pos="0.0 -0.25 -0.2" rot="0.0 180.0 0.0" file="MOD/main/vox/building/light_fixtures.vox" object="light_tunnel_01">
+						<light name="light" pos="0.0 0.25 0.1" type="area" color="1.0 0.65 0.2" scale="8" angle="180" size="1.4 0.1" glare="0.15"/>
+					</vox>
+				</group>
+			</group>
+			<group name="light_middle" pos="-20.0 -3.3 -0.1" rot="0.0 180.0 0.0" prop0="fogscale=0.5">
+				<group name="light_pivot" pos="0.0 9.2 -42.9" rot="-45.0 180.0 0.0" prop0="texture=12 0.75">
+					<vox tags="nocull" pos="0.0 -0.25 -0.2" rot="0.0 180.0 0.0" file="MOD/main/vox/building/light_fixtures.vox" object="light_tunnel_01">
+						<light name="light" pos="0.0 0.25 0.1" type="area" color="1.0 0.65 0.2" scale="8" angle="180" size="1.4 0.1" glare="0.15"/>
+					</vox>
+				</group>
+			</group>
+			<group name="lights_right" rot="0.0 -180.0 0.0" prop0="fogscale=0.5">
+				<group name="light_pivot" pos="7.4 5.9 35.2" rot="-45.0 -180.0 0.0" prop0="texture=12 0.75">
+					<vox tags="nocull" pos="0.0 -0.25 -0.2" rot="0.0 180.0 0.0" file="MOD/main/vox/building/light_fixtures.vox" object="light_tunnel_01">
+						<light name="light" pos="0.0 0.25 0.1" type="area" color="1.0 0.65 0.2" scale="8" angle="180" size="1.4 0.1" glare="0.15"/>
+					</vox>
+				</group>
+				<group name="light_pivot" pos="7.4 5.9 43.0" rot="-45.0 0.0 0.0" prop0="texture=12 0.75">
+					<vox tags="nocull" pos="0.0 -0.25 -0.2" rot="0.0 180.0 0.0" file="MOD/main/vox/building/light_fixtures.vox" object="light_tunnel_01">
+						<light name="light" pos="0.0 0.25 0.1" type="area" color="1.0 0.65 0.2" scale="8" angle="180" size="1.4 0.1" glare="0.15"/>
+					</vox>
+				</group>
+			</group>
+		</vox>
+		<group name="tunnel_entrance_left" pos="-28.2 4.2 -36.9" rot="0.0 -180.0 0.0" prop0="texture=13 0.65" prop1="blendtexture=3 0.15">
+			<compound name="pillar_smartmerged" tags="smartmerge" pos="-7.1 0.0 -2.2">
+				<voxbox name="pillar_base" pos="0.3 0.0 -0.5" rot="0.0 -90.0 0.0" size="9 12 7" brush="MOD/main/brush/outerwall/concrete_hazard_detailing.vox" object="hazard_trim_02" offset="10 0 0" mirrorx="true"/>
+				<voxbox name="pillar" pos="-0.4 1.2 0.4" rot="0.0 90.0 0.0" size="9 32 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_a" offset="0 32 0" mirrorx="true"/>
+			</compound>
+			<compound name="pillar_smartmerged" tags="smartmerge" pos="7.3 0.0 2.3">
+				<voxbox name="pillar_base" pos="-0.5 0.0 -0.4" size="9 12 7" brush="MOD/main/brush/outerwall/concrete_hazard_detailing.vox" object="hazard_trim_02" offset="10.0 0.0 0.0" mirrorx="true"/>
+				<voxbox name="pillar" pos="-0.5 1.2 -0.4" size="9 32 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_a" offset="0 32 0" mirrorx="true"/>
+			</compound>
+			<group name="pivot_change" pos="2.5 5.0 2.6" rot="0.0 -18.435 0.0">
+				<voxbox name="pillar" pos="0.0 0.0 -0.7" rot="0.0 0.0 90.0" size="9 101 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 6.0 0.0" mirrorz="true"/>
+				<group name="signs" pos="-2.80001 0.9 -0.7" rot="0.0 0.0 0.0" prop0="texture=12 0.55" prop1="blendtexture=3 0.25">
+					<voxbox name="sign_down_arrows" pos="-0.5 -0.8 -0.3" size="33 7 3" brush="MOD/main/vox/ground/tunnel_props.vox" object="sign_down_arrows"/>
+					<voxbox name="sign_frame" pos="-3.3 -0.7 -0.2" size="33 5 2" brush="MOD/main/vox/ground/tunnel_props.vox" object="sign_side_extension" offset="0.0 0.0 0.0" mirrorz="true"/>
+					<voxbox name="sign_frame" pos="0.0 -0.2 -0.6" size="23 6 6" brush="MOD/main/vox/ground/tunnel_props.vox" object="sign_extension" mirrorz="false"/>
+					<voxbox name="sign_down_arrows" pos="-2.2 -1.0 -0.3" size="11 11 1" brush="MOD/main/vox/ground/tunnel_props.vox" object="sign_3m" mirrorx="true"/>
+					<voxbox name="sign_down_arrows" tags="nocull" pos="0.7 -0.2 -0.7" size="9 9 1" brush="MOD/main/vox/ground/tunnel_props.vox" object="sign_25_small"/>
+				</group>
+			</group>
+			<compound name="corners" pos="-7.1 4.4 -1.6">
+				<voxbox name="corner" pos="0.3 0.0 -1.1" rot="0.0 -90.0 0.0" size="15 15 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="corner_01"/>
+				<voxbox name="pillar" pos="-0.4 0.6 0.4" rot="0.0 90.0 90.0" size="9 7 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_a" offset="0.0 1.0 0.0" mirrory="true"/>
+			</compound>
+			<compound name="corners" pos="5.1 4.4 2.3">
+				<voxbox name="corner" pos="2.6 0.0 0.3" rot="0.0 180.0 0.0" size="15 15 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="corner_01"/>
+				<voxbox name="pillar" pos="1.1 0.6 -0.4" rot="0.0 0.0 90.0" size="9 37 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_a" mirrorx="true" mirrorz="true"/>
+			</compound>
+			<voxbox name="wall_trim" pos="-7.5 5.0 -0.5" rot="0.0 90.0 90.0" size="1 59 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_a" mirrorx="true"/>
+			<voxbox name="wall_trim" pos="-7.5 0.2 6.1" rot="0.0 90.0 0.0" size="1 42 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_a" offset="8.0 0.0 0.0" mirrorx="true"/>
+			<voxbox name="wall_trim_corner" pos="-6.8 4.4 5.4" rot="0.0 -90.0 0.0" size="7 7 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="corner_inside_trim" mirrorx="true"/>
+			<group name="clamps_cables" pos="-1.4 4.1 6.0" rot="0.0 -180.0 0.0">
+				<voxbox name="clamp" pos="5.3 0.0 -0.1" size="1 5 2" brush="MOD/main/vox/ground/tunnel_props.vox" object="tunnel_cable_clamp_small"/>
+				<voxbox name="clamp" pos="-5.5 0.0 -0.1" size="1 5 2" brush="MOD/main/vox/ground/tunnel_props.vox" object="tunnel_cable_clamp_small"/>
+				<voxbox name="clamp" pos="-8.3 0.0 2.8" rot="0.0 90.0 0.0" size="1 5 2" brush="MOD/main/vox/ground/tunnel_props.vox" object="tunnel_cable_clamp_small"/>
+				<rope name="cable_teal" pos="-8.15 0.15 2.7" rot="0.0 0.0 0.0" color="0.05 0.1 0.075" slack="-0.1">
+					<location name="a" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location name="b" pos="2.65 0.0 -2.65" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope name="cable_red" pos="-8.15 0.35 2.7" rot="0.0 0.0 0.0" color="0.25 0.06 0.06" slack="-0.2">
+					<location name="a" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location name="b" pos="2.65 0.0 -2.65" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope name="cable_teal" pos="-5.4 0.15 0.05" rot="0.0 0.0 0.0" color="0.05 0.1 0.075" slack="-0.9">
+					<location name="a" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location name="b" pos="10.7 0.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope name="cable_red" pos="-5.4 0.35 0.05" rot="0.0 0.0 0.0" color="0.25 0.06 0.06" slack="-0.95">
+					<location name="a" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location name="b" pos="10.7 0.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+			</group>
+		</group>
+		<group name="tunnel_entrance_right" pos="-35.2 4.2 34.1" rot="0.0 180.0 0.0" prop0="texture=13 0.65" prop1="blendtexture=3 0.15">
+			<compound name="pillar_smartmerged" tags="smartmerge" pos="-7.4 0.0 -9.2">
+				<voxbox name="pillar_base" pos="0.3 0.0 -0.5" rot="0.0 -90.0 0.0" size="9 12 7" brush="MOD/main/brush/outerwall/concrete_hazard_detailing.vox" object="hazard_trim_02" offset="10 0 0" mirrorx="true"/>
+				<voxbox name="pillar" pos="-0.4 1.2 0.4" rot="0.0 90.0 0.0" size="9 32 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_a" offset="0 32 0" mirrorx="true"/>
+			</compound>
+			<compound name="pillar_smartmerged" tags="smartmerge" pos="-14.6 0.0 -0.5" rot="0.0 -90.0 0.0">
+				<voxbox name="pillar_base" pos="-0.5 0.0 -0.4" size="9 12 7" brush="MOD/main/brush/outerwall/concrete_hazard_detailing.vox" object="hazard_trim_02" offset="12.0 0.0 0.0" mirrorx="false"/>
+				<voxbox name="pillar" pos="-0.5 1.2 -0.4" size="9 32 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_a" offset="0 32 0" mirrorx="true"/>
+			</compound>
+			<compound name="pillar_corner" pos="-7.5 4.4 -8.7" rot="0.0 0.0 0.0">
+				<voxbox name="corner" pos="0.4 0.0 -1.0" rot="0.0 -90.0 0.0" size="15 15 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="corner_01"/>
+				<voxbox name="pillar" pos="-0.3 0.6 0.5" rot="0.0 90.0 90.0" size="9 6 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 10.0 0.0" mirrory="true"/>
+			</compound>
+			<compound name="pillar_diagonal" pos="-7.1 5.0 -7.6" rot="0.0 -45.0 0.0">
+				<voxbox name="pillar" pos="-0.7 0.0 0.0" rot="0.0 90.0 90.0" size="9 94 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 3.0 0.0" mirrory="true"/>
+				<voxbox name="pillar" pos="-0.7 0.0 9.4" rot="0.0 90.0 90.0" size="9 7 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 3.0 0.0"/>
+			</compound>
+			<group name="signs" pos="-9.50416 5.9 -5.19584" rot="0.0 -135.0 0.0" prop0="texture=12 0.55" prop1="blendtexture=3 0.25">
+				<voxbox name="sign_down_arrows" pos="-2.8 -0.8 -0.3" size="33 7 3" brush="MOD/main/vox/ground/tunnel_props.vox" object="sign_down_arrows"/>
+				<voxbox name="sign_frame" pos="0.0 -0.7 -0.2" size="33 5 2" brush="MOD/main/vox/ground/tunnel_props.vox" object="sign_side_extension" offset="0.0 0.0 0.0" mirrorz="true"/>
+				<voxbox name="sign_frame" pos="3.2 -0.7 -0.2" size="33 5 2" brush="MOD/main/vox/ground/tunnel_props.vox" object="sign_side_extension" offset="0.0 0.0 0.0" mirrorz="true"/>
+				<voxbox name="sign_frame" pos="-2.3 -0.2 -0.6" size="23 6 6" brush="MOD/main/vox/ground/tunnel_props.vox" object="sign_extension" mirrorz="false"/>
+				<voxbox name="sign_down_arrows" pos="1.1 -1.0 -0.3" size="11 11 1" brush="MOD/main/vox/ground/tunnel_props.vox" object="sign_3m" mirrorx="true"/>
+				<voxbox name="sign_down_arrows" tags="nocull" pos="-1.6 -0.2 -0.7" size="9 9 1" brush="MOD/main/vox/ground/tunnel_props.vox" object="sign_25_small"/>
+			</group>
+			<voxbox name="pillar_corner" pos="-14.2 4.4 -1.5" rot="0.0 -90.0 0.0" size="14 15 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="corner_02" mirrorx="true" mirrory="false"/>
+			<voxbox name="wall_trim" pos="-14.2 5.0 -1.5" rot="0.0 270.0 90.0" size="1 67 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_a" mirrorx="true"/>
+			<voxbox name="wall_trim_corner" pos="-14.9 4.4 -8.2" rot="0.0 90.0 0.0" size="7 7 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="corner_inside_trim" mirrorx="true"/>
+			<voxbox name="wall_trim" pos="-14.2 0.2 -8.9" rot="0.0 -90.0 0.0" size="1 42 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_a" offset="8.0 0.0 0.0" mirrorx="true"/>
+		</group>
+		<group name="pavement" tags="smartmerge" pos="-59.0 2.2 0.0" prop0="texture=17 0.5" prop1="blendtexture=5 0.03">
+			<compound name="main_parking" pos="-7.0 2.0 -29.4">
+				<voxagon name="asphalt" pos="-4.3 0.0 2.3" brush="LEVEL/brush/floor/road_asphalt_padded.vox" object="mvm_road_a" offset="60" extrude="5">
+					<vertex pos="-6.6 -1.2"/>
+					<vertex pos="-6.9 -1.2"/>
+					<vertex pos="-6.9 -9.8"/>
+					<vertex pos="14.6 -9.8"/>
+					<vertex pos="14.6 -4.8"/>
+					<vertex pos="14.3 -4.8"/>
+					<vertex pos="14.3 5.1"/>
+					<vertex pos="-6.6 5.1"/>
+				</voxagon>
+				<voxbox name="trim" pos="-11.2 0.0 -7.8" rot="0.0 0.0 0.0" size="215 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="80.0 1.0 0.0"/>
+				<voxbox name="trim" pos="10.3 -0.1 -2.5" rot="0.0 -90.0 0.0" size="99 8 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="0.0 0.0 0.0"/>
+				<voxbox name="trim" pos="-10.9 0.0 1.1" rot="0.0 -90.0 0.0" size="63 5 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="-3.0 1.0 0.0"/>
+				<voxbox name="drain" pos="1.4 -0.2 -7.5" rot="0.0 -90.0 0.0" size="9 5 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01"/>
+				<voxbox name="drain" pos="3.2 -0.2 -7.5" rot="0.0 -90.0 0.0" size="9 5 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01"/>
+				<voxbox name="drain" pos="5.0 -0.2 -7.5" rot="0.0 -90.0 0.0" size="9 5 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01"/>
+				<voxagon name="leaves" pos="-10.9 0.0 7.4" rot="0.0 90.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" offset="50 0 0" extrude="1">
+					<vertex pos="0.0 4.3"/>
+					<vertex pos="0.0 0.0"/>
+					<vertex pos="6.3 0.0"/>
+					<vertex pos="6.0 1.5"/>
+					<vertex pos="5.1 1.9"/>
+					<vertex pos="3.8 1.8"/>
+					<vertex pos="4.6 2.9"/>
+					<vertex pos="4.0 3.5"/>
+					<vertex pos="4.0 4.2"/>
+					<vertex pos="3.3 4.5"/>
+					<vertex pos="3.2 5.5"/>
+					<vertex pos="4.6 6.2"/>
+					<vertex pos="5.5 5.6"/>
+					<vertex pos="5.4 7.2"/>
+					<vertex pos="6.0 7.9"/>
+					<vertex pos="6.7 7.6"/>
+					<vertex pos="7.3 8.9"/>
+					<vertex pos="7.2 10.1"/>
+					<vertex pos="6.2 9.4"/>
+					<vertex pos="6.1 8.6"/>
+					<vertex pos="5.9 8.1"/>
+					<vertex pos="5.3 7.4"/>
+					<vertex pos="5.0 6.2"/>
+					<vertex pos="4.2 7.2"/>
+					<vertex pos="3.9 7.9"/>
+					<vertex pos="2.8 7.5"/>
+					<vertex pos="2.8 8.5"/>
+					<vertex pos="2.4 8.9"/>
+					<vertex pos="3.0 9.8"/>
+					<vertex pos="3.1 10.4"/>
+					<vertex pos="2.7 10.8"/>
+					<vertex pos="2.2 11.0"/>
+					<vertex pos="2.1 11.5"/>
+					<vertex pos="2.2 12.0"/>
+					<vertex pos="2.7 12.2"/>
+					<vertex pos="2.9 12.7"/>
+					<vertex pos="3.8 12.5"/>
+					<vertex pos="4.3 11.8"/>
+					<vertex pos="5.5 11.1"/>
+					<vertex pos="6.5 11.3"/>
+					<vertex pos="6.8 12.1"/>
+					<vertex pos="6.4 13.2"/>
+					<vertex pos="4.8 14.2"/>
+					<vertex pos="3.4 14.6"/>
+					<vertex pos="3.8 15.3"/>
+					<vertex pos="4.0 16.1"/>
+					<vertex pos="3.3 16.5"/>
+					<vertex pos="3.0 17.5"/>
+					<vertex pos="4.0 17.5"/>
+					<vertex pos="4.6 17.8"/>
+					<vertex pos="4.1 20.1"/>
+					<vertex pos="4.9 18.8"/>
+					<vertex pos="5.9 18.4"/>
+					<vertex pos="6.3 18.1"/>
+					<vertex pos="7.0 17.6"/>
+					<vertex pos="5.9 16.1"/>
+					<vertex pos="5.7 15.3"/>
+					<vertex pos="5.9 15.0"/>
+					<vertex pos="6.7 14.3"/>
+					<vertex pos="7.3 14.1"/>
+					<vertex pos="7.8 14.5"/>
+					<vertex pos="8.1 14.9"/>
+					<vertex pos="8.0 15.2"/>
+					<vertex pos="7.8 15.3"/>
+					<vertex pos="8.0 16.1"/>
+					<vertex pos="7.3 17.1"/>
+					<vertex pos="6.8 17.1"/>
+					<vertex pos="7.1 17.6"/>
+					<vertex pos="6.6 18.1"/>
+					<vertex pos="7.0 18.8"/>
+					<vertex pos="8.4 19.0"/>
+					<vertex pos="8.6 17.1"/>
+					<vertex pos="9.1 16.0"/>
+					<vertex pos="9.6 16.1"/>
+					<vertex pos="9.7 17.0"/>
+					<vertex pos="9.2 18.0"/>
+					<vertex pos="8.6 19.4"/>
+					<vertex pos="9.9 20.0"/>
+					<vertex pos="9.9 20.9"/>
+					<vertex pos="0.0 20.9"/>
+				</voxagon>
+				<voxbox name="drain" pos="-1.5 -0.2 7.4" rot="0.0 90.0 0.0" size="9 5 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01"/>
+			</compound>
+			<compound name="parking_extension" pos="-22.3 2.0 -29.9">
+				<voxagon name="asphalt" pos="11.0 0.0 2.8" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_padded.vox" object="mvm_road_a" offset="60" extrude="5">
+					<vertex pos="-6.9 -1.2"/>
+					<vertex pos="-15.1 -1.2"/>
+					<vertex pos="-15.1 -4.8"/>
+					<vertex pos="-15.4 -4.8"/>
+					<vertex pos="-15.4 -9.8"/>
+					<vertex pos="-6.9 -9.8"/>
+				</voxagon>
+				<voxbox name="trim" pos="-4.4 0.0 1.9" rot="0.0 90.0 0.0" size="39 5 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="-3.0 1.0 0.0"/>
+				<voxbox name="trim" pos="4.1 0.0 1.9" rot="0.0 180.0 0.0" size="82 5 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="-12.0 1.0 0.0"/>
+				<voxbox name="trim" pos="-4.1 0.0 -7.3" rot="0.0 0.0 0.0" size="82 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="-2.0 1.0 0.0"/>
+				<voxbox name="drain" pos="-4.1 -0.2 -0.6" rot="0.0 0.0 0.0" size="9 5 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01"/>
+				<voxagon name="leaves" pos="-4.1 0.0 1.6" rot="0.0 90.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" offset="-10 0 50" extrude="1">
+					<vertex pos="0.0 0.0"/>
+					<vertex pos="3.4 0.0"/>
+					<vertex pos="3.0 0.5"/>
+					<vertex pos="2.6 0.8"/>
+					<vertex pos="2.6 1.4"/>
+					<vertex pos="3.2 1.8"/>
+					<vertex pos="3.9 0.9"/>
+					<vertex pos="4.3 0.0"/>
+					<vertex pos="5.6 0.0"/>
+					<vertex pos="6.3 0.0"/>
+					<vertex pos="5.7 0.9"/>
+					<vertex pos="6.3 1.1"/>
+					<vertex pos="6.5 0.0"/>
+					<vertex pos="8.2 0.0"/>
+					<vertex pos="6.9 1.4"/>
+					<vertex pos="6.6 1.4"/>
+					<vertex pos="6.2 2.1"/>
+					<vertex pos="5.7 1.6"/>
+					<vertex pos="5.1 2.0"/>
+					<vertex pos="4.4 1.8"/>
+					<vertex pos="3.9 1.6"/>
+					<vertex pos="2.8 2.1"/>
+					<vertex pos="3.9 2.9"/>
+					<vertex pos="4.0 3.5"/>
+					<vertex pos="4.0 4.2"/>
+					<vertex pos="3.5 4.8"/>
+					<vertex pos="3.2 5.5"/>
+					<vertex pos="3.4 6.5"/>
+					<vertex pos="3.9 6.9"/>
+					<vertex pos="5.5 7.3"/>
+					<vertex pos="6.8 7.7"/>
+					<vertex pos="7.8 6.9"/>
+					<vertex pos="7.5 6.0"/>
+					<vertex pos="7.6 5.1"/>
+					<vertex pos="8.0 4.3"/>
+					<vertex pos="7.3 2.6"/>
+					<vertex pos="8.2 0.4"/>
+					<vertex pos="8.6 0.0"/>
+					<vertex pos="8.6 8.2"/>
+					<vertex pos="7.3 7.9"/>
+					<vertex pos="5.5 7.4"/>
+					<vertex pos="3.6 6.9"/>
+					<vertex pos="2.2 6.2"/>
+					<vertex pos="1.7 6.6"/>
+					<vertex pos="0.8 7.2"/>
+					<vertex pos="0.7 7.6"/>
+					<vertex pos="0.3 7.9"/>
+					<vertex pos="0.0 8.1"/>
+				</voxagon>
+				<voxbox name="drain" pos="-1.6 -0.2 -7.0" rot="0.0 -90.0 0.0" size="9 5 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01"/>
+			</compound>
+			<group name="ramp_trim" pos="-34.0 3.2 -37.2" rot="0.0 0.0 -5.0">
+				<voxbox name="hole" pos="0.02615 -0.29886 0.0" rot="0.0 0.0 5.0" size="38 7 56" brush="LEVEL/vox/building/window/hole.vox" offset="-14.0 6.0 -2.0"/>
+				<voxbox name="trim_top" tags="nocull" pos="0.0 -0.3 0.0" size="15 7 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="0.0 0.0 0.0"/>
+				<voxbox name="trim_top" tags="nocull" pos="0.0 -0.3 5.3" size="15 7 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="0.0 0.0 0.0"/>
+				<voxbox name="trim_low" tags="nocull" pos="6.1582 -0.6338 0.0" size="15 7 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="16.0 0.0 0.0"/>
+				<voxbox name="trim_low" tags="nocull" pos="6.15823 -0.63381 5.3" rot="0.0 0.0 0.0" size="15 7 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="20.99996 0.0 0.0" mirrorx="false"/>
+				<voxbox name="trim_mid" tags="nocull" pos="1.47906 -0.29927 0.0" rot="0.0 0.0 -4.0" size="48 7 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="0.0 0.0 0.0"/>
+				<voxbox name="trim_mid" tags="nocull" pos="1.47906 -0.29927 5.3" rot="0.0 0.0 -4.0" size="48 7 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="0.0 0.0 0.0"/>
+			</group>
+			<compound name="ramp_low" pos="-26.4 2.1 -34.4" rot="0.0 0.0 -5.0">
+				<voxbox name="asphalt" pos="-1.4 -0.3 -2.5" size="14 3 50" brush="LEVEL/brush/floor/road_asphalt.vox" offset="407.0 -0.0 300.0"/>
+				<voxagon name="leaves" pos="1.8 -0.1 -1.4" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" extrude="1">
+					<vertex pos="-3.0 2.7"/>
+					<vertex pos="-2.9 2.4"/>
+					<vertex pos="-3.1 1.7"/>
+					<vertex pos="-2.9 1.3"/>
+					<vertex pos="-2.6 0.5"/>
+					<vertex pos="-2.9 -0.3"/>
+					<vertex pos="-3.1 -0.8"/>
+					<vertex pos="-3.2 -1.1"/>
+					<vertex pos="-1.8 -1.09999"/>
+					<vertex pos="-1.9 -0.79999"/>
+					<vertex pos="-2.6 -0.4"/>
+					<vertex pos="-1.80001 -0.6"/>
+					<vertex pos="-1.79999 0.2"/>
+					<vertex pos="-1.79999 1.0"/>
+					<vertex pos="-1.79999 2.1"/>
+					<vertex pos="-1.80001 3.1"/>
+					<vertex pos="-1.8 3.9"/>
+					<vertex pos="-3.2 3.9"/>
+				</voxagon>
+				<voxbox name="hole" pos="-1.4 0.0 -2.5" size="14 4 50" brush="LEVEL/vox/building/window/hole.vox"/>
+			</compound>
+			<compound name="ramp_top" pos="-34.0 3.1 -34.4" rot="0.0 0.0 -5.0">
+				<voxbox name="asphalt" pos="0.0 -0.3 -2.5" rot="0.0 0.0 0.0" size="15 3 50" brush="LEVEL/brush/floor/road_asphalt.vox" offset="344.0 0.0 300.0"/>
+				<voxbox name="hole" pos="0.0 0.0 -2.5" size="15 4 50" brush="LEVEL/vox/building/window/hole.vox"/>
+			</compound>
+			<compound name="ramp_mid" pos="-32.5057 2.9693 -34.4" rot="0.0 0.0 -9.0">
+				<voxbox name="asphalt" pos="0.0 -0.3 -2.5" size="48 3 50" brush="LEVEL/brush/floor/road_asphalt.vox" offset="359.0 0.0 300.0"/>
+				<voxagon name="leaves" pos="6.2 -0.1 -2.8" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" extrude="1">
+					<vertex pos="-4.7 4.4"/>
+					<vertex pos="-4.9 3.7"/>
+					<vertex pos="-4.7 3.4"/>
+					<vertex pos="-3.90003 3.19998"/>
+					<vertex pos="-4.70003 2.69998"/>
+					<vertex pos="-5.90003 1.09998"/>
+					<vertex pos="-6.20003 0.29998"/>
+					<vertex pos="-1.40003 0.29998"/>
+					<vertex pos="-1.5 1.2"/>
+					<vertex pos="-2.8 1.0"/>
+					<vertex pos="-4.0 0.4"/>
+					<vertex pos="-3.5 1.7"/>
+					<vertex pos="-4.50003 2.59998"/>
+					<vertex pos="-3.6 3.2"/>
+					<vertex pos="-4.1 4.8"/>
+					<vertex pos="-3.00003 3.69998"/>
+					<vertex pos="-1.40003 4.29997"/>
+					<vertex pos="-1.40003 5.29997"/>
+					<vertex pos="-6.20003 5.29997"/>
+				</voxagon>
+				<voxbox name="hole" pos="0.0 0.0 -2.5" size="48 4 50" brush="LEVEL/vox/building/window/hole.vox"/>
+			</compound>
+			<compound name="ramp_road_top_a" pos="-33.6 3.1 -34.4">
+				<voxbox name="asphalt" pos="-18.4 -0.3 -2.5" size="180 3 50" brush="LEVEL/brush/floor/road_asphalt.vox" offset="164.0 0.0 300.0"/>
+				<voxbox name="hole" pos="-18.4 0.0 2.5" rot="0.0 90.0 0.0" size="50 4 180" brush="LEVEL/vox/building/window/hole.vox" offset="0.00001 0.0 -85.00001"/>
+				<voxbox name="trim" pos="-18.4 -0.2 -2.8" size="180 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="-84.00001 0.0 0.0"/>
+				<voxbox name="trim" pos="-18.4 -0.2 2.5" rot="0.0 0.0 0.0" size="180 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="-84.00001 0.0 0.0"/>
+				<voxagon name="leaves" pos="-10.5 -0.1 2.4" rot="0.0 90.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" offset="60" extrude="1">
+					<vertex pos="-0.10001 -7.90013"/>
+					<vertex pos="0.9 -6.5"/>
+					<vertex pos="0.99999 -5.50013"/>
+					<vertex pos="1.3 -5.0"/>
+					<vertex pos="1.0 -4.5"/>
+					<vertex pos="0.09999 -3.30014"/>
+					<vertex pos="0.99999 -1.40014"/>
+					<vertex pos="1.1 0.6"/>
+					<vertex pos="2.1 0.6"/>
+					<vertex pos="2.7 -2.9"/>
+					<vertex pos="4.2 -2.0"/>
+					<vertex pos="3.9 -2.9"/>
+					<vertex pos="4.3 -3.90014"/>
+					<vertex pos="3.9 -5.2"/>
+					<vertex pos="3.4 -4.4"/>
+					<vertex pos="3.0 -4.6"/>
+					<vertex pos="2.4 -4.8"/>
+					<vertex pos="2.8 -5.6"/>
+					<vertex pos="3.7 -5.1"/>
+					<vertex pos="4.0 -5.60013"/>
+					<vertex pos="4.1 -7.0"/>
+					<vertex pos="4.9 -7.90013"/>
+					<vertex pos="4.9 10.1"/>
+					<vertex pos="3.9 8.7"/>
+					<vertex pos="3.8 7.19987"/>
+					<vertex pos="4.1 6.79987"/>
+					<vertex pos="4.5 6.89987"/>
+					<vertex pos="4.5 6.19987"/>
+					<vertex pos="4.5 5.79987"/>
+					<vertex pos="4.8 5.19987"/>
+					<vertex pos="4.0 5.0"/>
+					<vertex pos="3.49999 4.49987"/>
+					<vertex pos="2.99999 4.09987"/>
+					<vertex pos="3.09999 2.49986"/>
+					<vertex pos="4.2 2.29986"/>
+					<vertex pos="4.4 1.59986"/>
+					<vertex pos="3.7 1.19986"/>
+					<vertex pos="3.29999 1.59986"/>
+					<vertex pos="2.79998 1.19986"/>
+					<vertex pos="2.99999 0.49986"/>
+					<vertex pos="3.39999 -0.30014"/>
+					<vertex pos="4.1 -0.60014"/>
+					<vertex pos="2.99999 -2.00014"/>
+					<vertex pos="2.6 -1.6"/>
+					<vertex pos="2.0 1.3"/>
+					<vertex pos="1.49999 1.19986"/>
+					<vertex pos="1.09999 1.89986"/>
+					<vertex pos="2.09999 4.99986"/>
+					<vertex pos="1.7 7.4"/>
+					<vertex pos="0.6 7.4"/>
+					<vertex pos="1.0 8.5"/>
+					<vertex pos="-0.1 10.1"/>
+				</voxagon>
+				<voxbox name="drain" pos="-12.0 -0.3 2.5" rot="0.0 90.0 0.0" size="9 5 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01"/>
+			</compound>
+			<compound name="ramp_road_top_b" pos="-61.0 2.8 -34.4">
+				<voxbox name="asphalt" pos="-7.0 0.0 -2.5" size="160 3 50" brush="LEVEL/brush/floor/road_asphalt.vox" offset="4.0 0.0 300.0"/>
+				<voxagon name="leaves" pos="0.9 0.2 8.5" rot="0.0 90.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" offset="60" extrude="1">
+					<vertex pos="6.0 -7.9"/>
+					<vertex pos="7.1 -5.5"/>
+					<vertex pos="6.2 -3.30001"/>
+					<vertex pos="7.1 -1.40001"/>
+					<vertex pos="8.3 0.39999"/>
+					<vertex pos="9.3 -3.50001"/>
+					<vertex pos="10.4 -3.90001"/>
+					<vertex pos="10.1 -5.6"/>
+					<vertex pos="11.0 -7.9"/>
+					<vertex pos="11.0 8.1"/>
+					<vertex pos="10.5 8.0"/>
+					<vertex pos="9.9 7.2"/>
+					<vertex pos="10.2 6.8"/>
+					<vertex pos="10.6 6.9"/>
+					<vertex pos="10.6 6.2"/>
+					<vertex pos="10.6 5.8"/>
+					<vertex pos="10.9 5.2"/>
+					<vertex pos="9.7 5.1"/>
+					<vertex pos="9.6 4.5"/>
+					<vertex pos="9.1 4.1"/>
+					<vertex pos="9.2 2.49999"/>
+					<vertex pos="10.3 2.29999"/>
+					<vertex pos="10.5 1.59999"/>
+					<vertex pos="9.8 1.19999"/>
+					<vertex pos="9.4 1.59999"/>
+					<vertex pos="8.9 1.19999"/>
+					<vertex pos="9.1 0.49999"/>
+					<vertex pos="9.5 -0.30001"/>
+					<vertex pos="10.2 -0.60001"/>
+					<vertex pos="9.1 -2.00001"/>
+					<vertex pos="8.3 0.79999"/>
+					<vertex pos="7.6 1.19999"/>
+					<vertex pos="7.2 1.89999"/>
+					<vertex pos="8.2 4.99999"/>
+					<vertex pos="6.8 7.7"/>
+					<vertex pos="6.0 8.1"/>
+				</voxagon>
+				<voxbox name="hole" pos="-7.0 0.3 2.5" rot="0.0 90.0 0.0" size="50 4 160" brush="LEVEL/vox/building/window/hole.vox" offset="0.0 0.0 -65."/>
+				<voxbox name="trim" pos="-7.0 0.1 -2.8" size="160 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="-64 0.0 0.0"/>
+				<voxbox name="trim" pos="-7.0 0.1 2.5" rot="0.0 0.0 0.0" size="160 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="-64 0.0 0.0"/>
+				<voxbox name="drain" pos="-0.3 0.0 -2.5" rot="0.0 -90.0 0.0" size="9 5 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01"/>
+			</compound>
+			<compound name="parking_pavement" pos="-8.3 1.9 -18.9">
+				<voxagon name="tiles" pos="-3.0 0.1 -2.0" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="medium" extrude="5">
+					<vertex pos="-1.1 -14.3"/>
+					<vertex pos="2.3 -14.3"/>
+					<vertex pos="4.8 -11.9"/>
+					<vertex pos="4.8 1.5"/>
+					<vertex pos="3.0 1.5"/>
+					<vertex pos="3.0 5.8"/>
+					<vertex pos="4.8 5.8"/>
+					<vertex pos="4.8 8.6"/>
+					<vertex pos="-1.1 8.6"/>
+				</voxagon>
+				<voxbox name="trim" pos="8.9 0.0 3.1" rot="0.0 180.0 0.0" size="35 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="0.0 0.0 0.0"/>
+				<voxbox name="trim" pos="11.6 0.0 0.4" rot="0.0 -90.0 0.0" size="27 7 27" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_45degrees_with_hole" offset="0.0 0.0 0.0"/>
+				<voxbox name="trim" pos="11.6 0.0 -3.1" rot="0.0 -90.0 0.0" size="35 8 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="99.00001 0.0 -0.00001"/>
+				<voxagon name="leaves" pos="-11.6 0.1 2.8" rot="0.0 90.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_light" offset="90 0 0" extrude="1">
+					<vertex pos="0.0 7.1"/>
+					<vertex pos="1.8 7.1"/>
+					<vertex pos="1.8 2.8"/>
+					<vertex pos="0.0 2.8"/>
+					<vertex pos="0.0 0.3"/>
+					<vertex pos="1.0 0.3"/>
+					<vertex pos="1.9 0.3"/>
+					<vertex pos="2.0 1.2"/>
+					<vertex pos="5.6 1.2"/>
+					<vertex pos="5.6 2.0"/>
+					<vertex pos="4.7 1.5"/>
+					<vertex pos="3.1 1.9"/>
+					<vertex pos="2.5 1.6"/>
+					<vertex pos="2.4 2.0"/>
+					<vertex pos="2.7 2.4"/>
+					<vertex pos="2.4 2.9"/>
+					<vertex pos="3.2 3.5"/>
+					<vertex pos="3.0 4.5"/>
+					<vertex pos="2.8 6.1"/>
+					<vertex pos="3.4 7.8"/>
+					<vertex pos="2.3 9.2"/>
+					<vertex pos="1.0 9.6"/>
+					<vertex pos="2.1 11.3"/>
+					<vertex pos="2.2 12.6"/>
+					<vertex pos="1.7 15.5"/>
+					<vertex pos="1.8 17.1"/>
+					<vertex pos="0.9 18.5"/>
+					<vertex pos="1.5 20.9"/>
+					<vertex pos="3.0 22.2"/>
+					<vertex pos="5.9 22.9"/>
+					<vertex pos="2.5 22.9"/>
+					<vertex pos="0.0 20.4"/>
+					<vertex pos="0.0 8.5"/>
+				</voxagon>
+				<voxbox name="trim" pos="-11.3 0.1 -3.1" rot="0.0 -90.0 0.0" size="19 5 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="60.0 1.0 0.0"/>
+				<voxbox name="trim" pos="-11.4 0.0 -0.5" rot="0.0 -90.0 0.0" size="33 5 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="86.0 1.0 -0.0"/>
+				<voxbox name="trim" pos="-9.6 0.1 -2.8" rot="0.0 180.0 0.0" size="17 5 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="-17.0 1.0 0.0"/>
+			</compound>
+			<compound name="straight" pos="10.5 2.0 -34.4" rot="0.0 0.0 0.0">
+				<voxagon name="asphalt" pos="9.5 0.0 12.9" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_padded.vox" object="mvm_road_a" offset="60" extrude="5">
+					<vertex pos="-16.70007 -15.40016"/>
+					<vertex pos="-5.7 -15.4"/>
+					<vertex pos="-5.7 -10.4"/>
+					<vertex pos="-16.70007 -10.40019"/>
+				</voxagon>
+				<voxagon name="asphalt" pos="-10.3 0.0 3.8" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="1.0 1.0 1.0">
+					<vertex pos="3.09998 -2.2"/>
+					<vertex pos="3.5 -2.4"/>
+					<vertex pos="3.09998 -2.4"/>
+					<vertex pos="3.09998 -4.9"/>
+					<vertex pos="3.29998 -5.0"/>
+					<vertex pos="3.09998 -5.3"/>
+					<vertex pos="3.09998 -6.3"/>
+					<vertex pos="4.2 -6.3"/>
+					<vertex pos="4.2 -5.4"/>
+					<vertex pos="4.0 -5.4"/>
+					<vertex pos="4.2 -5.2"/>
+					<vertex pos="4.2 -4.1"/>
+					<vertex pos="3.8 -4.1"/>
+					<vertex pos="4.2 -3.9"/>
+					<vertex pos="4.2 -2.2"/>
+					<vertex pos="4.1 -2.1"/>
+					<vertex pos="4.2 -1.9"/>
+					<vertex pos="4.2 -1.3"/>
+					<vertex pos="3.09998 -1.3"/>
+				</voxagon>
+				<voxbox name="straight" pos="-2.5 0.0 -2.5" rot="0.0 90.0 0.0" size="9 5 21" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="0.0 0.0 0.0"/>
+				<voxbox name="straight" pos="-2.5 0.0 -3.5" rot="0.0 90.0 0.0" size="1 2 21" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="14.0 0.0 0.0"/>
+				<voxbox name="straight" pos="-2.5 0.0 -3.4" rot="0.0 90.0 0.0" size="1 5 21" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="13.0 0.0 0.0"/>
+				<voxbox name="straight" pos="-0.4 0.0 -2.5" rot="0.0 90.0 0.0" size="15 5 42" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="0.0 0.0 21.0"/>
+				<voxbox name="straight" pos="3.8 0.0 2.5" rot="0.0 -90.0 0.0" size="15 5 63" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="0.0 0.0 1.0"/>
+				<voxbox name="trim" pos="-2.5 0.0 2.8" rot="0.0 -180.0 0.0" size="47 2 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge" offset="0.0 0.0 0.0"/>
+				<voxbox name="trim" pos="-7.2 0.0 -2.8" rot="0.0 0.0 0.0" size="47 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="295.0 1.0 0.0"/>
+				<voxbox name="drain" pos="-0.8 -0.2 -2.5" rot="0.0 -90.0 0.0" size="9 5 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01"/>
+				<voxbox name="drain" pos="-1.7 -0.2 2.5" rot="0.0 90.0 0.0" size="9 5 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01"/>
+				<voxagon name="leaves" pos="-10.5 0.0 -0.8" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" offset="60" extrude="1">
+					<vertex pos="4.10002 2.4"/>
+					<vertex pos="4.80002 2.5"/>
+					<vertex pos="5.10012 2.90003"/>
+					<vertex pos="6.10012 2.30003"/>
+					<vertex pos="6.60002 1.6"/>
+					<vertex pos="7.10012 0.50003"/>
+					<vertex pos="7.20012 -0.39997"/>
+					<vertex pos="6.60012 -0.89997"/>
+					<vertex pos="5.90012 -0.89997"/>
+					<vertex pos="5.30012 -1.39997"/>
+					<vertex pos="5.10012 -0.89997"/>
+					<vertex pos="4.70012 -0.79997"/>
+					<vertex pos="4.40012 -0.49997"/>
+					<vertex pos="4.80012 -0.09997"/>
+					<vertex pos="4.40012 0.20003"/>
+					<vertex pos="4.80012 0.70003"/>
+					<vertex pos="5.00002 1.2"/>
+					<vertex pos="4.80002 1.7"/>
+					<vertex pos="4.10012 1.80003"/>
+					<vertex pos="3.40002 2.7"/>
+					<vertex pos="3.6 1.6"/>
+					<vertex pos="4.0 1.5"/>
+					<vertex pos="4.00012 0.90003"/>
+					<vertex pos="3.80012 0.40003"/>
+					<vertex pos="4.10012 0.10003"/>
+					<vertex pos="3.80002 0.0"/>
+					<vertex pos="3.80012 -0.39997"/>
+					<vertex pos="3.30002 -0.2"/>
+					<vertex pos="3.30002 -0.8"/>
+					<vertex pos="3.70002 -1.1"/>
+					<vertex pos="4.20012 -1.29997"/>
+					<vertex pos="3.30005 -1.70013"/>
+					<vertex pos="14.30009 -1.69997"/>
+					<vertex pos="13.70008 -1.29997"/>
+					<vertex pos="13.4001 -1.19997"/>
+					<vertex pos="13.2001 -0.89997"/>
+					<vertex pos="12.60012 -0.99997"/>
+					<vertex pos="12.10012 -0.59997"/>
+					<vertex pos="11.60012 -0.39997"/>
+					<vertex pos="11.30012 -0.79997"/>
+					<vertex pos="11.00012 -0.79997"/>
+					<vertex pos="10.20012 -0.09997"/>
+					<vertex pos="9.90012 0.00003"/>
+					<vertex pos="9.50012 -0.09997"/>
+					<vertex pos="9.70012 0.60003"/>
+					<vertex pos="10.80012 1.00003"/>
+					<vertex pos="10.90012 1.40003"/>
+					<vertex pos="10.50012 1.60003"/>
+					<vertex pos="10.20012 1.50003"/>
+					<vertex pos="10.50012 1.10003"/>
+					<vertex pos="10.10012 0.90003"/>
+					<vertex pos="8.90012 0.10003"/>
+					<vertex pos="8.40012 -0.09997"/>
+					<vertex pos="8.10013 -0.29997"/>
+					<vertex pos="7.60012 -0.99997"/>
+					<vertex pos="7.40012 -0.09997"/>
+					<vertex pos="6.40002 2.1"/>
+					<vertex pos="6.70002 2.0"/>
+					<vertex pos="7.00002 2.2"/>
+					<vertex pos="7.30012 2.50003"/>
+					<vertex pos="7.90012 2.30003"/>
+					<vertex pos="8.70012 2.00003"/>
+					<vertex pos="9.00012 2.10003"/>
+					<vertex pos="9.30012 2.40003"/>
+					<vertex pos="9.2 2.8"/>
+					<vertex pos="9.4 2.8"/>
+					<vertex pos="9.6 2.6"/>
+					<vertex pos="9.7 3.2"/>
+					<vertex pos="10.0 3.1"/>
+					<vertex pos="10.2 2.9"/>
+					<vertex pos="10.40012 2.80003"/>
+					<vertex pos="10.60012 2.50003"/>
+					<vertex pos="12.00012 2.10003"/>
+					<vertex pos="12.50012 2.70003"/>
+					<vertex pos="13.10012 2.40003"/>
+					<vertex pos="14.10008 3.00003"/>
+					<vertex pos="14.30009 2.90003"/>
+					<vertex pos="14.30009 3.30003"/>
+					<vertex pos="3.30005 3.29984"/>
+				</voxagon>
+				<voxagon name="leaves" pos="3.9 0.1 -1.5" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_yellow" extrude="1">
+					<vertex pos="-0.1 5.4"/>
+					<vertex pos="-1.0 5.5"/>
+					<vertex pos="-4.6 5.5"/>
+					<vertex pos="-6.3 5.5"/>
+					<vertex pos="-6.3 4.0"/>
+					<vertex pos="-3.7 4.5"/>
+					<vertex pos="-3.3 4.8"/>
+					<vertex pos="-2.2 4.3"/>
+					<vertex pos="-1.5 4.6"/>
+					<vertex pos="-0.8 4.5"/>
+					<vertex pos="-0.1 5.2"/>
+				</voxagon>
+				<voxagon name="leaves" pos="3.9 0.1 -8.1" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_yellow" extrude="1">
+					<vertex pos="-0.1 4.5"/>
+					<vertex pos="-0.9 5.1"/>
+					<vertex pos="-1.4 5.0"/>
+					<vertex pos="-1.8 5.3"/>
+					<vertex pos="-2.2 5.4"/>
+					<vertex pos="-2.7 4.7"/>
+					<vertex pos="-4.6 5.5"/>
+					<vertex pos="-6.3 5.5"/>
+					<vertex pos="-6.3 4.8"/>
+					<vertex pos="-4.3 4.8"/>
+					<vertex pos="-4.2 4.6"/>
+					<vertex pos="-4.2 4.1"/>
+					<vertex pos="-2.4 4.1"/>
+					<vertex pos="-1.6 4.1"/>
+					<vertex pos="-0.9 4.2"/>
+					<vertex pos="-0.1 4.2"/>
+				</voxagon>
+			</compound>
+			<compound name="t_junction" pos="21.6 2.0 -31.1">
+				<voxbox name="straight" pos="-7.3 0.0 -5.8" rot="0.0 90.0 0.0" size="15 5 27" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="0.0 0.0 63.0"/>
+				<voxbox name="corner_diagonal" pos="-3.2 0.0 -7.3" rot="0.0 -90.0 0.0" size="16 5 14" brush="LEVEL/brush/floor/road.vox" object="sidewalk_corner_diagonal_wide" mirrory="true"/>
+				<voxagon name="diagonal" pos="-6.4 0.0 -8.9" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road.vox" object="sidewalk_diagonal_wide_broken" extrude="5">
+					<vertex pos="3.3 2.2"/>
+					<vertex pos="5.6 4.5"/>
+					<vertex pos="4.5 5.6"/>
+					<vertex pos="2.2 3.3"/>
+				</voxagon>
+				<voxbox name="corner_diagonal_90" pos="-1.9 0.0 -4.4" rot="0.0 0.0 0.0" size="21 5 17" brush="LEVEL/brush/floor/road.vox" object="sidewalk_corner_diagonal_wide_90"/>
+				<voxagon name="sidewalk_diagonal" pos="4.7 0.0 -8.9" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/road.vox" object="sidewalk_diagonal_wide_clean" extrude="5">
+					<vertex pos="1.6 0.5"/>
+					<vertex pos="5.6 4.5"/>
+					<vertex pos="4.5 5.6"/>
+					<vertex pos="1.6 2.7"/>
+				</voxagon>
+				<voxagon name="sidewalk_diagonal" pos="9.2 0.0 -4.4" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/road.vox" object="sidewalk_diagonal_wide_clean" extrude="5">
+					<vertex pos="2.8 1.7"/>
+					<vertex pos="5.6 4.5"/>
+					<vertex pos="4.5 5.6"/>
+					<vertex pos="0.7 1.7"/>
+				</voxagon>
+				<voxbox name="corner_diagonal_90" pos="4.7 0.0 0.1" rot="0.0 -90.0 0.0" size="21 5 17" brush="LEVEL/brush/floor/road.vox" object="sidewalk_corner_diagonal_wide_90"/>
+				<voxagon name="diagonal" pos="1.2 0.0 -1.3" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road.vox" object="sidewalk_diagonal_wide_clean" extrude="5">
+					<vertex pos="2.5 3.4"/>
+					<vertex pos="3.5 2.5"/>
+					<vertex pos="3.6 2.5"/>
+					<vertex pos="5.5 4.4"/>
+					<vertex pos="5.4 4.6"/>
+					<vertex pos="4.6 5.4"/>
+					<vertex pos="4.4 5.5"/>
+					<vertex pos="2.5 3.6"/>
+				</voxagon>
+				<voxbox name="corner_diagonal" pos="7.3 0.0 4.6" rot="0.0 180.0 0.0" size="16 5 14" brush="LEVEL/brush/floor/road.vox" object="sidewalk_corner_diagonal_wide"/>
+				<voxbox name="straight" pos="5.8 0.0 4.6" rot="0.0 0.0 0.0" size="15 5 27" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="0.0 0.0 0.0" mirrory="true"/>
+				<voxbox name="corner_diagonal" pos="0.8 0.0 7.3" rot="0.0 180.0 0.0" size="16 5 14" brush="LEVEL/brush/floor/road.vox" object="sidewalk_corner_diagonal_wide"/>
+				<voxagon name="diagonal" pos="-4.8 0.0 1.9" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road.vox" object="sidewalk_diagonal_wide_broken" extrude="5">
+					<vertex pos="3.5 2.4"/>
+					<vertex pos="5.0 3.9"/>
+					<vertex pos="3.9 5.1"/>
+					<vertex pos="2.3 3.5"/>
+				</voxagon>
+				<voxbox name="diagonal" pos="-1.4 0.0 -0.2" rot="0.0 -90.0 0.0" size="55 5 55" brush="LEVEL/brush/floor/road.vox" object="sidewalk_diagonal_wide" offset="0.0 0.0 0.0" mirrory="true"/>
+				<voxbox name="corner_diagonal" pos="-5.9 0.0 -0.8" rot="0.0 -90.0 0.0" size="16 5 14" brush="LEVEL/brush/floor/road.vox" object="sidewalk_corner_diagonal_wide" mirrory="true"/>
+				<voxagon name="asphalt" pos="-1.6 0.0 9.6" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_padded.vox" object="mvm_road_a" offset="60" extrude="5">
+					<vertex pos="-5.7 -15.4"/>
+					<vertex pos="-2.9 -15.4"/>
+					<vertex pos="-2.6 -15.3"/>
+					<vertex pos="-1.2 -13.8"/>
+					<vertex pos="0.2 -12.5"/>
+					<vertex pos="0.6 -12.3"/>
+					<vertex pos="0.8 -12.3"/>
+					<vertex pos="1.1 -12.4"/>
+					<vertex pos="1.3 -12.5"/>
+					<vertex pos="1.5 -12.6"/>
+					<vertex pos="5.7 -16.9"/>
+					<vertex pos="9.1 -16.9"/>
+					<vertex pos="9.1 -13.3"/>
+					<vertex pos="4.9 -9.2"/>
+					<vertex pos="4.8 -9.0"/>
+					<vertex pos="4.6 -8.6"/>
+					<vertex pos="4.6 -8.3"/>
+					<vertex pos="4.7 -8.1"/>
+					<vertex pos="4.8 -7.9"/>
+					<vertex pos="4.9 -7.7"/>
+					<vertex pos="5.1 -7.6"/>
+					<vertex pos="7.3 -5.3"/>
+					<vertex pos="7.4 -5.1"/>
+					<vertex pos="7.4 -2.3"/>
+					<vertex pos="2.4 -2.3"/>
+					<vertex pos="2.4 -2.7"/>
+					<vertex pos="2.2 -3.4"/>
+					<vertex pos="-4.5 -10.0"/>
+					<vertex pos="-4.5 -10.1"/>
+					<vertex pos="-4.9 -10.3"/>
+					<vertex pos="-5.2 -10.4"/>
+					<vertex pos="-5.7 -10.4"/>
+				</voxagon>
+				<group name="crossing_lines" pos="2.2 0.0 -1.0">
+					<voxagon name="asphalt_line_white" pos="1.2 0.0 1.3" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="1.0 1.0 1.0">
+						<vertex pos="-1.0 -1.2"/>
+						<vertex pos="-1.0 -1.4"/>
+						<vertex pos="0.2 -2.5"/>
+						<vertex pos="0.4 -2.4"/>
+						<vertex pos="-0.9 -1.2"/>
+					</voxagon>
+					<voxagon name="asphalt_line_white" pos="1.2 0.0 1.3" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="1.0 1.0 1.0">
+						<vertex pos="-0.7 -0.90002"/>
+						<vertex pos="-0.7 -1.10002"/>
+						<vertex pos="0.5 -2.20002"/>
+						<vertex pos="0.7 -2.10002"/>
+						<vertex pos="-0.6 -0.90002"/>
+					</voxagon>
+					<voxagon name="asphalt_line_white" pos="1.2 0.0 1.3" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="1.0 1.0 1.0">
+						<vertex pos="-1.6 -1.8"/>
+						<vertex pos="-1.6 -2.0"/>
+						<vertex pos="-0.4 -3.1"/>
+						<vertex pos="-0.2 -3.0"/>
+						<vertex pos="-1.5 -1.8"/>
+					</voxagon>
+					<voxagon name="asphalt_line_white" pos="1.2 0.0 1.3" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="1.0 1.0 1.0">
+						<vertex pos="-1.3 -1.5"/>
+						<vertex pos="-1.3 -1.7"/>
+						<vertex pos="-0.1 -2.8"/>
+						<vertex pos="0.1 -2.7"/>
+						<vertex pos="-1.2 -1.5"/>
+					</voxagon>
+					<voxagon name="asphalt_line_white" pos="1.2 0.0 1.3" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="1.0 1.0 1.0">
+						<vertex pos="-2.2 -2.4"/>
+						<vertex pos="-2.2 -2.6"/>
+						<vertex pos="-1.0 -3.7"/>
+						<vertex pos="-0.8 -3.6"/>
+						<vertex pos="-2.1 -2.4"/>
+					</voxagon>
+					<voxagon name="asphalt_line_white" pos="1.2 0.0 1.3" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="1.0 1.0 1.0">
+						<vertex pos="-2.8 -3.0"/>
+						<vertex pos="-2.8 -3.2"/>
+						<vertex pos="-1.6 -4.3"/>
+						<vertex pos="-1.4 -4.2"/>
+						<vertex pos="-2.7 -3.0"/>
+					</voxagon>
+					<voxagon name="asphalt_line_white" pos="1.2 0.0 1.3" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="1.0 1.0 1.0">
+						<vertex pos="-3.1 -3.3"/>
+						<vertex pos="-3.1 -3.5"/>
+						<vertex pos="-1.9 -4.6"/>
+						<vertex pos="-1.7 -4.5"/>
+						<vertex pos="-3.0 -3.3"/>
+					</voxagon>
+					<voxagon name="asphalt_line_white" pos="1.2 0.0 1.3" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="1.0 1.0 1.0">
+						<vertex pos="-2.5 -2.7"/>
+						<vertex pos="-2.5 -2.9"/>
+						<vertex pos="-1.3 -4.0"/>
+						<vertex pos="-1.1 -3.9"/>
+						<vertex pos="-2.4 -2.7"/>
+					</voxagon>
+					<voxagon name="asphalt_line_white" pos="1.2 0.0 1.3" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="1.0 1.0 1.0">
+						<vertex pos="-1.9 -2.10002"/>
+						<vertex pos="-1.9 -2.30002"/>
+						<vertex pos="-0.7 -3.40002"/>
+						<vertex pos="-0.5 -3.30002"/>
+						<vertex pos="-1.8 -2.10002"/>
+					</voxagon>
+					<voxagon name="asphalt_line_white" pos="1.2 0.0 1.3" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="1.0 1.0 1.0">
+						<vertex pos="-0.4 -0.6"/>
+						<vertex pos="-0.4 -0.8"/>
+						<vertex pos="0.8 -1.9"/>
+						<vertex pos="1.0 -1.8"/>
+						<vertex pos="-0.3 -0.6"/>
+					</voxagon>
+					<voxagon name="asphalt_line_white" pos="1.2 0.0 1.3" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="1.0 1.0 1.0">
+						<vertex pos="-0.1 -0.30002"/>
+						<vertex pos="-0.1 -0.50002"/>
+						<vertex pos="1.1 -1.60002"/>
+						<vertex pos="1.3 -1.50002"/>
+						<vertex pos="-0.0 -0.30002"/>
+					</voxagon>
+				</group>
+				<voxagon name="leaves" pos="-4.2 0.1 -4.8" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_yellow" extrude="1">
+					<vertex pos="0.20012 8.40001"/>
+					<vertex pos="-2.79988 5.40001"/>
+					<vertex pos="-3.09988 5.40001"/>
+					<vertex pos="-3.09988 4.10001"/>
+					<vertex pos="-2.69988 4.10001"/>
+					<vertex pos="-1.99988 4.30001"/>
+					<vertex pos="2.30012 8.7"/>
+					<vertex pos="2.50012 9.0"/>
+					<vertex pos="3.00012 9.3"/>
+					<vertex pos="3.50004 9.9"/>
+					<vertex pos="4.50012 10.8"/>
+					<vertex pos="4.80012 11.3"/>
+					<vertex pos="4.80004 11.9"/>
+					<vertex pos="4.30012 12.2"/>
+					<vertex pos="3.60012 12.2"/>
+					<vertex pos="3.50012 11.8"/>
+					<vertex pos="2.5 10.7"/>
+					<vertex pos="2.0 10.2"/>
+					<vertex pos="1.90012 10.0"/>
+				</voxagon>
+				<voxagon name="leaves" pos="14.5 0.0 6.8" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" offset="60" extrude="1">
+					<vertex pos="-21.8 -8.0"/>
+					<vertex pos="-20.7 -8.5"/>
+					<vertex pos="-19.0 -8.1"/>
+					<vertex pos="-19.1 -6.6"/>
+					<vertex pos="-17.8 -6.5"/>
+					<vertex pos="-16.4 -5.4"/>
+					<vertex pos="-16.1 -6.0"/>
+					<vertex pos="-15.5 -7.6"/>
+					<vertex pos="-15.6 -8.2"/>
+					<vertex pos="-16.3 -8.9"/>
+					<vertex pos="-17.5 -9.2"/>
+					<vertex pos="-18.6 -9.5"/>
+					<vertex pos="-18.9 -10.5"/>
+					<vertex pos="-18.6 -11.0"/>
+					<vertex pos="-19.1 -11.2"/>
+					<vertex pos="-19.5 -11.1"/>
+					<vertex pos="-19.3 -11.6"/>
+					<vertex pos="-19.5 -11.9"/>
+					<vertex pos="-20.4 -12.1"/>
+					<vertex pos="-20.7 -11.9"/>
+					<vertex pos="-21.8 -12.2"/>
+					<vertex pos="-21.80002 -12.60005"/>
+					<vertex pos="-19.00003 -12.60005"/>
+					<vertex pos="-18.70003 -12.50005"/>
+					<vertex pos="-17.30004 -11.00005"/>
+					<vertex pos="-15.90005 -9.70005"/>
+					<vertex pos="-15.50005 -9.50005"/>
+					<vertex pos="-15.30005 -9.50005"/>
+					<vertex pos="-15.00005 -9.60005"/>
+					<vertex pos="-14.80005 -9.70005"/>
+					<vertex pos="-14.60006 -9.80005"/>
+					<vertex pos="-10.40005 -14.10002"/>
+					<vertex pos="-11.1 -13.0"/>
+					<vertex pos="-11.6 -12.4"/>
+					<vertex pos="-11.6 -12.0"/>
+					<vertex pos="-12.4 -11.1"/>
+					<vertex pos="-13.1 -10.0"/>
+					<vertex pos="-13.4 -9.0"/>
+					<vertex pos="-13.4 -8.1"/>
+					<vertex pos="-13.3 -7.5"/>
+					<vertex pos="-12.9 -7.3"/>
+					<vertex pos="-12.2 -7.4"/>
+					<vertex pos="-11.7 -7.5"/>
+					<vertex pos="-11.4 -7.3"/>
+					<vertex pos="-11.0 -7.3"/>
+					<vertex pos="-10.8 -7.6"/>
+					<vertex pos="-10.7 -8.3"/>
+					<vertex pos="-10.2 -9.1"/>
+					<vertex pos="-10.5 -9.9"/>
+					<vertex pos="-10.2 -10.6"/>
+					<vertex pos="-9.4 -10.8"/>
+					<vertex pos="-9.6 -9.4"/>
+					<vertex pos="-8.6 -9.9"/>
+					<vertex pos="-7.20005 -10.30005"/>
+					<vertex pos="-11.20006 -6.40001"/>
+					<vertex pos="-11.30005 -6.20001"/>
+					<vertex pos="-11.50006 -5.80001"/>
+					<vertex pos="-11.50006 -5.50001"/>
+					<vertex pos="-11.40005 -5.30001"/>
+					<vertex pos="-11.30005 -5.10001"/>
+					<vertex pos="-11.20006 -4.90001"/>
+					<vertex pos="-11.00006 -4.80001"/>
+					<vertex pos="-8.80005 -2.50001"/>
+					<vertex pos="-8.70005 -2.30001"/>
+					<vertex pos="-8.70005 0.49999"/>
+					<vertex pos="-9.1 0.5"/>
+					<vertex pos="-9.5 -0.6"/>
+					<vertex pos="-9.4 -1.2"/>
+					<vertex pos="-10.0 -1.6"/>
+					<vertex pos="-10.1 -2.4"/>
+					<vertex pos="-10.3 -2.8"/>
+					<vertex pos="-10.7 -3.1"/>
+					<vertex pos="-10.8 -3.8"/>
+					<vertex pos="-11.5 -4.1"/>
+					<vertex pos="-11.8 -4.6"/>
+					<vertex pos="-12.1 -4.6"/>
+					<vertex pos="-12.3 -5.3"/>
+					<vertex pos="-12.6 -6.2"/>
+					<vertex pos="-13.1 -6.7"/>
+					<vertex pos="-14.1 -7.2"/>
+					<vertex pos="-14.7 -7.3"/>
+					<vertex pos="-15.2 -7.1"/>
+					<vertex pos="-15.5 -7.2"/>
+					<vertex pos="-16.2 -5.7"/>
+					<vertex pos="-16.1 -5.1"/>
+					<vertex pos="-16.2 -4.5"/>
+					<vertex pos="-15.1 -3.8"/>
+					<vertex pos="-15.8 -3.5"/>
+					<vertex pos="-15.3 -2.8"/>
+					<vertex pos="-14.2 -2.7"/>
+					<vertex pos="-13.1 -2.7"/>
+					<vertex pos="-13.8 -1.9"/>
+					<vertex pos="-13.2 -1.7"/>
+					<vertex pos="-12.9 -0.9"/>
+					<vertex pos="-12.5 -0.8"/>
+					<vertex pos="-12.2 -0.4"/>
+					<vertex pos="-11.9 0.0"/>
+					<vertex pos="-12.0 0.5"/>
+					<vertex pos="-13.70005 0.49999"/>
+					<vertex pos="-13.70005 0.09999"/>
+					<vertex pos="-13.90005 -0.60001"/>
+					<vertex pos="-20.60003 -7.20001"/>
+					<vertex pos="-20.60003 -7.30001"/>
+					<vertex pos="-21.00002 -7.50001"/>
+					<vertex pos="-21.30002 -7.60001"/>
+					<vertex pos="-21.80002 -7.60001"/>
+				</voxagon>
+				<voxagon name="leaves" pos="9.2 0.1 -4.4" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_yellow" extrude="1">
+					<vertex pos="1.7 2.5"/>
+					<vertex pos="2.0 2.4"/>
+					<vertex pos="2.1 2.8"/>
+					<vertex pos="2.7 2.7"/>
+					<vertex pos="2.7 2.2"/>
+					<vertex pos="3.6 2.7"/>
+					<vertex pos="4.8 3.9"/>
+					<vertex pos="5.6 4.5"/>
+					<vertex pos="8.0 2.3"/>
+					<vertex pos="8.5 2.0"/>
+					<vertex pos="11.8 2.0"/>
+					<vertex pos="9.8 2.4"/>
+					<vertex pos="9.3 2.8"/>
+					<vertex pos="8.6 3.0"/>
+					<vertex pos="8.5 3.3"/>
+					<vertex pos="8.1 3.5"/>
+					<vertex pos="7.7 3.6"/>
+					<vertex pos="7.7 3.9"/>
+					<vertex pos="8.0 4.1"/>
+					<vertex pos="7.3 4.7"/>
+					<vertex pos="6.7 5.3"/>
+					<vertex pos="6.3 5.3"/>
+					<vertex pos="6.4 5.7"/>
+					<vertex pos="5.8 6.1"/>
+					<vertex pos="5.3 6.1"/>
+					<vertex pos="4.5 5.6"/>
+					<vertex pos="4.1 4.9"/>
+					<vertex pos="0.9 1.9"/>
+				</voxagon>
+				<voxbox name="manhole" pos="5.8 0.0 5.1" rot="0.0 0.0 0.0" size="15 5 13" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_manhole" offset="0.0 0.0 0.0" mirrory="true"/>
+			</compound>
+			<compound name="tunnel_entrance_01" pos="26.3 2.0 -40.7">
+				<voxagon name="sidewalk_diagonal" pos="2.5 0.0 -1.8" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/road.vox" object="sidewalk_diagonal_wide_clean" extrude="5">
+					<vertex pos="1.1 0.1"/>
+					<vertex pos="4.1 3.0"/>
+					<vertex pos="4.1 5.2"/>
+					<vertex pos="0.1 1.2"/>
+				</voxagon>
+				<voxagon name="sidewalk_diagonal" pos="-9.6 0.0 -4.1" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/concrete_smooth_grainy.vox" object="concrete_256x256x1" extrude="2">
+					<vertex pos="1.8 -10.0"/>
+					<vertex pos="1.80001 -12.00018"/>
+					<vertex pos="1.90001 -11.60018"/>
+					<vertex pos="2.00001 -11.40018"/>
+					<vertex pos="2.40001 -10.90018"/>
+					<vertex pos="6.1 -7.2"/>
+					<vertex pos="4.7 -7.2"/>
+				</voxagon>
+				<voxbox name="corner_diagonal" pos="2.8 0.0 -2.3" rot="0.0 -90.0 0.0" size="16 5 14" brush="LEVEL/brush/floor/road.vox" object="sidewalk_corner_diagonal_wide"/>
+				<voxagon name="asphalt" pos="-6.3 0.0 19.2" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_padded.vox" object="mvm_road_a" offset="60" extrude="5">
+					<vertex pos="5.7 -16.9"/>
+					<vertex pos="8.6 -19.7"/>
+					<vertex pos="8.7 -19.8"/>
+					<vertex pos="8.7 -19.9"/>
+					<vertex pos="8.9 -19.9"/>
+					<vertex pos="8.9 -20.0"/>
+					<vertex pos="9.1 -20.0"/>
+					<vertex pos="9.1 -16.9"/>
+				</voxagon>
+				<voxagon name="leaves" pos="-0.3 0.1 -9.8" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" extrude="1">
+					<vertex pos="7.49999 -0.70001"/>
+					<vertex pos="7.5 -2.70019"/>
+					<vertex pos="7.6 -2.30019"/>
+					<vertex pos="7.7 -2.10019"/>
+					<vertex pos="8.1 -1.60019"/>
+					<vertex pos="8.7 -0.4"/>
+					<vertex pos="9.3 -0.2"/>
+					<vertex pos="11.79999 2.09999"/>
+					<vertex pos="10.39999 2.09999"/>
+				</voxagon>
+				<voxagon name="leaves" pos="6.7 0.0 -2.1" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" offset="60" extrude="1">
+					<vertex pos="-6.0 4.2"/>
+					<vertex pos="-7.3 4.39998"/>
+					<vertex pos="-4.39999 1.6"/>
+					<vertex pos="-4.3 1.5"/>
+					<vertex pos="-4.3 1.4"/>
+					<vertex pos="-4.09999 1.4"/>
+					<vertex pos="-4.09999 1.3"/>
+					<vertex pos="-3.89999 1.3"/>
+					<vertex pos="-3.9 1.8"/>
+					<vertex pos="-4.0 3.0"/>
+					<vertex pos="-4.8 3.8"/>
+				</voxagon>
+				<voxagon name="leaves" pos="2.5 0.1 -6.0" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_yellow" extrude="1">
+					<vertex pos="5.3 0.1"/>
+					<vertex pos="6.1 1.2"/>
+					<vertex pos="5.7 1.3"/>
+					<vertex pos="5.6 1.7"/>
+					<vertex pos="5.9 1.8"/>
+					<vertex pos="6.1 2.3"/>
+					<vertex pos="6.3 2.6"/>
+					<vertex pos="7.1 3.1"/>
+					<vertex pos="7.4 4.0"/>
+					<vertex pos="7.8 4.1"/>
+					<vertex pos="8.3 5.2"/>
+					<vertex pos="7.8 4.4"/>
+					<vertex pos="7.3 4.1"/>
+					<vertex pos="5.5 2.1"/>
+					<vertex pos="4.0 0.8"/>
+					<vertex pos="3.7 -0.3"/>
+				</voxagon>
+				<voxagon name="leaves" pos="-3.9 0.2 -21.9" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_03.vox" object="autumnal_leaves_orange" extrude="1">
+					<vertex pos="22.4 -1.6"/>
+					<vertex pos="19.7 -4.2"/>
+					<vertex pos="19.6 -4.4"/>
+					<vertex pos="19.6 -5.4"/>
+					<vertex pos="19.7 -5.0"/>
+					<vertex pos="19.8 -5.0"/>
+					<vertex pos="19.7 -4.5"/>
+					<vertex pos="19.9 -4.9"/>
+					<vertex pos="20.20057 -5.20021"/>
+					<vertex pos="20.80057 -4.00002"/>
+					<vertex pos="20.6 -4.1"/>
+					<vertex pos="20.3 -4.0"/>
+					<vertex pos="20.5 -3.9"/>
+					<vertex pos="20.6 -3.8"/>
+					<vertex pos="20.7 -3.5"/>
+					<vertex pos="20.9 -3.3"/>
+					<vertex pos="20.8 -3.7"/>
+					<vertex pos="21.0 -3.6"/>
+					<vertex pos="21.1 -4.0"/>
+					<vertex pos="21.40057 -3.80002"/>
+					<vertex pos="21.4 -3.6"/>
+					<vertex pos="21.4 -3.4"/>
+					<vertex pos="21.6 -3.2"/>
+					<vertex pos="21.9 -2.4"/>
+					<vertex pos="22.3 -2.0"/>
+					<vertex pos="22.5 -1.6"/>
+					<vertex pos="22.8 -1.6"/>
+					<vertex pos="22.4 -1.5"/>
+				</voxagon>
+			</compound>
+			<compound name="tunnel_entrance_02" pos="30.3 2.0 -37.1">
+				<voxagon pos="-2.1 0.0 -4.4" rot="0.0 90.0 0.0" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="0 0 4" extrude="5">
+					<vertex pos="0.0 0.9"/>
+					<vertex pos="1.5 0.9"/>
+					<vertex pos="1.5 3.4"/>
+					<vertex pos="0.0 3.4"/>
+				</voxagon>
+				<voxagon name="sidewalk_diagonal" pos="3.0 0.0 -0.9" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/road.vox" object="sidewalk_diagonal_wide_clean" extrude="5">
+					<vertex pos="3.1 2.1"/>
+					<vertex pos="3.3 2.2"/>
+					<vertex pos="5.3 4.2"/>
+					<vertex pos="3.1 4.2"/>
+					<vertex pos="2.1 3.2"/>
+				</voxagon>
+				<voxbox name="corner_diagonal" pos="1.3 0.0 0.6" rot="0.0 -90.0 0.0" size="16 5 14" brush="LEVEL/brush/floor/road.vox" object="sidewalk_corner_diagonal_wide"/>
+				<voxagon name="asphalt" pos="-10.3 0.0 15.6" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_padded.vox" object="mvm_road_a" offset="60" extrude="5">
+					<vertex pos="11.0 -14.9"/>
+					<vertex pos="10.7 -14.9"/>
+					<vertex pos="10.7 -14.8"/>
+					<vertex pos="10.5 -14.8"/>
+					<vertex pos="10.4 -14.6"/>
+					<vertex pos="9.1 -13.4"/>
+					<vertex pos="9.1 -15.0"/>
+					<vertex pos="9.1 -20.0"/>
+					<vertex pos="11.6 -20.0"/>
+					<vertex pos="11.6 -15.0"/>
+					<vertex pos="11.1 -15.0"/>
+				</voxagon>
+				<voxagon name="leaves" pos="-0.6 0.0 -3.9" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" offset="60" extrude="1">
+					<vertex pos="1.29989 4.59999"/>
+					<vertex pos="0.99988 4.59999"/>
+					<vertex pos="0.99988 4.69999"/>
+					<vertex pos="0.79988 4.69999"/>
+					<vertex pos="0.69997 4.89999"/>
+					<vertex pos="-0.60003 6.1"/>
+					<vertex pos="-0.50013 5.00001"/>
+					<vertex pos="-0.10013 4.30001"/>
+					<vertex pos="0.59997 3.80001"/>
+					<vertex pos="0.49997 3.10001"/>
+					<vertex pos="-0.2 3.1"/>
+					<vertex pos="0.70003 2.20002"/>
+					<vertex pos="1.3 2.0"/>
+					<vertex pos="1.5 2.4"/>
+					<vertex pos="1.4 0.4"/>
+					<vertex pos="0.09997 0.70001"/>
+					<vertex pos="-0.30003 0.40001"/>
+					<vertex pos="-0.60003 -0.49999"/>
+					<vertex pos="1.89989 -0.49999"/>
+					<vertex pos="0.3 0.1"/>
+					<vertex pos="0.3 0.3"/>
+					<vertex pos="1.4 0.2"/>
+					<vertex pos="1.60002 2.80002"/>
+					<vertex pos="0.80002 2.60002"/>
+					<vertex pos="1.20002 3.20002"/>
+					<vertex pos="1.09988 3.30001"/>
+					<vertex pos="0.89987 3.80001"/>
+					<vertex pos="1.19989 3.80001"/>
+					<vertex pos="1.5 3.5"/>
+					<vertex pos="1.9 3.9"/>
+					<vertex pos="1.89989 4.49999"/>
+					<vertex pos="1.39986 4.40001"/>
+				</voxagon>
+			</compound>
+			<compound name="straight" pos="24.9 2.0 -18.7">
+				<voxbox name="straight" pos="2.5 0.0 -5.1" rot="0.0 0.0 0.0" size="15 5 101" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_cracked" offset="0.0 0.0 27.0" mirrory="true"/>
+				<voxbox name="straight" pos="-4.0 0.0 -5.1" rot="0.0 0.0 0.0" size="15 5 101" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="0.0 0.0 0.0" mirrory="true"/>
+				<voxagon name="asphalt" pos="-4.9 0.0 -2.8" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_padded.vox" object="mvm_road_a" offset="60" extrude="5">
+					<vertex pos="7.4 -2.3"/>
+					<vertex pos="7.4 7.8"/>
+					<vertex pos="2.4 7.8"/>
+					<vertex pos="2.4 -2.3"/>
+				</voxagon>
+				<voxbox name="drain" pos="2.5 -0.2 -1.2" rot="0.0 180.0 0.0" size="9 5 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01"/>
+				<voxagon name="leaves" pos="-3.7 0.0 -3.2" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" offset="60" extrude="1">
+					<vertex pos="2.6 -1.9"/>
+					<vertex pos="2.8 -1.6"/>
+					<vertex pos="2.10001 -1.3"/>
+					<vertex pos="2.50001 -1.3"/>
+					<vertex pos="2.70001 -1.0"/>
+					<vertex pos="2.40001 -0.7"/>
+					<vertex pos="2.9 -0.6"/>
+					<vertex pos="3.4 -0.1"/>
+					<vertex pos="3.10001 0.2"/>
+					<vertex pos="3.50001 0.2"/>
+					<vertex pos="3.90002 0.6"/>
+					<vertex pos="3.80002 0.8"/>
+					<vertex pos="3.90002 1.1"/>
+					<vertex pos="3.50001 1.4"/>
+					<vertex pos="3.60001 1.9"/>
+					<vertex pos="3.30001 2.49999"/>
+					<vertex pos="2.90001 2.39999"/>
+					<vertex pos="3.00001 2.69999"/>
+					<vertex pos="2.80001 2.89999"/>
+					<vertex pos="2.50001 3.39999"/>
+					<vertex pos="2.40001 3.9"/>
+					<vertex pos="2.90001 3.8"/>
+					<vertex pos="4.40003 3.09999"/>
+					<vertex pos="5.0 2.3"/>
+					<vertex pos="5.3 2.4"/>
+					<vertex pos="5.60002 2.09999"/>
+					<vertex pos="5.3 1.8"/>
+					<vertex pos="5.7 1.6"/>
+					<vertex pos="5.6 1.2"/>
+					<vertex pos="5.2 1.2"/>
+					<vertex pos="5.0 0.9"/>
+					<vertex pos="4.7 0.8"/>
+					<vertex pos="4.7 0.4"/>
+					<vertex pos="5.30002 0.3"/>
+					<vertex pos="5.0 0.0"/>
+					<vertex pos="5.3 -0.2"/>
+					<vertex pos="5.6 -0.3"/>
+					<vertex pos="5.8 -0.6"/>
+					<vertex pos="5.6 -0.9"/>
+					<vertex pos="5.6 -1.3"/>
+					<vertex pos="6.0 -1.4"/>
+					<vertex pos="6.20001 -1.9"/>
+					<vertex pos="6.20001 8.2"/>
+					<vertex pos="5.8 8.2"/>
+					<vertex pos="6.0 8.0"/>
+					<vertex pos="5.5 6.7"/>
+					<vertex pos="5.3 5.6"/>
+					<vertex pos="5.3 5.2"/>
+					<vertex pos="4.9 4.6"/>
+					<vertex pos="4.9 4.0"/>
+					<vertex pos="5.1 3.8"/>
+					<vertex pos="4.5 3.6"/>
+					<vertex pos="3.7 3.6"/>
+					<vertex pos="2.3 4.0"/>
+					<vertex pos="2.4 4.5"/>
+					<vertex pos="2.0 4.6"/>
+					<vertex pos="2.0 5.0"/>
+					<vertex pos="2.3 5.4"/>
+					<vertex pos="2.4 5.9"/>
+					<vertex pos="1.8 6.1"/>
+					<vertex pos="2.2 6.4"/>
+					<vertex pos="2.0 7.1"/>
+					<vertex pos="1.5 7.5"/>
+					<vertex pos="1.4 7.7"/>
+					<vertex pos="1.7 8.2"/>
+					<vertex pos="1.20001 8.2"/>
+					<vertex pos="1.20001 -1.9"/>
+				</voxagon>
+			</compound>
+			<compound name="diagonal" pos="22.5 2.0 -9.3">
+				<voxbox name="straight" pos="4.9 0.0 -4.4" rot="0.0 0.0 0.0" size="15 5 27" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="0.0 0.0 128.0" mirrory="true"/>
+				<voxbox name="corner_diagonal" pos="6.4 0.0 -0.3" rot="0.0 180.0 0.0" size="16 5 14" brush="LEVEL/brush/floor/road.vox" object="sidewalk_corner_diagonal_wide" mirrory="true"/>
+				<voxbox name="corner_diagonal" pos="-0.1 0.0 -3.0" rot="0.0 180.0 0.0" size="16 5 14" brush="LEVEL/brush/floor/road.vox" object="sidewalk_corner_diagonal_wide" mirrory="true"/>
+				<voxagon name="sidewalk_diagonal" pos="5.8 0.0 -1.3" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/road.vox" object="sidewalk_diagonal_wide" extrude="5">
+					<vertex pos="1.1 0.0"/>
+					<vertex pos="5.6 4.5"/>
+					<vertex pos="4.5 5.6"/>
+					<vertex pos="0.0 1.0"/>
+				</voxagon>
+				<voxagon name="sidewalk_diagonal" pos="-0.7 0.0 -4.0" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/road.vox" object="sidewalk_diagonal_wide_uneven" extrude="5">
+					<vertex pos="1.1 0.0"/>
+					<vertex pos="5.6 4.5"/>
+					<vertex pos="4.5 5.6"/>
+					<vertex pos="0.0 1.0"/>
+				</voxagon>
+				<voxagon name="sidewalk_diagonal" pos="1.3 0.0 3.2" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/road.vox" object="sidewalk_diagonal_wide_uneven" extrude="5">
+					<vertex pos="1.1 0.0"/>
+					<vertex pos="2.7 1.7"/>
+					<vertex pos="1.6 2.7"/>
+					<vertex pos="0.0 1.0"/>
+				</voxagon>
+				<voxagon name="sidewalk_diagonal" pos="-4.2 0.0 -0.5" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/road.vox" object="sidewalk_diagonal_wide_uneven" extrude="5">
+					<vertex pos="2.1 1.0"/>
+					<vertex pos="2.19999 1.09998"/>
+					<vertex pos="3.8 2.6"/>
+					<vertex pos="2.6 3.7"/>
+					<vertex pos="1.0 2.1"/>
+					<vertex pos="1.0 2.0"/>
+				</voxagon>
+				<voxbox name="corner_diagonal" pos="-2.0 0.0 4.9" rot="0.0 0.0 0.0" size="16 5 14" brush="LEVEL/brush/floor/road.vox" object="sidewalk_corner_diagonal_wide" mirrory="true"/>
+				<voxbox name="corner_diagonal" pos="-8.5 0.0 2.2" rot="0.0 0.0 0.0" size="16 5 14" brush="LEVEL/brush/floor/road.vox" object="sidewalk_corner_diagonal_wide" mirrory="true"/>
+				<voxbox name="straight" pos="-8.5 0.0 3.6" rot="0.0 0.0 0.0" size="15 5 26" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="0.0 0.0 0.0" mirrory="true"/>
+				<voxagon name="asphalt" pos="-2.5 0.0 -12.2" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_padded.vox" object="mvm_road_a" offset="60" extrude="5">
+					<vertex pos="2.2 8.8"/>
+					<vertex pos="2.4 8.3"/>
+					<vertex pos="2.4 7.8"/>
+					<vertex pos="7.4 7.8"/>
+					<vertex pos="7.4 10.6"/>
+					<vertex pos="7.2 11.0"/>
+					<vertex pos="1.6 16.5"/>
+					<vertex pos="0.7 17.5"/>
+					<vertex pos="0.5 18.0"/>
+					<vertex pos="0.5 18.4"/>
+					<vertex pos="-4.5 18.4"/>
+					<vertex pos="-4.5 15.8"/>
+					<vertex pos="-4.4 15.5"/>
+					<vertex pos="-1.9 12.9"/>
+					<vertex pos="2.0 9.1"/>
+				</voxagon>
+				<voxagon name="leaves" pos="-2.5 0.0 -12.2" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" offset="60" extrude="1">
+					<vertex pos="2.2 8.8"/>
+					<vertex pos="2.4 8.3"/>
+					<vertex pos="2.4 7.8"/>
+					<vertex pos="2.8 7.9"/>
+					<vertex pos="2.9 8.7"/>
+					<vertex pos="3.0 9.3"/>
+					<vertex pos="2.6 9.8"/>
+					<vertex pos="2.4 10.6"/>
+					<vertex pos="2.1 11.3"/>
+					<vertex pos="5.0 10.9"/>
+					<vertex pos="5.3 10.3"/>
+					<vertex pos="5.9 9.9"/>
+					<vertex pos="6.5 9.3"/>
+					<vertex pos="7.4 7.8"/>
+					<vertex pos="7.4 10.6"/>
+					<vertex pos="7.2 11.0"/>
+					<vertex pos="1.6 16.5"/>
+					<vertex pos="0.7 17.5"/>
+					<vertex pos="0.5 18.0"/>
+					<vertex pos="0.5 18.4"/>
+					<vertex pos="-0.3 18.2"/>
+					<vertex pos="0.0 17.2"/>
+					<vertex pos="0.4 16.6"/>
+					<vertex pos="0.8 16.1"/>
+					<vertex pos="1.1 15.2"/>
+					<vertex pos="1.0 14.4"/>
+					<vertex pos="1.1 14.0"/>
+					<vertex pos="0.1 13.9"/>
+					<vertex pos="0.5 13.4"/>
+					<vertex pos="-0.4 13.7"/>
+					<vertex pos="0.5 12.7"/>
+					<vertex pos="1.1 12.7"/>
+					<vertex pos="1.0 13.7"/>
+					<vertex pos="1.2 14.4"/>
+					<vertex pos="2.3 14.1"/>
+					<vertex pos="2.4 13.4"/>
+					<vertex pos="3.7 13.3"/>
+					<vertex pos="4.5 11.0"/>
+					<vertex pos="1.5 11.4"/>
+					<vertex pos="1.3 11.0"/>
+					<vertex pos="0.6 11.8"/>
+					<vertex pos="-0.4 13.0"/>
+					<vertex pos="-2.1 16.0"/>
+					<vertex pos="-2.9 16.4"/>
+					<vertex pos="-1.8 17.6"/>
+					<vertex pos="-2.5 18.0"/>
+					<vertex pos="-3.2 16.6"/>
+					<vertex pos="-4.0 17.5"/>
+					<vertex pos="-4.5 18.4"/>
+					<vertex pos="-4.5 15.8"/>
+					<vertex pos="-4.4 15.5"/>
+					<vertex pos="-1.9 12.9"/>
+					<vertex pos="2.0 9.1"/>
+				</voxagon>
+			</compound>
+			<compound name="straight" pos="18.0 2.0 -17.4" rot="0.0 0.0 0.0">
+				<voxbox name="straight" pos="2.5 0.0 14.4" rot="0.0 0.0 0.0" size="15 5 166" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="0.0 0.0 0.0" mirrory="true"/>
+				<voxbox name="straight" pos="-4.0 0.0 14.3" rot="0.0 0.0 0.0" size="15 5 167" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_cracked" offset="0.0 0.0 26.0" mirrory="true"/>
+				<voxagon name="asphalt" pos="2.0 0.0 -4.1" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_padded.vox" object="mvm_road_a" offset="60" extrude="5">
+					<vertex pos="0.5 18.4"/>
+					<vertex pos="0.5 35.1"/>
+					<vertex pos="-4.5 35.1"/>
+					<vertex pos="-4.5 18.4"/>
+				</voxagon>
+				<voxagon name="leaves" pos="5.7 0.0 -4.6" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" extrude="1">
+					<vertex pos="-7.50002 19.5"/>
+					<vertex pos="-6.90003 20.9"/>
+					<vertex pos="-7.20002 22.1"/>
+					<vertex pos="-7.70002 23.0"/>
+					<vertex pos="-7.30002 23.2"/>
+					<vertex pos="-7.20002 23.6"/>
+					<vertex pos="-6.90003 23.3"/>
+					<vertex pos="-6.30002 23.5"/>
+					<vertex pos="-5.80002 23.6"/>
+					<vertex pos="-5.00002 21.8"/>
+					<vertex pos="-4.40002 21.4"/>
+					<vertex pos="-6.00002 20.2"/>
+					<vertex pos="-6.7 20.4"/>
+					<vertex pos="-6.7 19.9"/>
+					<vertex pos="-6.20002 19.6"/>
+					<vertex pos="-6.00002 19.2"/>
+					<vertex pos="-5.5 19.0"/>
+					<vertex pos="-5.5 19.3"/>
+					<vertex pos="-5.3 19.6"/>
+					<vertex pos="-5.8 19.9"/>
+					<vertex pos="-5.5 20.4"/>
+					<vertex pos="-5.2 20.3"/>
+					<vertex pos="-4.90002 20.6"/>
+					<vertex pos="-3.90002 20.3"/>
+					<vertex pos="-3.80002 19.4"/>
+					<vertex pos="-3.20002 18.9"/>
+					<vertex pos="-3.20002 35.59999"/>
+					<vertex pos="-3.40002 34.39999"/>
+					<vertex pos="-3.70002 33.39999"/>
+					<vertex pos="-4.00002 32.39999"/>
+					<vertex pos="-3.90002 31.4"/>
+					<vertex pos="-4.90002 30.8"/>
+					<vertex pos="-4.80002 30.3"/>
+					<vertex pos="-5.40002 29.3"/>
+					<vertex pos="-5.10002 28.2"/>
+					<vertex pos="-4.50002 28.0"/>
+					<vertex pos="-5.00002 27.8"/>
+					<vertex pos="-5.10002 27.2"/>
+					<vertex pos="-5.00002 26.2"/>
+					<vertex pos="-5.50002 26.3"/>
+					<vertex pos="-5.70002 26.6"/>
+					<vertex pos="-6.20002 26.5"/>
+					<vertex pos="-6.40002 26.0"/>
+					<vertex pos="-5.90002 25.7"/>
+					<vertex pos="-6.40002 25.9"/>
+					<vertex pos="-7.10003 24.7"/>
+					<vertex pos="-7.10003 24.4"/>
+					<vertex pos="-6.30002 24.5"/>
+					<vertex pos="-6.00002 24.3"/>
+					<vertex pos="-6.10002 23.8"/>
+					<vertex pos="-6.60002 23.5"/>
+					<vertex pos="-7.20002 24.2"/>
+					<vertex pos="-7.40002 24.4"/>
+					<vertex pos="-6.80002 25.3"/>
+					<vertex pos="-6.90003 25.8"/>
+					<vertex pos="-7.30002 25.7"/>
+					<vertex pos="-7.80002 25.5"/>
+					<vertex pos="-7.50002 26.2"/>
+					<vertex pos="-7.00002 26.5"/>
+					<vertex pos="-6.70002 27.4"/>
+					<vertex pos="-6.90003 28.2"/>
+					<vertex pos="-7.60002 28.9"/>
+					<vertex pos="-7.30002 29.3"/>
+					<vertex pos="-7.50002 30.9"/>
+					<vertex pos="-7.90002 31.3"/>
+					<vertex pos="-7.30002 32.2"/>
+					<vertex pos="-6.90003 33.59999"/>
+					<vertex pos="-8.20001 35.59999"/>
+					<vertex pos="-8.20001 18.9"/>
+				</voxagon>
+				<voxbox name="drain" pos="-2.5 -0.2 17.6" rot="0.0 0.0 0.0" size="9 5 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01"/>
+			</compound>
+			<compound name="straight" pos="18.0 2.0 -17.4" rot="0.0 0.0 0.0">
+				<voxbox name="straight" pos="2.5 0.0 42.0" rot="0.0 0.0 0.0" size="15 5 30" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_cracked" offset="0.0 0.0 275.0" mirrory="true"/>
+				<voxbox name="straight" pos="2.5 0.0 31.0" rot="0.0 0.0 0.0" size="15 5 97" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_cracked" offset="0 0 4" mirrory="true"/>
+				<voxbox name="manhole" pos="2.5 0.0 40.7" rot="0.0 0.0 0.0" size="15 5 13" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_manhole" offset="0.0 0.0 0.0" mirrory="true"/>
+				<voxbox name="manhole" pos="-4.0 0.0 32.9" rot="0.0 0.0 0.0" size="15 5 13" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_manhole" offset="0.0 0.0 0.0"/>
+				<voxbox name="straight" pos="-4.0 0.0 31.0" rot="0.0 0.0 0.0" size="15 5 19" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="0.0 0.0 193.0" mirrory="true"/>
+				<voxbox name="straight" pos="-4.0 0.0 34.2" rot="0.0 0.0 0.0" size="15 5 108" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="0.0 0.0 225.0" mirrory="true"/>
+				<voxagon name="asphalt" pos="2.0 0.0 -4.1" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_padded.vox" object="mvm_road_a" offset="60" extrude="5">
+					<vertex pos="0.5 35.1"/>
+					<vertex pos="0.5 49.1"/>
+					<vertex pos="-4.5 49.1"/>
+					<vertex pos="-4.5 35.1"/>
+				</voxagon>
+				<voxagon name="leaves" pos="2.0 0.0 -4.1" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" offset="60" extrude="1">
+					<vertex pos="-3.9 35.6"/>
+					<vertex pos="-4.1 36.8"/>
+					<vertex pos="-3.5 38.2"/>
+					<vertex pos="-4.0 38.9"/>
+					<vertex pos="-3.8 39.6"/>
+					<vertex pos="-3.4 40.0"/>
+					<vertex pos="-3.0 41.0"/>
+					<vertex pos="-3.4 42.1"/>
+					<vertex pos="-2.6 42.4"/>
+					<vertex pos="-1.3 42.0"/>
+					<vertex pos="-0.4 42.7"/>
+					<vertex pos="-0.2 42.0"/>
+					<vertex pos="-0.8 41.0"/>
+					<vertex pos="-1.2 39.9"/>
+					<vertex pos="-0.7 39.0"/>
+					<vertex pos="-0.1 38.5"/>
+					<vertex pos="-0.3 37.3"/>
+					<vertex pos="0.0 35.8"/>
+					<vertex pos="0.5 35.1"/>
+					<vertex pos="0.5 49.1"/>
+					<vertex pos="-0.2 47.5"/>
+					<vertex pos="0.0 46.0"/>
+					<vertex pos="-0.6 45.0"/>
+					<vertex pos="-0.6 44.3"/>
+					<vertex pos="-0.2 43.3"/>
+					<vertex pos="-0.7 42.6"/>
+					<vertex pos="-1.1 42.2"/>
+					<vertex pos="-1.5 42.2"/>
+					<vertex pos="-2.2 42.4"/>
+					<vertex pos="-3.0 43.4"/>
+					<vertex pos="-3.4 43.7"/>
+					<vertex pos="-4.3 43.6"/>
+					<vertex pos="-4.2 44.0"/>
+					<vertex pos="-3.8 44.2"/>
+					<vertex pos="-3.3 44.5"/>
+					<vertex pos="-3.0 44.8"/>
+					<vertex pos="-2.7 45.0"/>
+					<vertex pos="-2.3 44.7"/>
+					<vertex pos="-1.9 44.9"/>
+					<vertex pos="-1.7 44.7"/>
+					<vertex pos="-1.5 44.2"/>
+					<vertex pos="-1.1 44.2"/>
+					<vertex pos="-1.2 44.6"/>
+					<vertex pos="-1.8 45.2"/>
+					<vertex pos="-0.9 45.9"/>
+					<vertex pos="-0.9 46.6"/>
+					<vertex pos="-1.8 47.1"/>
+					<vertex pos="-1.7 47.7"/>
+					<vertex pos="-2.2 48.3"/>
+					<vertex pos="-2.7 47.1"/>
+					<vertex pos="-2.7 46.3"/>
+					<vertex pos="-2.9 46.0"/>
+					<vertex pos="-3.1 45.8"/>
+					<vertex pos="-3.1 45.3"/>
+					<vertex pos="-3.6 45.2"/>
+					<vertex pos="-3.9 45.8"/>
+					<vertex pos="-4.5 49.1"/>
+					<vertex pos="-4.5 35.1"/>
+				</voxagon>
+				<voxbox name="drain" pos="2.5 -0.2 44.7" rot="0.0 180.0 0.0" size="9 5 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01"/>
+				<voxbox name="drain" pos="-2.5 -0.2 36.0" rot="0.0 0.0 0.0" size="9 5 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01"/>
+			</compound>
+			<compound name="diagonal_corner" pos="21.7 2.0 35.3">
+				<voxbox name="straight" pos="-7.7 0.0 -7.7" rot="0.0 0.0 0.0" size="15 5 24" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="0.0 0.0 333.0" mirrory="true"/>
+				<voxbox name="straight" pos="7.7 0.0 6.2" rot="0.0 -90.0 0.0" size="15 5 24" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="0.0 0.0 0.0"/>
+				<voxbox name="corner_diagonal" pos="-7.7 0.0 -5.3" size="16 5 14" brush="LEVEL/brush/floor/road.vox" object="sidewalk_corner_diagonal_wide"/>
+				<voxagon name="sidewalk_diagonal" pos="-7.1 0.0 -4.9" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road.vox" object="sidewalk_diagonal_wide" extrude="5">
+					<vertex pos="1.1 0.0"/>
+					<vertex pos="5.6 4.5"/>
+					<vertex pos="4.5 5.6"/>
+					<vertex pos="0.0 1.0"/>
+				</voxagon>
+				<voxagon name="sidewalk_diagonal" pos="-2.6 0.0 -0.4" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road.vox" object="sidewalk_diagonal_wide_clean" extrude="5">
+					<vertex pos="1.1 0.0"/>
+					<vertex pos="5.6 4.5"/>
+					<vertex pos="4.5 5.6"/>
+					<vertex pos="0.0 1.0"/>
+				</voxagon>
+				<voxagon name="sidewalk_diagonal" pos="1.9 0.0 4.1" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road.vox" object="sidewalk_diagonal_wide_clean" extrude="5">
+					<vertex pos="1.1 0.0"/>
+					<vertex pos="3.0 1.9"/>
+					<vertex pos="3.0 2.0"/>
+					<vertex pos="1.9 3.0"/>
+					<vertex pos="1.1 2.2"/>
+					<vertex pos="0.0 1.0"/>
+				</voxagon>
+				<voxbox name="corner_diagonal" pos="-1.2 0.0 -7.7" size="16 5 14" brush="LEVEL/brush/floor/road.vox" object="sidewalk_corner_diagonal_wide"/>
+				<voxagon name="sidewalk_diagonal" pos="-0.6 0.0 -7.3" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road.vox" object="sidewalk_diagonal_wide_clean" extrude="5">
+					<vertex pos="1.1 0.0"/>
+					<vertex pos="5.6 4.5"/>
+					<vertex pos="4.5 5.6"/>
+					<vertex pos="0.0 1.0"/>
+				</voxagon>
+				<voxagon name="sidewalk_diagonal" pos="3.9 0.0 -2.8" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road.vox" object="sidewalk_diagonal_wide" extrude="5">
+					<vertex pos="1.1 0.0"/>
+					<vertex pos="3.4 2.3"/>
+					<vertex pos="2.5 3.3"/>
+					<vertex pos="2.3 3.5"/>
+					<vertex pos="2.2 3.3"/>
+					<vertex pos="0.0 1.0"/>
+				</voxagon>
+				<voxbox name="corner_diagonal" pos="6.3 0.0 1.2" rot="0.0 90.0 0.0" size="16 5 14" brush="LEVEL/brush/floor/road.vox" object="sidewalk_corner_diagonal_wide" mirrory="true"/>
+				<voxbox name="corner_diagonal" pos="3.9 0.0 7.7" rot="0.0 90.0 0.0" size="16 5 14" brush="LEVEL/brush/floor/road.vox" object="sidewalk_corner_diagonal_wide" mirrory="true"/>
+				<voxagon name="asphalt" pos="-1.7 0.0 -56.8" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_padded.vox" object="mvm_road_a" offset="60" extrude="5">
+					<vertex pos="0.5 49.1"/>
+					<vertex pos="0.5 49.7"/>
+					<vertex pos="0.6 49.7"/>
+					<vertex pos="0.6 49.9"/>
+					<vertex pos="0.7 50.1"/>
+					<vertex pos="8.3 57.8"/>
+					<vertex pos="8.7 57.9"/>
+					<vertex pos="8.8 57.9"/>
+					<vertex pos="8.9 58.0"/>
+					<vertex pos="9.4 58.0"/>
+					<vertex pos="9.4 63.0"/>
+					<vertex pos="7.0 63.0"/>
+					<vertex pos="6.6 62.9"/>
+					<vertex pos="6.6 62.8"/>
+					<vertex pos="-4.4 51.9"/>
+					<vertex pos="-4.5 51.5"/>
+					<vertex pos="-4.5 49.1"/>
+				</voxagon>
+				<voxagon name="leaves" pos="-1.7 0.0 -56.8" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" extrude="1">
+					<vertex pos="-4.2 49.4"/>
+					<vertex pos="-3.7 50.0"/>
+					<vertex pos="-4.0 50.9"/>
+					<vertex pos="-3.7 51.3"/>
+					<vertex pos="-3.1 51.5"/>
+					<vertex pos="-2.8 52.0"/>
+					<vertex pos="-2.5 50.2"/>
+					<vertex pos="-1.7 50.6"/>
+					<vertex pos="-1.6 51.0"/>
+					<vertex pos="-1.1 51.3"/>
+					<vertex pos="-1.4 51.6"/>
+					<vertex pos="-2.3 51.0"/>
+					<vertex pos="-2.6 51.7"/>
+					<vertex pos="-2.6 52.2"/>
+					<vertex pos="-2.7 52.5"/>
+					<vertex pos="-1.8 53.3"/>
+					<vertex pos="-1.1 53.5"/>
+					<vertex pos="-0.5 54.7"/>
+					<vertex pos="-0.1 55.0"/>
+					<vertex pos="1.1 54.4"/>
+					<vertex pos="1.3 53.9"/>
+					<vertex pos="2.0 54.1"/>
+					<vertex pos="2.3 54.4"/>
+					<vertex pos="1.8 54.8"/>
+					<vertex pos="1.2 54.5"/>
+					<vertex pos="0.3 55.2"/>
+					<vertex pos="0.5 55.7"/>
+					<vertex pos="1.5 56.9"/>
+					<vertex pos="1.7 57.6"/>
+					<vertex pos="2.0 56.4"/>
+					<vertex pos="2.3 56.0"/>
+					<vertex pos="2.7 55.7"/>
+					<vertex pos="3.9 55.0"/>
+					<vertex pos="3.7 54.1"/>
+					<vertex pos="3.3 53.3"/>
+					<vertex pos="2.0 52.9"/>
+					<vertex pos="1.5 52.8"/>
+					<vertex pos="0.6 53.0"/>
+					<vertex pos="0.7 52.3"/>
+					<vertex pos="0.1 50.9"/>
+					<vertex pos="-0.1 50.1"/>
+					<vertex pos="0.2 49.3"/>
+					<vertex pos="0.5 49.1"/>
+					<vertex pos="0.5 49.7"/>
+					<vertex pos="0.6 49.7"/>
+					<vertex pos="0.6 49.9"/>
+					<vertex pos="0.7 50.1"/>
+					<vertex pos="8.3 57.8"/>
+					<vertex pos="8.7 57.9"/>
+					<vertex pos="8.8 57.9"/>
+					<vertex pos="8.9 58.0"/>
+					<vertex pos="9.4 58.0"/>
+					<vertex pos="9.2 58.3"/>
+					<vertex pos="8.7 58.8"/>
+					<vertex pos="7.8 58.6"/>
+					<vertex pos="7.0 57.5"/>
+					<vertex pos="6.6 57.0"/>
+					<vertex pos="6.2 57.1"/>
+					<vertex pos="6.5 58.2"/>
+					<vertex pos="6.2 58.6"/>
+					<vertex pos="5.9 58.0"/>
+					<vertex pos="6.3 56.6"/>
+					<vertex pos="5.7 56.5"/>
+					<vertex pos="5.4 56.4"/>
+					<vertex pos="4.9 56.1"/>
+					<vertex pos="4.8 55.6"/>
+					<vertex pos="5.1 55.4"/>
+					<vertex pos="4.6 54.9"/>
+					<vertex pos="4.3 55.3"/>
+					<vertex pos="3.9 55.2"/>
+					<vertex pos="2.6 56.0"/>
+					<vertex pos="2.1 57.0"/>
+					<vertex pos="3.0 57.7"/>
+					<vertex pos="3.5 57.7"/>
+					<vertex pos="4.0 58.0"/>
+					<vertex pos="3.8 58.7"/>
+					<vertex pos="4.5 59.1"/>
+					<vertex pos="4.9 59.6"/>
+					<vertex pos="5.1 60.4"/>
+					<vertex pos="5.5 60.9"/>
+					<vertex pos="6.1 60.5"/>
+					<vertex pos="6.5 60.1"/>
+					<vertex pos="5.9 59.8"/>
+					<vertex pos="6.1 59.4"/>
+					<vertex pos="6.5 59.2"/>
+					<vertex pos="7.0 59.6"/>
+					<vertex pos="6.8 59.9"/>
+					<vertex pos="5.9 60.9"/>
+					<vertex pos="6.4 61.1"/>
+					<vertex pos="7.5 61.8"/>
+					<vertex pos="8.2 62.4"/>
+					<vertex pos="9.1 62.4"/>
+					<vertex pos="9.4 63.0"/>
+					<vertex pos="7.0 63.0"/>
+					<vertex pos="6.6 62.9"/>
+					<vertex pos="6.6 62.8"/>
+					<vertex pos="-4.4 51.9"/>
+					<vertex pos="-4.5 51.5"/>
+					<vertex pos="-4.5 49.1"/>
+				</voxagon>
+				<voxbox name="manhole" pos="-7.7 0.0 -6.8" rot="0.0 0.0 0.0" size="15 5 13" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_manhole" offset="0.0 0.0 0.0"/>
+			</compound>
+			<compound name="trim_landscape" pos="-19.9 2.0 -25.0" rot="0.0 0.0 0.0">
+				<voxbox name="trim_landscape" pos="0.3 0.0 -3.0" rot="0.0 -90.0 0.0" size="60 5 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="0.0 1.0 0.0"/>
+				<voxbox name="trim_landscape" pos="0.0 1.0 -3.0" rot="0.0 -90.0 0.0" size="60 5 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="0.0 1.0 0.0"/>
+			</compound>
+			<voxbox name="trim_landscape" pos="-34.3 2.9 -27.70001" rot="0.0 90.0 0.0" size="39 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="0.0 0.0 0.0"/>
+			<voxbox name="trim_landscape" tags="nocull" pos="-19.9 3.0 -27.7" rot="0.0 180.0 0.0" size="144 5 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="0.0 1.0 0.0"/>
+			<compound name="path rear" pos="-29.4 3.0 -8.4">
+				<voxagon pos="3.3 0.0 -12.5" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="medium" extrude="6">
+					<vertex pos="2.8 8.9"/>
+					<vertex pos="11.0 8.9"/>
+					<vertex pos="11.0 12.8"/>
+					<vertex pos="2.8 12.8"/>
+				</voxagon>
+				<voxbox pos="-5.6 0.0 -9.8" rot="0.0 -90.0 0.0" size="83 2 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge" offset="77.0 0.0 0.00001"/>
+				<voxbox pos="-9.2 0.0 -9.7" rot="0.0 -90.0 0.0" size="82 2 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge" offset="-23.99999 0.0 0.00002"/>
+			</compound>
+			<compound name="path rear" pos="-29.4 3.0 -8.4">
+				<voxagon pos="3.3 0.0 -12.5" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="medium" extrude="6">
+					<vertex pos="18.0 9.8"/>
+					<vertex pos="21.9 9.8"/>
+					<vertex pos="21.9 9.5"/>
+					<vertex pos="26.0 9.5"/>
+					<vertex pos="26.0 12.8"/>
+					<vertex pos="18.0 12.8"/>
+				</voxagon>
+				<voxbox pos="-9.2 0.0 5.5" rot="0.0 -90.0 0.0" size="80 2 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge" offset="128.00002 0.0 0.00002"/>
+				<voxbox pos="-9.2 0.0 13.2" rot="0.0 0.0 0.0" size="27 2 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge" offset="78.0 0.0 0.00001"/>
+				<voxbox pos="-6.2 0.0 9.3" rot="0.0 -90.0 0.0" size="42 2 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge" offset="166.00003 0.0 0.00001"/>
+			</compound>
+			<compound name="path rear" pos="-29.4 3.0 -8.4">
+				<voxagon pos="3.3 0.0 -12.5" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="medium" extrude="6">
+					<vertex pos="11.0 8.9"/>
+					<vertex pos="11.0 7.4"/>
+					<vertex pos="12.3 6.2"/>
+					<vertex pos="12.9 6.2"/>
+					<vertex pos="12.9 5.8"/>
+					<vertex pos="18.0 5.8"/>
+					<vertex pos="18.0 12.8"/>
+					<vertex pos="11.0 12.8"/>
+				</voxagon>
+				<voxbox pos="-9.2 0.0 -1.5" rot="0.0 -90.0 0.0" size="70 2 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge" offset="58.00001 0.0 0.00002"/>
+				<voxbox pos="-5.9 0.0 -1.5" rot="0.0 0.0 0.0" size="17 2 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge" offset="68.0 0.0 0.0"/>
+				<voxbox pos="-4.3 0.1 -1.5" rot="0.0 0.0 0.0" size="14 1 14" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_45degrees" offset="0.0 0.0 1.0"/>
+				<voxbox pos="-2.9 0.0 -0.3" rot="0.0 -90.0 0.0" size="10 2 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge" offset="78.0 0.0 0.00001"/>
+				<voxbox pos="-2.9 0.0 0.4" rot="0.0 0.0 0.0" size="2 2 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge" offset="77.0 0.0 0.00001"/>
+			</compound>
+			<compound name="mansion_ext_tiles" pos="-29.4 3.0 -19.9">
+				<voxagon pos="3.3 0.0 -1.0" rot="0.0 -90.0 0.0" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="medium" extrude="6">
+					<vertex pos="-1.0 10.4"/>
+					<vertex pos="-1.0 -6.2"/>
+					<vertex pos="2.9 -6.2"/>
+					<vertex pos="2.9 0.8"/>
+					<vertex pos="1.9 0.8"/>
+					<vertex pos="1.9 8.0"/>
+					<vertex pos="2.8 8.9"/>
+					<vertex pos="2.8 12.8"/>
+					<vertex pos="1.3 12.8"/>
+				</voxagon>
+				<voxbox pos="9.5 0.0 -1.8" rot="0.0 -180.0 0.0" size="166 2 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge" offset="0.0 0.0 0.0"/>
+				<voxbox pos="2.8 0.0 0.6" rot="0.0 -90.0 0.0" size="13 2 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge" offset="68.0 0.0 0.00001"/>
+				<voxbox pos="-4.4 0.1 0.6" rot="0.0 -90.0 0.0" size="12 1 15" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_45degrees" offset="0.0 0.0 0.0"/>
+				<voxbox pos="2.6 0.0 0.9" rot="0.0 -180.0 0.0" size="73 2 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge" offset="69.0 0.0 0.00001"/>
+				<voxbox pos="-6.7 0.1 -2.1" rot="0.0 -90.0 0.0" size="26 1 28" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_45degrees" offset="0.0 0.0 0.0"/>
+				<voxbox pos="-9.2 0.0 0.3" rot="0.0 -90.0 0.0" size="15 2 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge" offset="-38.99999 0.0 0.00002"/>
+			</compound>
+			<compound name="tunnel_straight" pos="36.8 1.8 39.0">
+				<voxbox name="trim" pos="7.4 0.2 2.5" rot="0.0 -90.0 0.0" size="15 2 64" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_cracked" offset="0.00001 0.0 152.0"/>
+				<voxbox name="trim" pos="-6.2 0.2 2.5" rot="0.0 -90.0 0.0" size="15 2 12" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_cracked" offset="0.00002 0.0 288.0"/>
+				<voxbox name="trim" pos="-7.4 0.2 -2.5" rot="0.0 90.0 0.0" size="15 2 148" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="0.0 0.0 1.0"/>
+				<voxbox name="trim" pos="1.0 0.2 2.5" rot="0.0 -90.0 0.0" size="15 2 72" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_stained" offset="0.0 0.0 72.0"/>
+				<voxagon name="asphalt" pos="-16.8 0.2 -60.5" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_padded.vox" object="mvm_road_a" offset="60" extrude="1">
+					<vertex pos="9.4 58.0"/>
+					<vertex pos="24.2 58.0"/>
+					<vertex pos="24.2 63.0"/>
+					<vertex pos="9.4 63.0"/>
+				</voxagon>
+				<voxbox name="drain" pos="-1.1 0.0 -2.5" rot="0.0 -90.0 0.0" size="9 3 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01" offset="0.0 0.0 0.0"/>
+				<voxbox name="drain" pos="4.6 0.0 2.5" rot="0.0 90.0 0.0" size="9 3 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01" offset="0.0 0.0 0.0"/>
+			</compound>
+			<compound name="tunnel_straight" pos="51.6 1.8 39.0">
+				<voxbox name="trim" pos="7.4 0.2 2.5" rot="0.0 -90.0 0.0" size="15 2 148" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="0.0 0.0 4.0"/>
+				<voxbox name="trim" pos="2.4 0.2 -2.5" rot="0.0 90.0 0.0" size="15 2 50" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="-0.00001 0.0 247.0"/>
+				<voxbox name="trim" pos="-7.4 0.2 -2.5" rot="0.0 90.0 0.0" size="15 2 25" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_cracked" offset="0.0 0.0 149.0"/>
+				<voxbox name="trim" pos="-4.9 0.2 -2.5" rot="0.0 90.0 0.0" size="15 2 73" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_stained" offset="0.0 0.0 71.0" mirrory="true"/>
+				<voxagon name="asphalt" pos="-31.6 0.2 -60.5" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_padded.vox" object="mvm_road_a" offset="60" extrude="1">
+					<vertex pos="24.2 58.0"/>
+					<vertex pos="39.0 58.0"/>
+					<vertex pos="39.0 63.0"/>
+					<vertex pos="24.2 63.0"/>
+				</voxagon>
+				<voxbox name="drain" pos="5.0 0.0 2.5" rot="0.0 90.0 0.0" size="9 3 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01" offset="0.0 0.0 0.0"/>
+			</compound>
+			<compound name="tunnel_straight" pos="41.3 2.0 -39.0">
+				<voxbox name="trim" pos="17.7 0.0 2.5" rot="0.0 -90.0 0.0" size="15 2 137" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_cracked" offset="0.0 0.0 2.0"/>
+				<voxbox name="trim" pos="4.0 0.0 -2.5" rot="0.0 90.0 0.0" size="15 2 137" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="-0.00001 0.0 139.0"/>
+				<voxagon name="asphalt" pos="-21.3 0.0 17.5" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_padded.vox" object="mvm_road_a" offset="60" extrude="1">
+					<vertex pos="25.3 -20.0"/>
+					<vertex pos="39.0 -20.0"/>
+					<vertex pos="39.0 -15.0"/>
+					<vertex pos="25.3 -15.0"/>
+				</voxagon>
+				<voxagon name="line" pos="7.1 0.0 6.0" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="0.9 0.7 0.45">
+					<vertex pos="-3.1 -4.00002"/>
+					<vertex pos="-3.0 -3.80002"/>
+					<vertex pos="10.4 -3.80002"/>
+					<vertex pos="10.5 -4.00002"/>
+					<vertex pos="10.5 -3.50002"/>
+					<vertex pos="10.4 -3.70002"/>
+					<vertex pos="-3.0 -3.70002"/>
+					<vertex pos="-3.1 -3.50002"/>
+				</voxagon>
+				<voxagon name="line" pos="7.1 0.0 6.0" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="0.9 0.7 0.45">
+					<vertex pos="-3.1 -4.20002"/>
+					<vertex pos="-3.0 -4.00002"/>
+					<vertex pos="10.4 -4.00002"/>
+					<vertex pos="10.5 -4.20002"/>
+					<vertex pos="10.5 -3.70002"/>
+					<vertex pos="10.4 -3.90002"/>
+					<vertex pos="-3.0 -3.90002"/>
+					<vertex pos="-3.1 -3.70002"/>
+				</voxagon>
+				<voxagon name="line" pos="7.1 0.0 4.8" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="0.9 0.7 0.45">
+					<vertex pos="-3.1 -7.3"/>
+					<vertex pos="-3.0 -7.1"/>
+					<vertex pos="10.4 -7.1"/>
+					<vertex pos="10.5 -7.3"/>
+					<vertex pos="10.5 -6.8"/>
+					<vertex pos="10.4 -7.0"/>
+					<vertex pos="-3.0 -7.0"/>
+					<vertex pos="-3.1 -6.8"/>
+				</voxagon>
+				<voxagon name="line" pos="7.1 0.0 4.8" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="0.9 0.7 0.45">
+					<vertex pos="-3.1 -7.10002"/>
+					<vertex pos="-3.0 -6.90002"/>
+					<vertex pos="10.4 -6.90002"/>
+					<vertex pos="10.5 -7.10002"/>
+					<vertex pos="10.5 -6.60002"/>
+					<vertex pos="10.4 -6.80002"/>
+					<vertex pos="-3.0 -6.80002"/>
+					<vertex pos="-3.1 -6.60002"/>
+				</voxagon>
+				<voxbox name="drain" pos="15.3 -0.2 2.5" rot="0.0 90.0 0.0" size="9 3 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01" offset="0.0 0.0 0.0"/>
+				<voxbox name="drain" pos="9.6 -0.2 -2.5" rot="0.0 -90.0 0.0" size="9 3 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01" offset="0.0 0.0 0.0"/>
+			</compound>
+			<compound name="tunnel_straight" pos="41.3 2.0 -39.0">
+				<voxbox name="trim" pos="4.0 0.0 2.5" rot="0.0 -90.0 0.0" size="15 2 137" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_clean" offset="0.0 0.0 139.0"/>
+				<voxbox name="trim" pos="-9.7 0.0 -2.5" rot="0.0 90.0 0.0" size="15 2 64" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_cracked" offset="0.0 0.0 2.0"/>
+				<voxbox name="trim" pos="-3.3 0.0 -2.5" rot="0.0 90.0 0.0" size="15 2 73" brush="LEVEL/brush/floor/road.vox" object="sidewalk_straight_wide_stained" offset="-0.0 0.0 72.0"/>
+				<voxagon name="asphalt" pos="-21.3 0.0 17.5" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/road_asphalt_padded.vox" object="mvm_road_a" offset="60" extrude="1">
+					<vertex pos="11.6 -20.0"/>
+					<vertex pos="25.3 -20.0"/>
+					<vertex pos="25.3 -15.0"/>
+					<vertex pos="11.6 -15.0"/>
+				</voxagon>
+				<voxagon name="line" pos="-6.6 0.0 6.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="0.9 0.7 0.45">
+					<vertex pos="-3.1 -4.00002"/>
+					<vertex pos="-3.0 -3.80002"/>
+					<vertex pos="10.4 -3.80002"/>
+					<vertex pos="10.5 -4.00002"/>
+					<vertex pos="10.5 -3.50002"/>
+					<vertex pos="10.4 -3.70002"/>
+					<vertex pos="-3.0 -3.70002"/>
+					<vertex pos="-3.1 -3.50002"/>
+				</voxagon>
+				<voxagon name="line" pos="-6.6 0.0 6.0" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="0.9 0.7 0.45">
+					<vertex pos="-3.1 -4.20002"/>
+					<vertex pos="-3.0 -4.00002"/>
+					<vertex pos="10.4 -4.00002"/>
+					<vertex pos="10.5 -4.20002"/>
+					<vertex pos="10.5 -3.70002"/>
+					<vertex pos="10.4 -3.90002"/>
+					<vertex pos="-3.0 -3.90002"/>
+					<vertex pos="-3.1 -3.70002"/>
+				</voxagon>
+				<voxagon name="line" pos="-6.6 0.0 4.8" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="0.9 0.7 0.45">
+					<vertex pos="-3.1 -7.3"/>
+					<vertex pos="-3.0 -7.1"/>
+					<vertex pos="10.4 -7.1"/>
+					<vertex pos="10.5 -7.3"/>
+					<vertex pos="10.5 -6.8"/>
+					<vertex pos="10.4 -7.0"/>
+					<vertex pos="-3.0 -7.0"/>
+					<vertex pos="-3.1 -6.8"/>
+				</voxagon>
+				<voxagon name="line" pos="-6.6 0.0 4.8" brush="LEVEL/brush/floor/road_asphalt_tint.vox" object="mvm_road_a" extrude="1" color="0.9 0.7 0.45">
+					<vertex pos="-3.1 -7.10002"/>
+					<vertex pos="-3.0 -6.90002"/>
+					<vertex pos="10.4 -6.90002"/>
+					<vertex pos="10.5 -7.10002"/>
+					<vertex pos="10.5 -6.60002"/>
+					<vertex pos="10.4 -6.80002"/>
+					<vertex pos="-3.0 -6.80002"/>
+					<vertex pos="-3.1 -6.60002"/>
+				</voxagon>
+				<voxagon name="leaves" pos="-21.3 0.0 17.5" rot="0.0 0.0 0.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" offset="60" extrude="1">
+					<vertex pos="11.6 -15.3"/>
+					<vertex pos="12.2 -15.8"/>
+					<vertex pos="13.0 -19.3"/>
+					<vertex pos="12.5 -19.5"/>
+					<vertex pos="11.6 -20.0"/>
+					<vertex pos="25.3 -20.0"/>
+					<vertex pos="18.3 -19.9"/>
+					<vertex pos="14.3 -19.6"/>
+					<vertex pos="13.8 -19.3"/>
+					<vertex pos="13.0 -19.0"/>
+					<vertex pos="12.7 -18.1"/>
+					<vertex pos="12.4 -16.2"/>
+					<vertex pos="13.1 -16.2"/>
+					<vertex pos="13.1 -16.6"/>
+					<vertex pos="13.6 -16.8"/>
+					<vertex pos="14.1 -16.5"/>
+					<vertex pos="14.7 -17.1"/>
+					<vertex pos="14.6 -16.8"/>
+					<vertex pos="14.3 -16.6"/>
+					<vertex pos="14.2 -16.4"/>
+					<vertex pos="14.3 -16.1"/>
+					<vertex pos="14.0 -15.7"/>
+					<vertex pos="14.3 -15.3"/>
+					<vertex pos="14.6 -15.2"/>
+					<vertex pos="14.8 -15.1"/>
+					<vertex pos="15.0 -15.6"/>
+					<vertex pos="15.0 -15.9"/>
+					<vertex pos="15.5 -16.0"/>
+					<vertex pos="15.1 -15.6"/>
+					<vertex pos="15.1 -15.4"/>
+					<vertex pos="15.5 -15.4"/>
+					<vertex pos="15.9 -15.1"/>
+					<vertex pos="16.4 -15.2"/>
+					<vertex pos="16.8 -15.7"/>
+					<vertex pos="17.6 -15.9"/>
+					<vertex pos="17.5 -15.3"/>
+					<vertex pos="25.3 -15.0"/>
+					<vertex pos="11.6 -15.0"/>
+				</voxagon>
+				<voxbox name="drain" pos="-5.6 -0.2 -2.5" rot="0.0 -90.0 0.0" size="9 3 9" brush="LEVEL/brush/floor/road.vox" object="road_drain_01" offset="0.0 0.0 0.0"/>
+			</compound>
+			<compound name="corner_out" pos="-78.3 3.0 -29.5">
+				<voxagon name="asphalt" pos="-9.7 0.0 2.4" brush="LEVEL/brush/floor/road_asphalt_padded.vox" object="mvm_road_a" offset="60" extrude="5">
+					<vertex pos="10.20004 -2.59999"/>
+					<vertex pos="17.50004 -9.8"/>
+					<vertex pos="20.00003 -9.8"/>
+					<vertex pos="20.00003 -4.8"/>
+					<vertex pos="19.70003 -4.8"/>
+					<vertex pos="15.20005 -0.39999"/>
+					<vertex pos="15.20005 0.10001"/>
+					<vertex pos="10.20004 0.10001"/>
+				</voxagon>
+				<voxagon name="leaves" pos="6.8 0.0 -5.6" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" offset="60" extrude="1">
+					<vertex pos="-6.29998 5.40001"/>
+					<vertex pos="1.00002 -1.8"/>
+					<vertex pos="3.50001 -1.8"/>
+					<vertex pos="2.8 -1.0"/>
+					<vertex pos="2.0 -0.7"/>
+					<vertex pos="1.3 -1.0"/>
+					<vertex pos="0.6 0.2"/>
+					<vertex pos="-0.2 0.6"/>
+					<vertex pos="-1.4 1.1"/>
+					<vertex pos="-1.0 1.7"/>
+					<vertex pos="-0.4 1.9"/>
+					<vertex pos="0.5 2.6"/>
+					<vertex pos="0.2 4.9"/>
+					<vertex pos="1.7 3.1"/>
+					<vertex pos="3.3 2.8"/>
+					<vertex pos="3.50001 3.2"/>
+					<vertex pos="3.20001 3.2"/>
+					<vertex pos="-1.29997 7.60001"/>
+					<vertex pos="-1.29997 8.10001"/>
+					<vertex pos="-2.2 8.1"/>
+					<vertex pos="-1.5 6.7"/>
+					<vertex pos="-1.1 5.5"/>
+					<vertex pos="-0.1 5.2"/>
+					<vertex pos="0.1 4.7"/>
+					<vertex pos="-0.1 3.6"/>
+					<vertex pos="-2.0 3.2"/>
+					<vertex pos="-2.9 3.9"/>
+					<vertex pos="-4.8 4.6"/>
+					<vertex pos="-5.7 6.4"/>
+					<vertex pos="-5.6 7.6"/>
+					<vertex pos="-6.29998 8.10001"/>
+				</voxagon>
+				<voxbox name="trim" pos="7.7 -0.1 -7.7" rot="0.0 0.0 0.0" size="26 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="1 0 0"/>
+				<voxbox name="trim" pos="0.2 -0.1 -0.2" rot="0.0 45.0 0.0" size="48 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="15.0 0.0 0.0"/>
+				<voxbox name="trim" pos="7.91213 -0.1 -7.48787" rot="0.0 -135.0 0.0" size="59 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="1.0 0.0 0.0"/>
+				<voxbox name="trim" pos="5.5 -0.1 2.0" rot="0.0 45.0 0.0" size="31 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="3.0 0.0 0.0"/>
+				<voxbox name="trim" pos="7.63726 -0.1 -0.13726" rot="0.0 45.0 0.0" size="32 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="20.0 0.0 -0.00007"/>
+				<voxbox name="trim" pos="9.9 -0.1 -2.4" rot="0.0 0.0 0.0" size="4 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="291.0 0.0 0.0"/>
+				<voxbox name="trim" pos="5.5 -0.1 2.3" rot="0.0 90.0 0.0" size="3 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="291.0 0.0 0.0"/>
+				<voxbox name="trim" pos="0.2 -0.1 2.3" rot="0.0 90.0 0.0" size="25 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="15 0 0"/>
+			</compound>
+			<compound name="corner_out_straight" pos="-78.3 3.0 -29.5">
+				<voxagon name="asphalt" pos="-9.7 0.0 2.4" brush="LEVEL/brush/floor/road_asphalt_padded.vox" object="mvm_road_a" offset="60" extrude="5">
+					<vertex pos="10.2 0.1"/>
+					<vertex pos="15.2 0.1"/>
+					<vertex pos="15.2 10.1"/>
+					<vertex pos="10.2 10.1"/>
+				</voxagon>
+				<voxagon name="leaves" pos="-5.5 0.0 7.0" brush="LEVEL/brush/floor/autumnal_leaves_01.vox" object="autumnal_leaves_orange" offset="60" extrude="1">
+					<vertex pos="6.0 -4.70001"/>
+					<vertex pos="6.5 -4.70001"/>
+					<vertex pos="6.2 -3.30001"/>
+					<vertex pos="7.1 -1.40001"/>
+					<vertex pos="8.3 0.39999"/>
+					<vertex pos="9.3 -3.50001"/>
+					<vertex pos="10.4 -3.90001"/>
+					<vertex pos="10.7 -4.70001"/>
+					<vertex pos="11.0 -4.70001"/>
+					<vertex pos="11.0 4.99999"/>
+					<vertex pos="8.5 4.99999"/>
+					<vertex pos="9.2 2.49999"/>
+					<vertex pos="10.3 2.29999"/>
+					<vertex pos="10.5 1.59999"/>
+					<vertex pos="9.8 1.19999"/>
+					<vertex pos="9.4 1.59999"/>
+					<vertex pos="8.9 1.19999"/>
+					<vertex pos="9.1 0.49999"/>
+					<vertex pos="9.5 -0.30001"/>
+					<vertex pos="10.2 -0.60001"/>
+					<vertex pos="9.1 -2.00001"/>
+					<vertex pos="8.3 0.79999"/>
+					<vertex pos="7.6 1.19999"/>
+					<vertex pos="7.2 1.89999"/>
+					<vertex pos="8.2 4.99999"/>
+					<vertex pos="6.0 4.99999"/>
+				</voxagon>
+				<voxbox name="trim" pos="5.5 -0.1 12.5" rot="0.0 90.0 0.0" size="102 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="1.0 0.0 0.0"/>
+				<voxbox name="trim" pos="0.2 -0.1 12.5" rot="0.0 90.0 0.0" size="102 6 3" brush="LEVEL/brush/floor/tile_pattern_gray-light_singlelayer.vox" object="edge_with_hole" offset="2.0 0.0 0.0"/>
+			</compound>
+			<group name="stairs" pos="-16.5 0.1 -18.7">
+				<voxbox pos="-2.1 1.9 -3.0" rot="0.0 -90.0 0.0" size="35 11 14" brush="LEVEL/brush/stair/whitetile_53degrees.vox" offset="-6.0 -1.0 0.0">
+					<voxagon pos="3.5 1.0 0.4" rot="90.0 -90.0 0.0" brush="MOD/main/brush/outerwall/foundation brick.vox" axis="y" extrude="1">
+						<vertex pos="-0.2 0.8"/>
+						<vertex pos="0.2 0.8"/>
+						<vertex pos="0.2 0.5"/>
+						<vertex pos="0.6 0.5"/>
+						<vertex pos="0.6 0.2"/>
+						<vertex pos="1.0 0.2"/>
+						<vertex pos="1.0 1.0"/>
+						<vertex pos="-0.2 1.0"/>
+					</voxagon>
+					<voxagon pos="0.1 1.0 0.4" rot="90.0 -90.0 0.0" brush="MOD/main/brush/outerwall/foundation brick.vox" offset="0 6 0" axis="y" extrude="1">
+						<vertex pos="-0.2 0.8"/>
+						<vertex pos="0.2 0.8"/>
+						<vertex pos="0.2 0.5"/>
+						<vertex pos="0.6 0.5"/>
+						<vertex pos="0.6 0.2"/>
+						<vertex pos="1.0 0.2"/>
+						<vertex pos="1.0 1.0"/>
+						<vertex pos="-0.2 1.0"/>
+					</voxagon>
+				</voxbox>
+			</group>
+		</group>
+	</group>
+</prefab>
+

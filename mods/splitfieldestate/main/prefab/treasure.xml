@@ -1,0 +1,9 @@
+<prefab version="2.0.0">
+	<group name="instance=LEVEL/prefab/treasure.xml" pos="-44.1 4.7 4.6" rot="0.0 0.0 0.0">
+		<body tags="unbreakable interact treasure" pos="0.0 0.5 0.0" rot="0.0 0.0 0.0" dynamic="true" desc="loc@OBJECTIVE_TREASURE_NAME">
+			<vox pos="0.0 -0.5 0.0" rot="0.0 0.0 0.0" texture="28 0.8" density=".4" file="LEVEL/vox/ammo/treasure.vox">
+				<light pos="0.0 0.75 -0.25" rot="0.0 90.0 0.0" color="0.99 0.87 0.63" scale="0.25" size="0.1" reach="1.2"/>
+			</vox>
+		</body>
+	</group>
+</prefab>

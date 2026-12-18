@@ -1,0 +1,21 @@
+en_name = Slow-motion
+ru_name = Замедление
+de_name = Zeitlupe
+es_name = Cámara lenta
+it_name = Rallentatore
+fr_name = Ralenti
+jp_name = スローモーション
+pl_name = Zwolnione tempo
+sc_name = 慢动作
+
+author = Tuxedo Labs
+
+en_description = Slow motion can help you take decisions thoroughly.
+ru_description = Замедление позволит принимать решения не торопясь.
+de_description = Die Zeitlupe kann dir dabei helfen gute Entscheidungen zu treffen.
+es_description = La cámara lenta puede ayudarte a no tomar decisiones a ligera.
+it_description = Il ralenti può aiutarti a riflettere bene prima di prendere una decisione.
+fr_description = Le ralenti peut t’aider à prendre de meilleures décisions.
+jp_description = スローモーションは、徹底的な判断に役立ちます。
+pl_description = Tryb spowolnionego czasu zapewnia możliwość przemyślenia decyzji.
+sc_description = 慢动作有助于你思考问题更深思熟虑。

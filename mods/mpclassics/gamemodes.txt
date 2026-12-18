@@ -1,0 +1,65 @@
+[Deathmatch]
+en_name = Deathmatch
+ru_name = Deathmatch
+de_name = Deathmatch
+es_name = Combate a muerte
+it_name = Deathmatch
+fr_name = Match à mort
+jp_name = デスマッチ
+pl_name = Deathmatch
+sc_name = 死斗
+en_description = Eliminate as many opponents as possible. Stay alive, rack up kills, and climb to the top of the scoreboard.
+ru_description = Уничтожьте как можно больше противников. Выживайте, набирайте очки за убийства и займите свое законное место лидера.
+de_description = Eliminiere möglichst viele Gegner. Bleib am Leben, erziele Eliminierungen und erklimme die Rangliste.
+es_description = Elimina a tantos oponentes como puedas. Mantente con vida, acumula eliminaciones y escala hasta lo más alto de la clasificación.
+it_description = Elimina più avversari possibile. Resta in vita, colleziona uccisioni e scala la classifica.
+fr_description = Éliminez autant d'adversaires que possible. Survivez, accumulez les éliminations et prenez la tête du classement.
+jp_description = できるだけ多くの敵を倒せ。トップスコアを目指すなら、長く生き残って倒しまくろう。
+pl_description = Wyeliminuj jak najwięcej przeciwników. Pozostań przy życiu, zdobywaj punkty za zabójstwa i wspinaj się na szczyt tabeli.
+sc_description = 尽可能多地消灭对手。活下去，累积击杀数，并登上计分榜榜首。
+path = deathmatch.lua
+preview = deathmatch_thumb.jpg
+
+[Team deathmatch]
+en_name = Team deathmatch
+ru_name = Командный Deathmatch
+de_name = Team-Deathmatch
+es_name = Combate a muerte por equipos
+it_name = Deathmatch di squadra
+fr_name = Match à mort en équipe
+jp_name = チームデスマッチ
+pl_name = Deathmatch drużynowy
+sc_name = 团队死斗
+en_description = Eliminate as many opponents as possible. Stay alive, rack up kills, and help your team climb to the top of the scoreboard.
+ru_description = Уничтожьте как можно больше противников. Выживайте, набирайте очки за убийства и помогите своей команде выбиться в лидеры.
+de_description = Eliminiere möglichst viele Gegner. Bleib am Leben, erziele Eliminierungen und hilf deinem Team, die Rangliste zu erklimmen.
+es_description = Elimina a tantos oponentes como puedas. Mantente con vida, acumula eliminaciones y ayuda a tu equipo a subir a lo más alto de la clasificación.
+it_description = Elimina più avversari possibile. Resta in vita, colleziona uccisioni e aiuta la tua squadra a scalare la classifica.
+fr_description = Éliminez autant d'adversaires que possible. Survivez, accumulez les éliminations et aidez votre équipe à prendre la tête du classement.
+jp_description = できるだけ多くの敵を倒せ。トップスコアを目指すなら、長く生き残って倒しまくり、チームを助けよう。
+pl_description = Wyeliminuj jak najwięcej przeciwników. Pozostań przy życiu, zdobywaj punkty za zabójstwa i pomóż drużynie wspiąć się na szczyt tabeli.
+sc_description = 尽可能多地消灭对手。活下去，累积击杀数，并帮助你的队伍登上计分榜榜首。
+path = teamdeathmatch.lua
+preview = teamdeathmatch_thumb.jpg
+
+[Capture the flag]
+en_name = Capture the flag
+ru_name = Захват флага
+de_name = Flaggeneroberung
+es_name = Captura la bandera
+it_name = Capture the flag
+fr_name = Capture de drapeau
+jp_name = キャプチャー・ザ・フラッグ
+pl_name = Zdobądź flagę
+sc_name = 夺旗
+en_description = Steal the enemy’s flag and race it back to your base to score, but watch your back! The enemy will try to do the same.
+ru_description = Украдите флаг противника и доберитесь с ним до своей базы, чтобы заработать очки, но будьте осторожны! Противник будет пытаться сделать то же самое.
+de_description = Erobere die gegnerische Flagge und bring sie in deine Basis, um Punkte zu erzielen. Doch Vorsicht: Der Gegner wird es dir gleichtun.
+es_description = Roba la bandera del enemigo y corre con ella hasta tu base para puntuar, ¡pero vigila tus espaldas! El enemigo intentará hacer lo mismo.
+it_description = Ruba la bandiera del nemico e riportala alla tua base per mettere a segno i punti, ma occhio! Il nemico cercherà di fare la stessa cosa.
+fr_description = Volez le drapeau de l'ennemi et dépêchez-vous de retourner à votre base pour marquer un point, mais couvrez vos arrières ! Les adversaires essaieront de faire de même.
+jp_description = 敵のフラッグを盗んで自陣に持ち帰ることでスコアを獲得。ただし敵も同じことをしてくるから、背中にはご用心！
+pl_description = Ukradnij flagę przeciwnika i jak najszybciej przynieś ją do swojej bazy, by zdobyć punkt, ale uważaj! Przeciwnik będzie próbował zrobić to samo.
+sc_description = 抢夺敌方旗帜并全速奔回己方基地以得分，但要时刻小心身后！因为敌人也会这么做。
+path = capturetheflag.lua
+preview = capturetheflag_thumb.jpg

@@ -1,0 +1,8 @@
+<prefab version="0.9.0">
+	<group id_="955573184" open_="true" name="instance=MOD/assets/prefab\small_downlighter_5000k.xml" pos="14.45 1.1 -11.25" rot="0.0 -90.0 0.0">
+		<vox id_="1568568832" open_="true" name="small_downlighter_5000k" tags="nocull" pos="0.05 -0.1 0.25" rot="90.0 180.0 0.0" texture="8 0.5" file="MOD/assets/vox/light_metal_frames.vox" object="WallLight_5000k">
+			<light id_="109320720" name="area_light" pos="0.05 0.25 0.1" type="area" color="1.0 0.894 0.807" scale="2.5" size="0.3 0.1"/>
+		</vox>
+	</group>
+</prefab>
+

@@ -1,0 +1,43 @@
+<prefab version="0.9.0">
+	<group id_="1393314816" name="instance=MOD/assets/prefab/laser_machine.xml" pos="-8.29999 5.8 -39.0" rot="0.0 180.0 0.0">
+		<group id_="701802304" name="Machine" pos="-0.7 5.5 0.0" rot="0.0 0.0 0.0">
+			<vox id_="1558279040" pos="0.3 -4.9 -2.4" rot="0.0 -90.0 0.0" texture="17 0.5" blendtexture="3 0.35" file="MOD/assets/vox/laser_machine.vox" object="laser_machine"/>
+			<vox id_="870895488" tags="unbreakable" pos="0.7 -5.0 -2.3" rot="0.0 -90.0 0.0" texture="17 0.5" blendtexture="3 0.35" file="MOD/assets/vox/laser_machine.vox" object="laser_machine_unbreakable">
+				<voxbox id_="1543335936" pos="1.2 -0.4 -1.3" rot="0.0 0.0 0.0" size="24 4 24" brush="MOD/assets/brush/rock_texture.vox" object="Rock Z"/>
+				<voxbox id_="34408500" pos="-3.6 -0.4 -1.8" rot="0.0 0.0 0.0" size="30 4 34" brush="MOD/assets/brush/rock_texture.vox" object="Rock Z"/>
+			</vox>
+			<vox id_="419718144" pos="0.7 -5.4 0.1" rot="0.0 -90.0 0.0" texture="17 0.5" blendtexture="3 0.35" file="MOD/assets/vox/laser_machine.vox" object="laser_machine_room">
+				<vox id_="1444370560" pos="4.7 5.1 3.79999" rot="0.0 0.0 0.0" texture="17 0.5" blendtexture="3 0.35" file="MOD/assets/vox/laser_machine.vox" object="laser_sign_light">
+					<light id_="1529703552" name="laser_sign_light" pos="0.05 -0.0 -0.05" rot="90.0 90.0 30.0" type="area" color="1 .7 .5" scale="1" size=".1 .5" unshadowed="0.05"/>
+				</vox>
+				<vox id_="972613632" pos="-3.8 3.2 2.8" rot="0.0 0.0 0.0" texture="17 0.5" blendtexture="3 0.35" file="MOD/assets/vox/laser_machine.vox" object="operation_area_light">
+					<light id_="715041408" name="operation_area_light" pos="0.0 0.05 -0.05001" rot="90.0 90.0 30.0" type="area" color="1 .7 .5" scale="1" size=".1 .9" unshadowed="0.05"/>
+				</vox>
+				<vox id_="1811591168" pos="-0.0 3.2 -0.1" rot="0.0 0.0 0.0" texture="17 0.5" blendtexture="3 0.35" file="MOD/assets/vox/laser_machine.vox" object="cutter_panel_light">
+					<light id_="2125724416" name="cutter_panel_light" pos="-0.0 -0.0 -0.00001" rot="90.0 180.0 0.0" type="area" color=".35 .7 1" scale="3" size="1.2 1.2"/>
+				</vox>
+				<rope id_="1343832192" name="cable" pos="-0.75 5.05 1.3" color="0.7 0.05 0.025" slack="-0.15">
+					<location id_="1432900992" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="1449744768" pos="3.25 -1.5 2.05" rot="0.0 0.0 0.0"/>
+				</rope>
+			</vox>
+		</group>
+		<group id_="331370240" name="Emitter" pos="0.1 4.1 0.1">
+			<voxbox id_="166733760" name="Emitter" tags="emitter unbreakable" pos="-0.1 0.2 -0.1" rot="0.0 0.0 0.0" size="2 1 2" color="1 .2 .2" pbr="0 0 0 20">
+				<location id_="61083280" name="Emitter" tags="emitter" pos="0.1 0.0 0.1" rot="-90.0 0.0 0.0"/>
+				<light id_="602968000" name="laser_light" pos="0.1 -0.1 0.1" rot="90.0 0.0 0.0" color="1 .25 .05" scale="15" angle="170" size="0.1" fogiter="1" glare="0.25"/>
+			</voxbox>
+		</group>
+		<group id_="1950667008" name="Operator terminal" pos="-3.2 2.1 -4.0" rot="0.0 0.0 0.0">
+			<group id_="592416064" name="Button" pos="0.9 -0.5 0.9">
+				<voxbox id_="1527737344" name="Button" tags="button unbreakable" pos="0.5 0.5 0.5" rot="0.0 0.0 0.0" size="1 2 2" color=".5 .5 .5" pbr="0 1 0 0"/>
+			</group>
+			<group id_="911923584" name="Screen" pos="0.9 -0.2 0.8">
+				<voxbox id_="1766827264" tags="unbreakable" pos="0.7 0.1 -0.9" rot="0.0 -90.0 0.0" size="8 4 1">
+					<screen id_="1553822336" pos="0.4 0.2 0.1" size="0.8 0.4" bulge="0" resolution="800 400" script="MOD/assets/script/laserscreen.lua" enabled="true" fxraster="0.3"/>
+				</voxbox>
+			</group>
+		</group>
+	</group>
+</prefab>
+

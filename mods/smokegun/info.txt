@@ -1,0 +1,25 @@
+en_name = Smoke Gun
+ru_name = Дымовая пушка
+de_name = Rauchkanone
+es_name = Pistola de humo
+it_name = Pistola fumogena
+fr_name = Fumée d’arme
+jp_name = スモークガン
+pl_name = Pistolet dymny
+sc_name = 烟雾枪
+
+author = Tuxedo Labs
+
+en_description = A tool for placing configurable smoke emitters in the world.
+ru_description = Инструмент для размещения настраиваемых источников дыма в мире.
+de_description = Ein Werkzeug, mit dem du konfigurierbare Rauchquellen in der Welt platzieren kannst.
+es_description = Una herramienta que sirve para colocar emisores de humo configurables en el mundo.
+it_description = Uno strumento per posizionare emettitori di fumo configurabili nel mondo di gioco.
+fr_description = Un outil pour placer des émetteurs de fumée configurables dans le monde.
+jp_description = 設定可能な発煙筒をワールドに配置します。
+pl_description = Narzędzie do umieszczania konfigurowalnych emiterów dymu na świecie.
+sc_description = 用于在游戏中放置可配置烟雾发射器的工具。
+
+tags = Tool
+
+preview = preview.png

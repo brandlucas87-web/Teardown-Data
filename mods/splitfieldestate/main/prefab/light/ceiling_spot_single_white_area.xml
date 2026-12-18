@@ -1,0 +1,8 @@
+<prefab version="2.0.0">
+	<group name="instance=BUILT-IN/prefab/light/ceiling_spot_single_white_area.xml" pos="-47.0 -6.5 25.6" rot="-90.0 -180.0 -20.0">
+		<vox pos="0.0 0.0 0.0" rot="0 0 0" file="BUILT-IN/vox/light/ceiling_spotlight_small_white.vox">
+			<light pos="0.05 -0.35 -0.31" rot="20.0 -180.0 0.0" type="area" color="1.0 1.0 1.0" scale="1" angle="60" penumbra="5" size="0.1 0.1"/>
+		</vox>
+	</group>
+</prefab>
+

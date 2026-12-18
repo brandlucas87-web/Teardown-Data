@@ -1,0 +1,836 @@
+<prefab version="2.0.0">
+	<group name="instance=LEVEL/prefab/readyroom.xml" pos="-0.00001 0.2 -7.1" rot="0.0 -90.0 0.0">
+		<group name="unbreakable" pos="5.9 0.0 0.0" prop1="blendtexture=3 0.2" prop3="tags=unbreakable">
+			<voxagon name="ceiling" pos="-5.9 6.4 -15.3" rot="0.0 0.0 0.0" brush="LEVEL/vox/ground/TT_lobby.vox" object="Stone Texture" extrude="4">
+				<vertex pos="8.2 30.2"/>
+				<vertex pos="8.4 29.6"/>
+				<vertex pos="8.8 28.7"/>
+				<vertex pos="8.9 28.6"/>
+				<vertex pos="8.9 23.9"/>
+				<vertex pos="8.9 23.6"/>
+				<vertex pos="8.7 21.4"/>
+				<vertex pos="8.4 21.2"/>
+				<vertex pos="8.2 20.9"/>
+				<vertex pos="7.7 20.6"/>
+				<vertex pos="7.7 20.3"/>
+				<vertex pos="8.6 19.5"/>
+				<vertex pos="8.7 18.9"/>
+				<vertex pos="9.6 18.3"/>
+				<vertex pos="9.9 17.9"/>
+				<vertex pos="10.4 17.2"/>
+				<vertex pos="10.8 16.6"/>
+				<vertex pos="10.9 16.3"/>
+				<vertex pos="11.1 16.0"/>
+				<vertex pos="11.4 15.7"/>
+				<vertex pos="11.4 15.3"/>
+				<vertex pos="11.2 15.2"/>
+				<vertex pos="11.4 15.1"/>
+				<vertex pos="11.5 14.7"/>
+				<vertex pos="11.7 14.3"/>
+				<vertex pos="11.7 13.7"/>
+				<vertex pos="11.8 13.4"/>
+				<vertex pos="11.8 11.2"/>
+				<vertex pos="11.7 11.0"/>
+				<vertex pos="11.7 10.7"/>
+				<vertex pos="11.5 10.2"/>
+				<vertex pos="11.1 9.5"/>
+				<vertex pos="10.9 8.9"/>
+				<vertex pos="10.8 8.9"/>
+				<vertex pos="10.7 8.3"/>
+				<vertex pos="10.6 8.1"/>
+				<vertex pos="10.5 7.7"/>
+				<vertex pos="10.3 7.4"/>
+				<vertex pos="10.0 6.9"/>
+				<vertex pos="9.9 6.7"/>
+				<vertex pos="9.7 5.9"/>
+				<vertex pos="9.4 5.3"/>
+				<vertex pos="9.2 4.9"/>
+				<vertex pos="9.1 4.6"/>
+				<vertex pos="8.8 4.3"/>
+				<vertex pos="8.7 3.9"/>
+				<vertex pos="8.7 2.9"/>
+				<vertex pos="8.7 2.7"/>
+				<vertex pos="8.2 2.3"/>
+				<vertex pos="7.9 0.7"/>
+				<vertex pos="7.6 0.2"/>
+				<vertex pos="0.0 0.2"/>
+				<vertex pos="0.0 30.2"/>
+			</voxagon>
+			<voxbox name="Wall" pos="-5.7 0.0 14.9" rot="-90.0 90.0 0.0" size="300 4 65" brush="MOD/main/vox/ground/TT_lobby.vox" object="Stone Texture" offset="4.0 0.0 -142.99995" mirrorx="false" mirrory="false" mirrorz="false"/>
+			<voxagon name="Wall" pos="1.5 0.0 14.7" rot="-90.0 180.0 0.0" brush="MOD/main/vox/ground/TT_lobby.vox" object="Stone Texture" offset="0 0 1" extrude="2">
+				<vertex pos="7.2 0.0"/>
+				<vertex pos="-0.5 0.0"/>
+				<vertex pos="-0.4 0.9"/>
+				<vertex pos="-0.4 1.5"/>
+				<vertex pos="-0.3 2.0"/>
+				<vertex pos="-0.3 3.2"/>
+				<vertex pos="-0.3 3.4"/>
+				<vertex pos="-0.3 3.8"/>
+				<vertex pos="-0.4 4.1"/>
+				<vertex pos="-0.5 4.5"/>
+				<vertex pos="-0.6 4.7"/>
+				<vertex pos="-0.6 4.9"/>
+				<vertex pos="-0.6 5.2"/>
+				<vertex pos="-0.6 6.1"/>
+				<vertex pos="-0.6 6.5"/>
+				<vertex pos="7.2 6.5"/>
+			</voxagon>
+			<voxagon name="Wall" pos="-5.9 0.0 -14.9" rot="-90.0 0.0 0.0" brush="MOD/main/vox/ground/TT_lobby.vox" object="Stone Texture" offset="-2.0 0.0 -2.0" extrude="2">
+				<vertex pos="8.1 5.7"/>
+				<vertex pos="8.4 5.3"/>
+				<vertex pos="8.6 4.9"/>
+				<vertex pos="8.6 3.4"/>
+				<vertex pos="8.6 3.1"/>
+				<vertex pos="8.7 1.1"/>
+				<vertex pos="8.7 0.9"/>
+				<vertex pos="8.8 0.0"/>
+				<vertex pos="0.2 0.0"/>
+				<vertex pos="0.2 6.5"/>
+				<vertex pos="7.6 6.5"/>
+			</voxagon>
+			<voxagon name="floor" tags="unbreakable" pos="-5.9 0.0 -15.3" rot="0.0 0.0 0.0" brush="MOD/main/vox/ground/TT_lobby.vox" object="Stone Texture" offset="-2.0 0.0 -1.0" extrude="2">
+				<vertex pos="0.2 0.15"/>
+				<vertex pos="8.8 0.2"/>
+				<vertex pos="9.0 0.6"/>
+				<vertex pos="9.2 1.1"/>
+				<vertex pos="9.4 1.5"/>
+				<vertex pos="9.5 1.7"/>
+				<vertex pos="9.6 1.8"/>
+				<vertex pos="9.6 2.0"/>
+				<vertex pos="9.7 2.2"/>
+				<vertex pos="9.7 2.8"/>
+				<vertex pos="9.7 3.5"/>
+				<vertex pos="9.9 3.9"/>
+				<vertex pos="9.9 4.1"/>
+				<vertex pos="10.2 4.7"/>
+				<vertex pos="10.5 5.3"/>
+				<vertex pos="10.6 5.6"/>
+				<vertex pos="10.7 6.5"/>
+				<vertex pos="11.1 7.2"/>
+				<vertex pos="11.2 7.5"/>
+				<vertex pos="11.6 8.4"/>
+				<vertex pos="11.6 16.7"/>
+				<vertex pos="11.5 16.9"/>
+				<vertex pos="11.2 17.5"/>
+				<vertex pos="11.0 17.9"/>
+				<vertex pos="10.8 18.6"/>
+				<vertex pos="10.5 19.2"/>
+				<vertex pos="10.2 19.7"/>
+				<vertex pos="9.9 20.3"/>
+				<vertex pos="9.7 20.7"/>
+				<vertex pos="9.3 21.2"/>
+				<vertex pos="8.9 21.4"/>
+				<vertex pos="8.5 22.0"/>
+				<vertex pos="8.2 22.4"/>
+				<vertex pos="8.3 22.9"/>
+				<vertex pos="8.5 23.7"/>
+				<vertex pos="8.8 24.2"/>
+				<vertex pos="8.8 26.5"/>
+				<vertex pos="8.8 27.4"/>
+				<vertex pos="8.3 28.3"/>
+				<vertex pos="7.9 29.3"/>
+				<vertex pos="7.9 30.2"/>
+				<vertex pos="0.2 30.2"/>
+			</voxagon>
+		</group>
+		<group name="breakable">
+			<group name="front" pos="11.7 0.2 0.0" rot="0.0 0.0 0.0" prop0="texture=13 0.65" prop1="blendtexture=3 0.15">
+				<group name="Walls" pos="1.4 -0.3 -11.6" rot="0.0 -45.0 0.0">
+					<voxbox name="pillar" pos="-5.3 6.8 0.0" rot="90.0 -45.0 0.0" size="7 20 2" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 6.0 0.0" mirrory="false"/>
+					<voxbox name="pillar" pos="-5.3 6.8 0.0" rot="90.0 -45.0 0.0" size="3 20 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 6.0 0.0" mirrory="false"/>
+					<voxbox name="pillar" pos="-5.3 0.7 0.0" rot="90.0 -45.0 0.0" size="4 8 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 13.0 0.0" mirrory="false"/>
+					<voxbox name="pillar" pos="-5.3 0.3 0.0" rot="90.0 -45.0 0.0" size="7 8 3" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 13.0 4.0" mirrory="false"/>
+					<compound pos="-2.6 0.0 0.4">
+						<voxbox name="pillar" pos="1.9 0.0 0.5" rot="-90.0 90.0 0.0" size="9 39 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="-0.00001 13.0 0.0" mirrory="true"/>
+						<voxbox name="pillar" pos="2.6 6.1 0.5" rot="-90.0 90.0 0.0" size="9 46 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 6.0 0.0" mirrory="true"/>
+						<voxbox name="pillar" pos="-2.0 0.0 -0.4" rot="0.0 -90.0 0.0" size="9 68 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 15.0 0.0" mirrory="true"/>
+						<voxbox name="pillar" pos="2.6 0.0 -0.4" rot="0.0 -90.0 0.0" size="9 68 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 15.0 0.0" mirrory="true"/>
+						<voxbox name="wall" pos="-2.0 6.1 -0.1" rot="90.0 0.0 0.0" size="46 3 54" brush="MOD/main/vox/ground/TT_lobby.vox" object="Concrete Texture" offset="-1.0 10.0 -2.0" mirrory="true"/>
+						<voxscript pos="1.6 3.5 0.3" rot="0.0 180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="33 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="1.6 4.8 0.3" rot="0.0 180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="33 9 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="1.6 1.4 0.3" rot="0.0 180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="33 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="1.6 2.1 0.3" rot="0.0 180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="33 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="1.6 2.8 0.3" rot="0.0 180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="33 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxbox pos="-2.7 5.0 -0.8" size="33 21 8" brush="MOD/main/vox/nature/plants_grass_ivy.vox" object="ivy_hanging_SMALL" offset="4.0 0.0 0.00001"/>
+						<voxbox pos="-4.1 6.7 -0.4" size="54 1 9" brush="MOD/main/vox/nature/plants_grass_ivy.vox" object="grass_moss thin" offset="4.0 0.0 0.00001"/>
+					</compound>
+					<voxbox pos="-6.8 5.0 1.0" rot="0.0 40.0 0.0" size="19 21 8" brush="MOD/main/vox/nature/plants_grass_ivy.vox" object="ivy_hanging_SMALL" offset="0.0 0.0 0.0"/>
+				</group>
+				<group name="Walls blue side" pos="1.4 -0.3 11.5" rot="0.0 -135.0 0.0">
+					<compound pos="2.7 0.0 0.5">
+						<voxbox name="pillar" pos="1.8 6.1 0.4" rot="-90.0 90.0 0.0" size="9 45 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 10.0 0.0" mirrory="true"/>
+						<voxbox name="pillar" pos="2.5 -0.0 0.4" rot="-90.0 90.0 0.0" size="9 45 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="-0.0 -1.0 -0.0" mirrory="true"/>
+						<voxbox name="pillar" pos="2.5 0.7 -0.5" rot="0.0 -90.0 0.0" size="9 61 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 22.0 0.0" mirrory="true"/>
+						<voxbox name="pillar" pos="-2.0 0.0 -0.5" rot="0.0 -90.0 0.0" size="9 68 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 14.0 0.0" mirrory="true"/>
+						<voxbox name="wall" pos="-2.7 6.1 -0.2" rot="90.0 0.0 0.0" size="45 3 54" brush="MOD/main/vox/ground/TT_lobby.vox" object="Concrete Texture" offset="0.0 10.0 -2.0" mirrory="true"/>
+						<voxscript pos="1.5 1.4 0.2" rot="0.0 180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="32 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="1.5 2.1 0.2" rot="0.0 180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="32 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="1.5 3.5 0.2" rot="0.0 180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="32 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="1.5 4.9 0.2" rot="0.0 180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="32 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="1.5 2.8 0.2" rot="0.0 180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="32 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxbox pos="-2.7 4.5 -1.0" size="52 26 10" brush="MOD/main/vox/nature/plants_grass_ivy.vox" object="ivy_hanging var. 1" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-3.0 6.7 -0.5" size="48 1 11" brush="MOD/main/vox/nature/plants_grass_ivy.vox" object="grass_moss thin. 2" offset="19.00001 0.0 7.99999"/>
+					</compound>
+					<voxbox name="pillar" pos="5.2 6.1 0.0" rot="-90.0 -135.0 0.0" size="4 15 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 10.0 0.0" mirrory="true"/>
+					<voxbox name="pillar" pos="5.2 6.6 0.0" rot="-90.0 -135.0 0.0" size="7 15 2" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 10.0 5.0" mirrory="true"/>
+					<voxbox name="pillar" pos="5.20711 0.0 0.00711" rot="-90.0 -135.0 0.0" size="5 13 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 16.0 0.0" mirrory="true"/>
+					<voxbox name="pillar" pos="5.06569 -0.0 0.14853" rot="-90.0 -135.0 0.0" size="5 13 3" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="2.0 16.0 0.0" mirrory="true"/>
+					<voxbox pos="5.42111 4.5 -0.29959" rot="0.0 -50.0 0.0" size="14 26 10" brush="MOD/main/vox/nature/plants_grass_ivy.vox" object="ivy_hanging var. 1" offset="47.0 0.0 0.00001"/>
+				</group>
+				<group name="Walls yellow side" pos="0.9 -0.3 0.5" rot="0.0 -90.0 0.0">
+					<compound pos="-0.6 0.0 -0.1">
+						<voxbox name="pillar" pos="-11.1 0.7 0.5" rot="90.0 90.0 0.0" size="9 220 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 12.0 0.0" mirrory="true"/>
+						<voxbox name="pillar" pos="-11.5 0.0 0.5" rot="0.0 90.0 0.0" size="9 68 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 14.0 0.0" mirrory="false" mirrorz="true"/>
+						<voxbox name="pillar" pos="-5.7 0.7 0.5" rot="0.0 90.0 0.0" size="9 54 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 22.0 0.0" mirrory="false" mirrorz="true"/>
+						<voxbox name="pillar" pos="5.1 0.7 0.5" rot="0.0 90.0 0.0" size="9 54 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 22.0 0.0" mirrorx="true" mirrory="false" mirrorz="true"/>
+						<voxbox name="pillar" pos="-11.1 6.1 -0.4" rot="-90.0 -90.0 0.0" size="9 220 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 12.0 0.0" mirrory="true"/>
+						<voxbox name="pillar" pos="10.9 0.0 0.5" rot="0.0 90.0 0.0" size="9 68 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="0.0 14.0 0.0" mirrory="true"/>
+						<voxbox name="wall" pos="-11.1 6.1 -0.1" rot="90.0 0.0 0.0" size="220 3 54" brush="MOD/main/vox/ground/TT_lobby.vox" object="Concrete Texture" offset="0.0 10.0 -2.0" mirrory="true"/>
+						<voxscript pos="4.8 1.4 0.3" rot="0.0 -180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="95 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="4.8 2.1 0.3" rot="0.0 -180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="95 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="4.8 2.8 0.3" rot="0.0 -180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="95 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="10.6 1.4 0.3" rot="0.0 -180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="45 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="10.6 2.1 0.3" rot="0.0 -180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="45 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="10.6 2.8 0.3" rot="0.0 -180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="45 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="-6.0 1.4 0.3" rot="0.0 -180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="45 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="-6.0 2.1 0.3" rot="0.0 -180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="45 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="-6.0 2.8 0.3" rot="0.0 -180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="45 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="10.6 3.5 0.3" rot="0.0 -180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="45 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="4.8 3.5 0.3" rot="0.0 -180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="95 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="-6.0 3.5 0.3" rot="0.0 -180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="45 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="-6.0 4.8 0.3" rot="0.0 -180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="45 9 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="10.6 4.9 0.3" rot="0.0 -180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="45 8 6" frameMaterial="hardmetal"/>
+						</voxscript>
+						<voxscript pos="4.8 4.9 0.3" rot="0.0 -180.0 0.0" file="LEVEL/voxscript/window.lua">
+							<parameters size="95 8 6"/>
+						</voxscript>
+					</compound>
+				</group>
+			</group>
+			<group name="roof" pos="6.2 6.2 0.0">
+				<compound pos="-0.3 0.0 0.0">
+					<voxagon pos="5.7 0.0 -15.0" rot="0.0 -90.0 0.0" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-back" offset="0 20 0 " axis="y" extrude="2">
+						<vertex pos="0.0 3.1"/>
+						<vertex pos="3.4 -1.0"/>
+						<vertex pos="27.0 -1.0"/>
+						<vertex pos="29.7 2.6"/>
+						<vertex pos="29.7 11.4"/>
+						<vertex pos="0.0 11.4"/>
+					</voxagon>
+					<voxagon pos="5.7 -0.1 -15.0" rot="0.0 -90.0 0.0" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-grid" offset="0 2 0" axis="y" extrude="2">
+						<vertex pos="0.1 11.4"/>
+						<vertex pos="0.1 8.8"/>
+						<vertex pos="9.6 8.8"/>
+						<vertex pos="9.6 -1.0"/>
+						<vertex pos="20.4 -1.0"/>
+						<vertex pos="20.4 8.8"/>
+						<vertex pos="29.6 8.8"/>
+						<vertex pos="29.6 11.4"/>
+						<vertex pos="20.4 11.4"/>
+						<vertex pos="9.6 11.4"/>
+					</voxagon>
+					<voxagon pos="5.7 -0.1 -11.6" rot="0.0 -90.0 0.0" texture="10 0.4" brush="MOD/main/vox/ground/TT_lobby.vox" object="Concrete Texture" offset="0 2 0" extrude="1">
+						<vertex pos="-3.4 2.7"/>
+						<vertex pos="0.2 -1.0"/>
+						<vertex pos="6.2 -1.0"/>
+						<vertex pos="6.2 8.8"/>
+						<vertex pos="-3.4 8.8"/>
+					</voxagon>
+					<voxbox pos="-3.1 0.0 14.7" rot="-180.0 90.0 0.0" size="94 3 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="trim" offset="-35.0 -2.0 0.0"/>
+					<voxagon pos="2.4 -0.1 10.2" rot="0.0 -90.0 0.0" texture="10 0.4" brush="MOD/main/vox/ground/TT_lobby.vox" object="Concrete Texture" offset="0 2 0" extrude="1">
+						<vertex pos="-4.80003 -4.3"/>
+						<vertex pos="1.49997 -4.3"/>
+						<vertex pos="4.59997 -0.40001"/>
+						<vertex pos="4.5 5.5"/>
+						<vertex pos="-4.8 5.5"/>
+					</voxagon>
+					<voxbox pos="-3.1 -0.0 -5.5" rot="-180.0 90.0 0.0" size="95 3 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="trim" offset="-36.0 -2.0 0.0"/>
+					<voxbox name="pillar" pos="-5.7 0.0 -11.6" rot="0.0 0.0 -90.0" size="4 128 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="9.0 -2.0 0.0" mirrory="false" mirrorz="true"/>
+					<voxbox name="pillar" pos="-5.7 0.0 10.8" rot="0.0 0.0 -90.0" size="4 129 7" brush="MOD/main/vox/ground/tunnels_frames.vox" object="pillar_segmented_source" offset="5.0 -1.0 0.0" mirrory="false" mirrorz="true"/>
+					<voxagon name="ceiling" pos="-5.9 0.2 -15.3" rot="0.0 0.0 0.0" texture="13 0.65" blendtexture="4 0.4" brush="LEVEL/vox/ground/TT_lobby.vox" object="Concrete Texture" extrude="2">
+						<vertex pos="8.1 30.2"/>
+						<vertex pos="8.4 29.6"/>
+						<vertex pos="8.7 28.6"/>
+						<vertex pos="8.8 28.6"/>
+						<vertex pos="8.8 23.9"/>
+						<vertex pos="8.7 23.8"/>
+						<vertex pos="8.6 21.6"/>
+						<vertex pos="8.4 21.2"/>
+						<vertex pos="8.1 20.9"/>
+						<vertex pos="7.7 20.6"/>
+						<vertex pos="7.6 20.3"/>
+						<vertex pos="8.5 19.5"/>
+						<vertex pos="8.6 18.9"/>
+						<vertex pos="9.5 18.2"/>
+						<vertex pos="9.7 17.9"/>
+						<vertex pos="10.3 17.0"/>
+						<vertex pos="10.6 16.5"/>
+						<vertex pos="10.7 16.2"/>
+						<vertex pos="11.0 16.0"/>
+						<vertex pos="11.2 15.7"/>
+						<vertex pos="11.2 15.4"/>
+						<vertex pos="11.0 15.3"/>
+						<vertex pos="11.2 15.1"/>
+						<vertex pos="11.3 14.5"/>
+						<vertex pos="11.5 14.0"/>
+						<vertex pos="11.6 13.5"/>
+						<vertex pos="11.7 13.4"/>
+						<vertex pos="11.7 11.4"/>
+						<vertex pos="11.6 11.0"/>
+						<vertex pos="11.5 10.8"/>
+						<vertex pos="11.5 10.5"/>
+						<vertex pos="11.0 9.4"/>
+						<vertex pos="10.8 9.3"/>
+						<vertex pos="10.8 8.9"/>
+						<vertex pos="10.7 8.9"/>
+						<vertex pos="10.6 8.3"/>
+						<vertex pos="10.5 8.1"/>
+						<vertex pos="10.4 7.7"/>
+						<vertex pos="10.2 7.4"/>
+						<vertex pos="9.9 6.9"/>
+						<vertex pos="9.8 6.7"/>
+						<vertex pos="9.6 5.9"/>
+						<vertex pos="9.3 5.3"/>
+						<vertex pos="9.1 4.9"/>
+						<vertex pos="9.0 4.6"/>
+						<vertex pos="8.7 4.3"/>
+						<vertex pos="8.6 3.9"/>
+						<vertex pos="8.6 2.9"/>
+						<vertex pos="8.6 2.7"/>
+						<vertex pos="8.1 2.3"/>
+						<vertex pos="7.8 0.7"/>
+						<vertex pos="7.5 0.2"/>
+						<vertex pos="9.0 0.2"/>
+						<vertex pos="12.6 3.9"/>
+						<vertex pos="12.6 26.6"/>
+						<vertex pos="9.1 30.2"/>
+						<voxbox pos="10.9 0.1 0.0" rot="0.0 -90.0 0.0" size="67 1 48" brush="MOD/main/vox/nature/plants_grass_ivy.vox" object="grass_moss thin" offset="0.0 0.0 0.0" mirrorx="true"/>
+						<voxbox pos="11.0 0.1 0.8" rot="0.0 -90.0 0.0" size="67 1 42" brush="MOD/main/vox/nature/plants_grass_ivy.vox" object="grass_moss thin" offset="0.0 0.0 0.0" mirrorx="true"/>
+						<voxbox pos="11.8 0.1 21.6" rot="0.0 -90.0 0.0" size="85 1 40" brush="MOD/main/vox/nature/plants_grass_ivy.vox" object="grass_moss thin" mirrorx="false"/>
+						<voxbox pos="10.9 0.1 18.2" rot="0.0 -90.0 0.0" size="85 1 40" brush="MOD/main/vox/nature/plants_grass_ivy.vox" object="grass_moss thin. 1" mirrorx="false" mirrory="true"/>
+					</voxagon>
+				</compound>
+				<group name="cord roof" pos="0.2 -5.7 -0.0" rot="0.0 0.0 0.0">
+					<compound name="Red Cord" pos="-2.2 5.4 -0.1">
+						<voxbox pos="3.6 0.3 0.2" rot="90.0 90.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 1.0 0.0" mirrorx="false" mirrory="false" mirrorz="true"/>
+						<voxbox pos="-3.6 0.3 0.2" rot="90.0 90.0 0.0" size="3 72 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 0.0 0.0"/>
+						<voxbox pos="3.2 0.2 0.2" rot="90.0 90.0 0.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 4.0 0.0" mirrorx="false" mirrory="false" mirrorz="true"/>
+						<voxbox pos="-1.6 0.2 0.2" rot="90.0 90.0 0.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 4.0 0.0" mirrorx="false" mirrory="false" mirrorz="true"/>
+						<voxbox pos="-3.9 -0.0 0.2" rot="0.0 90.0 0.0" size="3 3 3" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord forward"/>
+					</compound>
+					<compound name="Blue Cord" pos="-0.1 5.2 5.4">
+						<voxbox pos="-5.6 0.5 -0.2" rot="90.0 90.0 0.0" size="3 106 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 1.0 0.0"/>
+						<voxbox pos="-5.5 0.5 -0.3" rot="90.0 90.0 0.0" size="3 1 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 3.0 0.0"/>
+						<voxbox pos="5.1 0.2 -0.1" rot="0.0 180.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord forward"/>
+						<voxbox pos="5.1 0.2 0.1" rot="90.0 -180.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight"/>
+						<voxbox pos="5.1 0.2 0.1" rot="90.0 -180.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight"/>
+						<voxbox pos="5.5 0.5 0.3" rot="90.0 -180.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 0.0 0.0"/>
+						<voxbox pos="4.9 0.5 0.3" rot="90.0 90.0 0.0" size="3 4 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 -1.0 0.0"/>
+						<voxbox pos="4.8 0.5 0.3" rot="90.0 90.0 0.0" size="3 4 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 -1.0 0.0"/>
+						<voxbox pos="5.5 0.5 0.5" rot="90.0 -180.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="-0.0 1.0 0.0"/>
+						<voxbox pos="5.1 0.1 0.2" rot="90.0 -180.0 0.0" size="3 5 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 -1.0 1.0"/>
+						<voxbox pos="5.1 0.1 0.2" rot="0.0 -180.0 0.0" size="3 1 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 -1.0 1.0"/>
+						<voxbox pos="5.1 0.1 -0.2" rot="0.0 -180.0 0.0" size="3 1 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 -1.0 1.0"/>
+						<voxbox pos="5.1 0.5 -0.5" rot="90.0 -90.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord cornor"/>
+						<voxbox pos="4.2 0.4 -0.5" rot="90.0 -90.0 0.0" size="3 1 3" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 3.0 0.0"/>
+						<voxbox pos="-0.2 0.4 -0.5" rot="90.0 -90.0 0.0" size="3 1 3" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 3.0 0.0"/>
+						<voxbox pos="-3.8 0.4 -0.5" rot="90.0 -90.0 0.0" size="3 1 3" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 3.0 0.0"/>
+						<voxbox pos="4.8 0.2 0.0" rot="0.0 0.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord forward" offset="0.0 0.0 0.0"/>
+					</compound>
+					<compound name="Yellow Cord" pos="-0.5 5.2 -5.5">
+						<voxbox pos="-5.3 0.5 0.4" rot="90.0 -90.0 0.0" size="3 3 3" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord forward"/>
+						<voxbox pos="-2.0 0.5 0.4" rot="90.0 -90.0 0.0" size="3 33 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight"/>
+						<voxbox pos="-3.6 0.4 0.4" rot="90.0 -90.0 0.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-1.8 0.5 0.7" rot="90.0 -180.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+						<voxbox pos="-1.8 0.5 0.4" rot="90.0 180.0 0.0" size="3 3 3" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord forward"/>
+						<voxbox pos="-2.1 0.2 -0.1" rot="90.0 0.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-2.1 -0.0 0.2" rot="0.0 0.0 0.0" size="3 3 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 0.0 1.0"/>
+						<voxbox pos="-2.1 -0.0 -0.2" rot="0.0 0.0 0.0" size="3 3 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 0.0 1.0"/>
+						<voxbox pos="-1.8 0.5 -0.3" rot="90.0 90.0 0.0" size="3 73 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-1.5 0.4 -0.6" rot="90.0 -90.0 0.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 0.0 0.0"/>
+						<voxbox pos="3.4 0.4 -0.6" rot="90.0 -90.0 0.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 0.0 0.0"/>
+						<voxbox pos="5.7 0.5 -0.6" rot="90.0 -90.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 1.0 -0.0"/>
+						<voxbox pos="-2.1 0.5 -0.3" rot="90.0 0.0 0.0" size="3 3 3" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord forward"/>
+						<voxbox pos="-2.1 0.5 -0.5" rot="90.0 0.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-2.1 0.5 -0.6" rot="90.0 0.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+					</compound>
+				</group>
+				<group name="roof greens" pos="4.0 0.4 10.1">
+					<compound pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+						<voxbox pos="2.1 0.0 -4.3" rot="0.0 -90.0 0.0" size="85 13 40" brush="MOD/main/vox/nature/plants_grass_ivy.vox" object="grass_moss" offset="0.0 0.0 0.0" mirrorx="true"/>
+						<voxbox pos="-2.7 0.0 -3.8" rot="0.0 90.0 0.0" size="42 13 24" brush="MOD/main/vox/nature/plants_grass_ivy.vox" object="grass_moss small" offset="0.0 0.0 0.0" mirrorx="true"/>
+						<voxbox pos="2.8 0.1 0.2" rot="0.0 -90.0 0.0" size="17 13 24" brush="MOD/main/vox/nature/plants_grass_ivy.vox" object="grass_moss small 2" offset="0.0 0.0 0.0" mirrorx="false"/>
+						<voxbox pos="-0.7 0.1 3.6" rot="0.0 90.0 0.0" size="32 13 24" brush="MOD/main/vox/nature/plants_grass_ivy.vox" object="grass_moss small 2" offset="0.0 0.0 0.0" mirrorx="false"/>
+					</compound>
+					<compound pos="-0.7 -0.0 -22.4" rot="0.0 0.0 0.0">
+						<voxbox pos="-0.8 0.0 1.0" rot="0.0 90.0 0.0" size="31 13 24" brush="MOD/main/vox/nature/plants_grass_ivy.vox" object="grass_moss small 2" offset="0.0 0.0 0.0" mirrorx="true"/>
+						<voxbox pos="2.3 0.0 2.6" rot="0.0 -180.0 0.0" size="31 13 24" brush="MOD/main/vox/nature/plants_grass_ivy.vox" object="grass_moss small 2" offset="0.0 0.0 0.0" mirrorx="true"/>
+						<voxbox pos="0.4 0.0 -2.9" rot="0.0 -90.0 0.0" size="32 13 24" brush="MOD/main/vox/nature/plants_grass_ivy.vox" object="grass_moss small 2" mirrorx="true"/>
+					</compound>
+				</group>
+			</group>
+			<group name="floor" pos="5.9 0.2 0.0" prop0="texture=13 0.4" prop1="blendtexture=3 0.15">
+				<compound name="floor" pos="0.4 0.0 -0.1">
+					<voxagon pos="-8.5 0.0 1.1" rot="0.0 0.0 0.0" blendtexture="3 0.15" brush="MOD/main/brush/floor/br_floor_concrete_tiles.vox" object="Floor_Tiled_7x7" offset="6 0 7" extrude="1" mirrorx="true" mirrory="false" mirrorz="false">
+						<vertex pos="2.60001 -15.7"/>
+						<vertex pos="11.1 -15.7"/>
+						<vertex pos="14.39999 -12.5"/>
+						<vertex pos="14.39999 10.3"/>
+						<vertex pos="11.2 13.5"/>
+						<vertex pos="2.60001 13.5"/>
+					</voxagon>
+					<voxagon name="floor" pos="-6.3 -0.2 -15.2" rot="0.0 0.0 0.0" brush="MOD/main/vox/ground/TT_lobby.vox" object="Concrete Texture" offset="-2.0 0.0 -1.0" extrude="2">
+						<vertex pos="12.4 26.7"/>
+						<vertex pos="12.5 3.7"/>
+						<vertex pos="9.3 0.4"/>
+						<vertex pos="8.8 0.2"/>
+						<vertex pos="9.0 0.6"/>
+						<vertex pos="9.2 1.1"/>
+						<vertex pos="9.4 1.5"/>
+						<vertex pos="9.5 1.7"/>
+						<vertex pos="9.6 1.8"/>
+						<vertex pos="9.6 2.0"/>
+						<vertex pos="9.7 2.2"/>
+						<vertex pos="9.7 2.8"/>
+						<vertex pos="9.7 3.5"/>
+						<vertex pos="9.9 3.9"/>
+						<vertex pos="9.9 4.1"/>
+						<vertex pos="10.2 4.7"/>
+						<vertex pos="10.5 5.3"/>
+						<vertex pos="10.6 5.6"/>
+						<vertex pos="10.7 6.5"/>
+						<vertex pos="11.1 7.2"/>
+						<vertex pos="11.2 7.5"/>
+						<vertex pos="11.6 8.4"/>
+						<vertex pos="11.6 16.7"/>
+						<vertex pos="11.5 16.9"/>
+						<vertex pos="11.2 17.5"/>
+						<vertex pos="11.0 17.9"/>
+						<vertex pos="10.8 18.6"/>
+						<vertex pos="10.5 19.2"/>
+						<vertex pos="10.2 19.7"/>
+						<vertex pos="9.9 20.3"/>
+						<vertex pos="9.7 20.7"/>
+						<vertex pos="9.3 21.2"/>
+						<vertex pos="8.9 21.4"/>
+						<vertex pos="8.5 22.0"/>
+						<vertex pos="8.2 22.4"/>
+						<vertex pos="8.3 22.9"/>
+						<vertex pos="8.5 23.7"/>
+						<vertex pos="8.8 24.2"/>
+						<vertex pos="8.8 26.5"/>
+						<vertex pos="8.8 27.4"/>
+						<vertex pos="8.3 28.3"/>
+						<vertex pos="7.9 29.3"/>
+						<vertex pos="7.9 30.2"/>
+						<vertex pos="8.9 30.2"/>
+					</voxagon>
+					<vox pos="0.0 0.1 -10.0" rot="0.0 -90.0 0.0" texture="12 .4" file="MOD/main/vox/prop/readyroom.vox" object="platform_yellow"/>
+					<vox pos="-0.0 0.1 10.0" rot="0.0 -90.0 0.0" texture="12 .4" file="MOD/main/vox/prop/readyroom.vox" object="platform_blue"/>
+					<voxbox pos="-5.8 0.1 -5.3" size="5 1 107" brush="MOD/main/brush/fence/grates.vox" object="grate_8x8_grilled_close" offset="1.0 0.0 -88.0" mirrorx="true"/>
+					<voxbox pos="-5.9 0.1 -5.3" size="1 1 107" brush="MOD/main/brush/fence/grates.vox" object="grate_8x8_grilled_close" offset="1.0 0.0 -88.0" mirrorx="true"/>
+					<voxbox pos="-5.5 0.1 5.4" rot="0.0 90.0 0.0" size="5 1 115" brush="MOD/main/brush/fence/grates.vox" object="grate_8x8_grilled_close" offset="-1.0 0.0 -87.0" mirrorx="true"/>
+					<voxbox pos="5.9 0.1 -5.3" rot="0.0 -90.0 0.0" size="5 1 114" brush="MOD/main/brush/fence/grates.vox" object="grate_8x8_grilled_close" offset="-1.0 0.0 -94.0" mirrorx="true"/>
+				</compound>
+			</group>
+			<group name="walls" pos="4.4 -0.3 0.0" prop0="texture=13 0.45" prop1="blendtexture=3 0.15">
+				<compound name="Wall blue side" pos="0.3 0.2 14.7">
+					<group name="cords to screen" pos="-3.1 2.4 -0.2">
+						<voxbox pos="-1.3 2.1 -0.2" rot="0.0 90.0 90.0" size="3 3 3" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord forward"/>
+						<voxbox pos="-0.4 2.4 0.1" rot="0.0 -180.0 -90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord cornor"/>
+						<voxbox pos="-1.0 2.1 0.1" rot="0.0 -180.0 90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 -11.99999 0.0"/>
+						<voxbox pos="-1.3 1.4 -0.2" rot="0.0 90.0 90.0" size="3 3 3" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord forward"/>
+						<voxbox pos="-1.0 1.4 0.1" rot="0.0 -180.0 90.0" size="3 12 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 -11.99999 0.0"/>
+						<voxbox pos="-0.7 2.1 0.1" rot="-180.0 0.0 0.0" size="3 9 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 -11.99999 0.0"/>
+						<voxbox pos="-0.5 1.8 0.1" rot="0.0 -180.0 90.0" size="3 13 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 -21.99999 0.0"/>
+						<voxbox pos="0.4 1.8 0.0" rot="0.0 180.0 90.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 3.0 -0.0"/>
+						<voxbox pos="1.1 2.1 0.1" rot="0.0 180.0 -90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord cornor"/>
+						<voxbox pos="0.8 1.9 0.1" rot="-180.0 0.0 0.0" size="3 7 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 -9.99999 -0.0"/>
+						<voxbox pos="0.8 0.9 0.1" rot="0.0 -180.0 90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord cornor"/>
+						<voxbox pos="1.4 1.2 0.1" rot="0.0 -180.0 -90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord cornor"/>
+						<voxbox pos="1.4 0.7 0.1" rot="0.0 -180.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 1.0 0.0"/>
+						<voxbox pos="0.5 0.0 0.1" rot="0.0 -180.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 1.0 0.0"/>
+						<voxbox pos="0.2 1.4 0.1" rot="-180.0 0.0 0.0" size="3 12 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 -11.99999 0.0"/>
+						<voxbox pos="0.5 1.7 0.1" rot="0.0 -180.0 -90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord cornor"/>
+						<voxbox pos="-0.4 1.0 0.1" rot="0.0 -180.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 1.0 0.0"/>
+						<voxbox pos="-0.7 1.7 -0.1" rot="-180.0 0.0 0.0" size="2 3 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 -7.99999 1.0"/>
+					</group>
+					<voxbox pos="4.1 0.3 0.1" rot="0.0 180.0 0.0" size="2 62 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-panel" offset="1.0 -2.0 0.0"/>
+					<voxbox pos="4.1 6.3 -0.2" rot="180.0 180.0 0.0" size="85 3 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="trim" offset="-2.0 -2.0 0.0"/>
+					<voxbox pos="4.3 0.4 -0.1" rot="0.0 180.0 0.0" size="87 3 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="trim" offset="-4.0 -2.0 -0.0"/>
+					<voxbox pos="3.9 0.3 0.1" rot="0.0 180.0 0.0" size="83 62 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-panel" offset="1.0 -2.0 0.0"/>
+					<voxbox pos="2.3 0.6 -0.1" rot="0.0 180.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="3.9 0.6 -0.1" rot="0.0 180.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.7 0.6 -0.1" rot="0.0 180.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="-0.9 0.6 -0.1" rot="0.0 180.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="-1.2 2.7 -0.1" rot="0.0 180.0 -90.0" size="3 13 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 2.0 0.0"/>
+					<voxbox pos="-2.8 2.2 -0.1" rot="0.0 180.0 -90.0" size="3 13 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 2.0 0.0"/>
+					<voxbox pos="-2.8 3.2 -0.1" rot="0.0 180.0 -90.0" size="3 13 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 2.0 0.0"/>
+					<voxbox pos="-2.5 0.6 -0.1" rot="0.0 180.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxagon name="Wall" pos="2.7 0.1 -0.0" rot="-90.0 -180.0 0.0" brush="MOD/main/vox/ground/TT_lobby.vox" object="Concrete Texture" offset="0 0 1" extrude="2">
+						<vertex pos="-1.8 0.0"/>
+						<vertex pos="-0.5 0.0"/>
+						<vertex pos="-0.4 0.9"/>
+						<vertex pos="-0.4 1.5"/>
+						<vertex pos="-0.3 2.0"/>
+						<vertex pos="-0.3 3.2"/>
+						<vertex pos="-0.3 3.4"/>
+						<vertex pos="-0.3 3.8"/>
+						<vertex pos="-0.4 4.1"/>
+						<vertex pos="-0.5 4.5"/>
+						<vertex pos="-0.6 4.7"/>
+						<vertex pos="-0.6 4.9"/>
+						<vertex pos="-0.6 5.2"/>
+						<vertex pos="-0.6 6.1"/>
+						<vertex pos="-0.6 6.5"/>
+						<vertex pos="-1.8 6.5"/>
+					</voxagon>
+					<voxbox pos="1.5 5.1 -0.4" rot="0.0 0.0 0.0" size="12 7 4" brush="MOD/main/vox/building/aircon.vox" object="AC_Small_01"/>
+				</compound>
+				<compound name="Wall yellow side" pos="0.3 0.2 -14.9">
+					<group name="Cords to Screens" pos="-3.3 3.3 0.2">
+						<voxbox pos="-0.2 0.0 -0.1" rot="0.0 0.0 0.0" size="3 6 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 22.0 0.0"/>
+						<voxbox pos="-0.4 0.4 -0.1" rot="0.0 360.0 90.0" size="3 4 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 24.0 0.0"/>
+						<voxbox pos="-0.8 0.4 -0.1" rot="0.0 360.0 90.0" size="3 3 3" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord forward"/>
+						<voxbox pos="0.2 1.4 -0.1" rot="0.0 360.0 90.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 25.0 0.0"/>
+						<voxbox pos="0.2 1.2 -0.1" rot="0.0 0.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 24.0 0.0"/>
+						<voxbox pos="-0.5 0.7 -0.1" rot="0.0 0.0 0.0" size="3 21 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 24.0 0.0"/>
+						<voxbox pos="-0.2 1.4 -0.1" rot="0.0 0.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+						<voxbox pos="0.2 0.9 -0.1" rot="0.0 0.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+						<voxbox pos="0.5 1.7 -0.1" rot="180.0 180.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+						<voxbox pos="-0.5 0.6 -0.1" rot="0.0 0.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+						<voxbox pos="-0.2 0.4 -0.1" rot="0.0 0.0 90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+						<voxbox pos="0.1 0.9 -0.1" rot="180.0 180.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+						<voxbox pos="1.6 1.2 -0.1" rot="180.0 180.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+						<voxbox pos="3.4 0.3 -0.1" rot="180.0 180.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+						<voxbox pos="3.1 0.8 -0.1" rot="180.0 180.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+						<voxbox pos="2.8 0.0 -0.1" rot="0.0 0.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+						<voxbox pos="1.3 0.5 -0.1" rot="0.0 0.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+						<voxbox pos="1.2 -0.7 -0.1" rot="0.0 0.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 24.0 0.0"/>
+						<voxbox pos="1.3 0.9 -0.1" rot="0.0 360.0 90.0" size="3 8 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 24.0 0.0"/>
+						<voxbox pos="3.1 -0.5 -0.1" rot="0.0 0.0 0.0" size="3 5 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 24.0 0.0"/>
+						<voxbox pos="2.8 0.3 -0.1" rot="0.0 0.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 24.0 0.0"/>
+						<voxbox pos="2.8 0.5 -0.1" rot="0.0 360.0 90.0" size="3 14 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 25.0 0.0"/>
+						<voxbox pos="-0.2 1.7 -0.1" rot="0.0 0.0 0.0" size="3 11 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 19.0 0.0"/>
+						<voxbox pos="0.1 2.3 -0.1" rot="0.0 0.0 0.0" size="3 5 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 25.0 0.0"/>
+						<voxbox pos="0.4 2.3 -0.1" rot="0.0 0.0 -90.0" size="3 4 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 25.0 0.0"/>
+						<voxbox pos="1.0 -0.2 -0.1" rot="0.0 0.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 27.0 0.0"/>
+						<voxbox pos="0.8 0.3 -0.1" rot="0.0 0.0 0.0" size="3 17 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 21.0 0.0"/>
+						<voxbox pos="0.8 0.9 0.1" rot="0.0 0.0 0.0" size="3 3 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 27.0 1.0"/>
+						<voxbox pos="0.1 2.0 -0.1" rot="0.0 0.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord cornor"/>
+						<voxbox pos="1.1 2.3 -0.1" rot="180.0 180.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord cornor"/>
+						<voxbox pos="1.3 0.3 -0.1" rot="180.0 180.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord cornor"/>
+						<voxbox pos="1.0 -0.5 -0.1" rot="0.0 0.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord cornor"/>
+						<voxbox pos="1.5 -0.2 -0.1" rot="180.0 180.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord cornor"/>
+						<voxbox pos="0.8 0.0 -0.1" rot="0.0 0.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord cornor"/>
+						<voxbox pos="-0.2 -0.2 -0.1" rot="0.0 0.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 1.0 0.0"/>
+						<voxbox pos="1.6 0.9 0.0" rot="180.0 180.0 0.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 3.0 0.0"/>
+						<voxbox pos="0.1 1.9 0.0" rot="180.0 180.0 0.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 3.0 0.0"/>
+						<voxbox pos="1.1 1.4 0.0" rot="180.0 180.0 0.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 3.0 0.0"/>
+						<voxbox pos="2.3 0.5 0.0" rot="0.0 -360.0 90.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 3.0 0.0"/>
+						<voxbox pos="1.2 -0.9 -0.1" rot="0.0 0.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 1.0 0.0"/>
+						<voxbox pos="1.8 -0.2 -0.1" rot="0.0 360.0 90.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 1.0 0.0"/>
+						<voxbox pos="3.1 -0.7 -0.1" rot="0.0 0.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 1.0 0.0"/>
+						<voxbox pos="1.3 0.1 -0.1" rot="0.0 0.0 0.0" size="3 5 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 24.0 0.0"/>
+						<voxbox pos="1.3 -0.2 -0.1" rot="0.0 0.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+					</group>
+					<voxbox pos="4.1 6.3 0.1" rot="180.0 180.0 0.0" size="85 3 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="trim" offset="-2.0 -2.0 0.0"/>
+					<voxbox pos="3.9 0.3 0.1" rot="0.0 180.0 0.0" size="83 62 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-panel" offset="1.0 -2.0 0.0"/>
+					<voxbox pos="-2.5 0.6 0.2" rot="0.0 180.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="-2.8 2.8 0.2" rot="0.0 180.0 -90.0" size="3 12 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 2.0 0.0"/>
+					<voxbox pos="-1.2 3.2 0.2" rot="0.0 180.0 -90.0" size="3 13 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 2.0 0.0"/>
+					<voxbox pos="-1.2 2.2 0.2" rot="0.0 180.0 -90.0" size="3 13 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 2.0 0.0"/>
+					<voxbox pos="0.4 2.2 0.2" rot="0.0 180.0 -90.0" size="3 13 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 2.0 0.0"/>
+					<voxbox pos="-0.9 0.6 0.2" rot="0.0 180.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.7 0.6 0.2" rot="0.0 180.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="2.3 0.6 0.2" rot="0.0 180.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="3.9 0.6 0.2" rot="0.0 180.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="4.1 0.4 0.2" rot="0.0 180.0 0.0" size="85 3 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="trim" offset="-2.0 -2.0 0.0"/>
+					<voxbox pos="4.1 0.3 0.1" rot="0.0 180.0 0.0" size="2 62 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-panel" offset="1.0 -2.0 0.0"/>
+					<voxagon name="Wall" pos="-4.7 0.1 0.0" rot="-90.0 0.0 0.0" brush="MOD/main/vox/ground/TT_lobby.vox" object="Concrete Texture" offset="-2.0 0.0 -2.0" extrude="2">
+						<vertex pos="8.1 5.7"/>
+						<vertex pos="8.4 5.3"/>
+						<vertex pos="8.6 4.9"/>
+						<vertex pos="8.6 3.4"/>
+						<vertex pos="8.6 3.1"/>
+						<vertex pos="8.7 1.1"/>
+						<vertex pos="8.7 0.9"/>
+						<vertex pos="8.8 0.0"/>
+						<vertex pos="9.1 0.0"/>
+						<vertex pos="9.1 6.5"/>
+						<vertex pos="7.6 6.5"/>
+					</voxagon>
+					<voxbox name="cord box" pos="-2.9 6.4 0.1" rot="180.0 -180.0 0.0" size="9 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="-3.0 -0.0 0.0"/>
+					<voxbox pos="2.7 5.1 0.4" rot="0.0 180.0 0.0" size="12 7 4" brush="MOD/main/vox/building/aircon.vox" object="AC_Small_01"/>
+				</compound>
+				<compound name="back wall" pos="-4.0 0.5 0.0">
+					<group name="cords" pos="0.0 2.3 12.7" rot="0.0 0.0 0.0">
+						<voxbox pos="-0.1 0.8 -1.1" rot="0.0 90.0 -90.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 1.0 0.0"/>
+						<voxbox pos="-0.1 0.5 -1.6" rot="0.0 90.0 90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord cornor"/>
+						<voxbox pos="-0.1 0.7 -1.3" rot="0.0 90.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight"/>
+						<voxbox pos="-0.1 1.3 -1.6" rot="180.0 -90.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord cornor"/>
+						<voxbox pos="-0.1 1.0 -1.3" rot="0.0 -270.0 90.0" size="3 13 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 1.3 0.3" rot="0.0 90.0 -90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord cornor"/>
+						<voxbox pos="-0.1 0.7 0.0" rot="0.0 90.0 90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord cornor"/>
+						<voxbox pos="-0.1 0.7 0.3" rot="0.0 -270.0 90.0" size="3 5 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 2.0 0.0"/>
+						<voxbox pos="-0.1 0.2 0.5" rot="0.0 90.0 0.0" size="3 7 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 0.0 0.5" rot="0.0 90.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 1.0 0.0"/>
+						<voxbox pos="-0.1 0.7 1.0" rot="0.0 90.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord cornor"/>
+						<voxbox pos="-0.1 0.9 1.0" rot="0.0 90.0 0.0" size="3 26 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 -18.99999 0.0"/>
+						<voxbox pos="-0.0 2.2 0.7" rot="-180.0 -90.0 0.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 3.0 -0.0"/>
+						<voxbox pos="-0.1 1.2 1.3" rot="0.0 -270.0 90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 -11.99999 0.0"/>
+						<voxbox pos="-0.1 1.2 1.0" rot="0.0 90.0 90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord cornor"/>
+						<voxbox pos="-0.1 1.5 1.3" rot="0.0 90.0 0.0" size="3 20 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 -12.99999 0.0"/>
+						<voxbox pos="-0.1 1.9 1.3" rot="0.0 90.0 90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord cornor"/>
+						<voxbox pos="-0.1 2.2 1.6" rot="0.0 90.0 0.0" size="3 13 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 -5.99999 0.0"/>
+					</group>
+					<group name="cords" pos="0.0 2.2 -14.2" rot="0.0 0.0 0.0">
+						<voxbox pos="-0.1 1.2 -0.4" rot="0.0 -270.0 90.0" size="3 5 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 25.0 0.0"/>
+						<voxbox pos="-0.1 1.5 0.4" rot="0.0 -270.0 -90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+						<voxbox pos="-0.1 1.3 0.1" rot="-180.0 -90.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 38.0 0.0"/>
+						<voxbox pos="-0.1 0.8 0.4" rot="0.0 90.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 1.0 0.0"/>
+					</group>
+					<group name="cords" pos="0.0 0.1 0.1">
+						<voxbox pos="0.2 3.4 5.3" rot="0.0 -180.0 -90.0" size="3 3 3" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord forward" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 3.4 5.0" rot="0.0 -270.0 -90.0" size="1 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 3.3 4.7" rot="-180.0 -90.0 0.0" size="3 30 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 -1.0 0.0"/>
+						<voxbox pos="-0.1 0.0 5.0" rot="0.0 90.0 0.0" size="6 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 1.2 4.4" rot="-180.0 -90.0 0.0" size="3 9 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 20.0 -0.0"/>
+						<voxbox pos="-0.1 1.5 4.4" rot="0.0 90.0 -90.0" size="3 14 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 9.0 0.0"/>
+						<voxbox pos="-0.1 1.5 4.7" rot="0.0 -270.0 -90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord cornor"/>
+						<voxbox pos="0.0 1.2 3.6" rot="0.0 -270.0 90.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 1.2 2.7" rot="0.0 90.0 90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord cornor"/>
+						<voxbox pos="-0.1 1.5 3.0" rot="0.0 90.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 9.0 0.0"/>
+						<voxbox pos="-0.1 2.0 2.7" rot="-180.0 -90.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="-0.0 1.0 0.0"/>
+						<voxbox pos="-0.1 0.0 1.1" rot="0.0 90.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 3.4 0.8" rot="-180.0 -90.0 0.0" size="3 31 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 -2.0 0.0"/>
+						<voxbox pos="0.0 2.8 1.1" rot="0.0 90.0 0.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 3.0 0.0"/>
+						<voxbox pos="-0.1 4.1 1.2" rot="-180.0 -90.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 1.0 0.0"/>
+						<voxbox pos="-0.1 3.5 1.5" rot="0.0 90.0 0.0" size="3 4 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 3.4 1.5" rot="0.0 90.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord cornor" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 3.4 4.7" rot="180.0 -90.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord cornor" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 3.4 0.9" rot="0.0 90.0 90.0" size="3 4 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 3.7 1.1" rot="0.0 -270.0 -90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord cornor" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 3.7 0.8" rot="0.0 -270.0 -90.0" size="3 8 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 -1.0 0.0"/>
+						<voxbox pos="0.0 3.7 0.5" rot="0.0 90.0 -90.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 3.0 0.0"/>
+						<voxbox pos="-0.1 5.6 -0.3" rot="-180.0 -90.0 0.0" size="3 21 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 11.0 0.0"/>
+						<voxbox pos="-0.1 3.4 -0.3" rot="0.0 90.0 90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord cornor" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 5.4 -0.2" rot="0.0 -270.0 -90.0" size="3 14 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 -10.0 0.0"/>
+						<voxbox pos="-0.1 5.4 -1.8" rot="-180.0 -90.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord cornor" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 5.1 -1.8" rot="-180.0 -90.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 1.0 0.0"/>
+						<voxbox pos="-0.1 4.6 -1.5" rot="0.0 90.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 1.0 0.0"/>
+						<voxbox pos="-0.1 0.0 -2.7" rot="0.0 90.0 0.0" size="6 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 0.7 -3.0" rot="-180.0 -90.0 0.0" size="3 4 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 25.0 -0.0"/>
+						<voxbox pos="-0.1 1.0 -3.0" rot="-180.0 -90.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+						<voxbox pos="-0.1 1.3 -3.3" rot="-180.0 -90.0 0.0" size="3 10 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Red cord straight" offset="0.0 19.0 0.0"/>
+						<voxbox pos="-0.1 1.5 -3.3" rot="-180.0 -90.0 0.0" size="3 2 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 1.0 -0.0"/>
+						<voxbox pos="-0.1 0.7 -2.7" rot="0.0 90.0 90.0" size="3 8 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 25.0 0.0"/>
+						<voxbox pos="0.0 1.0 -2.3" rot="0.0 90.0 -90.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 0.7 -1.6" rot="0.0 90.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+						<voxbox pos="-0.1 1.0 -1.6" rot="0.0 90.0 0.0" size="3 21 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 25.0 0.0"/>
+						<voxbox pos="-0.1 3.4 -1.6" rot="0.0 90.0 -90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+						<voxbox pos="-0.1 3.1 -4.9" rot="0.0 90.0 90.0" size="3 30 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="-0.0 3.0 0.0"/>
+						<voxbox pos="0.0 3.4 -2.3" rot="0.0 90.0 -90.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 3.1 -5.2" rot="0.0 -270.0 90.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord cornor"/>
+						<voxbox pos="-0.1 3.4 -4.9" rot="0.0 90.0 0.0" size="3 24 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Yellow cord straight" offset="0.0 25.0 0.0"/>
+						<voxbox pos="0.0 4.6 -4.9" rot="0.0 90.0 0.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 0.0 -0.0"/>
+						<voxbox pos="0.0 4.9 -0.0" rot="0.0 90.0 0.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 3.0 0.0"/>
+					</group>
+					<instance pos="0.0 3.1 -0.1" rot="0.0 90.0 0.0" file="LEVEL/prefab/light/wall_emergency-exit.xml"/>
+					<voxbox pos="0.0 0.1 -14.9" rot="0.0 -90.0 0.0" size="297 3 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="trim" offset="-2.0 -2.0 0.0"/>
+					<voxbox pos="0.0 0.3 -7.2" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="-0.2 0.0 -5.3" rot="0.0 90.0 0.0" size="51 62 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-panel" offset="64.99998 -2.0 0.0"/>
+					<voxbox pos="-0.2 0.0 -11.8" rot="0.0 90.0 0.0" size="15 62 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-panel" offset="129.99997 -2.0 0.0"/>
+					<group pos="-0.2 0.4 -9.4">
+						<voxbox pos="0.0 0.0 -1.0" rot="0.0 90.0 0.0" size="6 34 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-back" offset="101.99998 2.0 0.0"/>
+						<voxbox pos="0.0 0.0 -1.6" rot="0.0 90.0 0.0" size="7 34 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-back" offset="112.99997 2.0 0.0"/>
+						<voxbox pos="0.0 3.4 -1.6" rot="0.0 90.0 0.0" size="7 19 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-back" offset="112.99997 29.99999 0.0"/>
+						<voxbox pos="0.0 3.4 -1.0" rot="0.0 90.0 0.0" size="6 19 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-back" offset="101.99998 29.99999 0.0"/>
+					</group>
+					<group pos="-0.2 0.4 11.0">
+						<voxbox pos="0.0 0.0 -1.0" rot="0.0 90.0 0.0" size="6 34 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-back" offset="101.99998 2.0 0.0"/>
+						<voxbox pos="0.0 0.0 -1.6" rot="0.0 90.0 0.0" size="7 34 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-back" offset="112.99997 2.0 0.0"/>
+						<voxbox pos="0.0 3.4 -1.6" rot="0.0 90.0 0.0" size="7 19 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-back" offset="112.99997 29.99999 0.0"/>
+						<voxbox pos="0.0 3.4 -1.0" rot="0.0 90.0 0.0" size="6 19 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-back" offset="101.99998 29.99999 0.0"/>
+					</group>
+					<voxbox pos="0.0 0.3 -8.8" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.0 0.3 -10.4" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.0 0.3 -12.0" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.0 0.3 -13.6" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.3 0.3 -14.4" rot="0.0 180.0 0.0" size="4 55 4" brush="MOD/main/brush/innerwall/metal_vault.vox" object="grid corner" offset="0.0 0.0 0.0"/>
+					<voxbox pos="-0.1 6.0 -14.9" rot="180.0 -90.0 0.0" size="297 3 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="trim" offset="-2.0 -2.0 0.0"/>
+					<voxbox pos="0.0 0.3 -4.0" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.0 0.3 -2.4" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.0 0.3 -0.9" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.0 0.3 0.4" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.0 0.3 2.0" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.0 0.3 3.6" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="-0.1 0.0 5.2" rot="-90.0 90.0 0.0" size="105 1 61" brush="MOD/main/vox/ground/TT_lobby.vox" object="Concrete Texture" offset="0.0 -0.00001 37.99999" mirrorx="true" mirrory="false" mirrorz="false"/>
+					<voxbox pos="0.0 0.3 6.8" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.0 0.3 8.4" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="-0.2 0.0 14.6" rot="0.0 90.0 0.0" size="46 62 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-panel" offset="-10.0 -2.0 0.0"/>
+					<voxbox pos="-0.2 0.0 8.7" rot="0.0 90.0 0.0" size="35 62 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-panel" offset="48.99998 -2.0 0.0"/>
+					<voxbox pos="0.0 0.3 10.0" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.0 0.3 11.6" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.0 0.3 13.2" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.3 0.3 14.2" rot="0.0 -90.0 0.0" size="4 55 4" brush="MOD/main/brush/innerwall/metal_vault.vox" object="grid corner" offset="0.0 0.0 0.0"/>
+					<voxbox pos="-0.2 -0.0 -13.3" rot="0.0 90.0 0.0" size="14 62 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-panel" offset="1.0 -2.0 0.0"/>
+					<voxbox pos="-0.0 0.3 -5.6" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.0 0.3 5.2" rot="0.0 -90.0 0.0" size="3 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.0 2.9 -14.4" rot="0.0 270.0 -90.0" size="3 8 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 2.0 0.0"/>
+					<voxbox pos="-0.1 1.8 14.2" rot="0.0 90.0 -90.0" size="3 7 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 6.0 0.0"/>
+					<voxbox pos="-0.1 1.9 13.2" rot="0.0 90.0 -90.0" size="3 13 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 7.0 0.0"/>
+					<voxbox pos="-0.1 2.9 13.2" rot="0.0 90.0 -90.0" size="3 13 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 7.0 0.0"/>
+					<voxbox name="cord box" pos="-0.1 6.1 13.4" rot="180.0 -90.0 0.0" size="9 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="-6.0 0.0 0.0"/>
+					<voxbox pos="0.2 4.0 -8.2" rot="0.0 -90.0 0.0" size="7 6 5" brush="MOD/main/vox/building/aircon.vox" object="AC_Small_02"/>
+					<voxbox pos="0.2 4.0 7.4" rot="0.0 -90.0 0.0" size="7 6 5" brush="MOD/main/vox/building/aircon.vox" object="AC_Small_02"/>
+				</compound>
+				<group name="half wall" pos="1.8 0.6 -5.4">
+					<voxbox pos="6.0 0.0 0.0" rot="0.0 180.0 0.0" size="119 3 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="trim" offset="-36.0 -2.0 0.0"/>
+					<voxbox pos="-3.4 0.2 0.0" rot="0.0 180.0 0.0" size="24 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-grid" offset="61.0 1.0 0.0"/>
+					<voxbox pos="6.0 0.2 0.0" rot="0.0 180.0 0.0" size="7 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-grid" offset="61.0 1.0 0.0"/>
+					<voxbox pos="6.0 5.9 -0.1" rot="-180.0 180.0 0.0" size="119 3 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="trim" offset="-36.0 -2.0 0.0"/>
+					<voxbox pos="6.0 -0.0 -0.2" rot="0.0 -90.0 0.0" size="3 60 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 -2.0 0.0"/>
+				</group>
+				<group name="half wall" pos="1.8 0.6 5.4">
+					<voxbox pos="6.0 0.0 0.0" rot="0.0 180.0 0.0" size="119 3 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="trim" offset="-36.0 -2.0 0.0"/>
+					<voxbox pos="-3.4 0.2 0.0" rot="0.0 180.0 0.0" size="24 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-grid" offset="61.0 1.0 0.0"/>
+					<voxbox pos="6.0 0.2 0.0" rot="0.0 180.0 0.0" size="7 55 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="wall-grid" offset="61.0 1.0 0.0"/>
+					<voxbox pos="6.0 5.9 -0.1" rot="-180.0 180.0 0.0" size="119 3 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="trim" offset="-36.0 -2.0 0.0"/>
+					<voxbox pos="6.0 -0.0 -0.2" rot="0.0 -90.0 0.0" size="3 60 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Grid line" offset="0.0 -2.0 0.0"/>
+					<group name="blue cords" pos="-5.4 3.1 -0.2">
+						<voxbox pos="0.1 0.0 0.1" rot="0.0 180.0 0.0" size="3 3 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord cornor" offset="-0.0 0.0 1.0"/>
+						<voxbox pos="-0.2 2.5 0.1" rot="180.0 0.0 0.0" size="3 22 1" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord straight" offset="0.0 -24.0 1.0"/>
+						<voxbox pos="-0.2 1.2 0.1" rot="180.0 0.0 0.0" size="3 1 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="cord end" offset="0.0 0.0 0.0"/>
+						<voxbox pos="0.1 2.5 0.1" rot="0.0 180.0 0.0" size="3 3 2" brush="MOD/main/brush/innerwall/metal_vault.vox" object="Blue cord forward" offset="-0.0 0.0 1.0"/>
+					</group>
+				</group>
+				<group name="Door to no where" pos="-3.9 0.7 -0.1" rot="0.0 -90.0 0.0">
+					<compound name="exit" tags="unbreakable" pos="0.0 -0.2 0.3">
+						<vox pos="0.0 0.0 -0.2" rot="0.0 0.0 0.0" file="LEVEL/vox/building/door/outer_metal_regular_deeper.vox" object="frame_front"/>
+						<vox pos="0.0 0.1 0.0" rot="0.0 0.0 0.0" file="LEVEL/vox/building/door/outer_metal_regular_deeper.vox" object="frame_back"/>
+						<vox pos="0.0 0.2 -0.1" rot="0.0 0.0 0.0" prop="false" file="LEVEL/vox/building/door/outer_metal_regular_deeper.vox" object="blade"/>
+					</compound>
+					<vox pos="-1.1 1.1 0.0" rot="0.0 -180.0 0.0" file="MOD/main/vox/prop/keycard.vox"/>
+				</group>
+			</group>
+			<group name="prop">
+				<group name="Lights" pos="9.8 5.3 0.0">
+					<group name="Red center light" pos="-1.7 0.0 -0.1">
+						<vox tags="nocull" pos="0.0 0.4 0.2" rot="0.0 0.0 0.0" file="LEVEL/vox/furniture/light/security-light.vox">
+							<light name="light" pos="0.05 0.1 -0.15" rot="90.0 0.0 0.0" type="area" color="0.92 0.37 0.36" scale="4.5" size="0.3 0.3" unshadowed="0.5" fogscale="0.5">
+								<light name="fill" pos="0.0 0.0 0.5" rot="-180.0 0.0 0.0" type="area" color="0.99 0.26 0.24" scale="0.3" size="0.7 0.7" unshadowed="0.6" fogscale="0"/>
+							</light>
+						</vox>
+					</group>
+					<group name="Yellow light" pos="-8.4 0.4 -6.0" rot="0.0 0.0 0.0">
+						<vox pos="10.3 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/main/vox/furniture/light/ceiling_spotlight_small_white.vox" object="holder">
+							<group pos="0.05 0.05 -0.2" rot="0.0 -35.0 40.0">
+								<vox pos="-0.1 -0.15 0.05" rot="0.0 90.0 0.0" file="MOD/main/vox/furniture/light/ceiling_spotlight_small_white.vox" object="lamp_yellow">
+									<light pos="0.05 0.15 -0.1" rot="0.0 -180.0 0.0" type="cone" color="1.0 0.81 0.1" scale="14" angle="70" penumbra="50" glare="0.2"/>
+									<joint pos="0.05 0.15 0.1"/>
+								</vox>
+							</group>
+						</vox>
+					</group>
+					<group name="Blue light" pos="1.8 0.4 1.0" rot="0.0 90.0 0.0">
+						<vox pos="-5.0 0.0 0.1" rot="0.0 90.0 0.0" file="MOD/main/vox/furniture/light/ceiling_spotlight_small_white.vox" object="holder">
+							<group pos="0.05 0.05 -0.2" rot="0.0 -145.0 40.0">
+								<vox pos="-0.1 -0.15 0.05" rot="0.0 90.0 0.0" file="MOD/main/vox/furniture/light/ceiling_spotlight_small_white.vox" object="lamp_blue">
+									<light pos="0.05 0.15 -0.1" rot="0.0 -180.0 0.0" type="cone" color="0.1 0.48 1.0" scale="14" angle="70" penumbra="50" glare="0.2"/>
+									<joint pos="0.05 0.15 0.1"/>
+								</vox>
+							</group>
+						</vox>
+					</group>
+				</group>
+				<group name="paintings" pos="-4.5 1.1 0.0" prop0="texture=10 0.4">
+					<vox pos="5.0 0.6 -3.1" rot="0.0 90.0 0.0" file="MOD/main/vox/prop/game instructions.vox" object="Boad_Defence"/>
+					<vox pos="5.0 1.1 2.9" rot="0.0 90.0 0.0" file="MOD/main/vox/prop/game instructions.vox" object="Boad_Attack"/>
+					<vox pos="5.0 3.2 2.5" rot="0.0 90.0 0.0" file="MOD/main/vox/prop/game instructions.vox" object="Boad_Treasure"/>
+					<vox pos="5.0 3.0 -2.3" rot="0.0 90.0 0.0" file="MOD/main/vox/prop/game instructions.vox" object="Board_Thieves"/>
+					<instance pos="8.1 1.5 -14.6" rot="0.0 0.0 0.0" file="MOD/main/prefab/prop/surveillance-screen_small.xml"/>
+					<instance pos="5.0 1.4 -13.7" rot="0.0 90.0 0.0" file="MOD/main/prefab/prop/surveillance-screen_small.xml"/>
+					<instance pos="5.7 1.5 14.4" rot="0.0 0.0 0.0" file="MOD/main/prefab/prop/surveillance-screen_small-1.xml"/>
+					<instance pos="7.5 0.5 -14.6" rot="0.0 180.0 0.0" file="MOD/main/prefab/prop/surveillance-screen_small-1.xml"/>
+					<instance pos="6.2 0.5 14.4" rot="0.0 180.0 0.0" file="MOD/main/prefab/prop/surveillance-screen_small.xml"/>
+					<instance pos="5.0 1.6 12.0" rot="0.0 90.0 0.0" file="MOD/main/prefab/prop/surveillance-screen_small.xml"/>
+					<instance pos="9.4 0.4 -14.6" rot="0.0 0.0 0.0" file="MOD/main/prefab/prop/surveillance-screen_big.xml"/>
+					<instance pos="6.2 0.9 -14.6" rot="0.0 0.0 0.0" file="MOD/main/prefab/prop/surveillance-screen_big.xml"/>
+					<instance pos="7.7 0.9 14.4" rot="0.0 180.0 0.0" file="MOD/main/prefab/prop/surveillance-screen_big.xml"/>
+					<instance pos="5.0 0.4 13.4" rot="0.0 90.0 0.0" file="MOD/main/prefab/prop/surveillance-screen_big.xml"/>
+					<group name="Dice" pos="15.4 -0.8 -0.1" prop0="texture=12 0.6" prop1="strength=1.5">
+						<vox pos="-0.19101 0.4 -6.41671" rot="0.0 70.0 90.0" prop="true" file="MOD/main/vox/prop/game instructions.vox" object="Dice_yellow"/>
+						<vox pos="-0.1 0.2 6.7" rot="0.0 60.0 0.0" prop="true" file="MOD/main/vox/prop/game instructions.vox" object="Dice_blue"/>
+						<vox pos="-0.2 0.5 -7.1" rot="-90.0 -80.0 0.0" prop="true" file="MOD/main/vox/prop/game instructions.vox" object="Dice_yellow"/>
+						<vox pos="-0.8 0.4 7.4" rot="90.0 100.0 0.0" prop="true" file="MOD/main/vox/prop/game instructions.vox" object="Dice_blue"/>
+					</group>
+				</group>
+			</group>
+		</group>
+		<location name="ready room spawn" tags="readyroomspawn" pos="7.4 0.3 0.0" rot="0.0 90.0 0.0"/>
+		<trigger name="Team 1 Trigger" tags="team1select" pos="5.2 0.2 10.0" type="polygon" size="6">
+			<vertex pos="-4.9 -4.6"/>
+			<vertex pos="7.0 -4.6"/>
+			<vertex pos="7.0 1.2"/>
+			<vertex pos="3.7 4.6"/>
+			<vertex pos="-4.9 4.6"/>
+		</trigger>
+		<trigger name="Team 2 Trigger" tags="team2select" pos="5.2 0.2 -10.0" type="polygon" size="6">
+			<vertex pos="-4.8 -4.9"/>
+			<vertex pos="3.7 -4.9"/>
+			<vertex pos="7.0 -1.6"/>
+			<vertex pos="7.1 4.5"/>
+			<vertex pos="-4.8 4.6"/>
+		</trigger>
+		<script file="LEVEL/script/readyroom.lua"/>
+	</group>
+</prefab>
+

@@ -1,0 +1,25 @@
+en_name = Splitfield Estate
+ru_name = Поместье Сплитфилд
+de_name = Splitfield-Anwesen
+es_name = Dominios Splitfield
+it_name = Tenuta Splitfield
+fr_name = Domaine Splitfield
+jp_name = シンプルエステート
+pl_name = Posiadłość Splitfield
+sc_name = 斯普利特菲尔德庄园
+author = Tuxedo Labs
+en_description = Two rivaling mansions facing each other in the middle of nowhere.
+ru_description = Два враждующих дома расположены друг напротив друга в абсолютной глуши.
+de_description = Zwei rivalisierende Anwesen, die sich mitten im Nirgendwo eine Schlacht liefern.
+es_description = Dos mansiones rivales enfrentadas en medio de la nada.
+it_description = Due palazzi rivali, uno di fronte all'altro nel mezzo del nulla.
+fr_description = Deux manoirs rivaux se font face au milieu de nulle part.
+jp_description = 敵対している屋敷同士が何もない場所で向かい合っている。
+pl_description = Dwie położone naprzeciw siebie posiadłości pośrodku pustkowia.
+sc_description = 两座彼此对峙的宅邸，孤零零地矗立在荒野之中。
+
+tags = Map Gameplay
+
+preview = splitfield_thumb.jpg
+
+version = 2

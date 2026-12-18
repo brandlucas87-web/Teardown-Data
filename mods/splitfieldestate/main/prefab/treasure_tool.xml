@@ -1,0 +1,20 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/main/prefab/treasure_tool.xml" pos="-43.15 4.7 5.1" rot="0.0 0.0 0.0">
+		<group name="eye_space" pos="0.0 0.0 0.0">
+			<location name="fp_action" tags="name=fp_action" pos="0.0 -0.7 -0.6" rot="0.0 0.0 0.0"/>
+			<location name="tp_action" tags="name=tp_action" pos="0.0 -0.7 -0.3" rot="0.0 0.0 0.0"/>
+			<location name="tp_run" tags="name=tp_run" pos="0.0 -0.7 -0.3" rot="0.0 0.0 0.0"/>
+			<location name="tp_crouch" tags="name=tp_crouch" pos="0.0 -0.7 -0.4" rot="0.0 0.0 0.0"/>
+		</group>
+		<group name="tool_space" pos="0.0 0.0 0.0">
+			<body pos="0.0 0.0 0.0" dynamic="false">
+				<vox pos="0.0 0.0 0.0" texture="28 0.6" file="LEVEL/vox/ammo/treasure.vox" scale="0.5">
+					<light pos="0.0 0.35 -0.15" color="1.0 0.88 0.71" scale="0.2" size="0.05" reach="1"/>
+				</vox>
+			</body>
+			<location name="tp_action_lh" tags="name=tp_action_lh ik_hand" pos="-0.27 0.1 -0.044" rot="0.0 90.0 0.0"/>
+			<location name="tp_action_rh" tags="name=tp_action_rh ik_hand" pos="0.26 0.1 -0.044" rot="0.0 90.0 0.0"/>
+		</group>
+	</group>
+</prefab>
+

@@ -1,0 +1,7 @@
+DESC_MOTORPARK_FIERLY_FRANCES				"ファイアリー・フランセス - 朝食に障がい物を食べるオレンジの脅威"
+DESC_MOTORPARK_TOXIC_TONY				"トキシック・トニー - 試行錯誤を繰り返す腐食性の問題解決者"
+MOTORPARK_START				"スタート！"
+MOTORPARK_TRACK_CLEAR				"残り{STRING}秒でコースを走破した！"
+MOTORPARK_BONUS_TIME				"{STRING}秒獲得した"
+MOTORPARK_FAILURE_TIME_OUT				"そんな！間に合わなかった..."
+MOTORPARK_FAILURE_FELL_OFF				"そんな！コースアウトした..."

@@ -1,0 +1,38 @@
+<prefab version="0.7.2">
+	<group id_="1463115008" open_="true" name="instance=MOD/assets/prefab/cargowagon_vehicle.xml" pos="-27.3 4.4 85.0" rot="0.0 0.0 0.0">
+		<vehicle id_="755807296" open_="true" tags="nodrive" pos="-0.1 0.2 0.0" rot="0.0 0.0 0.0" strength="0">
+			<body id_="572426368" open_="true" pos="0.0 0.3 0.0" dynamic="true">
+				<vox id_="1153241856" pos="0.1 0.0 0.1" rot="0.0 0.0 0.0" density="1" file="MOD/assets/vox/cargo_wagon.vox" object="wagon"/>
+				<vox id_="1106380800" pos="-5.7 -0.4 0.15" rot="0.0 0.0 0.0" file="MOD/assets/vox/cargo_wagon.vox" object="tracker"/>
+				<vox id_="1609138048" pos="5.8 -0.4 0.15" rot="0.0 0.0 0.0" file="MOD/assets/vox/cargo_wagon.vox" object="tracker"/>
+				<group id_="1197284736" open_="true" name="wheels" pos="0.1 -0.4 0.1" prop0="travel=-0.01 0.01">
+					<wheel id_="759870784" open_="true" pos="-7.65 0.65 -0.5" rot="0.0 -90.0 0.0">
+						<vox id_="21693740" pos="-0.3 -0.55 -0.05" rot="0.0 -90.0 0.0" file="MOD/assets/vox/cargo_wagon_wheel.vox"/>
+					</wheel>
+					<wheel id_="272515328" open_="true" pos="-5.75 0.65 -0.5" rot="0.0 -90.0 0.0">
+						<vox id_="81597296" pos="-0.3 -0.55 -0.05" rot="0.0 -90.0 0.0" file="MOD/assets/vox/cargo_wagon_wheel.vox"/>
+					</wheel>
+					<wheel id_="742174976" open_="true" pos="-5.75 0.65 0.6" rot="0.0 90.0 0.0">
+						<vox id_="2070080896" pos="-0.3 -0.55 -0.05" rot="0.0 -90.0 0.0" file="MOD/assets/vox/cargo_wagon_wheel.vox"/>
+					</wheel>
+					<wheel id_="69734560" open_="true" pos="-7.65 0.65 0.6" rot="0.0 90.0 0.0">
+						<vox id_="325209472" pos="-0.3 -0.55 -0.05" rot="0.0 -90.0 0.0" file="MOD/assets/vox/cargo_wagon_wheel.vox"/>
+					</wheel>
+					<wheel id_="1252338304" open_="true" pos="5.75 0.65 -0.5" rot="0.0 -90.0 0.0">
+						<vox id_="1175853184" pos="-0.3 -0.55 -0.05" rot="0.0 -90.0 0.0" file="MOD/assets/vox/cargo_wagon_wheel.vox"/>
+					</wheel>
+					<wheel id_="1090847744" open_="true" pos="7.65 0.65 -0.5" rot="0.0 -90.0 0.0">
+						<vox id_="1378371712" pos="-0.3 -0.55 -0.05" rot="0.0 -90.0 0.0" file="MOD/assets/vox/cargo_wagon_wheel.vox"/>
+					</wheel>
+					<wheel id_="89396560" open_="true" pos="7.65 0.65 0.6" rot="0.0 90.0 0.0">
+						<vox id_="1099630080" pos="-0.3 -0.55 -0.05" rot="0.0 -90.0 0.0" file="MOD/assets/vox/cargo_wagon_wheel.vox"/>
+					</wheel>
+					<wheel id_="1642760064" open_="true" pos="5.75 0.65 0.6" rot="0.0 90.0 0.0">
+						<vox id_="1581938944" pos="-0.3 -0.55 -0.05" rot="0.0 -90.0 0.0" file="MOD/assets/vox/cargo_wagon_wheel.vox"/>
+					</wheel>
+				</group>
+			</body>
+		</vehicle>
+	</group>
+</prefab>
+

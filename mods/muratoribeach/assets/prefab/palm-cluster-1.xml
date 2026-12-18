@@ -1,0 +1,21 @@
+<prefab version="0.7.0">
+	<group id_="484733824" name="palm-cluster-1" pos="-103.7 2.9 -55.7">
+		<instance id_="1626375040" pos="0.4 0.0 3.4" rot="0.0 20.0 0.0" file="MOD/assets/vox/prefab/palmtree-medium-3.xml"/>
+		<instance id_="591039744" pos="-2.4 0.0 2.0" rot="0.0 20.0 0.0" file="MOD/assets/vox/prefab/palmtree-medium-5.xml"/>
+		<instance id_="1168119424" pos="-3.9 0.0 8.4" rot="0.0 -100.0 0.0" file="MOD/assets/vox/prefab/palmtree-medium-6.xml"/>
+		<instance id_="969467648" pos="-7.6 0.0 3.0" rot="0.0 -150.0 0.0" file="MOD/assets/vox/prefab/palmtree-medium-2.xml"/>
+		<instance id_="916380288" pos="2.8 0.0 5.9" rot="0.0 -30.0 0.0" file="MOD/assets/vox/prefab/palmtree-medium-3.xml"/>
+		<instance id_="2133261440" pos="-1.3 0.0 5.2" rot="0.0 20.0 0.0" file="MOD/assets/vox/prefab/jungle-plant-1.xml"/>
+		<instance id_="992144512" pos="-6.9 0.0 -1.3" rot="0.0 20.0 0.0" file="MOD/assets/vox/prefab/low-palm-plant-1.xml"/>
+		<instance id_="383736704" pos="-5.8 0.0 6.1" rot="0.0 20.0 0.0" file="MOD/assets/vox/prefab/small-jungle-plant-2.xml"/>
+		<instance id_="1870904832" pos="4.6 0.0 5.1" rot="0.0 20.0 0.0" file="MOD/assets/vox/prefab/small-jungle-plant-2.xml"/>
+		<instance id_="1418285568" pos="0.0 -0.3 0.4" rot="0.0 20.0 0.0" file="MOD/assets/vox/prefab/small-jungle-plant-1.xml"/>
+		<instance id_="663068160" pos="-5.9 -0.3 1.1" rot="0.0 20.0 0.0" file="MOD/assets/vox/prefab/small-jungle-plant-1.xml"/>
+		<instance id_="1937296896" pos="-10.1 -1.0 -1.2" rot="0.0 20.0 0.0" file="MOD/assets/vox/prefab/small-jungle-plant-1.xml"/>
+		<instance id_="1613070464" pos="-4.3 -0.3 3.9" rot="0.0 20.0 0.0" file="MOD/assets/vox/prefab/small-jungle-plant-2.xml"/>
+		<instance id_="1691980672" pos="-4.1 -0.3 -2.6" rot="0.0 20.0 0.0" file="MOD/assets/vox/prefab/small-jungle-plant-3.xml"/>
+		<instance id_="327175680" pos="-8.6 -0.2 1.8" rot="0.0 20.0 0.0" file="MOD/assets/vox/prefab/small-jungle-plant-4.xml"/>
+		<instance id_="1272983424" pos="-1.0 -0.2 8.4" rot="0.0 20.0 0.0" file="MOD/assets/vox/prefab/small-jungle-plant-4.xml"/>
+	</group>
+</prefab>
+

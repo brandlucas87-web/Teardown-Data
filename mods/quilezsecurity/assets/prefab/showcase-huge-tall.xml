@@ -1,0 +1,11 @@
+<prefab version="0.9.0">
+	<group id_="2003754368" open_="true" name="instance=MOD/assets/prefab/showcase-huge-tall.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<vox id_="190131536" pos="0.0 0.1 0.0" rot="0.0 0.0 0.0" density="2" prop="true" file="MOD/assets/vox/showroom_props.vox" object="piedestal huge"/>
+		<vox id_="1032386048" open_="true" pos="0.0 0.9 0.0" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/showroom_props.vox" object="glass cover huge tall">
+			<voxbox id_="1122503552" open_="true" pos="-1.1 3.1 1.0" rot="0.0 0.0 0.0" size="22 1 1" material="plastic" pbr="0 0 0 0.5">
+				<light id_="483881824" pos="1.1 0.0 0.05" rot="130.0 0.0 0.0" type="area" scale="2" size="2.2 0.1" unshadowed="0.2"/>
+			</voxbox>
+		</vox>
+	</group>
+</prefab>
+

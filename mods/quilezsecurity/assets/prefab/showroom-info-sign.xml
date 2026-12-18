@@ -1,0 +1,9 @@
+<prefab version="0.9.0">
+	<group id_="883741376" open_="true" name="instance=MOD/assets/prefab/showroom-info-sign.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<vox id_="1293300864" pos="0.1 0.1 0.1" rot="0.0 90.0 0.0" prop="true" file="MOD/assets/vox/showroom_props.vox" object="info base"/>
+		<vox id_="719956928" open_="true" pos="0.1 1.1634 0.2366" rot="0.0 90.0 -30.0" prop="true" file="MOD/assets/vox/showroom_props.vox" object="info screen">
+			<joint id_="1886700032" pos="0.1 0.1 0.0" type="hinge" rotstrength="0.01" rotspring="0.001" collide="true"/>
+		</vox>
+	</group>
+</prefab>
+

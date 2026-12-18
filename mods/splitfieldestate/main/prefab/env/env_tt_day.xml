@@ -1,0 +1,8 @@
+<prefab version="2.0.0">
+	<group name="instance=LEVEL/prefab/env/env_tt_day.xml" pos="0.0 0.0 0.0" rot="0.0 -180.0 0.0">
+		<environment name="env_tt_day" skybox="MOD/main/env/klippad_sunrise_2_512.dds" skyboxbrightness="1" skyboxrot="305" constant="0.0025 0.00275 0.003" ambient="2" fogColor="0.11 0.125 0.175" fogParams="10 275 0.5 7.5" sunBrightness="4.71" sunSpread="0.015" sunFogScale="0.1" sunGlare="0.3" exposure="0.5 5">
+			<postprocessing name="pp" gamma="0.9" bloom="0.5"/>
+		</environment>
+	</group>
+</prefab>
+

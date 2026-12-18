@@ -1,0 +1,106 @@
+<prefab version="1.5.2">
+	<group name="instance=LEVEL/prefab/building/fence.xml" pos="0.0 -0.7 0.0" rot="0.0 0.0 0.0">
+		<group pos="-47.6 5.0 4.5" prop0="texture=1 .7">
+			<compound pos="3.2 0.0 -18.9">
+				<voxbox pos="-0.4 0.0 6.5" rot="0.0 -90.0 0.0" size="1 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank" offset="0.0 0.0 0.0"/>
+				<voxbox pos="-0.4 0.0 -11.9" rot="0.0 -90.0 0.0" size="184 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="0.0 0.0 0.0"/>
+			</compound>
+			<compound pos="2.7 0.0 22.7">
+				<voxbox pos="0.1 0.0 -13.7" rot="0.0 -90.0 0.0" size="4 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank" offset="0.0 0.0 0.0"/>
+				<voxbox pos="0.1 0.0 -13.4" rot="0.0 -90.0 0.0" size="205 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="45.0 0.0 -0.0"/>
+			</compound>
+			<compound pos="-2.9 0.0 9.1">
+				<voxbox pos="2.4 0.0 -0.2" rot="0.0 0.0 0.0" size="30 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank" offset="-2.0 0.0 0.0"/>
+				<voxbox pos="-5.4 0.0 -0.2" rot="0.0 0.0 0.0" size="55 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank" offset="-2.0 0.0 0.0"/>
+				<voxbox pos="0.1 0.0 -0.2" rot="0.0 0.0 0.0" size="3 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank" offset="-2.0 0.0 0.0"/>
+			</compound>
+			<compound pos="2.7 0.1 38.4">
+				<voxbox pos="0.1 0.0 -8.6" rot="0.0 -90.0 0.0" size="10 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 0.0 -0.00001"/>
+				<voxbox pos="0.1 2.5 -8.7" rot="0.0 -90.0 0.0" size="1 1 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 25.0 -0.00001"/>
+				<voxbox pos="0.1 2.6 -7.7" rot="0.0 -90.0 0.0" size="1 1 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 25.0 -0.00001"/>
+				<voxbox pos="0.1 2.7 -6.8" rot="0.0 -90.0 0.0" size="1 1 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 25.0 -0.00001"/>
+				<voxbox pos="0.1 2.8 -5.7" rot="0.0 -90.0 0.0" size="1 1 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 25.0 -0.00001"/>
+				<voxbox pos="0.1 2.7 -2.7" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 2.8 -1.3" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 2.9 -0.3" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 3.0 0.2" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 3.1 0.7" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 3.2 1.7" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 3.3 2.2" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 3.4 2.5" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 3.5 2.8" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 3.6 3.1" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 3.7 3.3" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 3.8 3.5" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 3.9 3.7" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 4.0 3.9" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 4.1 4.1" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 4.2 4.3" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 4.3 4.7" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 4.4 5.1" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 4.5 6.6" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 4.6 7.4" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 4.7 8.2" rot="0.0 -90.0 0.0" size="1 3 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="249.99998 23.0 -0.00001"/>
+				<voxbox pos="0.1 0.1 -7.6" rot="0.0 -90.0 0.0" size="9 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="259.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 0.2 -6.7" rot="0.0 -90.0 0.0" size="11 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="268.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 0.3 -5.6" rot="0.0 -90.0 0.0" size="30 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="279.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 0.4 -2.6" rot="0.0 -90.0 0.0" size="14 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="309.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 0.5 -1.2" rot="0.0 -90.0 0.0" size="10 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="323.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 0.6 -0.2" rot="0.0 -90.0 0.0" size="5 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="333.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 0.7 0.3" rot="0.0 -90.0 0.0" size="5 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="338.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 0.8 0.8" rot="0.0 -90.0 0.0" size="10 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="343.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 0.9 1.8" rot="0.0 -90.0 0.0" size="5 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="353.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 1.0 2.3" rot="0.0 -90.0 0.0" size="3 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="358.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 1.1 2.6" rot="0.0 -90.0 0.0" size="3 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="361.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 1.2 2.9" rot="0.0 -90.0 0.0" size="3 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="364.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 1.3 3.2" rot="0.0 -90.0 0.0" size="2 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="367.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 1.4 3.4" rot="0.0 -90.0 0.0" size="2 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="369.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 1.5 3.6" rot="0.0 -90.0 0.0" size="2 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="371.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 1.6 3.8" rot="0.0 -90.0 0.0" size="2 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="373.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 1.7 4.0" rot="0.0 -90.0 0.0" size="2 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="375.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 1.8 4.2" rot="0.0 -90.0 0.0" size="2 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="377.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 1.9 4.4" rot="0.0 -90.0 0.0" size="4 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="379.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 2.0 4.8" rot="0.0 -90.0 0.0" size="4 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="383.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 2.1 5.2" rot="0.0 -90.0 0.0" size="15 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="387.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 2.2 6.7" rot="0.0 -90.0 0.0" size="8 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="402.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 2.3 7.5" rot="0.0 -90.0 0.0" size="8 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="410.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 2.4 8.3" rot="0.0 -90.0 0.0" size="3 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="418.99997 0.0 -0.00001"/>
+				<voxbox pos="0.1 2.4 8.6" rot="0.0 -90.0 0.0" size="1 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="0.0 0.0 0.0"/>
+			</compound>
+			<compound pos="-1.54142 0.0 -35.21758" rot="0.0 -45.0 0.0">
+				<voxbox pos="0.3 0.0 0.0" rot="0.0 0.0 0.0" size="10 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank" offset="0.0 0.0 0.0"/>
+				<voxbox pos="1.3 0.0 -0.0" rot="0.0 0.0 0.0" size="1 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank" offset="0.0 0.0 0.0"/>
+				<voxbox pos="1.4 0.0 0.0" rot="0.0 0.0 0.0" size="46 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="-1.0 0.0 -0.00001"/>
+				<voxbox pos="5.99966 0.0 0.0" rot="0.0 0.0 0.0" size="1 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" offset="0.0 0.0 0.0"/>
+			</compound>
+			<compound pos="-2.4 0.0 -35.9">
+				<voxbox pos="-0.7 0.0 -0.6" rot="0.0 -90.0 0.0" size="10 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank" offset="0.0 0.0 0.0"/>
+				<voxbox pos="-0.7 0.0 0.4" rot="0.0 -90.0 0.0" size="2 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank" offset="-2.0 0.0 0.0"/>
+				<voxbox pos="-0.4 0.0 0.6" rot="0.0 -90.0 0.0" size="5 26 6" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="corner_inner"/>
+				<voxbox pos="-0.4 0.0 0.8" size="12 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank" offset="0.0 0.0 0.0"/>
+			</compound>
+			<voxbox pos="-1.1 0.0 -42.6" rot="0.0 -90.0 0.0" size="4 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="decorated" offset="112.00001 0.0 -0.00001"/>
+			<voxbox pos="-1.3 0.0 -42.1" rot="0.0 -180.0 0.0" size="16 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank"/>
+			<voxbox pos="-3.1 0.0 -41.9" rot="0.0 -90.0 0.0" size="5 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="decorated" offset="-1.0 0.0 0.0"/>
+			<voxbox pos="-3.1 0.0 -41.4" rot="0.0 -90.0 0.0" size="1 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="decorated" offset="0.0 0.0 0.0"/>
+			<compound pos="-1.35858 0.0 -42.6" rot="0 -45">
+				<voxbox pos="0.3 0.0 -5.0" rot="0.0 -90.0 0.0" size="41 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="decorated" offset="-2.0 0.0 0"/>
+				<voxbox pos="0.3 0.0 -6.4" rot="0.0 -90.0 0.0" size="14 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank"/>
+				<voxbox pos="0.3 0.0 -0.9" rot="0.0 -90.0 0.0" size="5 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank"/>
+				<voxbox pos="0.3 0.0 -0.4" rot="0.0 -90.0 0.0" size="1 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank" offset="0.0 0.0 0.0"/>
+				<voxbox pos="0.3 0.0 -0.3" rot="0.0 -90.0 0.0" size="3 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank" offset="-1.0 0.0 0.0"/>
+			</compound>
+			<voxbox pos="-1.6 0.0 -35.1" size="1 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank" offset="0.0 0.0 0.0"/>
+			<voxbox pos="-2.9 0.0 -41.8" rot="0.0 -180.0 0.0" size="5 26 6" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="corner_inner"/>
+			<instance pos="-1.5 0.0 9.1" rot="0.0 180.0 0.0" file="BUILT-IN/prefab/door/metal_fence_bars_left.xml"/>
+			<instance pos="-1.5 0.0 -12.3" rot="0.0 0.0 0.0" file="BUILT-IN/prefab/door/metal_fence_bars_left.xml"/>
+			<compound pos="-0.1 0.0 -12.3" rot="0.0 180.0 0.0">
+				<voxbox pos="-2.7 0.0 -0.2" rot="0.0 0.0 0.0" size="29 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank" offset="-1.0 0.0 -0.0"/>
+				<voxbox pos="2.4 0.0 -0.2" rot="0.0 0.0 0.0" size="58 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank" offset="-2.0 0.0 0.0"/>
+				<voxbox pos="8.2 0.0 -0.2" rot="0.0 0.0 0.0" size="1 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank" offset="-2.0 0.0 0.0"/>
+				<voxbox pos="0.1 0.0 -0.2" rot="0.0 0.0 0.0" size="3 26 3" brush="LEVEL/brush/fence/metal_wood_fancy_tall.vox" object="blank" offset="-2.0 0.0 0.0"/>
+			</compound>
+		</group>
+	</group>
+</prefab>
+

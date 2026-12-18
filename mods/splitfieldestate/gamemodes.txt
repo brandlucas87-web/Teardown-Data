@@ -1,0 +1,23 @@
+[Treasure Thieves]
+en_name = Treasure Thieves
+ru_name = Похитители сокровищ
+de_name = Schatzdiebe
+es_name = Ladrones de tesoros
+it_name = Ladri di tesori
+fr_name = Vol de trésor
+jp_name = トレジャーシーフ
+pl_name = Złodzieje skarbów
+sc_name = 财宝大盗
+
+en_description = Two teams take turns defending their mansions from each other and stealing each other's treasures in a fast-paced game mode.
+ru_description = В этом динамичном игровом режиме две команды по очереди защищают свои дома и крадут друг у друга сокровища.
+de_description = In diesem rasanten Spielmodus treten zwei Teams abwechselnd gegeneinander an und verteidigen ihre Basis und ihre Schätze vor dem anderen Team.
+es_description = Dos equipos se turnan para defender sus mansiones y robar los tesoros del otro en un modo de juego trepidante.
+it_description = Due squadre fanno a turno per difendere i propri palazzi l'uno dall'altro, rubando i tesori del nemico in una modalità adrenalinica.
+fr_description = Deux équipes défendent leur manoir tour à tour et essaient de voler les trésors de l'autre dans ce mode de jeu rythmé.
+jp_description = 2つのチームが互いに役割を交代しながら、屋敷の防衛とお宝の泥棒を行うハイスピードなゲームモード。
+pl_description = Dwie drużyny na zmianę bronią swojej posiadłości przed przeciwnikami i próbują ukraść im skarb. Dynamiczny tryb gry.
+sc_description = 在这个节奏紧凑的游戏模式中，两支队伍轮流守护自己的宅邸，并掠夺对方的财宝。
+
+layers = treasure
+preview = treasurethieves_thumb.jpg

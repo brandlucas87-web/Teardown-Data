@@ -1,0 +1,24 @@
+en_name = Speedometer
+ru_name = Спидометр
+de_name = Tachometer
+es_name = Velocímetro
+it_name = Tachimetro
+fr_name = Compteur de vitesse
+jp_name = スピードメーター
+pl_name = Prędkościomierz
+sc_name = 速度表
+
+author = Tuxedo Labs
+
+en_description = Display a speedometer on screen when driving a vehicle.
+ru_description = Отображение спидометра на экране во время вождения.
+de_description = Beim Fahren eines Fahrzeugs einen Tachometer einblenden.
+es_description = Muestra un velocímetro en pantalla al conducir un vehículo.
+it_description = Visualizza un tachimetro sullo schermo quando si guida un veicolo.
+fr_description = Affiche un compteur de vitesse à l'écran quand on conduit un véhicule.
+jp_description = 車両運転時に速度計を画面に表示します。
+pl_description = Wyświetlaj prędkościomierz na ekranie podczas prowadzenia pojazdu.
+sc_description = 在驾驶载具时，屏幕上会显示速度表。
+
+tags = Gameplay
+preview = preview.png

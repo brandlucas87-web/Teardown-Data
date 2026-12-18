@@ -1,0 +1,8 @@
+<prefab version="0.9.0">
+	<group>
+		<script file="robot.lua" param0="type=investigate chase">
+			<instance file="MOD/robot/mech-fire.xml"/>
+		</script>
+	</group>
+</prefab>
+

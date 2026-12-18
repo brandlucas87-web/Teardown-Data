@@ -1,0 +1,7 @@
+DESC_MOTORPARK_FIERLY_FRANCES				"Frances tout feu tout flammes - une menace orange dévorant les obstacles au petit déjeuner"
+DESC_MOTORPARK_TOXIC_TONY				"Tony le toxique - un kit solution corrosif pour les pistes d'essai"
+MOTORPARK_START				"DÉMARRE !"
+MOTORPARK_TRACK_CLEAR				"Tu as dégagé la piste avec {STRING} secondes en plus !"
+MOTORPARK_BONUS_TIME				"Obtenu {STRING} secondes"
+MOTORPARK_FAILURE_TIME_OUT				"Oh, non ! Tu n'es pas arrivé à temps..."
+MOTORPARK_FAILURE_FELL_OFF				"Oh, non ! Tu es parti dans le décor..."

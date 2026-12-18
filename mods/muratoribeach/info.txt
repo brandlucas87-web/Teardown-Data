@@ -1,0 +1,27 @@
+en_name = Muratori Beach
+ru_name = Пляж Муратори
+de_name = Muratori Beach
+es_name = Playa Muratori
+it_name = Muratori Beach
+fr_name = Plage Muratori
+jp_name = ミューラトリ・ビーチ
+pl_name = Plaża Muratori
+sc_name = 穆拉托里海滩
+
+author = Tuxedo Labs
+
+en_description = A tropical beach in the beautiful Muratori Islands. Go for a swim in the ocean or just relax on the beach.
+ru_description = Тропический пляж на чудесных островах Муратори. Поплавайте в океане или просто отдохните на пляже.
+de_description = Ein tropischer Strand auf den wunderschönen Muratori-Inseln. Geh im Meer schwimmen oder entspanne einfach am Strand.
+es_description = Una playa tropical de las bonitas islas Muratori. Ve a darte un baño en el mar o relájate en la playa.
+it_description = Una spiaggia tropicale nelle magnifiche Muratori Island. Fai una nuotata nell'oceano o rilassati sulla spiaggia.
+fr_description = Une plage tropicale sur les magnifiques Îles Muratori. Va nager un peu ou détends-toi sur la plage.
+jp_description = 美しきミューラトリ諸島にある南国のビーチ。海で泳いだり、砂浜でリラックスしたりできる。
+pl_description = Tropikalna plaża na przepięknych Wyspach Muratori. Możesz iść popływać w oceanie lub po prostu wyluzować się na plaży.
+sc_description = 美丽的穆拉托里群岛上的一处热带海滩。去海里游个泳，或在沙滩上晒晒太阳。
+
+preview = preview.png
+
+tags = Map
+
+version = 2

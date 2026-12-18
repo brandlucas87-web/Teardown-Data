@@ -1,0 +1,8 @@
+<prefab version="0.9.0">
+	<group id_="1930021888" open_="true" name="instance=MOD/assets/prefab/safe-b-solid.xml" pos="0.0 1.0 0.0" rot="0.0 0.0 0.0">
+		<group id_="495941184" open_="true" name="safe b" pos="0.0 -0.1 0.0" prop0="texture=17 0.66" prop1="blendtexture=7 0.1">
+			<vox id_="1535929856" pos="0.0 0.1 0.1" rot="0.0 0.0 0.0" density="3" prop="true" file="MOD/assets/vox/safes1.vox" object="safe b"/>
+		</group>
+	</group>
+</prefab>
+

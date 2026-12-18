@@ -1,0 +1,8 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/merlin/merlin/ragdoll.xml" pos="-3.9 2.4 6.1" rot="0.0 0.0 0.0">
+		<script pos="0.0 -0.1 0.0" file="MOD/merlin/merlin/animation.lua">
+			<instance pos="0.0 0.1 0.0" file="MOD/merlin/merlin/prefab.xml"/>
+		</script>
+	</group>
+</prefab>
+

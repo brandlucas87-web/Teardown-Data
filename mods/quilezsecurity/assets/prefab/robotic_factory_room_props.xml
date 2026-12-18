@@ -1,0 +1,70 @@
+<prefab version="0.9.0">
+	<group id_="1419399808" name="instance=MOD/assets/prefab/robotic_factory_room_props.xml" pos="7.9 0.5 23.8" rot="0.0 0.0 0.0">
+		<group id_="2138045824" name="conveyor_machines" pos="-3.2 -0.1 0.0">
+			<vox id_="968812288" pos="2.9 0.1 -1.4" rot="0.0 -90.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="MOD/assets/vox/robot_conveyor_machines.vox" object="conveyor_control"/>
+			<vox id_="1984747776" pos="0.0 0.1 -2.7" rot="0.0 90.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="MOD/assets/vox/robot_conveyor_machines.vox" object="conveyor_control"/>
+			<vox id_="1981601920" pos="4.70001 0.1 -0.4" rot="0.0 180.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="MOD/assets/vox/robot_conveyor_machines.vox" object="conveyor_small"/>
+			<vox id_="779336128" pos="0.4 0.1 2.8" rot="0.0 180.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="MOD/assets/vox/robot_conveyor_machines.vox" object="conveyor_small"/>
+			<vox id_="361059872" pos="4.3 0.1 -7.1" rot="0.0 0.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="MOD/assets/vox/robot_conveyor_machines.vox" object="conveyor_small"/>
+			<vox id_="1236215424" pos="-1.3 0.1 -2.9" rot="0.0 -90.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="MOD/assets/vox/robot_conveyor_machines.vox" object="conveyor_small"/>
+			<vox id_="1678086144" pos="7.59999 0.1 2.7" rot="0.0 -180.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="MOD/assets/vox/robot_conveyor_machines.vox" object="b_conveyor_small_corner"/>
+			<vox id_="1472356096" pos="-1.10001 0.1 -7.0" rot="0.0 0.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="MOD/assets/vox/robot_conveyor_machines.vox" object="b_conveyor_small_corner"/>
+			<vox id_="1052637952" pos="7.59999 0.1 -0.2" rot="0.0 -90.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="MOD/assets/vox/robot_conveyor_machines.vox" object="b_conveyor_small_corner"/>
+			<vox id_="1676185472" pos="5.19999 0.1 -2.2" rot="0.0 -90.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="MOD/assets/vox/robot_conveyor_machines.vox" object="generator"/>
+			<vox id_="1140658176" pos="5.6 1.7 -1.8" rot="0.0 -90.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="MOD/assets/vox/robot_conveyor_machines.vox" object="generator_stacker"/>
+			<voxbox id_="1530096896" name="conveyor_belt" pos="6.79998 1.0 3.3" rot="0.0 180.0 0.0" texture="12 0.5" blendtexture="3 0.25" size="43 3 9" brush="MOD/assets/vox/robot_conveyor_machines.vox" object="b_conveyor_small"/>
+			<voxbox id_="1017246336" name="conveyor_belt" pos="2.19998 1.0 -6.7" rot="0.0 180.0 0.0" texture="12 0.5" blendtexture="3 0.25" size="25 3 9" brush="MOD/assets/vox/robot_conveyor_machines.vox" object="b_conveyor_small"/>
+			<voxbox id_="2060446464" name="conveyor_belt" pos="-0.80002 1.0 -6.2" rot="0.0 -90.0 0.0" texture="12 0.5" blendtexture="3 0.25" size="12 3 9" brush="MOD/assets/vox/robot_conveyor_machines.vox" object="b_conveyor_small"/>
+			<voxbox id_="1372342016" name="conveyor_belt" pos="3.69998 1.3 3.2" texture="12 0.5" blendtexture="3 0.25" size="31 7 1" brush="MOD/assets/vox/robot_conveyor_machines.vox" object="b_conveyor_glass"/>
+			<voxbox id_="762820032" name="conveyor_belt" pos="7.29998 1.0 1.9" rot="0.0 90.0 0.0" texture="12 0.5" blendtexture="3 0.25" size="13 3 9" brush="MOD/assets/vox/robot_conveyor_machines.vox" object="b_conveyor_small"/>
+			<vox id_="2029380608" pos="-8.00001 0.1 5.0" rot="0.0 -90.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="MOD/assets/vox/robot_conveyor_machines.vox" object="barrier_low"/>
+		</group>
+		<group id_="967829184" name="machines" pos="-11.6 -0.1 2.3">
+			<vox id_="299648896" pos="-13.80003 0.1 4.1" rot="0.0 180.0 0.0" texture="19 0.25" blendtexture="3 0.25" file="MOD/assets/vox/robot_factory_machinery.vox" object="corner_workstation"/>
+			<vox id_="1852422528" pos="-8.30002 0.1 4.0" rot="0.0 -180.0 0.0" texture="19 0.25" blendtexture="3 0.25" file="MOD/assets/vox/robot_factory_machinery.vox" object="sterilising_machine">
+				<vox id_="1291662336" pos="0.8 1.1 1.1" rot="0.0 0.0 0.0" texture="19 0.25" blendtexture="3 0.25" prop="true" file="MOD/assets/vox/robot_factory_machinery.vox" object="sterlising_machine_cover">
+					<joint id_="1726389120" pos="0.1 1.5 -0.7" rot="0.0 -90.0 0.0" type="prismatic" limits="0 1.8" sound="true"/>
+				</vox>
+			</vox>
+			<vox id_="709077248" pos="-5.40002 0.1 4.3" rot="0.0 180.0 0.0" texture="19 0.25" blendtexture="3 0.25" file="MOD/assets/vox/robot_factory_machinery.vox" object="small_workstation"/>
+			<vox id_="1717016960" pos="-8.30002 0.1 -4.2" rot="0.0 -180.0 0.0" texture="19 0.25" blendtexture="3 0.25" file="MOD/assets/vox/robot_factory_machinery.vox" object="dual_workstation">
+				<light id_="966387328" name="console_screen_light" pos="0.05 1.75 -1.1" rot="0.0 0.0 0.0" type="area" color="1.0 0.7 0.5" scale="8" size="2.5 0.1"/>
+			</vox>
+			<vox id_="1607499520" pos="-8.40002 0.1 -1.20001" rot="0.0 0.0 0.0" texture="19 0.25" blendtexture="3 0.25" file="MOD/assets/vox/robot_factory_machinery.vox" object="dual_workstation">
+				<light id_="702523264" name="console_screen_light" pos="0.05 1.75 -1.1" rot="0.0 0.0 0.0" type="area" color="1.0 0.7 0.5" scale="8" size="2.5 0.1"/>
+			</vox>
+			<vox id_="2139749888" pos="-1.30003 0.1 4.1" rot="0.0 -90.0 0.0" texture="19 0.25" blendtexture="3 0.25" file="MOD/assets/vox/robot_factory_machinery.vox" object="corner_workstation"/>
+			<vox id_="1697617024" pos="2.59998 0.1 4.2" rot="0.0 -180.0 0.0" texture="19 0.25" blendtexture="3 0.25" file="MOD/assets/vox/robot_factory_machinery.vox" object="treatment_machine"/>
+			<vox id_="969795392" pos="14.19999 0.1 -1.0" rot="0.0 -90.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="MOD/assets/vox/robot_factory_machinery.vox" object="console_machine">
+				<light id_="1055718336" name="console_screen_light" pos="0.05 1.9 0.3" type="area" color="1.0 0.7 0.5" scale="5" size="1.3 1"/>
+			</vox>
+		</group>
+		<group id_="730508864" name="shelving_and_crates" pos="-2.2 -0.1 0.8" rot="0.0 0.0 0.0">
+			<vox id_="586189760" pos="-5.2 1.0 6.39999" rot="0.0 -100.0 0.0" texture="18 0.5" prop="true" file="MOD/assets/vox/containers_crates.vox" object="crate_blue_plastic_rattan"/>
+			<vox id_="829343168" pos="-3.8 0.1 6.49999" rot="0.0 150.0 0.0" texture="18 0.5" prop="true" file="MOD/assets/vox/containers_crates.vox" object="crate_blue_plastic_rattan"/>
+			<vox id_="1654164096" pos="-5.3 0.1 6.5" rot="0.0 -85.0 0.0" texture="18 0.5" prop="true" file="MOD/assets/vox/containers_crates.vox" object="crate_blue_plastic_rattan"/>
+			<vox id_="1226974336" pos="-1.5 0.1 6.59999" rot="0.0 -170.0 0.0" texture="18 0.5" prop="true" file="MOD/assets/vox/containers_crates.vox" object="crate_blue_plastic_rattan"/>
+			<vox id_="933289600" pos="-3.3 0.1 2.0" rot="0.0 -93.0 0.0" texture="18 0.5" prop="true" file="MOD/assets/vox/containers_crates.vox" object="crate_blue_plastic_01"/>
+			<vox id_="356406528" pos="2.1658 0.1 2.50602" rot="0.0 -130.0 0.0" texture="18 0.5" prop="true" file="MOD/assets/vox/containers_crates.vox" object="crate_blue_plastic_01"/>
+			<vox id_="315181856" pos="5.2658 0.1 2.50602" rot="0.0 -110.0 0.0" texture="18 0.5" prop="true" file="MOD/assets/vox/containers_crates.vox" object="crate_blue_plastic_01"/>
+			<vox id_="1642432384" pos="-1.2 0.1 -6.50001" rot="0.0 -80.0 0.0" texture="18 0.5" prop="true" file="MOD/assets/vox/containers_crates.vox" object="crate_blue_plastic_rattan"/>
+			<vox id_="1015804480" pos="3.0 0.1 6.59999" rot="0.0 170.0 0.0" texture="18 0.5" prop="true" file="MOD/assets/vox/containers_crates.vox" object="crate_blue_plastic_rattan"/>
+			<voxbox id_="925228160" name="shelving" pos="-2.0 0.1 -12.9" rot="0.0 90.0 0.0" texture="19 0.75" blendtexture="3 0.5" prop="true" size="40 22 15" brush="MOD/assets/brush/br_metal_dividers_airducts_vents.vox" object="storage_shelving" color="0.7 0.9 1">
+				<group id_="1079705984" name="plastic_containers" pos="21.89999 8.0 -8.7" rot="0.0 0.0 0.0">
+					<vox id_="798867072" pos="-18.99397 -7.7 9.3342" rot="0.0 -170.0 0.0" texture="18 0.5" prop="true" file="MOD/assets/vox/containers_crates.vox" object="crate_blue_plastic_01"/>
+					<vox id_="526286208" pos="-19.99397 -6.4 9.4342" rot="0.0 140.0 0.0" texture="18 0.5" prop="true" file="MOD/assets/vox/containers_crates.vox" object="crate_blue_plastic_01"/>
+					<vox id_="1022161856" pos="-20.9 -7.7 9.5" rot="0.0 170.0 0.0" texture="18 0.5" prop="true" file="MOD/assets/vox/containers_crates.vox" object="crate_blue_plastic_rattan"/>
+				</group>
+			</voxbox>
+			<voxbox id_="1837348352" name="shelving" pos="-14.2 0.1 -3.2" rot="0.0 -90.0 0.0" texture="19 0.75" blendtexture="3 0.5" prop="true" size="40 22 15" brush="MOD/assets/brush/br_metal_dividers_airducts_vents.vox" object="storage_shelving" color="0.7 0.9 1">
+				<group id_="284312512" name="plastic_containers" pos="21.89999 8.0 -8.7" rot="0.0 0.0 0.0">
+					<vox id_="1413304576" pos="-18.69397 -7.7 9.3342" rot="0.0 -170.0 0.0" texture="18 0.5" prop="true" file="MOD/assets/vox/containers_crates.vox" object="crate_blue_plastic_01"/>
+					<vox id_="1509844992" pos="-20.49397 -6.4 9.4342" rot="0.0 140.0 0.0" texture="18 0.5" prop="true" file="MOD/assets/vox/containers_crates.vox" object="crate_blue_plastic_01"/>
+					<vox id_="277889600" pos="-19.39397 -6.4 9.3342" rot="0.0 -110.0 0.0" texture="18 0.5" prop="true" file="MOD/assets/vox/containers_crates.vox" object="crate_blue_plastic_01"/>
+					<vox id_="826656000" pos="-20.1 -7.7 9.5" rot="0.0 170.0 0.0" texture="18 0.5" prop="true" file="MOD/assets/vox/containers_crates.vox" object="crate_blue_plastic_rattan"/>
+				</group>
+			</voxbox>
+		</group>
+	</group>
+</prefab>
+
