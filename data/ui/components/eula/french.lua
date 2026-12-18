@@ -1,0 +1,100 @@
+#include "eula_def.lua"
+
+EULA.french = [=[
+CONTRAT DE LICENCE UTILISATEUR FINAL
+
+Publié par
+COFFEE STAIN PUBLISHING AB
+
+pour
+
+" Teardown "
+
+Dernière mise à jour : 7 mai 2025
+
+
+1.	INTRODUCTION
+1.1	Voici les conditions générales (les « CGV ») que Coffee Stain Publishing AB (« nous », « notre », « nos » , « Coffee Stain » ) utilise pour régir son jeu Teardown (le « Jeu »). Nous avons essayé de les rendre aussi concises que possible afin de vous aider à comprendre comment utiliser le Jeu.
+1.2	Si vous ne souhaitez pas ou ne pouvez pas accepter ces CGU, vous ne devez pas acheter (le cas échéant), télécharger, utiliser ou jouer au Jeu. En achetant (le cas échéant), en téléchargeant, en installant, en mettant à jour, en utilisant ou en jouant au Jeu, ou en cliquant sur « accepter », « démarrer » ou similaire (le cas échéant), vous acceptez ces CGU.
+1.3	Nous pouvons proposer le Jeu sur différentes plateformes de jeux et/ou d'applications, notamment l'Epic Games Store, le PlayStation Store, le Steam Store, le Xbox Store, le Microsoft Store, GOG.com et Humble Bundle (chacune étant une « Plateforme »). Cela signifie que vous aurez peut-être besoin d'un compte pour jouer au Jeu, et votre utilisation de chaque Plateforme est soumise aux conditions d'utilisation applicables à cette Plateforme (pouvant être modifiées périodiquement).
+1.4	Le cas échéant, les Magasins peuvent vous permettre d'obtenir un remboursement concernant ou en rapport avec le Jeu. Vous devez contacter le Magasin par l'intermédiaire duquel vous avez effectué un achat, le cas échéant, si vous souhaitez un remboursement.
+1.5	Vous devez avoir au moins 13 ans pour utiliser le jeu. De plus, si vous avez moins de 18 ans, vous devez avoir le consentement de votre parent ou tuteur légal pour utiliser le jeu et votre parent ou tuteur légal doit accepter ces conditions générales.
+2.	Veuillez lire et mettre en œuvre l'avis de santé et de sécurité à la section 6 ci-dessous avant de jouer à notre jeu.
+3.	RÉSUMÉ
+3.1	Ces conditions générales constituent un accord juridique entre nous et vous, veuillez donc les lire attentivement.
+3.2	Ces conditions générales décrivent comment vous êtes autorisé à utiliser le jeu.
+3.3	Si vous ne respectez pas ces termes et conditions, nous pouvons vous empêcher d'utiliser le jeu, vous contacter concernant votre utilisation de celui-ci ou exercer d'autres recours dont nous disposons en droit ou en équité.
+3.4	Le jeu est fourni « tel quel » et nous ne faisons aucune déclaration ni garantie (et déclinons par la présente toute responsabilité) à son égard, dans la mesure permise par la loi applicable.
+3.5	Ces conditions générales sont susceptibles d'être modifiées. Veuillez nous consulter régulièrement pour vous assurer de connaître la dernière version.
+3.6	Ces conditions sont soumises aux Règles d'utilisation du contenu, qui régissent l'utilisation de nos jeux dans vos projets (« Règles d'utilisation »). Veuillez vous référer aux Règles d'utilisation si vous créez vos propres projets.
+4.	CE QUE VOUS POUVEZ FAIRE
+4.1	Tant que vous respectez le reste des termes et conditions des présentes CGU et des Directives d'utilisation, vous pouvez utiliser le Jeu des manières suivantes :
+4.1.1	Pour jouer au Jeu. Nous vous accordons un droit et une licence non exclusifs, révocables, non transférables et non sous-licenciables, limités, pour utiliser une copie du Jeu à des fins personnelles et non commerciales, conformément aux présentes Conditions générales. Nous ne vous accordons pas la propriété du Jeu lui-même.
+4.1.2	Pour partager des captures d'écran et des vidéos de votre gameplay sur vos réseaux sociaux.
+4.1.3	Pour inclure des publicités dans des vidéos de jeu préenregistrées ou diffusées en direct que vous partagez via des sites comme Twitch ou YouTube (à condition que cela ne ressemble pas à une approbation de notre part).
+4.1.4	Pour créer des vidéos de gameplay préenregistrées ou diffusées en direct de vous en train de jouer au Jeu que vous partagez via des sites comme Twitch ou YouTube, que vous pouvez monétiser par exemple en recevant des revenus de Twitch ou YouTube, ou en créant du contenu exclusif Patreon (ou une plateforme similaire) auquel les utilisateurs finaux peuvent vous payer pour accéder (tant que vous respectez les autres conditions des présentes CGU).
+4.1.5	Pour utiliser les mises à niveau, les mises à jour et le contenu supplémentaire lié au jeu que nous pouvons mettre à disposition de temps à autre (bien que nous ne soyons pas obligés de fournir cela ou toute mise à jour, mise à niveau ou assistance).
+5.	CE QUE VOUS NE POUVEZ PAS FAIRE
+5.1	Nous mettons en œuvre tous les efforts commercialement raisonnables pour protéger notre Jeu et nos utilisateurs. Il est important que le Jeu ne soit pas utilisé de manière déloyale ou susceptible de porter atteinte à nos droits ou à ceux d'autrui. Par conséquent, nous nous réservons le droit de prendre toutes les mesures possibles à l'égard de tout comportement contraire aux termes ou à l'esprit des présentes CGU.
+5.2	Ce qui suit décrit certaines des choses que vous ne pouvez pas faire avec n'importe quel jeu :
+5.2.1	ne partagez pas, ne louez pas, ne revendez pas et ne mettez pas à disposition de copies du Jeu (ou de toute version « piratée ») ou n'utilisez pas le Jeu à des fins commerciales de quelque manière que ce soit, sauf dans les cas expressément autorisés par la loi (comme dans le cadre des lois sur « l'utilisation équitable » ou « l'utilisation équitable ») ;
+5.2.2	ne trichez pas, ne truquez pas, ne corrigez pas, ne contournez pas les règles ou les processus, n'utilisez pas plusieurs comptes, n'exploitez pas les « failles » ou les bugs, ou n'utilisez pas notre Jeu d'une manière qui n'est pas conforme à l'esprit prévu par nos CGU ou d'une manière qui pourrait nuire à l'expérience des autres utilisateurs du Jeu ;
+5.2.3	ne pas modifier ou adapter le Jeu, ni pirater, fusionner, traduire, créer des dérivés du Jeu, imiter, désactiver le Jeu ou les altérer ;
+5.2.4	ne faites pas d'utilisation publique ou commerciale, par quelque moyen que ce soit, d'un jeu, d'un produit ou d'un service sans notre consentement écrit préalable ;
+5.2.5	ne pas procéder à une ingénierie inverse, décompiler, désassembler, déchiffrer ou tenter de toute autre manière de dériver le code source de tout logiciel sous-jacent ou autre propriété intellectuelle utilisée pour fournir le Jeu ;
+5.2.6	le cas échéant, ne partagez aucun mot de passe ni aucune information de sécurité que vous utilisez pour accéder au Jeu avec une autre personne ;
+5.2.7	ne pas supprimer, masquer, retirer ou empêcher de toute autre manière l'affichage correct des avis de propriété intellectuelle (y compris, sans limitation, les avis de droits d'auteur et de marques commerciales ou autres lignes ou crédits juridiques) dans notre jeu ;
+5.2.8	ne faites rien (ou ne tentez rien de faire) qui pourrait perturber l'utilisation du Jeu par nous ou par d'autres utilisateurs, ou qui pourrait menacer, harceler ou contrarier d'autres utilisateurs du Jeu ou de la communauté du site Web ; et
+5.2.9	ne mettez rien à disposition sur ou via le Jeu qui viole les droits de tiers (y compris, sans limitation, leurs droits de propriété intellectuelle ou de confidentialité).
+5.3	Nous pouvons mettre à votre disposition des codes de conduite, des règles d'utilisation et des conseils, susceptibles de fournir des règles et des conseils supplémentaires concernant votre utilisation de notre Jeu. Nous exigeons que vous respectiez ces règles afin que nous puissions exploiter correctement notre Jeu et garantir à nos utilisateurs une expérience sûre et équitable. En cas d'ambiguïté ou de conflit entre un code de conduite et les présentes CGU, les présentes CGU prévalent.
+5.4	Veuillez lire attentivement ces Conditions générales et les comprendre. Si nous sommes menacés ou confrontés à des poursuites judiciaires en raison d'un manquement de votre part à l'une des présentes Conditions générales, nous pourrions vous tenir responsable. Vous pourriez alors être tenu de nous indemniser et de nous rembourser tout préjudice subi de ce fait, ainsi que nos frais juridiques et autres.
+5.5	Si vous ne respectez pas ces conditions générales, nous avons le droit de suspendre, de résilier ou de réexaminer de toute autre manière vos licences accordées en vertu des présentes.
+6.		CONTENU TIERS DANS NOTRE JEU
+6.1	Le Jeu peut inclure des éléments tiers tels que des publications, des commentaires, des vidéos, des images et d'autres contenus, notamment des contenus générés par les utilisateurs. Nous déclinons toute responsabilité quant à ce contenu. Nous pouvons modérer ou vérifier ce contenu dans certains cas, mais nous n'y sommes pas tenus.
+7.	PRÉCAUTIONS DE SANTÉ ET DE SÉCURITÉ
+7.1	Le jeu peut contenir des lumières clignotantes, des images réalistes et des simulations.
+8.		NOTRE RESPONSABILITÉ
+8.1	Aucune disposition des présentes Conditions générales ne limite vos droits qui ne peuvent être exclus par la loi. Cela signifie que, nonobstant toute autre disposition des présentes Conditions générales :
+8.1.1	notre responsabilité envers vous pour les blessures corporelles ou le décès causés par notre négligence n'est pas exclue ou limitée, pas plus que notre responsabilité envers vous pour toute déclaration frauduleuse que nous faisons ;
+8.1.2	si un jeu payant ne fonctionne pas lorsque nous vous le livrons, nous essaierons de le réparer ou de le remplacer ;
+8.1.3	si nous ne pouvons pas corriger ce défaut dans un délai raisonnable, ou sans inconvénient majeur, vous avez droit au remboursement de tout ou partie de l'argent que vous avez payé pour utiliser le jeu (le cas échéant) ; et
+8.1.4	si, en raison du défaut, le jeu endommage votre appareil et que nous n'avons pas fait preuve de diligence et de compétence raisonnables, vous pourriez avoir droit à une réparation ou à une indemnisation.
+8.2	À l'exception de ce qui est mentionné ci-dessus, notre responsabilité globale envers vous est limitée au prix que vous avez payé pour utiliser le Jeu ou, lorsqu'aucun prix n'a été payé, à 1 €.
+8.3	Le Jeu, ainsi que ses éventuelles mises à jour, mises à niveau et contenu supplémentaire, est fourni « en l'état ». Cela signifie que nous ne vous garantissons aucune garantie concernant le Jeu, si ce n'est qu'il sera de qualité satisfaisante, conforme à sa description et adapté à l'usage prévu. Nous ne faisons aucune autre promesse concernant le Jeu.
+8.4	Nous utiliserons des compétences et des soins raisonnables pour fournir le jeu, mais nous ne pouvons pas garantir qu'il n'y aura pas d'erreurs, de bugs ou d'interruptions, ou que notre jeu ne causera aucun problème avec votre appareil.
+8.5	Si nous publions une version du jeu qui n'est pas encore terminée, parce que nous voulons vous donner un accès anticipé, vous devrez garder à l'esprit qu'elle peut contenir des erreurs, des bugs ou des interruptions.
+8.6	Merci de nous signaler immédiatement tout problème rencontré avec le jeu. Nous en serons ainsi informés et pourrons décider s'il est nécessaire de le corriger dans une prochaine version ou mise à jour (si une prochaine version ou mise à jour est disponible). Vous pouvez nous contacter pour nous signaler tout problème rencontré avec le jeu à l'adresse e-mail suivante : [publishing@coffeestain.com].
+8.7	Tous les points de vue exprimés dans le jeu sont ceux des auteurs et non les nôtres, sauf indication contraire expresse de notre part.
+8.8	Toute similitude avec des personnes, des événements et des produits du monde réel ou avec des œuvres protégées par le droit d'auteur est purement fortuite ou est destinée uniquement à être une satire ou une parodie.
+9.		CONFIDENTIALITÉ
+9.1	Conformément à la législation sur la protection des données, nous sommes tenus de vous fournir certaines informations sur notre identité, la manière dont nous traitons vos données personnelles et à quelles fins, ainsi que sur vos droits relatifs à vos données personnelles et la manière de les exercer. Ces informations sont détaillées dans notre Politique de confidentialité ; il est important que vous les lisiez.
+10.	Soyez prudent lorsque vous divulguez des informations vous concernant sur ou via le Jeu. Un risque connu sur Internet est que certaines personnes ne soient pas forcément celles qu'elles prétendent être, ou se comportent de manière peu fiable, trompeuse ou illégale. Nous ne pouvons pas contrôler les informations que vous choisissez de fournir aux autres utilisateurs, même si notre Jeu vous permet d'interagir avec d'autres personnes. Nous vous recommandons vivement de faire preuve de prudence, d'agir avec discernement et de ne divulguer aucune information que vous ne souhaitez pas voir diffusée sur Internet. Toute divulgation de vos informations à d'autres utilisateurs se fait à vos propres risques. Une fois ces informations divulguées, il peut nous être impossible d'empêcher leur diffusion sur Internet.	
+11.	PROPRIÉTÉ INTELLECTUELLE
+11.1	Tous les droits de propriété intellectuelle sur le Jeu, dans le monde entier, nous appartiennent, ainsi qu'à nos concédants de licence. Ces droits vous sont accordés par le biais d'une licence limitée (et ne vous sont pas cédés). Vous ne disposez d'aucun droit de propriété intellectuelle sur le Jeu, autre que le droit de l'utiliser conformément aux présentes Conditions générales sur la plateforme/la Boutique et l'appareil concernés. Sauf disposition contraire expresse des présentes Conditions générales, tous les droits sont réservés par nous et nos concédants de licence.
+12.	CONDITIONS GÉNÉRALES DE VENTE
+12.1	Les modalités d'utilisation du Jeu peuvent être régies par les conditions générales et les politiques de la Boutique concernée, telles que mises à votre disposition par celle-ci. Les présentes Conditions générales ne remplacent pas ces conditions. En cas de conflit entre les présentes Conditions générales et les conditions de la Boutique auprès de laquelle vous avez acheté (le cas échéant) ou installé le Jeu, les conditions de la Boutique prévalent.
+13.	CONFIGURATION REQUISE DU SYSTÈME D'EXPLOITATION ET DES APPAREILS
+13.1	Le jeu est fourni par nos soins en anglais et dans les autres langues décrites dans les magasins.
+13.2	Une connexion Internet peut être requise pour utiliser certains aspects du jeu. D'autres exigences d'exploitation et de système s'appliquent (par exemple en ce qui concerne le système d'exploitation et la mémoire d'installation - en fonction de la plate-forme concernée) ; des informations sur ces exigences vous seront mises à disposition, soit par les descriptions de la boutique, les informations sur l'emballage ou via notre site Web.
+14.	RÉSILIATION ET INTERRUPTION DE SERVICE
+14.1	Nous pouvons interrompre temporairement le Jeu et tous les services et contenus disponibles à tout moment pour des raisons de mise à niveau, de maintenance ou autres raisons administratives. Nous mettrons tout en œuvre pour limiter la durée de cette interruption.
+14.2	Nous pouvons mettre fin à vos droits d'utilisation du Jeu à tout moment en cas de violation des présentes Conditions générales. Si votre faute peut être réparée, nous pouvons, à notre entière discrétion, vous donner une possibilité raisonnable de le faire. Si vous avez payé pour le Jeu, le contenu ou les services associés et que vos droits ont été résiliés conformément à la présente clause en raison de votre violation des présentes Conditions générales, nous ne vous rembourserons pas.
+14.3	Nous pouvons résilier notre contrat avec vous (en tout ou partie) pour quelque raison que ce soit, à notre discrétion, moyennant un préavis raisonnable. Cela peut se produire, sans limitation, si nous décidons de mettre fin à la disponibilité du Jeu. Si vous avez utilisé le Jeu gratuitement, vous n'aurez droit à aucune indemnisation dans ce cas. Si vous avez payé pour le Jeu, le contenu ou les services associés, vous n'aurez pas droit à un remboursement si vous avez bénéficié d'une jouissance substantielle de ce que vous avez payé. Si vous n'avez pas eu suffisamment de temps pour profiter du Jeu payant, nous pouvons vous proposer un remboursement partiel ou total.
+14.4	Après la suppression/désinstallation du Jeu, les classements ou scores du Jeu, y compris les soldes de monnaie virtuelle (gagnés ou achetés), ainsi que les scores et informations liés aux services du Jeu, ne seront ni conservés ni accessibles. Une fois supprimés ou rendus inaccessibles, nous pourrions ne plus pouvoir les récupérer.
+15.	GÉNÉRAL
+15.1	Ces conditions générales n'affectent aucun droit légal dont vous pourriez bénéficier en vertu de la loi et qui ne peut être exclu ou limité.
+15.2	Nous pouvons être amenés à modifier ou mettre à jour les présentes Conditions générales de temps à autre, mais ces modifications ne vous concernent que dans la mesure où elles sont légalement applicables. Par exemple, si nous publions une mise à jour avec de nouvelles Conditions générales et que vous ne les utilisez pas, les anciennes Conditions générales s'appliquent. En revanche, si vous utilisez les mises à jour ou si vous utilisez des parties du/des Jeu(x) qui reposent sur nos services en ligne, les nouvelles Conditions générales s'appliqueront. Veuillez consulter régulièrement notre site web pour consulter les mises à jour des Conditions générales.
+15.3	Nous pouvons transférer nos droits et obligations au titre des présentes Conditions Générales à une autre organisation. Nous vous en informerons le cas échéant et veillerons à ce que vos droits au titre des présentes Conditions Générales ne soient pas affectés. Vous ne pouvez transférer vos droits et obligations au titre des présentes Conditions Générales que si nous y consentons expressément par écrit.
+15.4	Sauf mention expresse contraire dans les présentes CGU, celles-ci ne donnent lieu à aucun droit en vertu de la loi de 1999 sur les contrats (droits des tiers) pour faire respecter une quelconque clause des présentes CGU.
+15.5	Même si nous tardons à faire valoir les présentes CGU et/ou nos droits, nous pouvons toujours les faire valoir ultérieurement. Si nous n'insistons pas immédiatement pour que vous accomplissiez les obligations qui vous incombent en vertu des présentes CGU, ou si nous tardons à prendre des mesures à votre encontre en cas de violation de l'une des clauses des présentes CGU, cela ne vous dispense pas de les respecter et ne nous empêche pas de prendre des mesures à votre encontre ultérieurement.
+15.6	Les présentes Conditions générales sont régies par le droit anglais et vous pouvez intenter une action en justice concernant le Jeu ou les présentes Conditions générales devant les tribunaux suédois. Vous pouvez également intenter une action en justice devant votre juridiction locale, et si tel est le cas, vous pouvez le faire dans cette juridiction. Par exemple, si vous résidez en Écosse, vous pouvez intenter une action en justice concernant le Jeu devant les tribunaux écossais ou anglais.
+16.	RÉCLAMATIONS ET MODES ALTERNATIFS DE RÉSOLUTION DES LITIGES
+16.1	Si vous avez des questions ou des réclamations, veuillez nous contacter via les coordonnées indiquées dans la clause 17 ci-dessous.
+16.2	Le règlement extrajudiciaire des litiges (RELC) est un processus par lequel un organisme indépendant examine les faits d'un litige et cherche à le résoudre, sans que vous ayez à saisir un tribunal. Si vous n'êtes pas satisfait de la manière dont nous avons traité une réclamation, vous pouvez envisager de faire appel à un prestataire de règlement extrajudiciaire des litiges. Par ailleurs, veuillez noter que les litiges peuvent être soumis à une résolution en ligne sur la plateforme de règlement en ligne des litiges de la Commission européenne.
+17.	ENTREPRISE ET COORDONNÉES
+Dans les présentes CGU, « nous », « nos » et « notre » font référence à :
+Coffee Stain Publishing AB dont le siège social est situé à Hertig Johans Gata 6, 541 30 Skövde, Suède et dont le numéro d'entreprise est 559073-7069.
+Courriel : [publishing@coffeestain.com]
+
+© 2025 COFFEE STAIN PUBLISHING AB. Tous droits réservés.
+]=]
