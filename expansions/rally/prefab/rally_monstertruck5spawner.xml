@@ -1,0 +1,10 @@
+<prefab version="2.0.1">
+	<group name="instance=MOD/prefab/rally_monstertruck5spawner.xml" pos="-85.90001 -9.9 -87.0" rot="0.0 -115.0 0.0">
+		<script file="MOD/script/vehiclerespawn.lua" param0="prefab=MOD/prefab/rally_monstertruck5.xml">
+			<trigger pos="0.0 0.9 0.0" rot="0.0 0.0 0.0" type="box" size="2.4 1.2 4"/>
+			<location tags="loc" pos="-0.18543 0.3 0.13746" rot="0.0 1.0 0.0"/>
+			<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/rally_monstertruck5.xml"/>
+		</script>
+	</group>
+</prefab>
+

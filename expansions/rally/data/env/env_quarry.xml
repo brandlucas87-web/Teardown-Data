@@ -1,0 +1,8 @@
+<prefab version="2.1.1">
+	<group name="instance=MOD/data/env/env_quarry.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<environment name="env_quarry" skybox="MOD/data/env/hdri/sunset_fields_drama_land_1024_bch6.dds" skyboxrot="340" ambient="3.5" ambientexponent="1.0" fogColor="0.16 0.08 0.08" fogParams="150 500 0.2 10.0" sunBrightness="1.57" sunSpread="0.01" sunLength="48" sunFogScale="0.0" sunGlare="0.2" exposure="1.0 5.0" fogscale="0.5">
+			<postprocessing name="pp" gamma="0.85"/>
+		</environment>
+	</group>
+</prefab>
+

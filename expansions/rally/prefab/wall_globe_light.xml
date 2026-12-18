@@ -1,0 +1,8 @@
+<prefab version="2.1.1">
+	<group name="instance=MOD/prefab/wall_globe_light.xml" pos="4.8 2.9 -2.5" rot="0.0 -180.0 0.0">
+		<vox tags="nocull" pos="-0.1 0.0 -0.5" file="MOD/vox/light/wall_globe.vox">
+			<light tags="night" pos="0.05 0.7 0.65" color="0.64 0.61 0.55" unshadowed=".5"/>
+		</vox>
+	</group>
+</prefab>
+

@@ -1,0 +1,53 @@
+<prefab version="2.1.1">
+	<group name="instance=MOD/prefab/big-crane.xml" pos="107.6 0.0 75.89999" rot="0.0 30.0 0.0">
+		<group pos="4.3 18.2 -0.6" prop0="texture=7 0.8">
+			<body name="hook" tags="awake" pos="-17.8 -6.5 0.0" dynamic="true"/>
+			<vox pos="8.8 -2.1 0.0" texture="10 0.5" file="LEVEL/assets/big_crane.vox" object="counterweight"/>
+			<vox pos="-18.00002 1.3 -0.5" file="LEVEL/assets/big_crane.vox" object="runner"/>
+			<vox pos="0.39999 -0.80001 2.0" file="LEVEL/assets/big_crane.vox" object="elevator_small"/>
+			<vox pos="-16.30001 1.9 0.0" file="LEVEL/assets/big_crane.vox" object="ending"/>
+			<vox pos="-0.30002 2.2 0.0" file="LEVEL/assets/big_crane.vox" object="tower">
+				<group name="ropes" pos="-2.10002 1.25 0.0" rot="0.0 0.0 0.0">
+					<rope pos="2.25 3.25 0.25" size="0.4" color="0.05 0.05 0.05" slack="-0.5">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="5.75 -3.15 0.15" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="2.25 3.25 -0.3" size="0.4" color="0.05 0.05 0.05" slack="-0.5">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="5.75 -3.15 -0.15" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="2.25 3.25 0.25" rot="0.0 -180.0 0.0" size="0.4" color="0.05 0.05 0.05" slack="-0.5">
+						<location pos="0.15 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="10.15 -3.15 -0.2" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="2.25 3.25 -0.25" rot="0.0 -180.0 0.0" size="0.4" color="0.05 0.05 0.05" slack="-0.5">
+						<location pos="0.15 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="10.15 -3.15 0.2" rot="0.0 0.0 0.0"/>
+					</rope>
+				</group>
+			</vox>
+			<vox pos="-0.40001 2.2 0.0" file="LEVEL/assets/big_crane.vox" object="neck"/>
+			<vox pos="-0.00002 -0.8 0.2" file="LEVEL/assets/big_crane.vox" object="cockpit"/>
+			<voxbox pos="10.2 1.9 0.8" rot="0.0 -180.0 0.0" size="85 19 16" brush="LEVEL/assets/big_crane.vox" object="neck-back" offset="-5.0 0.0 0.0"/>
+			<voxbox pos="-2.4 1.9 0.8" rot="0.0 -180.0 0.0" size="119 19 16" brush="LEVEL/assets/big_crane.vox" object="neck-back" offset="1.0 0.0 -0.0"/>
+			<body name="hook" tags="awake" pos="-17.8 -1.0 0.0" dynamic="true">
+				<vox pos="0.0 -5.6 0.1" texture="0" file="LEVEL/assets/big_crane.vox" object="hook"/>
+			</body>
+			<rope name="rope" pos="-17.8 -1.0 0.1" rot="0.0 0.0 0.0" color="0.13 0.13 0.13" strength="-1">
+				<location pos="0.0 -4.35 -0.05" rot="0.0 0.0 0.0"/>
+				<location pos="-0.0 2.55 -0.05" rot="0.0 0.0 0.0"/>
+			</rope>
+		</group>
+		<group name="lower" pos="4.3 0.0 -0.5" rot="0.0 0.0 0.0" prop0="texture=8 0.8">
+			<voxbox pos="0.8 3.0 1.1" rot="0.0 -180.0 0.0" size="16 155 19" brush="LEVEL/assets/big_crane.vox" object="body" offset="0.0 0.0 0.0"/>
+			<vox pos="-0.00002 0.0 0.0" file="LEVEL/assets/big_crane.vox" object="base"/>
+		</group>
+		<group name="container" pos="-13.5423 8.6 -0.544" rot="0.0 -30.0 0.0" prop0="texture=7 0.5">
+			<body tags="awake" pos="0.0935 0.9969 0.1293" rot="-3.5 69.7 -9.4" dynamic="true">
+				<vox pos="0.0 -0.6 0.1" rot="0.0 0.0 0.0" strength="1" prop="true" file="prop/container_red.vox"/>
+				<joint pos="-0.189 1.8966 0.0772" rot="10.0 -70.0 0.0" size="0.2"/>
+			</body>
+		</group>
+	</group>
+</prefab>
+

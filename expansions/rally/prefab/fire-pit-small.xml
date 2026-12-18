@@ -1,0 +1,27 @@
+<prefab version="2.1.1">
+	<group name="instance=MOD/prefab/fire-pit-small.xml" pos="-3.7 1.0 -31.2" rot="0.0 0.0 0.0">
+		<group name="properties" pos="0.0 -0.6 0.0" prop0="tags = nosnow" prop1="texture = 10">
+			<vox tags="nosnow" pos="0.0 0.8 0.0" prop="true" file="MOD/vox/fire-pit.vox" object="fire-pit-bowl-small">
+				<voxbox name="fire-core" tags="fire_source fire_size=0.8 nosnow" pos="-0.1 0.2 -0.2" rot="0" texture="0" size="3 5 3" brush="MOD/vox/fire-pit.vox" object="coal" offset="3.0 3.0 3.0" material="masonry" color="1.0 1.0 1.0"/>
+				<group name="legs" pos="0.2 -0.8 0.0" prop0="material = metal" prop1="color = 0.27 0.26 0.25" prop2="tags = nowsnow nocull">
+					<group pos="-0.2 0.7 0.0">
+						<voxbox pos="0.4948 -0.1362 -0.1" rot="0.0 0.0 20.0" size="2 4 2" offset="-0.0 6.0 0.0"/>
+					</group>
+					<group pos="-0.2 0.7 0.0" rot="0.0 -120.0 0.0">
+						<voxbox pos="0.4948 -0.1362 -0.1" rot="0.0 0.0 20.0" size="2 5 2" offset="0.0 6.0 0.0"/>
+					</group>
+					<group pos="-0.2 0.7 0.0" rot="0.0 120.0 0.0">
+						<voxbox pos="0.4948 -0.1362 -0.1" rot="0.0 0.0 20.0" size="2 5 2" offset="0.0 6.0 0.0"/>
+					</group>
+				</group>
+				<group name="logs" pos="0.0 0.1 0.0" prop0="material = masonry">
+					<voxbox pos="0.3 0.2 -0.3" rot="0.0 33.0 35.0" texture="0" size="2 6 1" brush="MOD/vox/fire-pit.vox" object="logs" offset="0.0 0.0 0.0" color="1 1 1"/>
+					<voxbox pos="-0.1 0.2 -0.3" rot="0.0 113.0 35.0" texture="0" size="2 5 1" brush="MOD/vox/fire-pit.vox" object="logs" offset="0.0 0.0 0.0" color="1 1 1"/>
+					<voxbox pos="0.3 0.1 0.1" rot="0.0 -47.0 25.0" texture="0" size="2 5 1" brush="MOD/vox/fire-pit.vox" object="logs" offset="0.0 0.0 0.0" color="1 1 1"/>
+					<voxbox pos="-0.1687 0.15736 0.24461" rot="0.0 -147.0 35.0" texture="0" size="2 7 1" brush="MOD/vox/fire-pit.vox" object="logs" offset="0.0 0.0 0.0" color="1 1 1"/>
+				</group>
+			</vox>
+		</group>
+	</group>
+</prefab>
+

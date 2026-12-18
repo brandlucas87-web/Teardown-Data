@@ -1,0 +1,10 @@
+<prefab version="2.0.1">
+	<group name="instance=MOD/prefab/rally5spawner.xml" pos="-72.8 -0.8 -65.0" rot="0.0 -40.0 0.0">
+		<script file="MOD/script/vehiclerespawn.lua" param0="prefab=MOD/prefab/rally5.xml">
+			<trigger pos="0.0 0.6 0.0" rot="0.0 0.0 0.0" type="box" size="2.4 1.2 4"/>
+			<location tags="loc"/>
+			<instance file="MOD/prefab/rally5.xml"/>
+		</script>
+	</group>
+</prefab>
+

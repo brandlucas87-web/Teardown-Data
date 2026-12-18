@@ -1,0 +1,8 @@
+<prefab version="2.1.1">
+	<group name="instance=MOD/prefab/trace_light.xml" pos="-26.4 0.0 -100.7" rot="0.0 0.0 0.0">
+		<vox tags="trace_light nocull" pos="-0.1 0.0 0.1" texture="1" file="MOD/vox/woo_trace_light.vox">
+			<light pos="0.05 0.45 -0.05" color="0.91 0.37 0.15" scale="1.5" fogscale="2"/>
+		</vox>
+	</group>
+</prefab>
+

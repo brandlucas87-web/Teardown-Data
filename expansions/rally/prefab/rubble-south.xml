@@ -1,0 +1,13 @@
+<prefab version="2.1.1">
+	<group name="instance=MOD/prefab/rubble-south.xml" pos="13.6 0.0 88.8" rot="0.0 0.0 0.0">
+		<vox pos="-33.8999 -0.1 4.9" rot="0.0 0.0 0.0" texture="18 0.6" file="MOD/vox/rubble.vox" object="7"/>
+		<vox pos="-8.2999 -0.1 4.9" rot="0.0 0.0 0.0" texture="18 0.6" file="MOD/vox/rubble.vox" object="8"/>
+		<vox pos="17.3001 -0.1 4.9" rot="0.0 0.0 0.0" texture="18 0.6" file="MOD/vox/rubble.vox" object="9"/>
+		<vox pos="37.0001 -0.1 4.9" rot="0.0 0.0 0.0" texture="18 0.6" file="MOD/vox/rubble.vox" object="10"/>
+		<vox pos="-32.3999 -0.1 28.9" rot="0.0 0.0 0.0" texture="18 0.6" file="MOD/vox/rubble.vox" object="11"/>
+		<vox pos="-8.2999 -0.1 30.5" rot="0.0 0.0 0.0" texture="18 0.6" file="MOD/vox/rubble.vox" object="12"/>
+		<vox pos="17.3001 -0.1 30.4" rot="0.0 0.0 0.0" texture="18 0.6" file="MOD/vox/rubble.vox" object="13"/>
+		<vox pos="34.7001 -0.1 24.3" rot="0.0 0.0 0.0" texture="18 0.6" file="MOD/vox/rubble.vox" object="14"/>
+	</group>
+</prefab>
+

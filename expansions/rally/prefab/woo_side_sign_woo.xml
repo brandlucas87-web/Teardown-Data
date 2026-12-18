@@ -1,0 +1,12 @@
+<prefab version="2.0.4">
+	<group name="instance=MOD/prefab/woo_side_sign_woo.xml" pos="-0.0 0.0 -3.7" rot="0.0 -6.0 0.0">
+		<compound pos="0.0 0.0 0.0" texture="5 .4" blendtexture="2 .4">
+			<vox pos="-0.2 2.0 0.0" rot="90.0 -90.0 0.0" texture="5 .4" blendtexture="2 .4" file="MOD/vox/team-woo-props.vox" object="woo_split_woo"/>
+			<voxbox pos="-0.3 0.0 1.5" size="8 8 8" brush="MOD/assets/brushes/ledges.vox" object="beige-concrete"/>
+			<vox pos="0.1 2.8 1.8" rot="180.0 0.0 0.0" file="MOD/vox/truss_square_black_small.vox"/>
+			<voxbox pos="-0.3 0.0 -2.3" size="8 8 8" brush="MOD/assets/brushes/ledges.vox" object="beige-concrete"/>
+			<vox pos="0.1 2.8 -2.0" rot="180.0 0.0 0.0" file="MOD/vox/truss_square_black_small.vox"/>
+		</compound>
+	</group>
+</prefab>
+

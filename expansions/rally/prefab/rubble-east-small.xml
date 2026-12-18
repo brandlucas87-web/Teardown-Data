@@ -1,0 +1,8 @@
+<prefab version="2.1.1">
+	<group name="instance=MOD/prefab/rubble-east-small.xml" pos="96.2 0.0 -74.2" rot="0.0 0.0 0.0">
+		<vox pos="38.20014 -0.1 -19.10001" rot="0.0 0.0 0.0" texture="18 0.6" file="MOD/vox/rubble.vox" object="6"/>
+		<vox pos="37.0001 -0.1 4.9" rot="0.0 0.0 0.0" texture="18 0.6" file="MOD/vox/rubble.vox" object="10"/>
+		<vox pos="34.7001 -0.1 24.3" rot="0.0 0.0 0.0" texture="18 0.6" file="MOD/vox/rubble.vox" object="14"/>
+	</group>
+</prefab>
+

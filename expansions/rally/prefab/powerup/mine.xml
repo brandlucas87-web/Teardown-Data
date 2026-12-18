@@ -1,0 +1,10 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/powerup/mine.xml" pos="0.05 0.0 2.05" rot="0.0 0.0 0.0">
+		<body tags="nocull" pos="0.0 0.0 0.0" dynamic="true">
+			<vox tags="explosive=1" pos="0.05 -0.35 -0.05" strength=".05" file="MOD/vox/mine.vox">
+				<light pos="-0.05 0.35 0.05" color="0.89 0.11 0.11" unshadowed=".4"/>
+			</vox>
+		</body>
+	</group>
+</prefab>
+

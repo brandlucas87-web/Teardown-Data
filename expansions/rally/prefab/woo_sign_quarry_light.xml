@@ -1,0 +1,44 @@
+<prefab version="2.1.1">
+	<group name="instance=MOD/prefab/woo_sign_quarry_light.xml" pos="75.0 5.2 -69.5" rot="0.0 -120.0 0.0">
+		<group pos="0.0 0.0 0.0" prop1="texture=12 0.6">
+			<vox pos="0.0 5.6 -0.7" rot="90.0 0.0 0.0" texture="5 .4" blendtexture="2 .3" file="MOD/vox/team-woo-props.vox" object="number-1-woo">
+				<group pos="0.0 -0.0 -2.0" rot="-90.0 0.0 0.0">
+					<voxbox pos="-1.9 0.4 -0.2" size="38 2 2" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="2.99999 -1.0 -1.0"/>
+					<voxbox pos="-1.7 0.2 -0.2" rot="0.0 0.0 90.0" size="2 2 2" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="5.0 -1.0 -1.0"/>
+					<voxbox pos="-1.2 0.2 -0.1" rot="0.0 0.0 90.0" size="2 2 1" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="5.0 -1.0 0.0"/>
+					<voxbox pos="1.4 0.2 -0.1" rot="0.0 0.0 90.0" size="2 2 1" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="5.0 -1.0 0.0"/>
+					<voxbox pos="1.9 0.2 -0.2" rot="0.0 0.0 90.0" size="2 2 2" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="5.0 -1.00001 -1.0"/>
+					<voxbox pos="-1.9 0.0 -0.2" size="38 2 2" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="3.0 -1.0 -1.0"/>
+				</group>
+				<group pos="0.0 0.0 0.2" rot="-90.0 0.0 0.0">
+					<voxbox pos="-1.9 0.4 -0.2" size="38 2 2" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="3.0 -1.0 -1.0"/>
+					<voxbox pos="-1.7 0.2 -0.2" rot="0.0 0.0 90.0" size="2 2 2" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="5.0 -1.0 -1.0"/>
+					<voxbox pos="-1.2 0.2 -0.1" rot="0.0 0.0 90.0" size="2 2 1" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="5.0 -1.0 0.0"/>
+					<voxbox pos="1.4 0.2 -0.1" rot="0.0 0.0 90.0" size="2 2 1" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="5.0 -1.0 0.0"/>
+					<voxbox pos="1.9 0.2 -0.2" rot="0.0 0.0 90.0" size="2 2 2" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="5.0 -0.99998 -1.0"/>
+					<voxbox pos="-1.9 0.0 -0.2" size="38 2 2" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="2.99999 -1.0 -1.0"/>
+				</group>
+				<group pos="0.0 0.0 2.2" rot="-90.0 0.0 0.0">
+					<voxbox pos="-1.9 0.4 -0.2" size="38 2 2" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="3.0 -1.0 -1.0"/>
+					<voxbox pos="-1.7 0.2 -0.2" rot="0.0 0.0 90.0" size="2 2 2" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="5.0 -0.99998 -1.0"/>
+					<voxbox pos="-1.2 0.2 -0.1" rot="0.0 0.0 90.0" size="2 2 1" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="5.0 -1.0 0.0"/>
+					<voxbox pos="1.4 0.2 -0.1" rot="0.0 0.0 90.0" size="2 2 1" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="5.0 -1.0 0.0"/>
+					<voxbox pos="1.9 0.2 -0.2" rot="0.0 0.0 90.0" size="2 2 2" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="5.0 -1.00001 -1.0"/>
+					<voxbox pos="-1.9 0.0 -0.2" size="38 2 2" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="bolt_dark" offset="3.00003 -1.0 -1.0"/>
+				</group>
+			</vox>
+			<group pos="-0.1 0.8 1.7">
+				<instance pos="0.0 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/prefab/can_party_light.xml"/>
+			</group>
+			<compound pos="-0.1 0.0 -0.1" texture="17 0.4">
+				<voxbox tags="smartmerge" pos="-0.8 0.0 -2.3" size="18 10 18" brush="MOD/brush/concrete_grainy.vox" offset="-1.00001 0.0 -0.99999"/>
+				<voxbox pos="-0.5 7.5 -2.0" size="12 8 12" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="blue" object="beam_large_4_end_b" offset="0.0 0.0 0.0"/>
+				<voxbox pos="-0.5 1.3 -2.0" size="12 62 12" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="blue" object="beam_large_4_b" offset="0.0 -54.0 0.0"/>
+				<voxbox pos="-0.7 1.0 -2.2" size="16 4 16" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="foot_large_y"/>
+				<voxbox tags="smartmerge" pos="-0.5 0.0 1.4" size="10 8 10" brush="MOD/brush/concrete_grainy.vox" offset="2.00001 0.0 20.00002"/>
+				<voxbox pos="-0.5 0.8 1.4" size="10 2 10" brush="MOD/quarry/assets/steel-beam-quarry.vox" layer="yellow" object="foot_y" offset="-1.00002 0.0 -1.0"/>
+			</compound>
+		</group>
+	</group>
+</prefab>
+

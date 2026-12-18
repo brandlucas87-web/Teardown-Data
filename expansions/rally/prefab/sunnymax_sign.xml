@@ -1,0 +1,12 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/sunnymax_sign.xml" pos="73.6 10.7 46.5" rot="0.0 90.0 0.0">
+		<vox pos="0.0 0.6 0.1" file="MOD/vox/billboard_sunnymax.vox" object="SunnyMax_Title"/>
+		<vox pos="0.0 -0.0 0.0" file="MOD/vox/billboard_sunnymax.vox" object="SunnyMax_BG"/>
+		<voxbox pos="-5.7 -1.8 -0.5" rot="0.0 90.0 90.0" size="50 4 5" brush="MOD/assets/brushes/tross.vox" offset="0.0 0.0 0.0"/>
+		<voxbox pos="-5.5 2.2 -0.5" rot="90.0 0.0 0.0" size="110 4 5" brush="MOD/assets/brushes/tross.vox" offset="2.0 -0.00003 -0.0"/>
+		<voxbox pos="5.2 -1.8 -0.5" rot="0.0 90.0 90.0" size="50 4 5" brush="MOD/assets/brushes/tross.vox" offset="0.0 0.0 0.0"/>
+		<voxbox pos="5.0 -2.9 -0.7" size="9 12 8" brush="MOD/assets/brushes/ledges.vox" object="beige-concrete" offset="31.00005 -9.0 3.00001"/>
+		<voxbox pos="-5.9 -2.9 -0.7" size="9 12 8" brush="MOD/assets/brushes/ledges.vox" object="beige-concrete" offset="31.00005 -9.0 3.00001"/>
+	</group>
+</prefab>
+

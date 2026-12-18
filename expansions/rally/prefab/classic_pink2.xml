@@ -1,0 +1,50 @@
+<prefab version="2.1.1">
+	<group name="instance=MOD/prefab/classic_pink2.xml" pos="-0.4 0.15 -0.1" rot="-3.0 90.0 0.0">
+		<vehicle pos="0.0 0.10014 -0.08523" rot="0.0 0.0 0.0" driven="false" sound="classic2" spring="0.5" damping="0.7" topspeed="80" acceleration="4" strength="4" steerassist="0.1">
+			<body pos="-0.05 0.4 -0.05" rot="0.0 0.0 0.0" dynamic="true">
+				<vox pos="0.05 -0.2 0.53" rot="0 180 0" texture="1 0.6" density="1.5" strength="4" file="MOD/vox/muscle_car_pink.vox" object="body">
+					<light pos="0.5 0.55 -2.6" rot="-180.0 0.0 -180.0" type="area" color="1 .1 .1" size="0.6 0.1" unshadowed="0.3" glare="0.2"/>
+					<light pos="0.5 0.45 -2.6" rot="-180.0 0.0 -180.0" type="area" size="0.6 0.1" unshadowed="0.3"/>
+					<light pos="-0.4 0.45 -2.6" rot="-180.0 0.0 -180.0" type="area" size="0.6 0.1" unshadowed="0.3"/>
+					<light pos="-0.4 0.55 -2.6" rot="-180.0 0.0 -180.0" type="area" color="1 .1 .1" size="0.6 0.1" unshadowed="0.3" glare="0.2"/>
+					<light pos="0.85 0.5 2.85" rot="0.0 0.0 0.0" type="cone" color="1 .9 .8" scale="20" angle="90" penumbra="30" size="0.1" unshadowed="0.4" glare="0.3"/>
+					<light pos="-0.75 0.5 2.85" rot="0.0 0.0 0.0" type="cone" color="1 .9 .8" scale="20" angle="90" penumbra="30" size="0.1" unshadowed="0.4" glare="0.3"/>
+					<location tags="exhaust" pos="0.65 0.05 -2.8" rot="180.0 0.0 180.0"/>
+					<location tags="exhaust" pos="0.45 0.05 -2.8" rot="180.0 0.0 180.0"/>
+					<location tags="vital" pos="0.05 0.5 2.25" rot="-180.0 360.0 -180.0"/>
+					<location tags="player" pos="0.3 1.05 0.2" rot="0.0 0.0 0.0">
+						<location name="player_steeringwheel" tags="player_steeringwheel" pos="0.15 -0.4 0.6" rot="0.0 0.0 0.0"/>
+					</location>
+				</vox>
+				<wheel name="bl" pos="-0.69 -0.05 1.98" drive="1" travel="-0.1 0.1">
+					<vox pos="-0.1 -0.45 -0.05" rot="0 180 0" file="MOD/vox/muscle_car_pink.vox" object="wheel_bl"/>
+				</wheel>
+				<wheel name="br" pos="0.79 -0.05 1.98" drive="1" travel="-0.1 0.1">
+					<vox pos="0.1 -0.45 -0.05" rot="0 180 0" file="MOD/vox/muscle_car_pink.vox" object="wheel_br"/>
+				</wheel>
+				<wheel name="fl" pos="-0.69 -0.05 -1.52" drive="1" steer="1" travel="-0.1 0.1">
+					<vox pos="-0.1 -0.45 -0.05" rot="0 180 0" file="MOD/vox/muscle_car_pink.vox" object="wheel_fl"/>
+				</wheel>
+				<wheel name="fr" pos="0.79 -0.05 -1.52" drive="1" steer="1" travel="-0.1 0.1">
+					<vox pos="0.1 -0.45 -0.05" rot="0 180 0" file="MOD/vox/muscle_car_pink.vox" object="wheel_fr"/>
+				</wheel>
+				<rig name="driver" tags="driver sort=0" pos="-0.4 0.05 0.02" rot="0.0 0.0 0.0">
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.2 0.15 -0.6" rot="0.0 90.0 50.0"/>
+					<location name="seat" tags="seat" pos="0.05 0.3 0.14" rot="80.0 0.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.1 0.15 -0.6" rot="0.0 90.0 50.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.23 0.46 -0.3" rot="0.0 90.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.22 0.46 -0.3" rot="0.0 90.0 0.0"/>
+					<location name="ik_head" tags="ik_head" pos="0.0 0.85 0.19" rot="0.0 90.0 0.0"/>
+					<location name="steeringwheel" tags="steeringwheel" pos="0.02 0.46 -0.3" rot="0.0 -180.0 0.0"/>
+				</rig>
+				<rig name="passenger" tags="sort=1" pos="0.45 0.05 -0.05" rot="0.0 0.0 0.0">
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.2 0.15 -0.5" rot="0.0 90.0 50.0"/>
+					<location name="seat" tags="seat" pos="-0.05 0.3 0.25" rot="80.0 0.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.1 0.15 -0.5" rot="0.0 90.0 50.0"/>
+					<location name="ik_head" tags="ik_head" pos="-0.05 0.8 0.35" rot="0.0 90.0 20.0"/>
+				</rig>
+			</body>
+		</vehicle>
+	</group>
+</prefab>
+

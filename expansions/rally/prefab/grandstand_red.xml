@@ -1,0 +1,498 @@
+<prefab version="2.0.4">
+	<group name="instance=MOD/prefab/grandstand_red.xml" pos="0.4 2.0 -1.4" rot="0.0 0.0 0.0">
+		<voxagon name="hole_brush" pos="6.8 0.2 -0.4" brush="MOD/brush/white_wooden_floorboards.vox" object="hole_brush" extrude="15">
+			<vertex pos="0.8 3.2"/>
+			<vertex pos="0.6 3.8"/>
+			<vertex pos="0.5 4.2"/>
+			<vertex pos="0.1 4.4"/>
+			<vertex pos="-0.4 4.3"/>
+			<vertex pos="-0.8 4.2"/>
+			<vertex pos="-1.3 3.8"/>
+			<vertex pos="-2.2 3.4"/>
+			<vertex pos="-2.9 3.3"/>
+			<vertex pos="-3.8 3.0"/>
+			<vertex pos="-4.9 3.1"/>
+			<vertex pos="-5.4 3.4"/>
+			<vertex pos="-6.3 3.3"/>
+			<vertex pos="-7.6 3.1"/>
+			<vertex pos="-8.4 3.0"/>
+			<vertex pos="-8.9 2.9"/>
+			<vertex pos="-9.5 3.0"/>
+			<vertex pos="-9.8 3.1"/>
+			<vertex pos="-10.1 3.0"/>
+			<vertex pos="-10.3 3.4"/>
+			<vertex pos="-10.7 3.4"/>
+			<vertex pos="-11.1 3.3"/>
+			<vertex pos="-11.2 2.9"/>
+			<vertex pos="-12.0 3.1"/>
+			<vertex pos="-12.3 2.9"/>
+			<vertex pos="-12.4 3.1"/>
+			<vertex pos="-12.5 3.3"/>
+			<vertex pos="-12.3 3.4"/>
+			<vertex pos="-12.2 4.1"/>
+			<vertex pos="-12.5 4.3"/>
+			<vertex pos="-12.8 4.1"/>
+			<vertex pos="-13.2 4.3"/>
+			<vertex pos="-13.9 4.0"/>
+			<vertex pos="-14.3 3.0"/>
+			<vertex pos="-14.2 2.7"/>
+			<vertex pos="-14.4 2.4"/>
+			<vertex pos="-14.5 1.8"/>
+			<vertex pos="-14.4 1.3"/>
+			<vertex pos="-14.3 0.9"/>
+			<vertex pos="-14.7 1.1"/>
+			<vertex pos="-14.8 0.8"/>
+			<vertex pos="-14.7 0.5"/>
+			<vertex pos="-14.6 0.3"/>
+			<vertex pos="-14.9 -0.6"/>
+			<vertex pos="-14.9 -1.5"/>
+			<vertex pos="-15.1 -2.4"/>
+			<vertex pos="-15.2 -2.8"/>
+			<vertex pos="-15.1 -3.1"/>
+			<vertex pos="-14.9 -3.4"/>
+			<vertex pos="-14.6 -3.6"/>
+			<vertex pos="-14.1 -3.7"/>
+			<vertex pos="-13.6 -3.6"/>
+			<vertex pos="-13.0 -3.5"/>
+			<vertex pos="-12.1 -3.6"/>
+			<vertex pos="-11.5 -3.4"/>
+			<vertex pos="-10.6 -3.5"/>
+			<vertex pos="-9.7 -3.7"/>
+			<vertex pos="-9.4 -3.7"/>
+			<vertex pos="-9.1 -3.7"/>
+			<vertex pos="-8.3 -3.6"/>
+			<vertex pos="-7.6 -3.5"/>
+			<vertex pos="-6.6 -3.3"/>
+			<vertex pos="-6.1 -3.3"/>
+			<vertex pos="-4.5 -3.6"/>
+			<vertex pos="-3.8 -3.8"/>
+			<vertex pos="-3.2 -3.8"/>
+			<vertex pos="-2.7 -3.6"/>
+			<vertex pos="-2.4 -3.7"/>
+			<vertex pos="-2.1 -3.7"/>
+			<vertex pos="-1.6 -3.6"/>
+			<vertex pos="-1.1 -3.3"/>
+			<vertex pos="-0.1 -3.8"/>
+			<vertex pos="0.8 -3.7"/>
+			<vertex pos="1.2 -3.4"/>
+			<vertex pos="1.1 -3.0"/>
+			<vertex pos="1.3 -2.9"/>
+			<vertex pos="1.5 -2.4"/>
+			<vertex pos="1.5 -2.0"/>
+			<vertex pos="1.2 -1.6"/>
+			<vertex pos="1.0 -0.8"/>
+			<vertex pos="1.1 0.0"/>
+			<vertex pos="0.9 1.2"/>
+			<vertex pos="0.7 1.0"/>
+			<vertex pos="0.8 2.0"/>
+			<vertex pos="1.0 2.4"/>
+			<vertex pos="0.8 2.8"/>
+			<vertex pos="0.5 2.89999"/>
+		</voxagon>
+		<group name="wooden_beam_supports_interior" pos="-0.1 1.5 -0.7" prop0="texture=13 0.7" prop1="blendtexture=3 0.25">
+			<voxbox name="wood_beam" pos="-0.1 -0.0 -2.8" size="3 1 56" brush="MOD/brush/plastic_sheeting_red.vox" object="wood_brush" offset="0.0 0.0 0.0"/>
+			<voxbox name="wood_beam" pos="-2.5 -0.0 -2.8" size="3 1 56" brush="MOD/brush/plastic_sheeting_red.vox" object="wood_brush" offset="48.0 0.0 0.0"/>
+			<voxbox name="wood_beam" pos="-4.9 -0.0 -2.8" size="3 1 56" brush="MOD/brush/plastic_sheeting_red.vox" object="wood_brush" offset="48.0 3.0 0.0"/>
+			<voxbox name="wood_beam" pos="2.3 -0.0 -2.8" size="3 1 56" brush="MOD/brush/plastic_sheeting_red.vox" object="wood_brush" offset="32.0 0.0 0.0"/>
+			<voxbox name="wood_beam" pos="2.3 0.1 1.1" rot="-90.0 0.0 0.0" size="3 1 12" brush="MOD/brush/plastic_sheeting_red.vox" object="wood_brush" offset="32.0 0.0 0.0"/>
+			<voxbox name="wood_beam" pos="4.7 0.1 1.1" rot="-90.0 0.0 0.0" size="3 1 12" brush="MOD/brush/plastic_sheeting_red.vox" object="wood_brush" offset="16.0 0.0 0.0"/>
+			<voxbox name="wood_beam" pos="2.1 -0.0 2.8" size="7 1 1" brush="MOD/brush/plastic_sheeting_red.vox" object="wood_brush" offset="30.0 0.0 55.0"/>
+			<voxbox name="wood_beam" pos="2.1 1.2 2.8" size="7 1 1" brush="MOD/brush/plastic_sheeting_red.vox" object="wood_brush" offset="30.0 0.0 55.0"/>
+			<voxbox name="wood_beam" pos="4.7 -0.0 -2.8" size="3 1 56" brush="MOD/brush/plastic_sheeting_red.vox" object="wood_brush" offset="32.0 3.0 0.0"/>
+			<voxbox name="wood_beam" pos="-0.1 0.1 1.1" rot="-90.0 0.0 0.0" size="3 1 12" brush="MOD/brush/plastic_sheeting_red.vox" object="wood_brush" offset="8.0 0.0 0.0"/>
+			<voxbox name="wood_beam" pos="-4.9 0.1 1.1" rot="-90.0 0.0 0.0" size="3 1 12" brush="MOD/brush/plastic_sheeting_red.vox" object="wood_brush" offset="8.0 0.0 0.0"/>
+			<voxbox name="wood_beam" pos="-2.5 0.1 1.1" rot="-90.0 0.0 0.0" size="3 1 12" brush="MOD/brush/plastic_sheeting_red.vox" object="wood_brush" offset="24.0 0.0 0.0"/>
+			<voxbox name="wood_beam" pos="2.3 1.2 1.0" size="3 1 18" brush="MOD/brush/plastic_sheeting_red.vox" object="wood_brush" offset="32.0 0.0 38.0"/>
+			<voxbox name="wood_beam" pos="4.7 1.2 1.0" size="3 1 18" brush="MOD/brush/plastic_sheeting_red.vox" object="wood_brush" offset="32.0 3.0 38.0"/>
+			<voxbox name="wood_beam" pos="-0.1 1.2 1.0" size="3 1 18" brush="MOD/brush/plastic_sheeting_red.vox" object="wood_brush" offset="0.0 0.0 38.0"/>
+			<voxbox name="wood_beam" pos="-2.5 1.2 1.0" size="3 1 18" brush="MOD/brush/plastic_sheeting_red.vox" object="wood_brush" offset="48.0 0.0 38.0"/>
+			<voxbox name="wood_beam" pos="-4.9 1.2 1.0" size="3 1 18" brush="MOD/brush/plastic_sheeting_red.vox" object="wood_brush" offset="48.0 3.0 38.0"/>
+		</group>
+		<voxbox name="red_trim" pos="7.7 2.5 -3.3" rot="0.0 -90.0 0.0" texture="13 0.65" blendtexture="3 0.25" size="35 2 3" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_straight" offset="-3.0 0.0 0.0"/>
+		<voxbox name="red_trim" pos="-7.8 2.5 0.2" rot="0.0 90.0 0.0" texture="13 0.65" blendtexture="3 0.25" size="35 2 3" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_straight" offset="-1.0 0.0 -0.0"/>
+		<compound name="top_barrier_front" pos="0.0 2.5 -3.4" rot="0.0 0.0 0.0" texture="13 0.65" blendtexture="3 0.25">
+			<voxbox name="red_trim" pos="-7.3 0.0 -0.2" rot="0.0 0.0 0.0" texture="30 0.3" blendtexture="3 0.1" size="145 2 3" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_straight" offset="-1.0 0.0 0.0"/>
+			<voxbox name="red_trim" pos="-7.8 0.0 -0.2" rot="0.0 0.0 0.0" texture="30 0.3" blendtexture="3 0.1" size="5 2 3" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="red_trim" pos="7.7 0.0 -0.2" rot="0.0 -90.0 0.0" texture="30 0.3" blendtexture="3 0.1" size="3 2 5" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+		</compound>
+		<compound name="top_barrier_side" pos="5.4 3.5 1.1" rot="0.0 0.0 0.0" texture="13 0.65" blendtexture="3 0.25">
+			<voxbox name="red_trim" pos="0.2 0.0 1.2" rot="0.0 180.0 0.0" size="3 2 5" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+			<voxbox name="red_trim" pos="0.2 0.0 -0.9" rot="0.0 -90.0 0.0" size="16 2 3" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_straight" offset="0.0 0.0 0.0"/>
+			<voxbox name="metal" pos="0.0 1.0 -0.6" rot="90.0 0.0 0.0" size="1 17 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -78.0 56.0"/>
+			<voxbox name="metal" pos="0.1 1.0 -0.6" rot="90.0 -180.0 0.0" size="1 5 5" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_rail_corner_01"/>
+			<voxbox name="metal" pos="0.0 0.3 -1.1" size="1 2 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -83.0 56.0"/>
+		</compound>
+		<voxbox name="metal_light_bracket" pos="5.4 4.6 1.2" rot="90.0 90.0 0.0" size="1 4 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -78.0 56.0">
+			<group name="spotlight" pos="0.05 0.35 0.05" rot="-135.0 -180.0 0.0">
+				<voxbox name="spotlight" tags="nocull" pos="-0.25 -0.25 -0.05" rot="0.0 0.0 0.0" size="5 4 3" brush="MOD/brush/dirty_white_plastic_roof.vox" object="spotlight">
+					<light name="spotlight" tags="night" pos="0.25 0.15 0.3" rot="0.0 0.0 0.0" type="cone" color="1.0 0.85 0.73" scale="2" angle="120" penumbra="60" unshadowed="0.2" fogscale="0.5" glare="0.2"/>
+				</voxbox>
+			</group>
+		</voxbox>
+		<voxbox name="metal_light_bracket" pos="-5.5 4.6 1.2" rot="90.0 -90.0 0.0" size="1 4 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -78.0 56.0">
+			<group name="spotlight" pos="0.05 0.35 0.05" rot="-135.0 -180.0 0.0">
+				<voxbox name="spotlight" tags="nocull" pos="-0.25 -0.25 -0.05" rot="0.0 0.0 0.0" size="5 4 3" brush="MOD/brush/dirty_white_plastic_roof.vox" object="spotlight">
+					<light name="spotlight" tags="night" pos="0.25 0.15 0.3" rot="0.0 0.0 0.0" type="cone" color="1.0 0.85 0.73" scale="2" angle="120" penumbra="60" unshadowed="0.2" fogscale="0.5" glare="0.2"/>
+				</voxbox>
+			</group>
+		</voxbox>
+		<compound name="top_barrier_side" pos="-5.5 3.5 1.1" rot="0.0 0.0 0.0" texture="13 0.65" blendtexture="3 0.25">
+			<voxbox name="metal" pos="-0.1 1.0 -0.6" rot="90.0 0.0 0.0" size="1 17 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -78.0 56.0"/>
+			<voxbox name="metal" pos="0.0 1.0 -0.6" rot="90.0 -180.0 0.0" size="1 5 5" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_rail_corner_01"/>
+			<voxbox name="metal" pos="-0.1 0.3 -1.1" rot="0.0 0.0 0.0" size="1 2 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -83.0 56.0"/>
+			<voxbox name="red_trim" pos="0.1 0.0 -0.9" rot="0.0 -90.0 0.0" size="16 2 3" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_straight" offset="0.0 0.0 0.0" mirrory="true"/>
+			<voxbox name="red_trim" pos="-0.2 0.0 1.2" rot="0.0 90.0 0.0" size="5 2 3" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_corner" offset="0.0 0.0 0.0" mirrorx="false"/>
+		</compound>
+		<compound name="top_barrier_back" pos="0.0 3.5 1.2" rot="0.0 0.0 0.0" texture="13 0.65" blendtexture="3 0.25">
+			<voxbox name="red_trim" pos="5.3 0.0 1.1" rot="0.0 180.0 0.0" size="107 2 3" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_straight" offset="-1.0 0.0 0.0"/>
+			<voxbox name="metal" pos="5.4 1.0 0.9" rot="90.0 -90.0 0.0" size="1 109 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -83.0 56.0"/>
+		</compound>
+		<compound name="red_column" pos="5.5 0.2 0.1" texture="13 0.65">
+			<voxbox name="red_padding" pos="0.1 0.1 0.1" rot="0.0 180.0 0.0" size="3 35 3" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_column_01" offset="1.0 15.0 0.0"/>
+			<voxbox name="metal" pos="-0.2 0.00004 -0.19997" rot="0.0 0.0 0.0" size="3 1 3" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="-1.0 -83.0 55.0"/>
+			<voxbox name="metal" pos="-0.1 0.70004 0.00003" rot="0.0 0.0 0.0" size="1 1 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -83.0 57.0"/>
+			<voxbox name="metal" pos="-0.1 3.10004 0.00003" rot="0.0 0.0 0.0" size="1 1 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -83.0 57.0"/>
+		</compound>
+		<compound name="red_column" pos="7.7 0.2 0.4" texture="13 0.65">
+			<voxbox name="metal" pos="0.0 0.1 0.0" rot="0.0 180.0 0.0" size="3 22 2" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_brush" offset="1.0 15.0 1.0"/>
+			<voxbox name="metal" pos="-0.2 0.1 -0.2" rot="0.0 0.0 0.0" size="1 21 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush"/>
+			<voxbox name="metal" pos="-0.3 0.00004 -0.19997" rot="0.0 0.0 0.0" size="3 1 2" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="-1.0 -83.0 55.0"/>
+			<voxbox name="red_trim" pos="0.0 2.3 0.0" rot="0.0 -180.0 0.0" texture="30 0.3" blendtexture="3 0.1" size="3 2 2" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+		</compound>
+		<compound name="red_column" pos="-7.5 0.2 0.4" texture="13 0.65">
+			<voxbox name="metal" pos="0.0 0.1 0.0" rot="0.0 180.0 0.0" size="3 22 2" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_brush" offset="1.0 15.0 1.0"/>
+			<voxbox name="metal" pos="-0.2 0.1 -0.2" rot="0.0 0.0 0.0" size="1 21 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush"/>
+			<voxbox name="metal" pos="-0.3 0.00004 -0.19997" rot="0.0 0.0 0.0" size="3 1 2" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="-1.0 -83.0 55.0"/>
+			<voxbox name="red_trim" pos="-0.3 2.3 -0.0" rot="0.0 90.0 0.0" texture="30 0.3" blendtexture="3 0.1" size="2 2 3" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_corner" offset="0.0 0.0 0.0"/>
+		</compound>
+		<compound name="red_column" pos="-5.6 0.2 0.1" texture="13 0.65" blendtexture="3 0.25">
+			<voxbox name="red_padding" pos="-0.1 0.1 -0.2" rot="0.0 0.0 0.0" size="3 35 3" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_column_01" offset="1.0 15.0 0.0"/>
+			<voxbox name="metal" pos="-0.1 0.00004 -0.19997" rot="0.0 0.0 0.0" size="3 1 3" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="-1.0 -83.0 55.0"/>
+			<voxbox name="metal" pos="0.0 0.70004 0.00003" rot="0.0 0.0 0.0" size="1 1 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -83.0 57.0"/>
+			<voxbox name="metal" pos="0.0 3.10004 0.00003" rot="0.0 0.0 0.0" size="1 1 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -83.0 57.0"/>
+		</compound>
+		<voxbox name="metal" pos="5.3 0.20004 2.00002" rot="0.0 0.0 0.0" size="1 62 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -83.0 56.0">
+			<voxbox name="metal" pos="0.0 0.0 0.00001" rot="0.0 0.0 0.0" size="3 1 3" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="-1.0 -83.0 56.0"/>
+		</voxbox>
+		<voxbox name="metal" tags="nocull" pos="5.3 4.5 2.0" rot="0.0 0.0 -55.5" size="1 26 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -83.0 56.0"/>
+		<voxbox name="metal" tags="nocull" pos="-5.4 4.5 2.1" rot="0.0 -180.0 -55.5" size="1 26 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -83.0 56.0"/>
+		<voxbox name="metal" pos="7.4 6.4 2.0" rot="0.0 0.0 90.0" size="1 149 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -83.0 56.0"/>
+		<voxbox name="metal" pos="-5.5 0.20004 2.00002" rot="0.0 0.0 0.0" size="1 62 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -83.0 56.0">
+			<voxbox name="metal" pos="-0.2 0.0 0.00001" rot="0.0 0.0 0.0" size="3 1 3" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="-1.0 -83.0 56.0"/>
+		</voxbox>
+		<group name="steps" pos="0.0 0.2 0.9" prop0="texture=13 0.65" prop1="blendtexture=3 0.15">
+			<group name="steps_main" pos="6.5 0.0 -0.0" rot="0.0 0.0 0.0">
+				<voxbox name="steps" pos="0.85 0.0 1.0" rot="0.0 -180.0 0.0" size="17 14 20" brush="MOD/brush/wooden_plywood_white_white.vox" object="steps_main_01" mirrorx="true"/>
+				<voxbox name="top_step" pos="-0.9 1.4 -0.3" rot="-90.0 0.0 0.0" size="18 4 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood" offset="16 24 0"/>
+				<voxbox name="sloped_angle" pos="0.7 1.5 -0.3" rot="135.0 0.0 0.0" size="2 19 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood"/>
+				<voxbox name="sloped_angle" pos="-0.9 1.5 -0.3" rot="135.0 0.0 0.0" size="2 19 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood" offset="32 0 0 "/>
+			</group>
+			<group name="steps_main" pos="-6.6 0.0 -0.0" rot="0.0 0.0 0.0">
+				<voxbox name="steps" pos="0.85 0.0 1.0" rot="0.0 -180.0 0.0" size="17 14 20" brush="MOD/brush/wooden_plywood_white_white.vox" object="steps_main_01"/>
+				<voxbox name="top_step" pos="-0.9 1.4 -0.3" rot="-90.0 0.0 0.0" size="18 4 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood" offset="16 24 0"/>
+				<voxbox name="sloped_angle" pos="0.7 1.5 -0.3" rot="135.0 0.0 0.0" size="2 19 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood"/>
+				<voxbox name="sloped_angle" pos="-0.9 1.5 -0.3" rot="135.0 0.0 0.0" size="2 19 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood" offset="32 0 0 "/>
+			</group>
+		</group>
+		<group name="floor" pos="-0.1 1.6 -1.7" prop0="texture=13 0.5" prop1="blendtexture=3 0.15">
+			<compound name="white_floorboards_low_middle" pos="0.1 0.0 -0.8">
+				<voxagon name="white_floorboards" pos="7.4 0.0 -0.8" rot="0.0 -90.0 0.0" brush="MOD/brush/white_wooden_floorboards.vox" object="white_floorboards_01" offset="5.0 -72.0 16.0" extrude="1">
+					<vertex pos="0.0 1.8"/>
+					<vertex pos="1.7 1.8"/>
+					<vertex pos="1.7 6.8"/>
+					<vertex pos="0.0 6.8"/>
+				</voxagon>
+				<voxagon name="white_floorboards" pos="7.4 0.0 -0.8" rot="0.0 -90.0 0.0" brush="MOD/brush/white_wooden_floorboards.vox" object="white_floorboards_02" offset="5.0 -72.0 16.0" extrude="1">
+					<vertex pos="0.0 6.8"/>
+					<vertex pos="1.7 6.8"/>
+					<vertex pos="1.7 13.1"/>
+					<vertex pos="0.0 13.1"/>
+				</voxagon>
+			</compound>
+			<compound name="white_floorboards_middle" pos="0.1 0.6 1.0">
+				<voxagon name="white_floorboards" pos="9.8 0.0 -1.1" rot="0.0 -90.0 0.0" brush="MOD/brush/white_wooden_floorboards.vox" object="white_floorboards_01" offset="29.0 -72.0 16.0" extrude="1">
+					<vertex pos="0.3 8.9"/>
+					<vertex pos="0.3 4.29998"/>
+					<vertex pos="1.7 4.29998"/>
+					<vertex pos="1.7 4.49998"/>
+					<vertex pos="2.0 4.49998"/>
+					<vertex pos="2.0 9.19998"/>
+					<vertex pos="0.5 9.2"/>
+					<vertex pos="0.5 8.9"/>
+				</voxagon>
+				<voxagon name="white_floorboards" pos="3.4 0.0 6.9" rot="0.0 -90.0 0.0" brush="MOD/brush/white_wooden_floorboards.vox" object="white_floorboards_02" offset="29.0 -72.0 16.0" extrude="1">
+					<vertex pos="-7.7 4.4"/>
+					<vertex pos="-7.5 4.4"/>
+					<vertex pos="-7.5 2.8"/>
+					<vertex pos="-5.99996 2.80002"/>
+					<vertex pos="-5.99996 8.80001"/>
+					<vertex pos="-6.29996 8.80001"/>
+					<vertex pos="-6.29996 9.00001"/>
+					<vertex pos="-7.69996 9.00001"/>
+				</voxagon>
+			</compound>
+			<compound name="white_floorboards_top" pos="0.1 1.2 2.7">
+				<voxagon name="white_floorboards" pos="10.2 0.0 5.3" rot="0.0 -90.0 0.0" brush="MOD/brush/white_wooden_floorboards.vox" object="white_floorboards_01" offset="29.0 -72.0 16.0" extrude="1">
+					<vertex pos="-6.0 9.3"/>
+					<vertex pos="-6.0 4.8"/>
+					<vertex pos="-4.3 4.8"/>
+					<vertex pos="-4.2 4.9"/>
+					<vertex pos="-4.20001 9.60002"/>
+					<vertex pos="-5.8 9.6"/>
+					<vertex pos="-5.8 9.3"/>
+				</voxagon>
+				<voxagon name="white_floorboards" pos="1.4 0.0 2.1" rot="0.0 -90.0 0.0" brush="MOD/brush/white_wooden_floorboards.vox" object="white_floorboards_02" offset="29.0 -72.0 16.0" extrude="1">
+					<vertex pos="-2.8 2.4"/>
+					<vertex pos="-2.6 2.4"/>
+					<vertex pos="-2.6 0.8"/>
+					<vertex pos="-0.99999 0.80002"/>
+					<vertex pos="-1.0 6.7"/>
+					<vertex pos="-1.1 6.9"/>
+					<vertex pos="-2.8 6.9"/>
+				</voxagon>
+			</compound>
+			<compound name="front" pos="-3.2 0.0 0.2">
+				<voxbox name="red_trim" pos="-2.3 0.6 -0.1" rot="0.0 0.0 0.0" size="46 1 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_tinted" offset="66.0 4.0 0.0"/>
+				<voxbox name="plywood_strip" pos="-2.3 0.0 -0.1" rot="0.0 0.0 0.0" size="46 6 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_01" offset="19.0 0.0 0.0"/>
+			</compound>
+			<compound name="front" pos="3.3 0.0 0.2">
+				<voxbox name="red_trim" pos="-2.3 0.6 -0.1" rot="0.0 0.0 0.0" size="46 1 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_tinted" offset="131.0 4.0 0.0"/>
+				<voxbox name="plywood_strip" pos="-2.3 0.0 -0.1" rot="0.0 0.0 0.0" size="46 6 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_01" offset="84.0 0.0 0.0"/>
+			</compound>
+			<compound name="end" pos="5.6 0.0 0.9">
+				<voxbox name="plywood_strip" pos="0.0 0.0 0.7" rot="0.0 90.0 0.0" size="14 6 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_02" offset="28.0 0.0 0.0"/>
+				<voxbox name="red_trim" pos="0.0 0.6 0.7" rot="0.0 90.0 0.0" size="14 1 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_tinted" offset="28.0 0.0 0.0"/>
+				<voxbox name="red_trim" pos="0.0 0.7 -0.7" rot="0.0 90.0 -90.0" size="7 1 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_tinted" offset="28.0 0.0 0.0"/>
+			</compound>
+			<compound name="end" pos="-5.5 0.0 0.9">
+				<voxbox name="plywood_strip" pos="-0.1 0.6 0.7" rot="0.0 90.0 0.0" size="14 1 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_tinted" offset="5 4 0"/>
+				<voxbox name="red_trim" pos="-0.1 0.7 -0.7" rot="0.0 90.0 -90.0" size="7 1 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_tinted" offset="28.0 0.0 0.0"/>
+				<voxbox name="plywood_strip" pos="-0.1 0.0 0.7" rot="0.0 90.0 0.0" size="14 6 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_02" offset="28.0 0.0 0.0"/>
+			</compound>
+			<compound name="front" pos="-3.1 0.6 2.0">
+				<voxbox name="plywood_strip" pos="-2.3 0.0 -0.1" rot="0.0 0.0 0.0" size="45 6 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_01" offset="20.0 0.0 0.0"/>
+				<voxbox name="red_trim" pos="-2.3 0.6 -0.1" rot="0.0 0.0 0.0" size="45 1 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_tinted" offset="35.0 7.0 0.0"/>
+			</compound>
+			<compound name="front" pos="3.3 0.6 2.0">
+				<voxbox name="plywood_strip" pos="-2.3 0.0 -0.1" rot="0.0 0.0 0.0" size="45 6 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_01" offset="84.0 0.0 0.0"/>
+				<voxbox name="red_trim" pos="-2.3 0.6 -0.1" rot="0.0 0.0 0.0" size="45 1 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_tinted" offset="99.0 7.0 0.0"/>
+			</compound>
+			<compound name="side_floor" pos="6.6 0.0 0.1" texture="13 0.65">
+				<voxbox name="trim_metal" pos="-0.9 0.0 1.5" rot="0.0 0.0 0.0" size="18 1 3" brush="MOD/brush/dirty_white_plastic_roof.vox" object="drain_plate"/>
+				<voxagon name="white_floorboards" pos="0.9 0.0 -1.7" rot="0.0 -90.0 0.0" brush="MOD/brush/white_wooden_floorboards.vox" object="white_floorboards_02" offset="5.0 -72.0 16.0" extrude="1">
+					<vertex pos="0.0 0.0"/>
+					<vertex pos="3.2 0.0"/>
+					<vertex pos="3.2 1.8"/>
+					<vertex pos="0.0 1.8"/>
+				</voxagon>
+			</compound>
+			<compound name="side_floor" pos="-6.5 0.0 0.1" texture="13 0.65">
+				<voxbox name="plaster" pos="-0.9 0.0 1.5" rot="0.0 0.0 0.0" size="18 1 3" brush="MOD/brush/dirty_white_plastic_roof.vox" object="drain_plate"/>
+				<voxagon name="white_floorboards" pos="14.0 0.0 -1.7" rot="0.0 -90.0 0.0" brush="MOD/brush/white_wooden_floorboards.vox" object="white_floorboards_02" offset="5.0 -72.0 16.0" extrude="1">
+					<vertex pos="0.0 13.1"/>
+					<vertex pos="3.2 13.1"/>
+					<vertex pos="3.2 14.9"/>
+					<vertex pos="0.0 14.9"/>
+				</voxagon>
+			</compound>
+			<voxbox name="plywood_strip" pos="-7.4 0.0 -1.7" rot="0.0 0.0 0.0" size="149 8 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_01"/>
+			<voxbox name="plywood_strip" pos="-5.3 1.3 3.7" rot="0.0 0.0 0.0" size="107 5 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_01" offset="21.0 1.0 0.0"/>
+			<voxbox name="plywood_strip" pos="-5.3 1.3 1.9" rot="0.0 -90.0 0.0" size="18 5 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_02" offset="20.0 1.0 0.0"/>
+			<voxbox name="plywood_strip" pos="5.5 1.3 1.9" rot="0.0 -90.0 0.0" size="18 5 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_02" offset="20.0 1.0 0.0"/>
+			<voxbox name="plywood_strip" pos="-7.5 0.0 1.9" rot="0.0 90.0 0.0" size="36 8 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_02" offset="25.0 0.0 0.0"/>
+			<voxbox name="plywood_strip" pos="7.5 0.0 1.9" rot="0.0 90.0 0.0" size="36 8 1" brush="MOD/brush/wooden_plywood_white_white.vox" object="plywood_strip_02" offset="25.0 0.0 0.0"/>
+			<voxbox name="steps_red_top" pos="-0.9 0.7 1.3" rot="0.0 0.0 0.0" size="19 6 9" brush="MOD/brush/wooden_plywood_white_white.vox" object="steps_03"/>
+			<voxbox name="steps_red_top" pos="-0.9 0.1 -0.5" rot="0.0 0.0 0.0" size="19 6 9" brush="MOD/brush/wooden_plywood_white_white.vox" object="steps_04"/>
+		</group>
+		<group name="metal_cable_support" pos="-7.6 2.66987 -2.23205" rot="-30.0 180.0 0.0">
+			<rope name="cable" pos="-0.05 6.65 -2.7" rot="0.0 -180.0 0.0" color="0.5 0.5 0.5" slack="-0.8">
+				<location name="a" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location name="b" pos="0.0 1.9257 -2.7067" rot="36.0 0.0 0.0"/>
+			</rope>
+			<rope name="cable" pos="-0.05 8.5507 0.05" rot="-30.0 -180.0 0.0" color="0.5 0.5 0.5" slack="-0.6">
+				<location name="a" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location name="b" pos="-0.00001 -2.77583 -5.44875" rot="-12.0 0.0 0.0"/>
+			</rope>
+			<voxbox name="metal" pos="-0.0 4.91344 -2.05" rot="-30.0 -180.0 0.0" size="1 44 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -26.00001 56.0"/>
+			<voxbox name="metal" tags="nocull" pos="0.0 5.0 -2.7" rot="0.0 180.0 0.0" size="1 18 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="-0.0 12.0 0.0"/>
+		</group>
+		<group name="metal_cable_support" pos="7.4 2.66987 -2.23205" rot="-30.0 180.0 0.0">
+			<rope name="cable" pos="-0.05 6.65 -2.7" rot="0.0 -180.0 0.0" color="0.5 0.5 0.5" slack="-0.8">
+				<location name="a" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location name="b" pos="0.0 1.9257 -2.7067" rot="36.0 0.0 0.0"/>
+			</rope>
+			<rope name="cable" pos="-0.05 8.5507 0.05" rot="-30.0 -180.0 0.0" color="0.5 0.5 0.5" slack="-0.6">
+				<location name="a" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location name="b" pos="-0.00001 -2.77583 -5.44875" rot="-12.0 0.0 0.0"/>
+			</rope>
+			<voxbox name="metal" pos="-0.0 4.91344 -2.05" rot="-30.0 -180.0 0.0" size="1 44 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -26.00001 56.0"/>
+			<voxbox name="metal" tags="nocull" pos="0.0 5.0 -2.7" rot="0.0 180.0 0.0" size="1 18 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="-0.0 12.0 0.0"/>
+		</group>
+		<group name="metal_cable_support" pos="2.4 2.66987 -2.23205" rot="-30.0 180.0 0.0">
+			<rope name="cable" pos="-0.05 6.65 -2.7" rot="0.0 -180.0 0.0" color="0.5 0.5 0.5" slack="-0.8">
+				<location name="a" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location name="b" pos="0.0 1.9257 -2.7067" rot="36.0 0.0 0.0"/>
+			</rope>
+			<rope name="cable" pos="-0.05 8.5507 0.05" rot="-30.0 -180.0 0.0" color="0.5 0.5 0.5" slack="-0.6">
+				<location name="a" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location name="b" pos="-0.00001 -2.77583 -5.44875" rot="-12.0 0.0 0.0"/>
+			</rope>
+			<voxbox name="metal" pos="0.0 -0.0229 -4.9" rot="-30.0 -180.0 0.0" size="1 101 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -83.0 56.0"/>
+			<voxbox name="metal" pos="0.1 -0.1229 -4.7268" rot="-30.0 -180.0 0.0" size="3 1 5" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="-1.0 -83.0 54.0"/>
+			<voxbox name="metal" tags="nocull" pos="0.0 3.8 -2.7" rot="0.0 180.0 0.0" size="1 30 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 0.0 0.0"/>
+		</group>
+		<group name="metal_cable_support" pos="-2.6 2.66987 -2.23205" rot="-30.0 180.0 0.0">
+			<rope name="cable" pos="-0.05 6.65 -2.7" rot="0.0 -180.0 0.0" color="0.5 0.5 0.5" slack="-0.8">
+				<location name="a" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location name="b" pos="0.0 1.9257 -2.7067" rot="36.0 0.0 0.0"/>
+			</rope>
+			<rope name="cable" pos="-0.05 8.5507 0.05" rot="-30.0 -180.0 0.0" color="0.5 0.5 0.5" slack="-0.6">
+				<location name="a" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location name="b" pos="-0.00001 -2.77583 -5.44875" rot="-12.0 0.0 0.0"/>
+			</rope>
+			<voxbox name="metal" pos="0.0 -0.0229 -4.9" rot="-30.0 -180.0 0.0" size="1 101 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 -83.0 56.0"/>
+			<voxbox name="metal" pos="0.1 -0.1229 -4.7268" rot="-30.0 180.0 0.0" size="3 1 5" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="-1.0 -83.0 54.0"/>
+			<voxbox name="metal" tags="nocull" pos="0.0 3.8 -2.7" rot="0.0 180.0 0.0" size="1 30 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush"/>
+		</group>
+		<group name="white_plastic_roof" pos="-0.1 6.0 2.0" rot="-30.0 -180.0 0.0" prop0="texture=12 0.5" prop1="blendtexture=3 0.15">
+			<group name="pivot_placement" pos="0.0 0.0 0.0" prop0="rot=6">
+				<voxbox name="white_plastic_roof" pos="7.5 -0.1 0.8" rot="0.0 180.0 0.0" size="151 1 8" brush="MOD/brush/dirty_white_plastic_roof.vox" object="plastic_roof_slatted" offset="0.0 0.0 56.0"/>
+				<voxbox name="metal_back" pos="7.5 -0.1 0.0" rot="0.0 180.0 0.0" size="151 1 8" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_support_back" offset="0.0 0.0 56.0"/>
+				<group name="pivot_placement" pos="0.0 0.0 0.8">
+					<voxbox name="white_plastic_roof" pos="7.5 -0.1 0.8" rot="0.0 180.0 0.0" size="151 1 8" brush="MOD/brush/dirty_white_plastic_roof.vox" object="plastic_roof_slatted" offset="0.0 0.0 48.0"/>
+					<group name="pivot_placement" pos="0.0 0.0 0.8">
+						<voxbox name="white_plastic_roof" pos="7.5 -0.1 0.8" rot="0.0 180.0 0.0" size="151 1 8" brush="MOD/brush/dirty_white_plastic_roof.vox" object="plastic_roof_slatted" offset="0.0 0.0 40.0"/>
+						<group name="pivot_placement" pos="0.0 0.0 0.8">
+							<voxbox name="white_plastic_roof" pos="7.5 -0.1 0.8" rot="0.0 180.0 0.0" size="151 1 8" brush="MOD/brush/dirty_white_plastic_roof.vox" object="plastic_roof_slatted" offset="0.0 0.0 32.0"/>
+							<group name="pivot_placement" pos="0.0 0.0 0.8">
+								<voxbox name="white_plastic_roof" pos="7.5 -0.1 0.8" rot="0.0 180.0 0.0" size="151 1 8" brush="MOD/brush/dirty_white_plastic_roof.vox" object="plastic_roof_slatted" offset="0.0 0.0 24.0"/>
+								<group name="pivot_placement" pos="0.0 0.0 0.8">
+									<voxbox name="white_plastic_roof" pos="7.5 -0.1 0.8" rot="0.0 180.0 0.0" size="151 1 8" brush="MOD/brush/dirty_white_plastic_roof.vox" object="plastic_roof_slatted" offset="0.0 0.0 16.0"/>
+									<group name="pivot_placement" pos="0.0 0.0 0.8">
+										<voxbox name="white_plastic_roof" pos="7.5 -0.1 0.8" rot="0.0 180.0 0.0" size="151 1 8" brush="MOD/brush/dirty_white_plastic_roof.vox" object="plastic_roof_slatted" offset="0.0 0.0 8.0"/>
+										<voxbox name="metal_bracket" pos="-2.4 -0.4 0.3" rot="0.0 -180.0 0.0" size="3 3 3" brush="MOD/brush/dirty_white_plastic_roof.vox" object="spotlight_bracket" offset="-0.0 -3.0 -0.0">
+											<group name="spotlight" pos="0.15 0.05 0.15" rot="70.0 0.0 0.0">
+												<voxbox name="spotlight" tags="nocull" pos="-0.25 -0.25 -0.05" rot="0.0 0.0 0.0" size="5 4 3" brush="MOD/brush/dirty_white_plastic_roof.vox" object="spotlight">
+													<light name="spotlight" tags="night" pos="0.25 0.15 0.3" rot="0.0 0.0 0.0" type="cone" color="1.0 0.85 0.73" scale="5" angle="150" penumbra="75" unshadowed="0.2" fogscale="0.5" glare="0.2"/>
+												</voxbox>
+											</group>
+										</voxbox>
+										<voxbox name="metal_bracket" pos="2.6 -0.4 0.3" rot="0.0 -180.0 0.0" size="3 3 3" brush="MOD/brush/dirty_white_plastic_roof.vox" object="spotlight_bracket" offset="-0.0 -3.0 -0.0">
+											<group name="spotlight" pos="0.15 0.05 0.15" rot="70.0 0.0 0.0">
+												<voxbox name="spotlight" tags="nocull" pos="-0.25 -0.25 -0.05" rot="0.0 0.0 0.0" size="5 4 3" brush="MOD/brush/dirty_white_plastic_roof.vox" object="spotlight">
+													<light name="spotlight" tags="night" pos="0.25 0.15 0.3" rot="0.0 0.0 0.0" type="cone" color="1.0 0.85 0.73" scale="5" angle="150" penumbra="75" unshadowed="0.2" fogscale="0.5" glare="0.2"/>
+												</voxbox>
+											</group>
+										</voxbox>
+										<group name="pivot_placement" pos="-0.1 0.0 0.8">
+											<compound name="end" rot="0 0 0">
+												<voxbox name="white_plastic_roof" pos="7.6 -0.1 0.8" rot="0.0 180.0 0.0" size="151 1 8" brush="MOD/brush/dirty_white_plastic_roof.vox" object="plastic_roof_slatted" offset="0.0 0.0 0.0"/>
+												<voxbox name="metal" pos="7.6 -0.0 0.1" rot="0.0 -180.0 0.0" size="1 3 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush"/>
+												<voxbox name="metal" pos="2.6 -0.0 0.1" rot="0.0 -180.0 0.0" size="1 3 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush"/>
+												<voxbox name="metal" pos="-2.4 -0.0 0.1" rot="0.0 -180.0 0.0" size="1 3 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush"/>
+												<voxbox name="metal" pos="-7.4 -0.0 0.1" rot="0.0 -180.0 0.0" size="1 3 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush"/>
+												<voxbox name="metal" pos="-7.4 0.0 1.0" rot="0.0 -180.0 0.0" size="1 1 9" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 0.00001 -8.99999"/>
+												<voxbox name="metal" pos="-2.4 0.0 1.0" rot="0.0 -180.0 0.0" size="1 1 9" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 0.00001 -8.99999"/>
+												<voxbox name="metal" pos="2.6 0.0 1.0" rot="0.0 -180.0 0.0" size="1 1 9" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 0.00001 -8.99999"/>
+												<voxbox name="metal" pos="7.6 0.0 1.0" rot="0.0 -180.0 0.0" size="1 1 9" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="0.0 0.00001 -8.99999"/>
+												<voxbox name="metal" pos="-2.5 -0.0 0.1" rot="0.0 -180.0 0.0" size="49 1 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="-48.99996 0.0 0.00001"/>
+												<voxbox name="metal" pos="2.5 0.0 0.1" rot="0.0 -180.0 0.0" size="49 1 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="-48.99996 0.0 0.00001"/>
+												<voxbox name="metal" pos="7.5 0.0 0.1" rot="0.0 -180.0 0.0" size="49 1 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="metal_brush" offset="-48.99996 0.0 0.00001"/>
+											</compound>
+										</group>
+									</group>
+								</group>
+							</group>
+						</group>
+					</group>
+				</group>
+			</group>
+		</group>
+		<group name="chairs" pos="0.0 2.9 1.6">
+			<compound name="chairs" pos="-0.1 0.0 0.0" texture="14 0.65" blendtexture="3 0.1">
+				<voxbox name="chair_blue" pos="-0.2 0.0 -0.3" texture="30 0.3" blendtexture="3 0.1" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-0.9 0.0 -0.3" texture="30 0.3" blendtexture="3 0.1" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-1.6 0.0 -0.3" texture="30 0.3" blendtexture="3 0.1" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-2.3 0.0 -0.3" texture="30 0.3" blendtexture="3 0.1" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="1.2 0.0 -0.3" texture="30 0.3" blendtexture="3 0.1" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="1.9 0.0 -0.3" texture="30 0.3" blendtexture="3 0.1" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="0.5 0.0 -0.3" texture="30 0.3" blendtexture="3 0.1" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+			</compound>
+			<compound name="chairs" pos="-4.0 0.0 0.0" texture="14 0.65" blendtexture="3 0.1">
+				<voxbox name="chair_blue" pos="0.8 0.0 -0.3" texture="30 0.3" blendtexture="3 0.1" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="0.1 0.0 -0.3" texture="30 0.3" blendtexture="3 0.1" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-0.6 0.0 -0.3" texture="30 0.3" blendtexture="3 0.1" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-1.3 0.0 -0.3" texture="30 0.3" blendtexture="3 0.1" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+			</compound>
+			<compound name="chairs" pos="3.9 0.0 0.0" texture="14 0.65" blendtexture="3 0.1">
+				<voxbox name="chair_blue" pos="-1.3 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-0.6 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="0.1 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="0.8 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+			</compound>
+			<compound name="chairs" pos="3.1 -0.6 -1.8" rot="0.0 0.0 0.0" texture="14 0.65" blendtexture="3 0.1">
+				<voxbox name="chair_blue" pos="0.9 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="1.6 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="0.2 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-1.3 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-0.5 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-2.0 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+			</compound>
+			<compound name="chairs" pos="-3.2 -0.6 -1.8" rot="0.0 0.0 0.0" texture="14 0.65" blendtexture="3 0.1">
+				<voxbox name="chair_blue" pos="0.0 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-0.7 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-1.4 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-2.1 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="1.5 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="0.8 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+			</compound>
+			<compound name="chairs" pos="-3.2 -1.2 -3.6" rot="0.0 0.0 0.0" texture="14 0.65" blendtexture="3 0.1">
+				<voxbox name="chair_blue" pos="0.0 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-0.7 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-1.4 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-2.1 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="1.5 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="0.8 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+			</compound>
+			<compound name="chairs" pos="3.1 -1.2 -3.6" rot="0.0 0.0 0.0" texture="14 0.65" blendtexture="3 0.1">
+				<voxbox name="chair_blue" pos="0.9 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="1.6 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="0.2 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-1.3 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-0.5 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+				<voxbox name="chair_blue" pos="-2.0 0.0 -0.3" size="5 10 6" brush="MOD/brush/plastic_sheeting_red.vox" object="chair_01"/>
+			</compound>
+		</group>
+		<voxbox name="red_cushion" tags="nocull" pos="-5.55 3.8 1.95" rot="0.0 0.0 0.0" texture="13 0.65" blendtexture="3 0.25" size="2 6 2" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_brush" offset="0.0 -49.0 56.0"/>
+		<voxbox name="red_cushion" tags="nocull" pos="-2.65 3.8 1.95" rot="0.0 0.0 0.0" texture="13 0.65" blendtexture="3 0.25" size="2 6 2" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_brush" offset="0.0 -49.0 56.0"/>
+		<voxbox name="red_cushion" tags="nocull" pos="2.35 3.8 1.95" rot="0.0 0.0 0.0" texture="13 0.65" blendtexture="3 0.25" size="2 6 2" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_brush" offset="0.0 -49.0 56.0"/>
+		<voxbox name="red_cushion" tags="nocull" pos="5.25 3.8 1.95" rot="0.0 0.0 0.0" texture="13 0.65" blendtexture="3 0.25" size="2 6 2" brush="MOD/brush/plastic_sheeting_red.vox" object="trim_brush" offset="0.0 -49.0 56.0"/>
+		<group name="plastic_sheets" pos="0.0 0.2 -0.6">
+			<voxbox name="plastic_blue_corner" pos="7.7 0.0 -3.0" rot="0.0 -90.0 0.0" texture="14 0.5" blendtexture="3 0.15" size="5 23 5" brush="MOD/brush/plastic_sheeting_red.vox" object="plastic_corner_03" offset="0.0 0.0 0.0"/>
+			<voxbox name="plastic_sheeting_red" pos="5.2 0.1 2.9" rot="0.0 180.0 0.0" texture="14 0.5" blendtexture="3 0.15" size="105 32 2" brush="MOD/brush/plastic_sheeting_red.vox" object="plastic_sheeting_wood_frame" offset="56.0 0.0 0.0"/>
+			<voxbox name="plastic_sheeting_red" pos="-7.3 0.1 -3.0" texture="14 0.5" blendtexture="3 0.15" size="145 22 2" brush="MOD/brush/plastic_sheeting_red.vox" object="plastic_sheeting_wood_frame_shorter" offset="0.0 0.0 0.0"/>
+			<voxbox name="plastic_sheeting_red" pos="-7.8 0.1 0.8" rot="0.0 90.0 0.0" texture="14 0.5" blendtexture="3 0.15" size="33 22 2" brush="MOD/brush/plastic_sheeting_red.vox" object="plastic_sheeting_wood_frame_shorter" offset="40.0 0.0 0.0"/>
+			<voxbox name="plastic_sheeting_red" pos="7.7 0.1 -2.5" rot="0.0 -90.0 0.0" texture="14 0.5" blendtexture="3 0.15" size="33 22 2" brush="MOD/brush/plastic_sheeting_red.vox" object="plastic_sheeting_wood_frame_shorter" offset="40.0 0.0 0.0"/>
+			<voxbox name="plastic_sheeting_red" pos="5.6 0.1 0.8" rot="0.0 -90.0 0.0" texture="14 0.5" blendtexture="3 0.15" size="17 32 2" brush="MOD/brush/plastic_sheeting_red.vox" object="plastic_sheeting_wood_frame" offset="80.0 0.0 -0.0"/>
+			<voxbox name="plastic_sheeting_red" pos="-5.5 0.1 0.8" rot="0.0 -90.0 0.0" texture="14 0.5" blendtexture="3 0.15" size="17 32 2" brush="MOD/brush/plastic_sheeting_red.vox" object="plastic_sheeting_wood_frame" offset="80.0 0.0 -0.0" mirrory="true"/>
+			<voxbox name="plastic_sheeting_red" pos="5.6 0.1 2.9" rot="0.0 180.0 0.0" texture="14 0.5" blendtexture="3 0.15" size="4 32 4" brush="MOD/brush/plastic_sheeting_red.vox" object="plastic_corner_01" offset="0.0 0.0 0.0"/>
+			<voxbox name="plastic_sheeting_red" pos="-5.7 0.1 2.9" rot="0.0 90.0 0.0" texture="14 0.5" blendtexture="3 0.15" size="4 32 4" brush="MOD/brush/plastic_sheeting_red.vox" object="plastic_corner_01" offset="0.0 0.0 0.0" mirrorx="false"/>
+			<voxbox name="plastic_blue_corner" pos="-7.8 0.0 -3.0" texture="14 0.5" blendtexture="3 0.15" size="5 23 5" brush="MOD/brush/plastic_sheeting_red.vox" object="plastic_corner_03" offset="0.0 0.0 0.0"/>
+		</group>
+		<group name="red_lights" pos="3.1 0.8 2.0" rot="0.0 0.0 0.0">
+			<voxbox name="red_light" tags="nocull" pos="4.3 9.5 0.0" rot="0.0 0.0 0.0" size="1 1 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="red_light_brush">
+				<light name="red_light" pos="0.05 0.1 0.05" color="0.75 0.13 0.06" scale="0.5" unshadowed="99999"/>
+			</voxbox>
+			<voxbox name="red_light" tags="nocull" pos="-0.7 9.5 0.0" rot="0.0 0.0 0.0" size="1 1 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="red_light_brush">
+				<light name="red_light" pos="0.05 0.1 0.05" color="0.75 0.13 0.06" scale="0.5" unshadowed="99999"/>
+			</voxbox>
+			<voxbox name="red_light" tags="nocull" pos="-5.7 9.5 0.0" rot="0.0 0.0 0.0" size="1 1 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="red_light_brush">
+				<light name="red_light" pos="0.05 0.1 0.05" color="0.75 0.13 0.06" scale="0.5" unshadowed="99999"/>
+			</voxbox>
+			<voxbox name="red_light" tags="nocull" pos="-10.7 9.5 0.0" rot="0.0 0.0 0.0" size="1 1 1" brush="MOD/brush/dirty_white_plastic_roof.vox" object="red_light_brush">
+				<light name="red_light" pos="0.05 0.1 0.05" color="0.75 0.13 0.06" scale="0.5" unshadowed="99999"/>
+			</voxbox>
+		</group>
+	</group>
+</prefab>
+

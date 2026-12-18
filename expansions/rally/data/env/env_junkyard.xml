@@ -1,0 +1,8 @@
+<prefab version="2.0.4">
+	<group name="instance=MOD/data/env/env_junkyard.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<environment name="env_junkyard" skybox="MOD/data/env/hdri/day_pewter_ovc_break_land_1024_bc6h.dds" skyboxrot="110" constant="0.002 0.0025 0.003" ambient="2.0" fogColor="0.25 0.28 0.31" fogParams="-10 150 0.35 6.0" sunBrightness="1.57" sunSpread="0.05" sunLength="48" sunFogScale="0.0" sunGlare="0.0" exposure="2.5 5.5">
+			<postprocessing name="pp" gamma="0.8" bloom="0.5"/>
+		</environment>
+	</group>
+</prefab>
+

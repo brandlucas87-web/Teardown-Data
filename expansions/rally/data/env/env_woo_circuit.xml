@@ -1,0 +1,8 @@
+<prefab version="2.0.4">
+	<group name="instance=MOD/data/env/env_woo_circuit.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<environment name="env_woo_circuit" skybox="MOD/data/env/hdri/sunset_citrus_drama_sky_1024_bch6.dds" skyboxrot="220" lensdirt="lensdirt.jpg" constant="0.002 0.0025 0.003" ambient="2.5" fogColor="0.02 0.03 0.04" fogParams="0 300 0.2 10.0" sunBrightness="0.5" sunSpread="0.01" sunFogScale="0.0" sunGlare="0.2" exposure="1 3.5" brightness="0.75">
+			<postprocessing name="pp" gamma="0.75" bloom="1.5"/>
+		</environment>
+	</group>
+</prefab>
+

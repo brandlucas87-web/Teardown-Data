@@ -1,0 +1,234 @@
+[figureeigth]
+en_name = Figure 8
+ru_name = Восьмёрка 8
+de_name = Achterschleife
+es_name = Ocho
+it_name = Circuito a 8
+fr_name = Circuit en 8
+jp_name = フィギュア8
+pl_name = Ósemka
+sc_name = 8字赛道
+
+en_description = A classic rally track. Better watch both ways at the intersection.
+ru_description = Классическая трасса для ралли. На перекрестке лучше смотреть в обе стороны.
+de_description = Eine klassische Rallye-Strecke. An der Kreuzung solltest du in beide Richtungen schauen.
+es_description = Un circuito de rally clásico. No pierdas de vista lo que viene por ambos lados en el cruce.
+it_description = Un classico tracciato da rally. Meglio guardare da entrambe le parti all'incrocio.
+fr_description = Un circuit classique. Mieux vaut regarder des deux côtés au croisement.
+jp_description = 古典的なラリートラック。分かれ道では両方の道をじっくり見た方がいい。
+pl_description = Klasyczny tor rajdowy. Lepiej rozglądaj się na skrzyżowaniu.
+sc_description = 经典拉力赛道。路口处务必留意两侧来车。
+
+path = figureeigth.xml
+mission = figureeigth
+layers =
+preview = image/figure8.png
+
+[monsterwood]
+en_name = Ski Resort
+ru_name = Горнолыжный курорт
+de_name = Skigebiet
+es_name = Estación de esquí
+it_name = Comprensorio sciistico
+fr_name = Station de ski
+jp_name = スキーリゾート
+pl_name = Ośrodek narciarski
+sc_name = 滑雪场
+
+en_description = A ski resort with multiple ski lifts and cozy cabins.
+ru_description = Горнолыжный курорт с несколькими подъемниками и уютными домиками.
+de_description = Ein Skigebiet mit mehreren Skiliften und gemütlichen Hütten.
+es_description = Una estación de esquí con varios remontes y acogedoras cabañas.
+it_description = Un comprensorio sciistico con diversi impianti di risalita e accoglienti chalet.
+fr_description = Une station de ski offrant plusieurs remontées mécaniques et des chalets accueillants.
+jp_description = いくつものスキーリフトと居心地のいいキャビンがあるスキーリゾート。
+pl_description = Ośrodek z wieloma wyciągami i chatkami.
+sc_description = 一座拥有多条索道与温馨小屋的滑雪场。
+
+path = monsterwood.xml
+mission = monsterwood
+layers =
+preview = image/monsterwood.png
+
+[junkyard]
+en_name = Junkyard
+ru_name = Свалка
+de_name = Schrottplatz
+es_name = Desguace
+it_name = Discarica
+fr_name = Décharge
+jp_name = ジャンクヤード
+pl_name = Złomowisko
+sc_name = 废品场
+
+en_description = The junkyard has hosted rally races for so long that it even has its own clubhouse and a car wash.
+ru_description = На этой свалке ралли проходят так давно, что даже появились собственный клубный дом и автомойка.
+de_description = Auf dem Schrottplatz finden schon so lange Rallye-Rennen statt, dass es dort sogar ein eigenes Clubhaus und eine Waschanlage gibt.
+es_description = El desguace lleva tanto tiempo acogiendo carreras de rally que hasta tiene su propio club social y un lavadero de coches.
+it_description = La discarica ospita gare di rally da così tanto tempo da avere persino una propria sede sociale e un autolavaggio.
+fr_description = Des courses sont organisées dans la décharge depuis si longtemps qu'elle dispose de son propre club-house et d'une station de lavage auto.
+jp_description = 専用のクラブハウスと洗車場ができるほど昔からラリーレースを主催しているジャンクヤード。
+pl_description = Złomowisko od tak dawna jest torem rajdowym, że ma już własny klub i myjnię.
+sc_description = 这片废品场举办拉力赛由来已久，甚至配套了俱乐部会所与洗车房。
+
+path = junkyard.xml
+mission = junkyard
+layers =
+preview = image/junkyard.png
+
+[woodways]
+en_name = Wood Ways
+ru_name = Лесные тропы
+de_name = Holzweg
+es_name = Senderos boscosos
+it_name = Vie nel bosco
+fr_name = Parmi les pins
+jp_name = ウッドウェイズ
+pl_name = Leśne drogi
+sc_name = 林间小径
+
+en_description = Winding roads through a forest landscape.
+ru_description = Извилистые дороги среди лесов.
+de_description = Gewundene Straßen durch eine Waldlandschaft.
+es_description = Carreteras sinuosas entre paisajes boscosos.
+it_description = Strade tortuose attraverso un paesaggio boschivo.
+fr_description = Des routes qui serpentent dans la forêt.
+jp_description = 森を抜ける曲がりくねった道。
+pl_description = Kręte drogi wśród drzew.
+sc_description = 穿行于森林之中的蜿蜒道路。
+
+path = woodways.xml
+mission = woodways
+layers =
+preview = image/woodways.png
+
+[driftwood]
+en_name = Driftwood
+ru_name = Лесной дрифт
+de_name = Treibholz
+es_name = Madera a la deriva
+it_name = Legname sparso
+fr_name = Bois flotté
+jp_name = ドリフトウッド
+pl_name = Driftwood
+sc_name = 浮木赛道
+
+en_description = A sawmill by the river in the north.
+ru_description = Лесопилка у реки на севере.
+de_description = Ein Sägewerk am Fluss im hohen Norden.
+es_description = Un aserradero junto al río, en el norte.
+it_description = Una segheria sul fiume, a nord.
+fr_description = Le circuit borde une scierie près d'une rivière dans le nord.
+jp_description = 北の川沿いの製材所。
+pl_description = Tartak nad rzeką na północy.
+sc_description = 北方河畔的一座锯木厂。
+
+path = driftwood.xml
+mission = driftwood
+layers =
+preview = image/driftwood.png
+
+[frozenlake]
+en_name = Frozen Lake
+ru_name = Замерзшее озеро
+de_name = Zugefrorener See
+es_name = Lago helado
+it_name = Lago ghiacciato
+fr_name = Lac gelé
+jp_name = フローズンレイク
+pl_name = Zamarznięte jezioro
+sc_name = 冰封湖
+
+en_description = The ice is thick enough to drive on, but watch out in case someone blows a hole in it. There is cold water underneath.
+ru_description = Лед достаточно толстый, чтобы по нему ездить, но будьте осторожны: кто-нибудь может взорвать его и проделать дыру. Под ним — холодная вода.
+de_description = Das Eis ist dick genug, um darauf zu fahren, aber pass auf, wenn jemand ein Loch hineinsprengt. Das Wasser ist ziemlich kalt.
+es_description = El hielo es lo bastante grueso como para conducir sobre él, pero ten cuidado: alguien podría abrir un agujero. Debajo hay agua congelada.
+it_description = Il ghiaccio è abbastanza spesso da poterci guidare sopra, ma fai attenzione se qualcuno dovesse aprirci un buco con un’esplosione: sotto c’è acqua gelida.
+fr_description = La glace est assez épaisse pour y passer en voiture, mais quelqu'un pourrait la faire exploser. Et dessous, l'eau est froide.
+jp_description = 氷はマシンで渡れるほどの厚みがあるが、誰かが穴をあける可能性もあるので油断大敵。下の水はかなり冷たい。
+pl_description = Lód wytrzyma ciężar pojazdów, ale uważaj na wyrwy utworzone przez wybuchy. Woda pod spodem jest naprawdę zimna.
+sc_description = 冰层厚度足以行车，但小心有人把冰面炸出破洞，冰下是冰冷的湖水。
+
+path = frozenlake.xml
+mission = frozenlake
+layers =
+preview = image/frozenlake.png
+
+[woocircut]
+en_name = Woo Circuit
+ru_name = Кольцевая трасса «Ву»
+de_name = Woo-Rundkurs
+es_name = Circuito Woo
+it_name = Circuito Woo
+fr_name = Circuit Woo
+jp_name = ウーサーキット
+pl_name = Tor Woo
+sc_name = 吴环道
+
+en_description = Gordon Woo's commercial rally track, featuring two grandstands, both with full bars.
+ru_description = Коммерческая трасса для ралли Гордона Ву с двумя трибунами, на каждой из которых есть полноценный бар.
+de_description = Gordon Woos kommerzielle Rallye-Strecke mit zwei Tribünen, die beide mit Bars ausgestattet sind.
+es_description = El circuito comercial de rally de Gordon Woo, con dos gradas que tienen sus propios bares.
+it_description = Il tracciato da rally commerciale di Gordon Woo, con due tribune, entrambe dotate di fornitissimi bar.
+fr_description = Le circuit de rallye commercial de Gordon Woo. Vous y trouverez deux tribunes avec chacune son bar.
+jp_description = ゴードン・ウーの商業用ラリートラック。フルバーを備えた2つのグランドスタンドが特徴。
+pl_description = Komercyjny tor rajdowy Gordona Woo. Posiada dwie trybuny z barami.
+sc_description = 戈登·吴的商业拉力赛道设有两座看台，每座看台都有供应各类酒水的酒吧。
+
+path = woocircut.xml
+mission = woocircut
+layers =
+preview = image/woocircut.png
+
+[quarry]
+en_name = Quarry
+ru_name = Карьер
+de_name = Steinbruch
+es_name = Cantera
+it_name = Cava
+fr_name = Carrière
+jp_name = クアリー
+pl_name = Kamieniołom
+sc_name = 采石场
+
+en_description = A stone quarry where the finest materials are being excavated.
+ru_description = Каменный карьер, где добывают материалы высшего качества.
+de_description = Ein Steinbruch, in dem die allerbesten Materialien ausgegraben werden.
+es_description = Una cantera donde se extraen materiales de primera calidad.
+it_description = Una cava di pietra in cui vengono estratti materiali di primissima qualità.
+fr_description = Une carrière de pierre où des matériaux précieux sont extraits.
+jp_description = 最高級の資材が得られる石切り場。
+pl_description = To tu wydobywa się najwspanialsze surowce.
+sc_description = 一处正在开采优质石料的采石场。
+
+path = quarry.xml
+mission = quarry
+layers =
+preview = image/quarry.png
+
+[hub]
+en_name = Hub
+ru_name = Центр
+de_name = Basis
+es_name = Centro
+it_name = Hub
+fr_name = Hub
+jp_name = ハブ
+pl_name = Centrum
+sc_name = 赛事中枢
+
+en_description = Mission control for the entire Löckelle Rally Cup.
+ru_description = Центр управления всем Кубком Леккелле по ралли.
+de_description = Die Kontrollstation für den gesamten Löckelle Rallye Cup.
+es_description = Centro de control de toda la Copa de Rally Löckelle.
+it_description = Centro di controllo per l'intera Coppa rally di Löckelle.
+fr_description = Le centre de contrôle global pour la Coupe Löckelle.
+jp_description = レッケルラリーカップ全体を統括する本部。
+pl_description = Serce całego Pucharu Rajdowego Löckelle.
+sc_description = 整个洛克勒拉力杯的赛事指挥中心。
+
+path = main.xml
+mission = main
+layers =
+preview = image/hub.png
+    

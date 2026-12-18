@@ -1,0 +1,8 @@
+<prefab version="2.0.4">
+	<group name="instance=MOD/data/env/env_wood_ways.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<environment name="env_wood_ways" skybox="MOD/data/env/hdri/sunset_hazy_gold_land_1024_bc6h.dds" skyboxrot="255" ambient="2.0" fogColor="0.59 0.2 0.06" fogParams="0 200 0.25 5.0" sunBrightness="3.14" sunColorTint="1.0 0.85 0.55" sunSpread="0.03" sunLength="48" sunFogScale="0.5" sunGlare="0.0" exposure="1.0 4.0">
+			<postprocessing name="pp" gamma="0.85" bloom="0.5"/>
+		</environment>
+	</group>
+</prefab>
+

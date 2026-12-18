@@ -1,0 +1,13 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/can_party_light.xml" pos="-2.6 -0.3 5.1" rot="0.0 0.0 0.0">
+		<group pos="0.0 0.0 -0.1">
+			<script pos="0.0 0.0 0.2" file="MOD/script/canlight.lua">
+				<vox pos="0.0 0.0 -0.1" prop="false" file="MOD/vox/moving_heads.vox" object="base"/>
+				<vox tags="light" pos="0.0 0.2 0.0" rot="-30.0 0.0 0.0" prop="false" file="MOD/vox/moving_heads.vox" object="head">
+					<light tags="light" pos="0.0 0.6 0.0" rot="-110.0 0.0 0.0" type="cone" scale="30" angle="90" unshadowed="0.2" fogiter="2"/>
+				</vox>
+			</script>
+		</group>
+	</group>
+</prefab>
+

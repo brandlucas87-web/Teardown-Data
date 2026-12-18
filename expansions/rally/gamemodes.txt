@@ -1,0 +1,22 @@
+[Rally]
+en_name=Rally
+ru_name=Ралли
+de_name=Rallye
+es_name=Rally
+it_name=Rally
+fr_name=Rallye
+jp_name=ラリー
+pl_name=Rajd
+sc_name=拉力赛
+en_description=Clear as many checkpoints as possible before time runs out, while keeping your opponents from doing the same.
+ru_description=Пройдите как можно больше контрольных точек, пока не истекло время, и помешайте соперникам сделать то же самое.
+de_description=Erreiche so viele Kontrollpunkte wie möglich, bevor die Zeit abläuft, und halte deine Gegner davon ab, dasselbe zu tun.
+es_description=Consigue pasar por tantos puntos de control como puedas antes de que se agote el tiempo, e impide que tus rivales hagan lo mismo.
+it_description=Supera più checkpoint possibili prima dello scadere del tempo, impedendo agli avversari di fare altrettanto.
+fr_description=Passez autant de points de contrôle que possible avant que la fin du temps imparti tout en empêchant vos adversaires de faire de même.
+jp_description=時間がなくなる前にできるだけ多くのチェックポイントを通過しよう。対戦相手もやることは同じ。
+pl_description=Pokonaj jak najwięcej punktów kontrolnych w wyznaczonym czasie, pilnując, by twoim konkurentom się to nie udało.
+sc_description=在时间耗尽前尽可能通过更多检查点，同时阻挠对手。
+layers=rally
+mission=main_rally
+preview=rally.png

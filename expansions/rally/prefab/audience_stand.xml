@@ -1,0 +1,140 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/audience_stand.xml" pos="40.04193 0.0 107.24019" rot="0.0 -32.0 0.0">
+		<compound pos="0.0 0.0 -2.1">
+			<voxbox pos="-14.1 1.4 0.2" size="282 10 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="0.0 14.0 0.0"/>
+			<voxbox pos="-14.1 2.5 -0.1" rot="90.0 0.0 0.0" size="282 4 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="0.0 14.0 0.0"/>
+			<voxbox pos="-14.1 0.0 0.0" size="282 24 2" brush="BUILT-IN/brush/innerwall/wood_framework.vox" offset="0.0 0.0 0.0"/>
+			<voxbox pos="-14.1 0.0 -0.1" size="282 24 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="0.0 0.0 0.0" color="0.9 0.67 0.31">
+				<vox name="bluetide" tags="nocull" pos="26.3 0.4 -0.1" rot="0.0 180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Small"/>
+				<vox name="bluetide" tags="nocull" pos="7.9 0.4 -0.1" rot="0.0 180.0 0.0" file="MOD/vox/billboard_bluetide.vox" object="BlueTide_Small"/>
+				<vox name="bluetide" tags="nocull" pos="5.2 0.4 -0.0" rot="0.0 360.0 0.0" file="MOD/vox/frustrum_props.vox" object="woofing_wolf_small"/>
+				<vox name="bluetide" tags="nocull" pos="3.8 0.4 -0.0" rot="0.0 360.0 0.0" file="MOD/vox/frustrum_props.vox" object="woofing_wolf_small"/>
+				<vox name="bluetide" tags="nocull" pos="2.4 0.3 -0.0" rot="0.0 360.0 0.0" file="MOD/vox/frustrum_props.vox" object="woofing_wolf_small"/>
+				<vox name="bluetide" tags="nocull" pos="0.9 0.4 -0.0" rot="0.0 360.0 0.0" file="MOD/vox/frustrum_props.vox" object="woofing_wolf_small"/>
+				<vox name="bluetide" tags="nocull" pos="16.5 0.4 0.0" rot="0.0 0.0 0.0" file="MOD/vox/frustrum_props.vox" object="scurvy_tom_small"/>
+				<vox name="bluetide" tags="nocull" pos="13.7 0.4 0.0" rot="0.0 0.0 0.0" file="MOD/vox/frustrum_props.vox" object="scurvy_tom_small"/>
+				<vox name="bluetide" tags="nocull" pos="10.9 0.4 0.0" rot="0.0 0.0 0.0" file="MOD/vox/frustrum_props.vox" object="scurvy_tom_small"/>
+				<vox name="bluetide" tags="nocull" pos="21.2 0.4 -0.1" rot="0.0 180.0 0.0" file="MOD/vox/billboard_dark_moon.vox" object="Dark_Moon_small_banner"/>
+			</voxbox>
+		</compound>
+		<compound pos="-10.5 0.0 0.2">
+			<voxbox pos="-3.6 1.4 -0.2" size="58 21 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="0.0 14.0 0.0" color="0.9 0.67 0.31"/>
+			<voxbox pos="-3.6 0.0 -0.1" size="60 24 2" brush="BUILT-IN/brush/innerwall/wood_framework.vox" offset="0.0 0.0 0.0"/>
+		</compound>
+		<voxbox pos="-14.1 1.4 -1.9" rot="90.0 0.0 0.0" size="282 20 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="0.0 14.0 0.0"/>
+		<voxbox pos="-14.1 6.7 -2.4" rot="96.0 0.0 0.0" size="282 48 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="0 -11.0 0.0" color="0.18 0.64 0.83"/>
+		<voxbox pos="-14.1 6.6 -2.1" rot="180.0 0.0 0.0" size="282 9 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="0.00002 -11.0 0.0" color="0.18 0.64 0.83"/>
+		<voxbox pos="-14.1 2.5 0.1" rot="90.0 0.0 0.0" size="58 19 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="0.0 15.0 0.0"/>
+		<voxbox pos="-8.3 2.5 0.89999" rot="90.0 0.0 0.0" size="15 11 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="42.99999 22.99993 0.0"/>
+		<voxbox pos="-3.6 2.5 0.1" rot="90.0 0.0 0.0" size="72 19 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="1.00001 15.00001 0.0"/>
+		<voxbox pos="-5.2 2.5 0.9" rot="90.0 0.0 0.0" size="16 11 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="-0.00002 23.0 0.0"/>
+		<voxbox pos="3.6 2.5 0.90001" rot="90.0 0.0 0.0" size="15 11 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="-1.00002 23.00002 -0.0"/>
+		<voxbox pos="8.3 2.5 0.1" rot="90.0 0.0 0.0" size="58 19 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="16.0 14.99996 0.0"/>
+		<voxbox pos="6.8 2.5 0.9" rot="90.0 0.0 0.0" size="15 11 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="16.0 22.99996 0.0"/>
+		<voxbox pos="-6.7 0.0 1.5" rot="0.0 90.0 0.0" size="14 14 15" brush="BUILT-IN/brush/stair/wood_simple_15_45degrees.vox" offset="0.0 0.0 0.0"/>
+		<voxbox pos="-3.6 1.4 0.0" rot="0.0 270.0 0.0" size="10 10 15" brush="BUILT-IN/brush/stair/wood_simple_15_45degrees.vox" offset="1.0 0.0 0.00001"/>
+		<voxbox pos="-6.8 1.4 0.0" rot="0.0 270.0 0.0" size="10 10 15" brush="BUILT-IN/brush/stair/wood_simple_15_45degrees.vox" offset="1.0 0.0 0.00001"/>
+		<voxbox pos="-14.1 1.1 0.1" rot="270.0 0.0 0.0" size="282 20 2" brush="BUILT-IN/brush/innerwall/wood_framework.vox" offset="-0.00002 4.0 0.0"/>
+		<voxbox pos="-14.1 2.2 2.1" rot="270.0 0.0 0.0" size="58 20 2" brush="BUILT-IN/brush/innerwall/wood_framework.vox" offset="-0.00002 4.0 0.0"/>
+		<voxbox pos="-3.6 2.2 2.1" rot="270.0 0.0 0.0" size="72 20 2" brush="BUILT-IN/brush/innerwall/wood_framework.vox" offset="0.99998 4.0 -0.0"/>
+		<voxbox pos="8.4 2.2 2.1" rot="270.0 0.0 0.0" size="57 20 2" brush="BUILT-IN/brush/innerwall/wood_framework.vox" offset="15.99998 3.99997 0.0"/>
+		<voxbox pos="5.2 0.0 1.5" rot="0.0 90.0 0.0" size="14 14 15" brush="BUILT-IN/brush/stair/wood_simple_15_45degrees.vox" offset="0.0 0.0 0.0"/>
+		<voxbox pos="5.1 1.4 0.0" rot="0.0 270.0 0.0" size="10 10 15" brush="BUILT-IN/brush/stair/wood_simple_15_45degrees.vox" offset="1.0 0.0 -0.0"/>
+		<voxbox pos="8.3 1.4 0.0" rot="0.0 270.0 0.0" size="10 10 15" brush="BUILT-IN/brush/stair/wood_simple_15_45degrees.vox" offset="1.0 0.0 -0.0"/>
+		<compound pos="0.0 0.0 0.2">
+			<voxbox pos="-3.6 0.0 -0.1" size="72 24 2" brush="BUILT-IN/brush/innerwall/wood_framework.vox" offset="1.0 0.0 -0.0"/>
+			<voxbox pos="-3.6 1.4 -0.2" size="72 21 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="1.0 14.0 0.0" color="0.9 0.67 0.31"/>
+		</compound>
+		<compound pos="10.4 0.0 0.2">
+			<voxbox pos="-2.1 0.0 -0.1" size="58 24 2" brush="BUILT-IN/brush/innerwall/wood_framework.vox" offset="15.0 0.0 0.0"/>
+			<voxbox pos="-2.1 1.4 -0.20001" size="58 21 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="16.00001 14.0 -0.00007" color="0.9 0.67 0.31"/>
+		</compound>
+		<compound pos="-10.4 0.0 2.2">
+			<voxbox pos="-3.7 0.0 -0.1" size="73 34 2" brush="BUILT-IN/brush/innerwall/wood_framework.vox" offset="0.0 0.0 0.0"/>
+			<voxbox pos="-3.7 2.4 -0.2" size="73 10 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="0.0 14.0 0.0"/>
+			<voxbox pos="-3.7 3.5 -0.2" rot="90.0 0.0 0.0" size="74 4 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="1.0 13.99999 0.0"/>
+			<voxbox pos="-3.7 0.0 0.1" size="73 35 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="0.0 -0.0 0.0" color="0.18 0.64 0.83"/>
+		</compound>
+		<voxbox pos="13.9 0.0 2.1" rot="0.0 -270.0 90.0" size="61 2 2" brush="BUILT-IN/brush/beam/wood_2x2_log.vox" offset="0.0 0.0 0.0"/>
+		<voxbox pos="13.9 0.0 -2.1" rot="0.0 -270.0 90.0" size="66 2 2" brush="BUILT-IN/brush/beam/wood_2x2_log.vox" offset="0.0 0.0 0.0"/>
+		<compound pos="10.4 0.0 2.2">
+			<voxbox pos="-3.6 2.4 -0.2" size="73 10 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="1.0 14.0 0.00001"/>
+			<voxbox pos="-3.6 0.0 -0.1" size="73 34 2" brush="BUILT-IN/brush/innerwall/wood_framework.vox" offset="0.0 0.0 0.0"/>
+			<voxbox pos="-3.6 0.0 0.1" size="73 35 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="0.0 -0.0 0.0" color="0.18 0.64 0.83"/>
+			<voxbox pos="-3.7 3.5 -0.2" rot="90.0 0.0 0.0" size="75 4 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="0.0 14.0 0.0"/>
+		</compound>
+		<voxbox pos="-14.1 0.0 2.1" rot="0.0 -270.0 90.0" size="61 2 2" brush="BUILT-IN/brush/beam/wood_2x2_log.vox" offset="0.0 0.0 0.0"/>
+		<voxbox pos="-14.1 0.0 -2.1" rot="0.0 -270.0 90.0" size="66 2 2" brush="BUILT-IN/brush/beam/wood_2x2_log.vox" offset="0.0 0.0 0.0"/>
+		<voxbox pos="-14.1 6.5 -2.1" rot="90.0 0.0 0.0" size="282 2 2" brush="BUILT-IN/brush/beam/wood_2x2_log.vox" offset="0.0 0.0 0.0"/>
+		<voxbox pos="-14.1 6.0 2.1" rot="90.0 0.0 0.0" size="282 2 2" brush="BUILT-IN/brush/beam/wood_2x2_log.vox" offset="0.0 0.0 0.0"/>
+		<voxbox pos="-3.7 0.0 2.1" rot="0.0 -270.0 90.0" size="61 2 2" brush="BUILT-IN/brush/beam/wood_2x2_log.vox" offset="0.0 0.0 0.0"/>
+		<compound pos="0.0 0.0 2.2">
+			<voxbox pos="-5.1 2.4 -0.3" rot="90.0 0.0 0.0" size="102 2 2" brush="BUILT-IN/brush/beam/wood_2x2_log.vox" offset="1.0 -0.00002 0.0"/>
+			<voxbox pos="-5.1 2.4 -0.2" size="102 10 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="-14.0 14.0 0.00002"/>
+			<voxbox pos="-5.1 0.0 -0.1" size="102 34 2" brush="BUILT-IN/brush/innerwall/wood_framework.vox" offset="-14.0 0.0 0.00002"/>
+			<voxbox pos="-5.1 0.0 0.1" size="102 35 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="0.0 0.0 0.0" color="0.18 0.64 0.83"/>
+			<voxbox pos="-5.2 3.5 -0.2" rot="90.0 0.0 0.0" size="104 4 1" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" offset="0.0 14.0 0.0"/>
+		</compound>
+		<voxbox pos="-5.1 2.4 0.9" rot="90.0 0.0 0.0" size="101 2 2" brush="BUILT-IN/brush/beam/wood_2x2_log.vox" offset="1.0 -0.0 -0.0"/>
+		<voxbox pos="-3.7 0.0 -2.1" rot="0.0 -270.0 90.0" size="66 2 2" brush="BUILT-IN/brush/beam/wood_2x2_log.vox" offset="0.0 0.0 0.0"/>
+		<voxbox pos="-7.0 0.0 2.1" rot="0.0 -270.0 90.0" size="61 2 2" brush="BUILT-IN/brush/beam/wood_2x2_log.vox" offset="0.0 0.0 0.0"/>
+		<voxbox pos="-7.0 0.0 -2.1" rot="0.0 -270.0 90.0" size="66 2 2" brush="BUILT-IN/brush/beam/wood_2x2_log.vox" offset="0.0 0.0 0.0"/>
+		<voxbox pos="3.5 0.0 -2.1" rot="0.0 -270.0 90.0" size="66 2 2" brush="BUILT-IN/brush/beam/wood_2x2_log.vox" offset="0.0 0.0 0.0"/>
+		<voxbox pos="3.5 0.0 2.1" rot="0.0 -270.0 90.0" size="61 2 2" brush="BUILT-IN/brush/beam/wood_2x2_log.vox" offset="0.0 0.0 0.0"/>
+		<voxbox pos="6.8 0.0 -2.1" rot="0.0 -270.0 90.0" size="66 2 2" brush="BUILT-IN/brush/beam/wood_2x2_log.vox" offset="0.0 0.0 0.0"/>
+		<voxbox pos="6.8 0.0 2.1" rot="0.0 -270.0 90.0" size="61 2 2" brush="BUILT-IN/brush/beam/wood_2x2_log.vox" offset="0.0 0.0 0.0"/>
+		<voxagon pos="-14.1 1.0 -1.2" rot="0.0 0.0 90.0" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" extrude="1" color="0.9 0.67 0.31">
+			<vertex pos="-1.0 -1.0"/>
+			<vertex pos="1.5 -1.0"/>
+			<vertex pos="1.5 1.2"/>
+			<vertex pos="2.5 1.2"/>
+			<vertex pos="2.5 3.6"/>
+			<vertex pos="-1.0 3.6"/>
+		</voxagon>
+		<voxagon pos="14.2 1.0 -1.2" rot="0.0 0.0 90.0" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" extrude="1" color="0.9 0.67 0.31">
+			<vertex pos="-1.0 -1.0"/>
+			<vertex pos="1.5 -1.0"/>
+			<vertex pos="1.5 1.2"/>
+			<vertex pos="2.5 1.2"/>
+			<vertex pos="2.5 3.6"/>
+			<vertex pos="-1.0 3.6"/>
+		</voxagon>
+		<voxagon pos="6.8 1.0 -1.2" rot="0.0 0.0 90.0" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" extrude="1" color="0.9 0.67 0.31">
+			<vertex pos="-1.0 3.0"/>
+			<vertex pos="0.3 1.6"/>
+			<vertex pos="0.3 1.2"/>
+			<vertex pos="1.5 1.2"/>
+			<vertex pos="2.5 1.2"/>
+			<vertex pos="2.5 3.6"/>
+			<vertex pos="-1.0 3.6"/>
+		</voxagon>
+		<voxagon pos="5.2 1.0 -1.2" rot="0.0 0.0 90.0" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" extrude="1" color="0.9 0.67 0.31">
+			<vertex pos="-1.0 3.0"/>
+			<vertex pos="0.3 1.6"/>
+			<vertex pos="0.3 1.2"/>
+			<vertex pos="1.5 1.2"/>
+			<vertex pos="2.5 1.2"/>
+			<vertex pos="2.5 3.6"/>
+			<vertex pos="-1.0 3.6"/>
+		</voxagon>
+		<voxagon pos="-6.7 1.0 -1.2" rot="0.0 0.0 90.0" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" extrude="1" color="0.9 0.67 0.31">
+			<vertex pos="-1.0 3.0"/>
+			<vertex pos="0.3 1.6"/>
+			<vertex pos="0.3 1.2"/>
+			<vertex pos="1.5 1.2"/>
+			<vertex pos="2.5 1.2"/>
+			<vertex pos="2.5 3.6"/>
+			<vertex pos="-1.0 3.6"/>
+		</voxagon>
+		<voxagon pos="-5.1 1.0 -1.2" rot="0.0 0.0 90.0" brush="BUILT-IN/brush/outerwall/plaster_plain_noise.vox" extrude="1" color="0.9 0.67 0.31">
+			<vertex pos="-1.0 3.0"/>
+			<vertex pos="0.3 1.6"/>
+			<vertex pos="0.3 1.2"/>
+			<vertex pos="1.5 1.2"/>
+			<vertex pos="2.5 1.2"/>
+			<vertex pos="2.5 3.6"/>
+			<vertex pos="-1.0 3.6"/>
+		</voxagon>
+	</group>
+</prefab>
+

@@ -1,0 +1,8 @@
+<prefab version="2.1.1">
+	<group name="instance=MOD/data/env/env_figure_8.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<environment name="env_figure_8" skybox="MOD/data/env/hdri/day_summer_fluffy_land_1024_bch6.dds" skyboxrot="235" ambient="2.0" fogColor="0.28 0.38 0.5" fogParams="50 400 0.35 10.0" sunBrightness="1.55" sunColorTint="1.0 0.8 0.6" sunSpread="0.01" sunLength="48" sunFogScale="0.0" sunGlare="0.3" exposure="3.5 4.5" nightlight="false" fogscale="0.25">
+			<postprocessing name="pp" gamma="0.85" bloom="0.5"/>
+		</environment>
+	</group>
+</prefab>
+

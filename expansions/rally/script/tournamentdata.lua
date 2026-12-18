@@ -1,0 +1,63 @@
+#version 2
+
+tournamentData = {
+    {
+        "driftwood",
+        "woocircut",
+        "woodways",
+        "quarry",
+    },
+    {        
+        "figureeigth",
+        "frozenlake",
+        "junkyard",
+        "monsterwood",
+    },
+}
+
+--[[
+
+    {
+        "determinista",
+        "savanna",
+        "skargard",
+        "musteriet",
+    },
+    {
+        "fungitrack",
+        "figureeigth",
+        "cleft",
+        "turnip",
+        "driftwood",
+        "junkyard",
+        "quarry",
+        "determinista",
+        "woodways",
+        "saltmine",
+        "monsterwood",
+        "savanna",
+        "evertides",
+        "frozenlake",
+        "skargard",
+        "smallwood",
+        "musteriet",
+        "landmark",
+        "monsterhill",
+    },
+    {
+        "smallwood",
+        "musteriet",
+        "saltmine",
+        "driftwood",
+        "quarry",
+    },
+    {
+        "landmark",
+        "cleft",
+        "evertides",
+        "fungitrack",
+        "turnip",
+        "smallwood",
+        "monsterhill",
+    },
+    ]]--

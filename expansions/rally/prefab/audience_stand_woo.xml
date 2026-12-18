@@ -1,0 +1,698 @@
+<prefab version="2.1.1">
+	<group name="instance=MOD/prefab/audience_stand_woo.xml" pos="-14.1 -0.59 2.4" rot="0.0 -94.0 0.0">
+		<group pos="0.6 0.0 0.1">
+			<group name="garage" pos="1.8 0.6 -15.4" rot="0.0 90.0 0.0" prop0="texture = 2 0.2">
+				<compound name="floor" pos="-1.0 0.0 -3.5">
+					<voxbox pos="-23.5 0.1 7.5" rot="-180.0 0.0 0.0" size="20 1 150" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 89.99996"/>
+					<voxbox pos="-21.49999 0.1 7.5" rot="180.0 0.0 0.0" size="449 1 150" brush="MOD/assets/brush/floor/granite.vox" offset="0.0 0.0 89.99996"/>
+					<voxbox name="carpet" pos="8.6 0.01 -5.4" rot="0.0 0.0 0.0" size="25 1 61" brush="MOD/assets/brush/floor/woo-carpet.vox" object="checkered"/>
+					<voxbox name="carpet" pos="12.3 0.01 -5.4" rot="0.0 0.0 0.0" size="25 1 61" brush="MOD/assets/brush/floor/woo-carpet.vox" object="checkered"/>
+					<voxbox name="carpet" pos="16.0 0.01 -5.4" rot="0.0 0.0 0.0" size="25 1 61" brush="MOD/assets/brush/floor/woo-carpet.vox" object="checkered"/>
+					<voxbox name="carpet" pos="19.7 0.01 -5.4" rot="0.0 0.0 0.0" size="25 1 61" brush="MOD/assets/brush/floor/woo-carpet.vox" object="checkered"/>
+					<voxbox pos="23.50001 0.1 7.49999" rot="-180.0 0.0 0.0" size="6 1 150" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 -0.0 89.99996"/>
+					<voxbox pos="22.70001 0.1 -6.9" rot="180.0 90.0 0.0" size="6 1 150" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 -0.0 89.99996" color="0.55 0.55 0.55"/>
+				</compound>
+				<compound name="upper flooe" pos="-2.2 6.9 -1.0">
+					<voxbox pos="-7.6 0.0 -4.5" size="152 1 90" brush="MOD/assets/brush/floor/cement_light.vox" offset="-69.0 1.0 -57.0"/>
+					<voxbox pos="-7.6 0.1 -4.5" size="152 3 90" brush="MOD/assets/brush/floor/cement_red.vox" offset="-69.0 0.0 -57.0"/>
+				</compound>
+				<compound name="stair" pos="-13.4 0.1 1.8">
+					<voxbox pos="-3.7 0.0 1.7" rot="0.0 90.0 0.0" size="33 2 7" brush="MOD/assets/brush/stair/cement_red.vox" offset="-6.0 3.0 0.0"/>
+					<voxbox pos="-3.6 0.1 1.7" rot="0.0 90.0 0.0" size="33 69 72" brush="MOD/assets/brush/stair/cement_red.vox" offset="-6.0 3.0 0.0"/>
+				</compound>
+				<group name="window railing" pos="-0.9 7.3 -3.6">
+					<voxscript pos="-8.8 0.0 3.8" rot="0.0 90.0 0.0" file="MOD/assets/voxscript/window.lua">
+						<parameters size="57 10 2" verticalDividers="1" frameThickness="1"/>
+					</voxscript>
+					<voxscript pos="23.4 0.0 -7.4" rot="0.0 180.0 0.0" file="MOD/assets/voxscript/window.lua">
+						<parameters size="466 10 2" verticalDividers="14" frameThickness="1"/>
+					</voxscript>
+					<voxscript pos="23.4 0.0 7.5" rot="0.0 180.0 0.0" file="MOD/assets/voxscript/window.lua">
+						<parameters size="160 10 2" verticalDividers="5" frameThickness="1"/>
+					</voxscript>
+					<voxscript pos="23.2 0.0 7.5" rot="0.0 90.0 0.0" file="MOD/assets/voxscript/window.lua">
+						<parameters size="151 10 2" verticalDividers="4" frameThickness="1"/>
+					</voxscript>
+					<voxscript pos="-23.4 0.0 -2.4" rot="0.0 90.0 0.0" file="MOD/assets/voxscript/window.lua">
+						<parameters size="52 10 2" verticalDividers="1" frameThickness="1"/>
+					</voxscript>
+				</group>
+				<compound name="front-wall" pos="-0.7 0.0 -10.7">
+					<voxagon pos="-3.0 2.9 -0.3" rot="90.0 0.0 0.0" brush="MOD/assets/brush/outerwall/cement_white.vox" axis="y" extrude="5">
+						<vertex pos="1.0 -4.0"/>
+						<vertex pos="26.8 -4.1"/>
+						<vertex pos="26.8 2.9"/>
+						<vertex pos="25.4 2.9"/>
+						<vertex pos="25.4 -0.9"/>
+						<vertex pos="10.4 -0.9"/>
+						<vertex pos="10.4 2.8"/>
+						<vertex pos="1.0 2.9"/>
+					</voxagon>
+					<voxbox name="dirt" pos="-23.8 0.6 -0.3" rot="0.0 0.0 0.0" size="313 40 1" brush="MOD/vox/plaster-dirt.vox" object="dirt_2" offset="1.0 0.0 0"/>
+					<voxbox name="dirt" pos="23.80001 6.9 -0.3" rot="-180.0 -180.0 0.0" size="476 31 1" brush="MOD/vox/plaster-dirt.vox" object="dirt_1" offset="0.0 0.0 0.0"/>
+					<voxbox name="dirt" pos="22.4 0.6 -0.3" rot="0.0 0.0 0.0" size="14 40 1" brush="MOD/vox/plaster-dirt.vox" object="dirt_2" offset="0.0 0.0 0.0"/>
+					<voxbox name="trim" pos="23.8 0.1 -0.3" rot="0.0 180.0 0.0" size="15 6 2" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.0 0.0 3.0" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="23.8 0.1 0.2" rot="0.0 90.0 0.0" size="7 6 2" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.0 0.0 3.0" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="22.1 0.1 0.3" rot="0.0 90.0 0.0" size="8 6 2" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="-1.0 0.0 3.0" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="22.1 0.7 -0.5" rot="0.0 90.0 90.0" size="29 8 2" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="-1.0 -2.0 3.00003" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="7.5 0.7 -0.5" rot="0.0 90.0 90.0" size="28 8 2" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="-1.0 -2.0 3.00003" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="22.3 3.5 -0.5" rot="-90.0 180.0 0.0" size="148 8 2" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="-1.0 -2.0 3.00003" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="7.5 0.1 0.3" rot="0.0 90.0 0.0" size="8 6 2" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="-1.0 0.0 3.0" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="7.5 0.1 -0.3" rot="0.0 180.0 0.0" size="257 6 2" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.0 0.0 3.0" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="7.4 0.1 0.3" rot="0.0 180.0 0.0" size="256 3 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.99999 0.0 3.99999" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="-19.8 0.1 0.3" rot="0.0 180.0 0.0" size="16 3 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.99999 0.0 3.99999" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="22.8 0.1 0.3" rot="0.0 180.0 0.0" size="4 3 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.99999 0.0 3.99999" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="-19.8 0.1 -0.3" rot="0.0 180.0 0.0" size="40 6 2" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="-11.0 0.0 3.0" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="-23.8 0.1 -0.5" rot="0.0 -90.0 0.0" size="7 6 2" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.0 0.0 3.0" color="0.68 0.66 0.64"/>
+					<voxbox pos="7.70001 3.1 -0.2" rot="-90.0 0.0 0.0" size="144 1 4" brush="MOD/assets/brush/floor/hardwood_dark.vox" offset="-1.0 -0.00001 23.0"/>
+					<voxbox pos="-24.00001 0.1 0.2" rot="0.0 0.0 0.0" size="21 6 2" brush="MOD/assets/brush/outerwall/cement_white.vox" color="0.68 0.66 0.64"/>
+					<voxbox pos="22.3 3.8 0.29999" rot="90.0 90.0 0.0" size="6 1 37" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 89.99996"/>
+					<voxbox pos="22.4 3.8 0.29999" rot="-180.0 90.0 0.0" size="6 1 150" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 -0.0 89.99996"/>
+					<voxbox pos="7.4 3.8 0.29999" rot="90.0 90.0 0.0" size="6 1 37" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 89.99996"/>
+					<voxbox pos="23.99999 0.1 0.4" rot="0.0 -180.0 0.0" size="7 6 2" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="-2.0 0.0 3.00002" color="0.68 0.66 0.64"/>
+					<voxbox pos="-11.2 0.0 -0.3" rot="-90.0 0.0 0.0" size="91 1 71" brush="MOD/assets/brush/floor/hardwood_dark.vox" offset="0.0 0.0 0.0"/>
+					<voxbox pos="-23.8 0.0 -0.3" rot="0.0 0.0 0.0" size="218 69 5" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="-125.99996 -4.00001 0.0"/>
+				</compound>
+				<group name="trellises" pos="-14.0 0.0 -11.3" prop0="color = 0.5 0.41 0.28" prop1="texture = 2 0.5" prop2="material = wood">
+					<group name="trellis" pos="4.8 0.0 0.0" rot="0.0 0.0 0.0">
+						<compound pos="-2.2 1.35 0.1" rot="0.0 0.0 -45.0">
+							<group pos="-1.3 -2.0 0.0">
+								<voxbox pos="-1.5 5.8 -0.1" rot="0.0 0.0 0.0" size="1 11 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="4.15685 3.34314 -0.1" rot="0.0 0.0 0.0" size="1 10 1" offset="0.00001 32.0 0.0"/>
+								<voxbox pos="3.44975 2.65025 -0.1" rot="0.0 0.0 0.0" size="1 24 1" offset="-0.0 18.0 0.0"/>
+								<voxbox pos="2.74264 1.95736 -0.1" rot="0.0 0.0 0.0" size="1 38 1" offset="0.00001 4.0 0.0"/>
+								<voxbox pos="2.03553 2.26447 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="1.32843 2.97157 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="3.37904 5.02218 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="2.67193 5.72929 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="1.96482 6.4364 -0.1" rot="0.0 0.0 90.0" size="1 38 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="1.25772 7.1435 -0.1" rot="0.0 0.0 90.0" size="1 24 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="0.55061 7.85061 -0.1" rot="0.0 0.0 90.0" size="1 10 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="4.08614 4.31508 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="4.49325 3.60797 -0.1" rot="0.0 0.0 90.0" size="1 39 1" offset="-0.0 3.0 0.0"/>
+								<voxbox pos="3.80035 2.90087 -0.1" rot="0.0 0.0 90.0" size="1 25 1" offset="0.00001 17.0 0.0"/>
+								<voxbox pos="3.10745 2.19376 -0.1" rot="0.0 0.0 90.0" size="1 11 1" offset="0.00002 31.0 0.0"/>
+								<voxbox pos="0.62132 3.67868 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="-0.08579 4.38579 -0.1" rot="0.0 0.0 0.0" size="1 39 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="-0.79289 5.09289 -0.1" rot="0.0 0.0 0.0" size="1 25 1" offset="0.0 0.0 0.0"/>
+							</group>
+						</compound>
+						<compound pos="0.0 0.0 0.0">
+							<voxbox pos="-1.4 6.8 0.0" rot="0.0 0.0 -90" size="1 28 1" offset="0.0 1.0 0.0"/>
+							<voxbox pos="-1.4 0.3 0.0" rot="0.0 0.0 -90" size="1 28 1" offset="0.0 1.0 0.0"/>
+							<voxbox pos="-1.6 0.0 -0.1" size="2 69 2" offset="0.0 0.0 0.0"/>
+							<voxbox pos="1.4 0.0 -0.1" size="2 69 2" offset="0.0 0.0 0.0"/>
+						</compound>
+					</group>
+					<group name="trellis" pos="8.5 0.0 0.0" rot="0.0 0.0 0.0">
+						<compound pos="-2.2 1.35 0.1" rot="0.0 0.0 -45.0">
+							<group pos="-1.3 -2.0 0.0">
+								<voxbox pos="-1.5 5.8 -0.1" rot="0.0 0.0 0.0" size="1 11 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="4.15685 3.34314 -0.1" rot="0.0 0.0 0.0" size="1 10 1" offset="0.00001 32.0 0.0"/>
+								<voxbox pos="3.44975 2.65025 -0.1" rot="0.0 0.0 0.0" size="1 24 1" offset="-0.0 18.0 0.0"/>
+								<voxbox pos="2.74264 1.95736 -0.1" rot="0.0 0.0 0.0" size="1 38 1" offset="0.00001 4.0 0.0"/>
+								<voxbox pos="2.03553 2.26447 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="1.32843 2.97157 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="3.37904 5.02218 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="2.67193 5.72929 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="1.96482 6.4364 -0.1" rot="0.0 0.0 90.0" size="1 38 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="1.25772 7.1435 -0.1" rot="0.0 0.0 90.0" size="1 24 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="0.55061 7.85061 -0.1" rot="0.0 0.0 90.0" size="1 10 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="4.08614 4.31508 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="4.49325 3.60797 -0.1" rot="0.0 0.0 90.0" size="1 39 1" offset="-0.0 3.0 0.0"/>
+								<voxbox pos="3.80035 2.90087 -0.1" rot="0.0 0.0 90.0" size="1 25 1" offset="0.00001 17.0 0.0"/>
+								<voxbox pos="3.10745 2.19376 -0.1" rot="0.0 0.0 90.0" size="1 11 1" offset="0.00002 31.0 0.0"/>
+								<voxbox pos="0.62132 3.67868 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="-0.08579 4.38579 -0.1" rot="0.0 0.0 0.0" size="1 39 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="-0.79289 5.09289 -0.1" rot="0.0 0.0 0.0" size="1 25 1" offset="0.0 0.0 0.0"/>
+							</group>
+						</compound>
+						<compound pos="0.0 0.0 0.0">
+							<voxbox pos="-1.4 6.8 0.0" rot="0.0 0.0 -90" size="1 28 1" offset="0.0 1.0 0.0"/>
+							<voxbox pos="-1.4 0.3 0.0" rot="0.0 0.0 -90" size="1 28 1" offset="0.0 1.0 0.0"/>
+							<voxbox pos="-1.6 0.0 -0.1" size="2 69 2" offset="0.0 0.0 0.0"/>
+							<voxbox pos="1.4 0.0 -0.1" size="2 69 2" offset="0.0 0.0 0.0"/>
+						</compound>
+					</group>
+					<group name="trellis" pos="-8.6 0.0 0.0" rot="0.0 0.0 0.0">
+						<compound pos="-2.2 1.35 0.1" rot="0.0 0.0 -45.0">
+							<group pos="-1.3 -2.0 0.0">
+								<voxbox pos="-1.5 5.8 -0.1" rot="0.0 0.0 0.0" size="1 11 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="4.15685 3.34314 -0.1" rot="0.0 0.0 0.0" size="1 10 1" offset="0.00001 32.0 0.0"/>
+								<voxbox pos="3.44975 2.65025 -0.1" rot="0.0 0.0 0.0" size="1 24 1" offset="-0.0 18.0 0.0"/>
+								<voxbox pos="2.74264 1.95736 -0.1" rot="0.0 0.0 0.0" size="1 38 1" offset="0.00001 4.0 0.0"/>
+								<voxbox pos="2.03553 2.26447 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="1.32843 2.97157 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="3.37904 5.02218 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="2.67193 5.72929 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="1.96482 6.4364 -0.1" rot="0.0 0.0 90.0" size="1 38 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="1.25772 7.1435 -0.1" rot="0.0 0.0 90.0" size="1 24 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="0.55061 7.85061 -0.1" rot="0.0 0.0 90.0" size="1 10 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="4.08614 4.31508 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="4.49325 3.60797 -0.1" rot="0.0 0.0 90.0" size="1 39 1" offset="-0.0 3.0 0.0"/>
+								<voxbox pos="3.80035 2.90087 -0.1" rot="0.0 0.0 90.0" size="1 25 1" offset="0.00001 17.0 0.0"/>
+								<voxbox pos="3.10745 2.19376 -0.1" rot="0.0 0.0 90.0" size="1 11 1" offset="0.00002 31.0 0.0"/>
+								<voxbox pos="0.62132 3.67868 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="-0.08579 4.38579 -0.1" rot="0.0 0.0 0.0" size="1 39 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="-0.79289 5.09289 -0.1" rot="0.0 0.0 0.0" size="1 25 1" offset="0.0 0.0 0.0"/>
+							</group>
+						</compound>
+						<compound pos="0.0 0.0 0.0">
+							<voxbox pos="-1.4 6.8 0.0" rot="0.0 0.0 -90" size="1 28 1" offset="0.0 1.0 0.0"/>
+							<voxbox pos="-1.4 0.3 0.0" rot="0.0 0.0 -90" size="1 28 1" offset="0.0 1.0 0.0"/>
+							<voxbox pos="-1.6 0.0 -0.1" size="2 69 2" offset="0.0 0.0 0.0"/>
+							<voxbox pos="1.4 0.0 -0.1" size="2 69 2" offset="0.0 0.0 0.0"/>
+						</compound>
+					</group>
+					<group name="trellis big" pos="-4.4 0.0 15.6" rot="0.0 0.0 0.0">
+						<compound pos="-2.2 1.35 0.1" rot="0.0 0.0 -45.0">
+							<group pos="-1.3 -2.0 0.0">
+								<voxbox pos="-1.5 5.8 -0.1" rot="0.0 0.0 0.0" size="1 11 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="4.15685 3.34314 -0.1" rot="0.0 0.0 0.0" size="1 10 1" offset="0.00001 32.0 0.0"/>
+								<voxbox pos="3.44975 2.65025 -0.1" rot="0.0 0.0 0.0" size="1 24 1" offset="-0.0 18.0 0.0"/>
+								<voxbox pos="2.74264 1.95736 -0.1" rot="0.0 0.0 0.0" size="1 38 1" offset="0.00001 4.0 0.0"/>
+								<voxbox pos="2.03553 2.26447 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="1.32843 2.97157 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="3.37904 5.02218 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="2.67193 5.72929 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="1.96482 6.4364 -0.1" rot="0.0 0.0 90.0" size="1 38 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="1.25772 7.1435 -0.1" rot="0.0 0.0 90.0" size="1 24 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="0.55061 7.85061 -0.1" rot="0.0 0.0 90.0" size="1 10 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="4.08614 4.31508 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="4.49325 3.60797 -0.1" rot="0.0 0.0 90.0" size="1 39 1" offset="-0.0 3.0 0.0"/>
+								<voxbox pos="3.80035 2.90087 -0.1" rot="0.0 0.0 90.0" size="1 25 1" offset="0.00001 17.0 0.0"/>
+								<voxbox pos="3.10745 2.19376 -0.1" rot="0.0 0.0 90.0" size="1 11 1" offset="0.00002 31.0 0.0"/>
+								<voxbox pos="0.62132 3.67868 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="-0.08579 4.38579 -0.1" rot="0.0 0.0 0.0" size="1 39 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="-0.79289 5.09289 -0.1" rot="0.0 0.0 0.0" size="1 25 1" offset="0.0 0.0 0.0"/>
+								<group pos="-3.53554 3.53553 -0.0" rot="0.0 0.0 0.0">
+									<voxbox pos="-1.5 5.8 -0.1" rot="0.0 0.0 0.0" size="1 11 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="4.15685 3.34314 -0.1" rot="0.0 0.0 0.0" size="1 10 1" offset="0.00001 32.0 0.0"/>
+									<voxbox pos="3.44975 2.65025 -0.1" rot="0.0 0.0 0.0" size="1 24 1" offset="-0.0 18.0 0.0"/>
+									<voxbox pos="2.74264 1.95736 -0.1" rot="0.0 0.0 0.0" size="1 38 1" offset="0.00001 4.0 0.0"/>
+									<voxbox pos="2.03553 2.26447 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="1.32843 2.97157 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="3.37904 5.02218 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="2.67193 5.72929 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="1.96482 6.4364 -0.1" rot="0.0 0.0 90.0" size="1 38 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="1.25772 7.1435 -0.1" rot="0.0 0.0 90.0" size="1 24 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="0.55061 7.85061 -0.1" rot="0.0 0.0 90.0" size="1 10 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="4.08614 4.31508 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="4.49325 3.60797 -0.1" rot="0.0 0.0 90.0" size="1 39 1" offset="-0.0 3.0 0.0"/>
+									<voxbox pos="3.80035 2.90087 -0.1" rot="0.0 0.0 90.0" size="1 25 1" offset="0.00001 17.0 0.0"/>
+									<voxbox pos="3.10745 2.19376 -0.1" rot="0.0 0.0 90.0" size="1 11 1" offset="0.00002 31.0 0.0"/>
+									<voxbox pos="0.62132 3.67868 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="-0.08579 4.38579 -0.1" rot="0.0 0.0 0.0" size="1 39 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="-0.79289 5.09289 -0.1" rot="0.0 0.0 0.0" size="1 25 1" offset="0.0 0.0 0.0"/>
+								</group>
+							</group>
+						</compound>
+						<compound pos="0.0 0.0 0.0">
+							<voxbox pos="-1.4 0.3 0.0" rot="0.0 0.0 -90" size="1 28 1" offset="0.0 1.0 0.0"/>
+							<voxbox pos="-1.6 0.0 -0.1" size="2 69 2" offset="0.0 0.0 0.0"/>
+							<voxbox pos="-1.6 6.6 0.0" rot="-90.0 0.0 0.0" size="2 4 2" offset="0.0 0.0 0.0"/>
+							<voxbox pos="1.4 6.6 0.0" rot="-90.0 0.0 0.0" size="2 4 2" offset="0.0 0.0 0.0"/>
+							<voxbox pos="1.4 0.0 -0.1" size="2 69 2" offset="0.0 0.0 0.0"/>
+							<voxbox pos="-1.4 11.8 -0.0" rot="0.0 0.0 -90.0" size="1 28 1" offset="0.0 1.0 0.0"/>
+							<voxbox pos="-1.6 5.0 -0.1" rot="0.0 0.0 0.0" size="2 69 2" offset="0.0 0.0 0.0"/>
+							<voxbox pos="-1.6 11.6 0.0" rot="-90.0 0.0 0.0" size="2 4 2" offset="0.0 0.0 0.0"/>
+							<voxbox pos="1.4 11.6 0.0" rot="-90.0 0.0 0.0" size="2 4 2" offset="0.0 0.0 0.0"/>
+							<voxbox pos="1.4 5.0 -0.1" rot="0.0 0.0 0.0" size="2 69 2" offset="0.0 0.0 0.0"/>
+						</compound>
+					</group>
+					<group name="trellis big" pos="-0.7 0.0 15.6" rot="0.0 0.0 0.0">
+						<compound pos="-2.2 1.35 0.1" rot="0.0 0.0 -45.0">
+							<group pos="-1.3 -2.0 0.0">
+								<voxbox pos="-1.5 5.8 -0.1" rot="0.0 0.0 0.0" size="1 11 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="4.15685 3.34314 -0.1" rot="0.0 0.0 0.0" size="1 10 1" offset="0.00001 32.0 0.0"/>
+								<voxbox pos="3.44975 2.65025 -0.1" rot="0.0 0.0 0.0" size="1 24 1" offset="-0.0 18.0 0.0"/>
+								<voxbox pos="2.74264 1.95736 -0.1" rot="0.0 0.0 0.0" size="1 38 1" offset="0.00001 4.0 0.0"/>
+								<voxbox pos="2.03553 2.26447 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="1.32843 2.97157 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="3.37904 5.02218 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="2.67193 5.72929 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="1.96482 6.4364 -0.1" rot="0.0 0.0 90.0" size="1 38 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="1.25772 7.1435 -0.1" rot="0.0 0.0 90.0" size="1 24 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="0.55061 7.85061 -0.1" rot="0.0 0.0 90.0" size="1 10 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="4.08614 4.31508 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="4.49325 3.60797 -0.1" rot="0.0 0.0 90.0" size="1 39 1" offset="-0.0 3.0 0.0"/>
+								<voxbox pos="3.80035 2.90087 -0.1" rot="0.0 0.0 90.0" size="1 25 1" offset="0.00001 17.0 0.0"/>
+								<voxbox pos="3.10745 2.19376 -0.1" rot="0.0 0.0 90.0" size="1 11 1" offset="0.00002 31.0 0.0"/>
+								<voxbox pos="0.62132 3.67868 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="-0.08579 4.38579 -0.1" rot="0.0 0.0 0.0" size="1 39 1" offset="0.0 0.0 0.0"/>
+								<voxbox pos="-0.79289 5.09289 -0.1" rot="0.0 0.0 0.0" size="1 25 1" offset="0.0 0.0 0.0"/>
+								<group pos="-3.53554 3.53553 -0.0" rot="0.0 0.0 0.0">
+									<voxbox pos="-1.5 5.8 -0.1" rot="0.0 0.0 0.0" size="1 11 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="4.15685 3.34314 -0.1" rot="0.0 0.0 0.0" size="1 10 1" offset="0.00001 32.0 0.0"/>
+									<voxbox pos="3.44975 2.65025 -0.1" rot="0.0 0.0 0.0" size="1 24 1" offset="-0.0 18.0 0.0"/>
+									<voxbox pos="2.74264 1.95736 -0.1" rot="0.0 0.0 0.0" size="1 38 1" offset="0.00001 4.0 0.0"/>
+									<voxbox pos="2.03553 2.26447 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="1.32843 2.97157 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="3.37904 5.02218 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="2.67193 5.72929 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="1.96482 6.4364 -0.1" rot="0.0 0.0 90.0" size="1 38 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="1.25772 7.1435 -0.1" rot="0.0 0.0 90.0" size="1 24 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="0.55061 7.85061 -0.1" rot="0.0 0.0 90.0" size="1 10 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="4.08614 4.31508 -0.1" rot="0.0 0.0 90.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="4.49325 3.60797 -0.1" rot="0.0 0.0 90.0" size="1 39 1" offset="-0.0 3.0 0.0"/>
+									<voxbox pos="3.80035 2.90087 -0.1" rot="0.0 0.0 90.0" size="1 25 1" offset="0.00001 17.0 0.0"/>
+									<voxbox pos="3.10745 2.19376 -0.1" rot="0.0 0.0 90.0" size="1 11 1" offset="0.00002 31.0 0.0"/>
+									<voxbox pos="0.62132 3.67868 -0.1" rot="0.0 0.0 0.0" size="1 42 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="-0.08579 4.38579 -0.1" rot="0.0 0.0 0.0" size="1 39 1" offset="0.0 0.0 0.0"/>
+									<voxbox pos="-0.79289 5.09289 -0.1" rot="0.0 0.0 0.0" size="1 25 1" offset="0.0 0.0 0.0"/>
+								</group>
+							</group>
+						</compound>
+						<compound pos="0.0 0.0 0.0">
+							<voxbox pos="-1.4 0.3 0.0" rot="0.0 0.0 -90" size="1 28 1" offset="0.0 1.0 0.0"/>
+							<voxbox pos="-1.6 0.0 -0.1" size="2 69 2" offset="0.0 0.0 0.0"/>
+							<voxbox pos="-1.6 6.6 0.0" rot="-90.0 0.0 0.0" size="2 4 2" offset="0.0 0.0 0.0"/>
+							<voxbox pos="1.4 6.6 0.0" rot="-90.0 0.0 0.0" size="2 4 2" offset="0.0 0.0 0.0"/>
+							<voxbox pos="1.4 0.0 -0.1" size="2 69 2" offset="0.0 0.0 0.0"/>
+							<voxbox pos="-1.4 11.8 -0.0" rot="0.0 0.0 -90.0" size="1 28 1" offset="0.0 1.0 0.0"/>
+							<voxbox pos="-1.6 5.0 -0.1" rot="0.0 0.0 0.0" size="2 69 2" offset="0.0 0.0 0.0"/>
+							<voxbox pos="-1.6 11.6 0.0" rot="-90.0 0.0 0.0" size="2 4 2" offset="0.0 0.0 0.0"/>
+							<voxbox pos="1.4 11.6 0.0" rot="-90.0 0.0 0.0" size="2 4 2" offset="0.0 0.0 0.0"/>
+							<voxbox pos="1.4 5.0 -0.1" rot="0.0 0.0 0.0" size="2 69 2" offset="0.0 0.0 0.0"/>
+						</compound>
+					</group>
+					<group name="trellis" pos="-4.4 5.0 15.6" rot="0.0 0.0 0.0">
+						<compound pos="-2.2 1.35 0.1" rot="0.0 0.0 -45.0"/>
+						<compound pos="0.0 0.0 0.0"/>
+					</group>
+				</group>
+				<compound name="upper-wall" pos="-9.0 6.9 -5.7">
+					<voxagon pos="5.3 2.9 -0.3" rot="90.0 0.0 0.0" brush="MOD/assets/brush/outerwall/cement_white.vox" axis="y" extrude="5">
+						<vertex pos="-20.8 -3.0"/>
+						<vertex pos="10.2 -3.0"/>
+						<vertex pos="10.2 2.8"/>
+						<vertex pos="10.2 2.9"/>
+						<vertex pos="10.2 2.7"/>
+						<vertex pos="-20.5 2.7"/>
+						<vertex pos="-20.8 2.7"/>
+					</voxagon>
+					<voxbox pos="15.5 6.0 -0.3" rot="-180.0 -180.0 0.0" size="310 11 1" brush="MOD/vox/plaster-dirt.vox" object="dirt_1" offset="166 7.0 0"/>
+					<voxbox pos="-15.5 0.2 -0.3" rot="0.0 0.0 0.0" size="310 40 1" brush="MOD/vox/plaster-dirt.vox" object="dirt_2" offset="1.0 0.0 -0.0"/>
+					<voxbox name="trim" pos="0.5 0.4 -0.3" rot="0.0 180.0 0.0" size="156 6 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="69.99998 0.0 3.00001" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="15.5 0.4 -0.3" rot="0.0 180.0 0.0" size="113 6 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="-80.0 0.0 3.00001" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="15.6 0.4 -0.4" rot="0.0 -90.0 0.0" size="6 6 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="-80.0 0.0 3.00001" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="15.6 0.4 9.1" rot="0.0 -90.0 0.0" size="3 6 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="-80.0 0.0 3.00001" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="15.6 0.4 0.3" rot="0.0 -180.0 0.0" size="7 6 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="-80.0 0.0 3.00001" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="15.6 0.4 9.2" rot="0.0 -180.0 0.0" size="7 6 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="-80.0 0.0 3.00001" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="-12.99999 0.4 0.2" rot="0.0 0.0 0.0" size="135 3 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="49.99998 0.0 3.99994" color="0.68 0.66 0.64"/>
+					<voxbox name="trim" pos="4.1 0.4 0.2" rot="0.0 0.0 0.0" size="103 3 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="49.99998 0.0 3.99994" color="0.68 0.66 0.64"/>
+				</compound>
+				<instance pos="-19.7 0.0 -10.8" rot="0.0 0.0 0.0" file="MOD/prefab/glass-door.xml"/>
+				<script pos="-6.6 7.2 -5.4" rot="0.0 180.0 0.0" file="MOD/assets/script/doors.lua">
+					<voxscript pos="1.9 -0.0 0.8" rot="0.0 180.0 0.0" file="MOD/assets/voxscript/doorframe.lua">
+						<parameters size="36 47 9" verticalDividers="1" frameThickness="1"/>
+						<voxbox name="hole" pos="-0.0 0.1 0.8" rot="0.0 0.0 0.0" size="36 45 1" brush="hole"/>
+						<body pos="2.0 0.1 0.8" dynamic="true">
+							<voxscript pos="-1.9 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/assets/voxscript/window.lua">
+								<parameters size="34 45 1" frameThickness="1"/>
+								<joint tags="motor" pos="1.8 4.5 0.05" rot="0.0 90.0 0.0" type="prismatic" limits="0 3"/>
+							</voxscript>
+						</body>
+					</voxscript>
+					<trigger tags="open" pos="0.0 -0.2 0.3" type="box" size="9 5 14"/>
+				</script>
+				<group name="side wall" pos="-22.1 6.5 -3.4" rot="90.0 -90.0 0.0">
+					<compound pos="0.0 -0.1 0.0">
+						<voxagon pos="3.3 0.2 3.6" rot="0.0 0.0 0.0" brush="MOD/assets/brush/outerwall/cement_light.vox" axis="y" extrude="3">
+							<vertex pos="-10.4 -4.1"/>
+							<vertex pos="-5.5 -4.1"/>
+							<vertex pos="-5.5 -9.9"/>
+							<vertex pos="3.6 -9.9"/>
+							<vertex pos="3.6 2.8"/>
+							<vertex pos="-10.4 2.8"/>
+						</voxagon>
+						<voxagon pos="3.3 0.5 3.6" rot="0.0 0.0 0.0" brush="MOD/assets/brush/floor/hardwood_dark.vox" extrude="1">
+							<vertex pos="-10.4 -4.3"/>
+							<vertex pos="-5.4 -4.3"/>
+							<vertex pos="-5.4 -9.9"/>
+							<vertex pos="3.8 -9.9"/>
+							<vertex pos="3.6 2.8"/>
+							<vertex pos="0.1 2.8"/>
+							<vertex pos="-10.4 2.8"/>
+						</voxagon>
+						<voxagon pos="3.3 0.1 3.6" rot="0.0 0.0 0.0" brush="MOD/assets/brush/outerwall/cement_white.vox" axis="y" extrude="1">
+							<vertex pos="-10.4 -4.1"/>
+							<vertex pos="-5.4 -4.1"/>
+							<vertex pos="-5.4 -9.9"/>
+							<vertex pos="3.7 -9.9"/>
+							<vertex pos="3.6 2.8"/>
+							<vertex pos="-10.4 2.8"/>
+						</voxagon>
+						<voxbox name="trim" pos="-7.0 0.0 6.4" rot="-90.0 0.0 0.0" size="139 3 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.99999 0.0 3.99999" color="0.68 0.66 0.64"/>
+						<voxbox name="trim" pos="-2.1 0.0 -0.8" rot="-90.0 0.0 0.0" size="90 3 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="49.99998 0.0 3.99994" color="0.68 0.66 0.64"/>
+					</compound>
+					<compound name="wall stripe deco" pos="4.4 2.0 1.0" rot="0.0 0.0 0.0">
+						<voxbox pos="-6.5 0.4 -6.8" rot="0.0 90.0 -90.0" size="6 1 90" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 50.0"/>
+						<voxbox pos="-6.5 0.4 -5.8" rot="0.0 90.0 -90.0" size="6 1 90" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 50.0"/>
+						<voxbox pos="-6.5 0.4 -6.3" rot="0.0 90.0 -90.0" size="6 1 90" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 50.0"/>
+						<voxbox pos="-6.5 0.4 -5.3" rot="0.0 90.0 -90.0" size="6 1 90" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 50.0"/>
+						<voxbox pos="-6.5 0.4 -4.3" rot="0.0 90.0 -90.0" size="6 1 90" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 50.0"/>
+						<voxbox pos="-6.5 0.4 -3.3" rot="0.0 90.0 -90.0" size="6 1 90" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 50.0"/>
+						<voxbox pos="-6.5 0.4 -2.3" rot="0.0 90.0 -90.0" size="6 1 90" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 50.0"/>
+						<voxbox pos="-11.5 0.4 -1.3" rot="0.0 90.0 -90.0" size="6 1 140" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-11.5 0.4 -0.8" rot="0.0 90.0 -90.0" size="6 1 140" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-11.5 0.4 -0.1" rot="0.0 90.0 -90.0" size="6 3 140" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-6.5 0.4 -1.8" rot="0.0 90.0 -90.0" size="6 1 90" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 50.0"/>
+						<voxbox pos="-6.5 0.4 -2.8" rot="0.0 90.0 -90.0" size="6 1 90" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 50.0"/>
+						<voxbox pos="-6.5 0.4 -3.8" rot="0.0 90.0 -90.0" size="6 1 90" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 50.0"/>
+						<voxbox pos="-6.5 0.4 -4.8" rot="0.0 90.0 -90.0" size="6 1 90" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 50.0"/>
+					</compound>
+				</group>
+				<compound name="side wall upper" pos="5.7 6.3 0.9">
+					<voxbox pos="0.1 0.9 -6.4" rot="0.0 -90.0 0.0" size="90 56 4" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="49.99999 70.99997 0.00001"/>
+					<voxbox pos="0.1 0.9 -6.4" rot="-90.0 -90.0 0.0" size="90 1 56" brush="MOD/assets/brush/floor/hardwood_dark.vox" offset="49.99999 -0.00002 70.99998"/>
+					<voxbox name="trim" pos="-0.3 1.0 -6.4" rot="0.0 -90.0 0.0" size="89 3 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="49.99998 0.0 3.99994" color="0.68 0.66 0.64"/>
+				</compound>
+				<compound name="side wall" pos="22.4 0.1 0.9">
+					<voxbox pos="0.1 0.0 -11.4" rot="0.0 -90.0 0.0" size="140 71 4" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.0 0.0 0.0"/>
+					<voxbox pos="0.1 0.0 -11.4" rot="-90.0 -90.0 0.0" size="140 1 71" brush="MOD/assets/brush/floor/hardwood_dark.vox" offset="0.0 0.0 0.0"/>
+					<voxbox name="trim" pos="-0.3 0.0 -11.3" rot="0.0 -90.0 0.0" size="138 3 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.99999 0.0 3.99999" color="0.68 0.66 0.64"/>
+				</compound>
+				<instance pos="-22.3 0.0 1.7" rot="0.0 90.0 0.0" file="MOD/prefab/glass-door.xml"/>
+				<group name="flowers" pos="0.1 -2.5 -3.4">
+					<vox pos="0.9 2.6 -8.9" rot="0.0 0.0 0.0" texture="20 0.5" file="MOD/vox/woo-vines.vox" object="long-planter-plants-2"/>
+					<vox pos="-14.2 2.6 -8.9" rot="0.0 180.0 0.0" texture="20 0.5" file="MOD/vox/woo-vines.vox" object="long-planter-plants-1"/>
+					<vox pos="24.1 2.6 -0.2" rot="0.0 90.0 0.0" texture="20 0.5" file="MOD/vox/woo-vines.vox" object="long-planter-plants-3"/>
+					<group name="vines" pos="-15.8 2.5 9.0" rot="0.0 0.0 0.0">
+						<vox pos="-2.3 0.1 0.0" rot="0.0 0.0 0.0" file="MOD/vox/woo-vines.vox" object="vine-small-3"/>
+						<vox pos="0.99999 0.0 -0.9" rot="0.0 0.0 0.0" file="MOD/vox/woo-vines.vox" object="vine-small-1"/>
+						<vox pos="-2.00001 5.7 -0.9" rot="0.0 0.0 0.0" file="MOD/vox/woo-vines.vox" object="vine-small-1"/>
+						<vox pos="0.1 2.4 -0.8" rot="0.0 0.0 0.0" file="MOD/vox/woo-vines.vox" object="vine-small-4"/>
+						<vox pos="-7.09999 0.0 -17.4" rot="0.0 -180.0 0.0" file="MOD/vox/woo-vines.vox" object="vine-2"/>
+						<vox pos="7.60001 0.0 -17.2" rot="0.0 -180.0 0.0" file="MOD/vox/woo-vines.vox" object="vine-small-2"/>
+						<vox pos="9.10001 -2.5 -17.2" rot="0.0 -180.0 0.0" file="MOD/vox/woo-vines.vox" object="vine-small-2"/>
+					</group>
+				</group>
+				<group name="facade-light">
+					<instance pos="21.45 4.75 -11.0" rot="0.0 0.0 0.0" file="MOD/prefab/facade-light-small.xml"/>
+					<instance pos="14.25 4.75 -11.0" rot="0.0 0.0 0.0" file="MOD/prefab/facade-light-small.xml"/>
+					<instance pos="6.95 4.75 -11.0" rot="0.0 0.0 0.0" file="MOD/prefab/facade-light-small.xml"/>
+					<instance pos="-19.65 4.75 -11.0" rot="0.0 0.0 0.0" file="MOD/prefab/facade-light-small.xml"/>
+					<instance pos="-22.6 4.2 1.7" rot="0.0 90.0 0.0" file="MOD/prefab/facade-light-small.xml"/>
+					<instance pos="-23.5 4.2 4.0" rot="0.0 180.0 0.0" file="MOD/prefab/facade-light-small.xml"/>
+					<instance pos="-9.6 4.2 4.0" rot="0.0 180.0 0.0" file="MOD/prefab/facade-light-small.xml"/>
+					<instance pos="5.4 4.2 4.0" rot="0.0 180.0 0.0" file="MOD/prefab/facade-light-small.xml"/>
+				</group>
+			</group>
+			<group name="floor2" pos="-2.2 6.6 -26.4" rot="0.0 90.0 0.0" prop0="texture=2 .2">
+				<compound pos="-20.0 6.8 3.0">
+					<voxbox name="roof" pos="-15.5 0.0 -5.0" size="310 3 100" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 50.0"/>
+					<voxbox pos="-15.6 -0.1 -4.9" rot="-90.0 -90.0 0.0" size="99 1 4" brush="MOD/assets/brush/floor/hardwood_dark.vox" offset="49.99999 -0.00002 69.99998"/>
+					<voxbox pos="15.5 -0.1 -4.9" rot="-90.0 -90.0 0.0" size="99 1 4" brush="MOD/assets/brush/floor/hardwood_dark.vox" offset="49.99999 -0.00002 69.99998"/>
+					<voxbox pos="15.6 -0.1 5.0" rot="-90.0 -180.0 0.0" size="312 1 4" brush="MOD/assets/brush/floor/hardwood_dark.vox" offset="49.99999 -0.00002 69.99998"/>
+				</compound>
+				<compound pos="-20.0 6.8 -6.0">
+					<voxbox pos="-15.5 0.3 4.1" rot="-172.0 0.0 0.0" size="310 3 82" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 0.0 50.0">
+						<voxbox pos="0.0 0.2 8.2" rot="-90.0 0.0 0.0" size="310 31 1" brush="MOD/vox/plaster-dirt.vox" object="dirt_1" offset="0.0 0.0 0.0"/>
+						<voxbox pos="31.0 0.2 0.0" rot="-90.0 -180.0 0.0" size="310 31 1" brush="MOD/vox/plaster-dirt.vox" object="dirt_2" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-0.1 0.0 -0.1" rot="-90.0 -90.0 0.0" size="83 1 4" brush="MOD/assets/brush/floor/hardwood_dark.vox" offset="50.99999 -0.00002 70.99999"/>
+						<voxbox pos="31.0 0.0 -0.1" rot="-90.0 -90.0 0.0" size="83 1 4" brush="MOD/assets/brush/floor/hardwood_dark.vox" offset="50.99999 -0.00002 70.99997"/>
+						<voxbox pos="31.1 0.0 8.2" rot="-90.0 180.0 0.0" size="312 1 4" brush="MOD/assets/brush/floor/hardwood_dark.vox" offset="49.99999 -0.00002 70.99998"/>
+					</voxbox>
+				</compound>
+				<group name="ceiling/patiofloor" pos="-11.7 0.9 -0.2">
+					<compound pos="-8.3 0.4 -4.3">
+						<voxbox pos="-14.60001 -0.0 -2.0" size="295 1 40" brush="MOD/brush/floor/floor_marble.vox" object="Marble_White" offset="13.99981 -1.0 -114.00002"/>
+						<voxbox pos="-15.1 -0.0 2.5" rot="0.0 90.0 0.0" size="5 1 301" brush="MOD/brush/floor/floor_marble.vox" object="Marble_Black_Trim" offset="0.0 0.0 -136.99998"/>
+						<voxbox pos="-14.6 -0.0 -2.0" rot="0.0 90.0 0.0" size="5 1 296" brush="MOD/brush/floor/floor_marble.vox" object="Marble_Black_Trim" offset="-0.0 0.0 -131.99998"/>
+						<voxbox pos="-14.6 -0.0 2.5" rot="0.0 180.0 0.0" size="5 1 50" brush="MOD/brush/floor/floor_marble.vox" object="Marble_Black_Trim" offset="-0.00004 0.0 92.00001"/>
+						<voxbox pos="-15.5 -0.4 -3.9" rot="0.0 0.0 0.0" size="309 4 69" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.0 -1.0 -64.0"/>
+					</compound>
+					<compound pos="15.0 0.0 0.0">
+						<voxbox pos="-7.9 -0.0 -8.2" size="167 4 69" brush="MOD/assets/brush/floor/cement_light.vox" offset="309.0 -1.0 -64.00001"/>
+						<voxbox pos="-7.9 0.4 -6.3" rot="0.0 90.0 0.0" size="5 1 154" brush="MOD/brush/floor/floor_marble.vox" object="Marble_Black_Trim" offset="-0.0 0.0 10.0"/>
+						<voxbox pos="8.0 0.4 7.4" rot="0.0 180.0 0.0" size="5 1 142" brush="MOD/brush/floor/floor_marble.vox" object="Marble_Black_Trim" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-7.89999 0.4 -6.3" size="154 1 137" brush="MOD/brush/floor/floor_marble.vox" object="Marble_White" offset="314.00003 -1.0 -114.00001"/>
+						<voxbox pos="-7.9 -0.0 -1.4" size="167 4 96" brush="MOD/assets/brush/floor/cement_light.vox" offset="309.0 -1.0 -64.99999"/>
+						<voxbox pos="-8.4 0.4 7.9" rot="0.0 90.0 0.0" size="5 1 164" brush="MOD/brush/floor/floor_marble.vox" object="Marble_Black_Trim" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-7.9 0.4 7.4" rot="0.0 180.0 0.0" size="5 1 142" brush="MOD/brush/floor/floor_marble.vox" object="Marble_Black_Trim" offset="0.0 0.0 0.0"/>
+						<voxbox pos="-8.9 -0.0 -1.4" size="11 4 91" brush="MOD/assets/brush/floor/cement_light.vox" offset="310.0 -1.0 -65.0"/>
+					</compound>
+				</group>
+				<compound name="pillars" pos="-5.2 1.3 -7.8">
+					<voxbox pos="0.3 0.0 0.3" rot="0.0 180.0 0.0" size="7 3 7" brush="MOD/assets/brush/outerwall/cement_light.vox" offset="-0.99998 71.99998 -1.0"/>
+					<voxbox pos="0.2 -0.0 0.2" rot="0.0 180.0 0.0" size="5 66 5" brush="MOD/assets/brush/outerwall/cement_light.vox" offset="0.0 71.99998 0.0"/>
+					<voxbox pos="0.3 6.1 0.3" rot="0.0 180.0 0.0" size="7 3 7" brush="MOD/assets/brush/outerwall/cement_light.vox" offset="-0.99998 71.99998 -1.0"/>
+				</compound>
+				<compound name="pillars" pos="-34.7 1.3 -7.8">
+					<voxbox pos="0.20001 -0.0 0.2" rot="0.0 180.0 0.0" size="5 65 5" brush="MOD/assets/brush/outerwall/cement_light.vox" offset="0.0 71.99998 0.0"/>
+					<voxbox pos="0.3 0.0 0.3" rot="0.0 180.0 0.0" size="7 3 7" brush="MOD/assets/brush/outerwall/cement_light.vox" offset="-0.99998 71.99998 -1.0"/>
+					<voxbox pos="0.3 6.1 0.3" rot="0.0 180.0 0.0" size="7 3 7" brush="MOD/assets/brush/outerwall/cement_light.vox" offset="-0.99998 71.99998 -1.0"/>
+				</compound>
+				<group name="light" pos="-4.7 -1.1 0.4" rot="0.0 90.0 0.0">
+					<instance pos="-2.7 5.7 -9.3" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/light/fluorescentlight_large.xml"/>
+					<rope pos="-2.75 6.1 -6.45" rot="0.0 -90.0 0.0" strength="-.1">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="0.0 1.8 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="-2.75 6.1 -12.25" rot="0.0 -90.0 0.0" strength="-.1">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="0.0 1.8 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="-0.05 0.4 4.75" rot="0.0 -90.0 0.0" strength="-.1">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="0.0 1.8 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<instance pos="-0.0 0.0 7.7" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/light/fluorescentlight_large.xml"/>
+					<rope pos="-0.05 0.4 10.55" rot="0.0 -90.0 0.0" strength="-.1">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="0.0 1.8 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="4.35 0.3 -12.95" rot="0.0 -90.0 0.0" strength="-.1">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="0.0 1.8 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<instance pos="4.4 -0.1 -15.80001" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/light/fluorescentlight_large.xml"/>
+					<rope pos="4.35 0.3 -18.75" rot="0.0 -90.0 0.0" strength="-.1">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="0.0 1.8 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<group name="bar" pos="-5.2 2.3 -2.4">
+						<group name="big couch" pos="-0.1 0.1 -5.2">
+							<compound pos="-1.2 0.0 3.3">
+								<vox pos="-0.1 0.0 -1.8" rot="0.0 270.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="couch"/>
+								<vox pos="-0.1 0.0 -0.8" rot="0.0 270.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="couch"/>
+								<vox pos="-0.1 0.0 0.2" rot="0.0 270.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="couch"/>
+								<vox pos="-0.1 0.0 1.5" rot="0.0 270.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="couch_end_l"/>
+							</compound>
+							<compound pos="0.0 0.0 -0.1">
+								<vox pos="-1.3 0.0 -0.5" rot="0.0 270.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="couch_corner_inner"/>
+								<vox pos="-0.3 0.0 -0.5" rot="0.0 360.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="couch"/>
+								<vox pos="1.0 0.0 -0.5" rot="0.0 0.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="couch_end_l"/>
+								<vox pos="1.0 0.0 0.5" rot="0.0 -180.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="couch_end_r"/>
+								<vox pos="-0.3 0.0 0.5" rot="0.0 180.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="couch"/>
+								<vox pos="-1.3 0.0 0.5" rot="0.0 -180.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="couch_corner_inner"/>
+							</compound>
+							<compound pos="-1.2 0.0 -3.4">
+								<vox pos="-0.1 0.0 -1.49999" rot="0.0 -90.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="couch_end_r"/>
+								<vox pos="-0.1 0.0 -0.2" rot="0.0 270.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="couch"/>
+								<vox pos="-0.1 0.0 0.8" rot="0.0 270.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="couch"/>
+								<vox pos="-0.1 0.0 1.8" rot="0.0 270.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="couch"/>
+							</compound>
+						</group>
+						<vox pos="0.9 0.1 -1.8" rot="0.0 270.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="coffeetable"/>
+						<vox pos="0.9 0.1 -8.6" rot="0.0 270.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="coffeetable"/>
+						<group name="bar" pos="5.5 0.1 -3.1">
+							<voxbox pos="0.9 0.0 4.6" rot="0.0 90.0 0.0" size="64 11 7" brush="BUILT-IN/vox/furniture/other/bar_set.vox" object="barcounter" offset="20.99999 0.0 0.0"/>
+							<vox pos="1.3 1.9 0.1" rot="0.0 270.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="shelf_25"/>
+							<vox pos="1.3 1.9 3.1" rot="0.0 270.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="shelf_15"/>
+							<vox pos="-0.7 0.0 -0.3" rot="0.0 270.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="bar"/>
+							<vox pos="-1.5 0.0 -3.5" rot="0.0 270.0 0.0" prop="true" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="barstool"/>
+							<vox pos="-1.5 0.0 -1.9" rot="0.0 270.0 0.0" prop="true" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="barstool"/>
+							<vox pos="-1.5 0.0 -0.3" rot="0.0 270.0 0.0" prop="true" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="barstool"/>
+							<vox pos="-1.5 0.0 1.2" rot="0.0 270.0 0.0" prop="true" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="barstool"/>
+							<vox pos="-1.5 0.0 2.6" rot="0.0 270.0 0.0" prop="true" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="barstool"/>
+							<vox pos="-0.8 1.4 -1.9" rot="0.0 -90.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="bottle_1"/>
+							<vox pos="-0.8 1.4 -1.4" rot="0.0 -90.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="bottle_2"/>
+							<vox pos="-0.8 1.4 -0.9" rot="0.0 -90.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="bottle_3"/>
+							<vox pos="-0.8 1.4 -0.4" rot="0.0 -90.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="bottle_4"/>
+							<vox pos="1.3 1.1 1.9" rot="0.0 90.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="beer_tap"/>
+							<vox pos="-0.9 1.4 0.7" rot="0.0 270.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="beer_3"/>
+							<vox pos="-0.9 1.4 0.4" rot="0.0 270.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="beer_2"/>
+							<vox pos="-0.9 1.4 0.1" rot="0.0 270.0 0.0" file="BUILT-IN/vox/furniture/other/bar_set.vox" object="beer_1"/>
+						</group>
+					</group>
+				</group>
+				<group name="patio furniture" pos="3.5 1.4 -0.5">
+					<vox pos="-3.37057 -0.0 -3.47583" rot="0.0 150.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="sofa_table"/>
+					<vox pos="-11.07057 0.0 -3.77583" rot="0.0 -180.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="sofa_table"/>
+					<vox pos="-15.57057 0.0 -3.77583" rot="0.0 -180.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="sofa_table"/>
+					<vox pos="-30.67057 0.0 -3.77583" rot="0.0 -180.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="sofa_table"/>
+					<vox pos="-34.37057 0.0 -3.77583" rot="0.0 -180.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="sofa_table"/>
+					<vox pos="-2.96795 0.6 -1.9732" rot="0.0 150.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="pillow_green"/>
+					<vox pos="-4.41699 0.6 -2.4634" rot="0.0 150.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="pillow_yellow"/>
+					<vox pos="-4.8 0.6 -2.8" rot="0.0 150.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="pillow_orange"/>
+					<vox pos="-4.02058 -0.0 -2.35" rot="0.0 150.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="sofa"/>
+					<vox pos="2.9 0.6 -3.2" rot="0.0 150.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="pillow_orange"/>
+					<vox pos="4.32943 0.0 -3.87583" rot="0.0 150.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="sofa_table"/>
+					<vox pos="5.38301 0.6 2.2366" rot="0.0 150.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="pillow_yellow"/>
+					<vox pos="3.67942 0.0 -2.75" rot="0.0 150.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="sofa"/>
+					<vox pos="3.33205 0.6 -2.8732" rot="0.0 150.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="pillow_green"/>
+					<vox pos="-4.4 0.6 2.1" rot="0.0 90.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="pillow_orange"/>
+					<vox pos="-3.1 -0.0 3.00001" rot="0.0 90.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="sofa_table"/>
+					<vox pos="-1.1 0.6 3.7" rot="0.0 90.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="pillow_yellow"/>
+					<vox pos="-4.4 -0.0 3.0" rot="0.0 90.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="sofa"/>
+					<vox pos="-1.2 0.0 2.8" rot="0.0 -90.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="sofa"/>
+					<vox pos="-1.1 0.6 3.1" rot="0.0 90.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="pillow_green"/>
+					<vox pos="5.4 0.6 2.8" rot="0.0 90.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="pillow_orange"/>
+					<vox pos="3.5 0.0 3.30001" rot="0.0 90.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="sofa_table"/>
+					<vox pos="2.1 0.6 2.9" rot="0.0 90.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="pillow_yellow"/>
+					<vox pos="2.2 0.0 3.3" rot="0.0 90.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="sofa"/>
+					<vox pos="5.3 0.0 3.1" rot="0.0 -90.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="sofa"/>
+					<vox pos="2.4 0.6 4.4" rot="0.0 90.0 0.0" prop="true" file="MOD/assets/vox/furniture/designer_furniture.vox" object="pillow_green"/>
+				</group>
+			</group>
+			<group name="props" pos="1.8 0.6 -15.4" rot="0.0 90.0 0.0">
+				<vox pos="-12.7 0.1 -9.9" texture="2 .5" prop="true" file="BUILT-IN/vox/prop/industrial/car_repair_set.vox" object="toolcart1_large"/>
+				<vox pos="-7.1 0.1 -9.9" texture="2 .5" prop="true" file="BUILT-IN/vox/prop/industrial/car_repair_set.vox" object="toolcart1_large"/>
+				<vox pos="-9.9 0.1 -9.9" texture="2 .5" file="BUILT-IN/vox/prop/industrial/car_repair_set.vox" object="bench2">
+					<vox pos="0.0 0.3 0.0" rot="0.0 0.0 0.0" file="BUILT-IN/vox/prop/industrial/car_repair_set.vox" object="bench2_props1"/>
+				</vox>
+				<vox pos="-9.9 1.2 -10.4" texture="2 .5" file="BUILT-IN/vox/prop/industrial/car_repair_set.vox" object="toolrack_1">
+					<vox pos="-0.0 0.2 0.2" rot="0.0 0.0 0.0" file="BUILT-IN/vox/prop/industrial/car_repair_set.vox" object="toolrack_1_tools1"/>
+				</vox>
+				<group name="sofa in corner" pos="-17.6 7.3 -9.3" rot="0.0 270.0 0.0">
+					<compound pos="2.7 0.0 4.2" rot="0.0 270.0 0.0" prop="true">
+						<vox pos="1.8 0.1 2.7" rot="0.0 90.0 0.0" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="couch_3_end_right"/>
+						<vox pos="-2.2 0.1 0.0" rot="0.0 90.0 0.0" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="couch_3_straight"/>
+						<vox pos="-3.6 0.1 0.0" rot="0.0 90.0 0.0" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="couch_3_straight"/>
+						<vox pos="-5.0 0.1 0.0" rot="0.0 90.0 0.0" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="couch_3_straight"/>
+						<vox pos="-0.8 0.1 0.0" rot="0.0 90.0 0.0" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="couch_3_straight"/>
+						<vox pos="-6.4 0.1 0.0" rot="0.0 90.0 0.0" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="couch_3_end_left"/>
+						<vox pos="1.8 0.1 1.3" rot="0.0 0.0 0.0" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="couch_3_straight"/>
+						<vox pos="1.8 0.1 0.1" rot="0.0 90.0 0.0" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="couch_3_corner"/>
+						<vox pos="0.6 0.1 0.0" rot="0.0 90.0 0.0" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="couch_3_straight"/>
+					</compound>
+					<compound pos="2.7 0.0 -19.2" rot="0.0 270.0 0.0" prop="true">
+						<vox pos="-2.2 0.1 0.0" rot="0.0 90.0 0.0" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="couch_3_straight"/>
+						<vox pos="-0.8 0.1 0.0" rot="0.0 90.0 0.0" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="couch_3_straight"/>
+						<vox pos="4.8 0.1 0.0" rot="0.0 180.0 0.0" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="couch_3_end_right"/>
+						<vox pos="-3.6 0.1 0.0" rot="0.0 90.0 0.0" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="couch_3_end_left"/>
+						<vox pos="0.6 0.1 0.0" rot="0.0 90.0 0.0" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="couch_3_straight"/>
+						<vox pos="2.0 0.1 0.0" rot="0.0 90.0 0.0" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="couch_3_straight"/>
+						<vox pos="3.4 0.1 0.0" rot="0.0 90.0 0.0" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="couch_3_straight"/>
+					</compound>
+				</group>
+				<group name="decorative tires" pos="-11.2 7.4 -6.2">
+					<vox pos="1.3 0.0 -0.1" rot="0.0 -90.0 0.0" prop="true" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="decorative-tire"/>
+					<vox pos="0.4 0.0 -0.1" rot="0.0 -90.0 0.0" prop="true" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="decorative-tire"/>
+					<vox pos="-0.5 0.0 -0.1" rot="0.0 -90.0 0.0" prop="true" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="decorative-tire"/>
+					<vox pos="-1.4 0.0 -0.1" rot="0.0 -90.0 0.0" prop="true" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="decorative-tire"/>
+					<vox pos="-0.95 0.8 0.0" rot="0.0 -90.0 0.0" prop="true" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="decorative-tire"/>
+					<vox pos="-0.05 0.8 0.0" rot="0.0 -90.0 0.0" prop="true" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="decorative-tire"/>
+					<vox pos="0.85 0.8 0.0" rot="0.0 -90.0 0.0" prop="true" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="decorative-tire"/>
+					<vox pos="0.4 1.6 0.0" rot="0.0 -90.0 0.0" prop="true" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="decorative-tire"/>
+					<vox pos="-0.5 1.6 0.0" rot="0.0 -90.0 0.0" prop="true" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="decorative-tire"/>
+					<vox pos="-0.05 2.4 0.0" rot="0.0 -90.0 0.0" prop="true" file="MOD/assets/vox/furniture/livingroom_modern_woo-styled.vox" object="decorative-tire"/>
+				</group>
+				<body name="woo sculpture" pos="2.6 7.3 0.4" rot="0.0 0.0 0.0" dynamic="true"/>
+			</group>
+			<compound name="back wall" pos="5.6 0.6 -14.7" rot="0.0 0.0 0.0">
+				<voxbox pos="-0.3 0.1 23.8" rot="0.0 360.0 0.0" size="7 6 2" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.0 0.0 3.0" color="0.68 0.66 0.64"/>
+				<voxbox pos="-0.5 0.1 24.0" rot="0.0 90.0 0.0" size="21 6 2" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.0 0.0 3.0" color="0.68 0.66 0.64"/>
+				<voxbox pos="0.2 0.1 23.8" rot="0.0 90.0 0.0" size="478 6 2" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.0 0.0 3.0" color="0.68 0.66 0.64"/>
+				<voxbox pos="-0.1 0.1 23.8" rot="0.0 90.0 0.0" size="21 127 3" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.0 0.0 .0" color="1 1 1"/>
+				<voxbox pos="0.1 0.1 21.70001" rot="0.0 90.0 0.0" size="267 6 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="-0.00005 0.0 2.0" color="1 1 1"/>
+				<voxbox pos="-0.1 0.1 -7.19999" rot="0.0 90.0 0.0" size="160 6 3" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="-0.00008 0.0 0.0" color="1 1 1"/>
+				<voxbox pos="-0.1 0.1 -5.0" rot="0.0 90.0 0.0" size="21 127 3" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.0 0.0 .0" color="1 1 1"/>
+				<voxbox pos="-0.1 0.1 10.0" rot="0.0 90.0 0.0" size="21 127 3" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.0 0.0 .0" color="1 1 1"/>
+				<voxbox pos="-0.1 0.1 -23.2" rot="0.0 90.0 0.0" size="6 68 3" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="15.0 0.0 0.0" color="1 1 1"/>
+				<voxbox pos="0.2 0.1 -23.8" rot="0.0 180.0 0.0" size="5 6 2" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.0 0.0 3.0" color="0.68 0.66 0.64"/>
+				<voxbox pos="-0.3 0.1 -24.0" rot="0.0 -90.0 0.0" size="7 6 2" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="-2.0 0.0 3.00002" color="0.68 0.66 0.64"/>
+				<voxagon pos="-0.3 2.9 3.0" rot="90.0 90.0 0.0" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0 0 1" axis="y" extrude="2">
+					<vertex pos="-20.8 -9.9"/>
+					<vertex pos="10.2 -9.9"/>
+					<vertex pos="10.2 -4.2"/>
+					<vertex pos="26.8 -4.2"/>
+					<vertex pos="26.8 -4.0"/>
+					<vertex pos="26.8 2.9"/>
+					<vertex pos="-20.8 2.8"/>
+				</voxagon>
+				<voxagon pos="-0.1 2.9 3.0" rot="90.0 90.0 0.0" brush="MOD/assets/brush/floor/hardwood_dark.vox" axis="z" extrude="2">
+					<vertex pos="-18.7 -9.9"/>
+					<vertex pos="8.0 -9.9"/>
+					<vertex pos="8.0 2.9"/>
+					<vertex pos="-18.7 2.9"/>
+					<voxbox pos="-4.9 0.5 -8.9" rot="0.0 90.0 -90.0" size="4 1 129" brush="MOD/assets/brush/floor/cement_light.vox" offset="-2.0 -0.0 11.0"/>
+					<voxbox pos="-4.9 0.5 -8.0" rot="0.0 90.0 -90.0" size="4 1 129" brush="MOD/assets/brush/floor/cement_light.vox" offset="-1.99998 -0.0 11.00002"/>
+					<voxbox pos="-4.9 0.5 -7.1" rot="0.0 90.0 -90.0" size="4 1 129" brush="MOD/assets/brush/floor/cement_light.vox" offset="-1.99996 -0.0 10.99998"/>
+					<voxbox pos="-4.9 0.5 -6.2" rot="0.0 90.0 -90.0" size="4 1 129" brush="MOD/assets/brush/floor/cement_light.vox" offset="-1.99996 -0.0 11.00002"/>
+					<voxbox pos="-4.9 0.5 -5.3" rot="0.0 90.0 -90.0" size="4 1 129" brush="MOD/assets/brush/floor/cement_light.vox" offset="-1.99996 -0.0 11.00002"/>
+					<voxbox pos="-4.9 0.5 -9.7" rot="0.0 90.0 -90.0" size="4 1 129" brush="MOD/assets/brush/floor/cement_light.vox" offset="-1.99996 -0.0 11.00002"/>
+					<voxbox pos="-4.9 0.5 -4.3" rot="0.0 90.0 -90.0" size="4 1 129" brush="MOD/assets/brush/floor/cement_light.vox" offset="-1.99996 -0.0 11.00002"/>
+					<voxbox pos="-4.9 0.5 -9.8" rot="0.0 0.0 -90.0" size="4 1 54" brush="MOD/assets/brush/floor/cement_light.vox" offset="-1.99996 0.0 12.00002"/>
+					<voxbox pos="7.9 0.5 -9.8" rot="0.0 0.0 -90.0" size="4 1 54" brush="MOD/assets/brush/floor/cement_light.vox" offset="-1.99996 0.0 12.00002"/>
+					<voxbox pos="-4.9 0.3 -4.0" rot="0.0 90.0 -90.0" size="2 4 129" brush="MOD/assets/brush/floor/cement_light.vox" offset="0.00004 -2.0 11.0"/>
+				</voxagon>
+				<voxbox name="trim" pos="-0.4 0.1 21.3" rot="0.0 90.0 0.0" size="441 3 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="0.99999 0.0 3.99999" color="0.68 0.66 0.64"/>
+				<voxbox name="trim" pos="-0.4 7.3 21.4" rot="0.0 90.0 0.0" size="275 3 1" brush="MOD/assets/brush/outerwall/cement_white.vox" offset="-0.00002 0.0 3.99998" color="0.68 0.66 0.64"/>
+			</compound>
+			<group name="windows" pos="-1.8 1.6 -17.0">
+				<voxscript pos="-7.5 1.2 3.9" rot="0.0 90.0 0.0" file="MOD/assets/voxscript/window.lua">
+					<parameters size="60 15 7" verticalDividers="2" frameThickness="1"/>
+				</voxscript>
+				<voxscript pos="-7.5 4.6 -5.1" rot="0.0 90.0 0.0" file="MOD/assets/voxscript/window.lua">
+					<parameters size="149 7 7" verticalDividers="8" frameThickness="1"/>
+				</voxscript>
+				<voxscript pos="-2.5 8.9 0.0" rot="0.0 90.0 0.0" file="MOD/assets/voxscript/window.lua">
+					<parameters size="30 15 7" verticalDividers="1" frameThickness="1" dividerThickness="ssssssssssssssssss"/>
+				</voxscript>
+				<voxscript pos="-2.5 8.9 3.5" rot="0.0 90.0 0.0" file="MOD/assets/voxscript/window.lua">
+					<parameters size="30 15 7" verticalDividers="1" frameThickness="1" dividerThickness="ssssssssssssssssss"/>
+				</voxscript>
+				<voxscript pos="-7.5 1.2 19.9" rot="0.0 90.0 0.0" file="MOD/assets/voxscript/window.lua">
+					<parameters size="60 15 7" verticalDividers="2" frameThickness="1"/>
+				</voxscript>
+				<voxscript pos="-2.5 8.9 19.9" rot="0.0 90.0 0.0" file="MOD/assets/voxscript/window.lua">
+					<parameters size="60 15 7" verticalDividers="2" frameThickness="1"/>
+				</voxscript>
+				<voxscript pos="7.0 0.0 -18.20001" rot="0.0 90.0 0.0" file="MOD/assets/voxscript/window.lua">
+					<parameters size="11 44 5" verticalDividers="1" frameThickness="1" dividerThickness="ssssssssssssssssss"/>
+				</voxscript>
+				<voxscript pos="7.0 0.0 -16.0" rot="0.0 90.0 0.0" file="MOD/assets/voxscript/window.lua">
+					<parameters size="11 44 5" verticalDividers="1" frameThickness="1" dividerThickness="ssssssssssssssssss"/>
+				</voxscript>
+				<voxscript pos="7.0 0.0 -13.8" rot="0.0 90.0 0.0" file="MOD/assets/voxscript/window.lua">
+					<parameters size="11 44 5" verticalDividers="1" frameThickness="1" dividerThickness="ssssssssssssssssss"/>
+				</voxscript>
+				<voxscript pos="7.0 0.0 -11.6" rot="0.0 90.0 0.0" file="MOD/assets/voxscript/window.lua">
+					<parameters size="11 44 5" verticalDividers="1" frameThickness="1" dividerThickness="ssssssssssssssssss"/>
+				</voxscript>
+				<voxscript pos="7.0 0.0 -9.4" rot="0.0 90.0 0.0" file="MOD/assets/voxscript/window.lua">
+					<parameters size="11 44 5" verticalDividers="1" frameThickness="1" dividerThickness="ssssssssssssssssss"/>
+				</voxscript>
+				<voxscript pos="7.0 0.0 -7.2" rot="0.0 90.0 0.0" file="MOD/assets/voxscript/window.lua">
+					<parameters size="11 44 5" verticalDividers="1" frameThickness="1" dividerThickness="ssssssssssssssssss"/>
+				</voxscript>
+				<voxscript pos="7.0 8.2 10.1" rot="0.0 90.0 0.0" file="MOD/assets/voxscript/window.lua">
+					<parameters size="127 8 6" verticalDividers="8" frameThickness="1"/>
+				</voxscript>
+				<voxscript pos="-5.4 -0.2 -21.1" rot="0.0 0.0 0.0" file="MOD/assets/voxscript/window.lua">
+					<parameters size="110 52 7" verticalDividers="3" frameThickness="1"/>
+				</voxscript>
+				<voxscript pos="-0.4 7.0 -4.4" rot="0.0 0.0 0.0" file="MOD/assets/voxscript/window.lua">
+					<parameters size="60 42 7" verticalDividers="1" frameThickness="1"/>
+				</voxscript>
+			</group>
+		</group>
+		<group name="exterior light" pos="-3.9 0.7 -10.3" rot="0.0 0.0 0.0">
+			<instance pos="3.5 0.0 -33.2" rot="0.0 180.0 0.0" file="MOD/prefab/can_party_light.xml"/>
+			<instance pos="3.4 0.0 26.0" rot="0.0 0.0 0.0" file="MOD/prefab/can_party_light.xml"/>
+			<instance pos="-8.9 0.0 -6.1" rot="0.0 -90.0 0.0" file="MOD/prefab/moving_head_party_light_wall.xml"/>
+			<instance pos="-8.9 0.0 -1.90001" rot="0.0 -90.0 0.0" file="MOD/prefab/moving_head_party_light_wall.xml"/>
+			<instance pos="-8.9 0.0 2.29998" rot="0.0 -90.0 0.0" file="MOD/prefab/moving_head_party_light_wall.xml"/>
+			<instance pos="-8.9 0.0 6.49998" rot="0.0 -90.0 0.0" file="MOD/prefab/moving_head_party_light_wall.xml"/>
+			<instance pos="-8.9 0.0 10.69998" rot="0.0 -90.0 0.0" file="MOD/prefab/moving_head_party_light_wall.xml"/>
+		</group>
+		<instance pos="-3.9 0.7 -35.2" rot="0.0 90.0 0.0" file="MOD/prefab/pink_sportscar_spawner.xml"/>
+		<instance pos="-3.3 0.7 -27.8" rot="0.0 90.0 0.0" file="MOD/prefab/yellow_racecar_spawner.xml"/>
+		<instance pos="-3.3 0.7 -24.3" rot="0.0 90.0 0.0" file="MOD/prefab/red_racecar_spawner.xml"/>
+		<instance pos="-3.9 0.7 -31.5" rot="0.0 90.0 0.0" file="MOD/prefab/green_sportscar_spawner.xml"/>
+	</group>
+</prefab>
+

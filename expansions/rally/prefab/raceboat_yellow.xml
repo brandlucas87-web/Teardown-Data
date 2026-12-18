@@ -1,0 +1,24 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/raceboat_yellow.xml" pos="-16.0 1.1 33.1" rot="0.0 0.0 0.0">
+		<vehicle tags="boat" pos="0.05 0.65 0.2" sound="speedboat .8" topspeed="110" acceleration="3.5" strength="3.1" steerassist=".4">
+			<body pos="0.0 -0.2 -0.1" dynamic="true">
+				<vox pos="-0.05 -1.2 0.1" rot="0.0 0.0 0.0" strength="4" file="MOD/vox/vehicle/sea/raceboat_yellow.vox">
+					<location name="player" tags="player" pos="0.05 2.65 1.2" rot="0.0 180.0 0.0"/>
+					<location tags="exit" pos="-0.4 2.2 3.0" rot="0.0 -180.0 0.0"/>
+					<location tags="vital" pos="-0.65 1.8 5.2" rot="0.0 -180.0 0.0"/>
+					<location tags="vital" pos="0.75 1.8 5.2" rot="0.0 -180.0 0.0"/>
+					<location tags="propeller" pos="0.05 0.15 5.4"/>
+					<location tags="exhaust" pos="-1.05 1.95 6.0"/>
+					<location tags="exhaust" pos="1.15 1.95 6.0"/>
+				</vox>
+			</body>
+			<rig name="driver" tags="driver sort=0" pos="0.05 -0.4 1.0">
+				<location name="ik_hand_r" tags="ik_hand_r" pos="0.2 0.7 -0.75" rot="0.0 90.0 0.0"/>
+				<location name="seat" tags="seat" pos="-0.05 0.5 -0.0" rot="0.0 0.0 0.0"/>
+				<location name="ik_hand_l" tags="ik_hand_l" pos="-0.3 0.7 -0.75" rot="0.0 90.0 0.0"/>
+				<location name="steeringwheel" tags="steeringwheel" pos="-0.05 0.7 -0.7" rot="0.0 -180.0 0.0"/>
+			</rig>
+		</vehicle>
+	</group>
+</prefab>
+

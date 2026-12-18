@@ -1,0 +1,13 @@
+<prefab version="2.1.1">
+	<group pos="-19.7 0.0 -10.8">
+		<group name="door" pos="0.0 0.1 -4.3" rot="0.0 0.0 0.0">
+			<vox pos="0.0 -0.1 4.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/building/door/outer_metal_glass_gray.vox" object="frame_front"/>
+			<vox pos="0.0 0.0 4.4" rot="0.0 0.0 0.0" file="MOD/assets/vox/building/door/outer_metal_glass_gray.vox" object="frame_back"/>
+			<vox pos="0.0 0.1 4.1" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/building/door/outer_metal_glass_gray.vox" object="blade">
+				<joint pos="-0.6 2.1 -0.1" rot="0.0 0.0 0.0" rotstrength="0.005" rotspring="0" sound="true"/>
+				<joint pos="-0.6 0.4 -0.1" rot="0.0 0.0 0.0" rotstrength="0.005" rotspring="0"/>
+			</vox>
+		</group>
+	</group>
+</prefab>
+

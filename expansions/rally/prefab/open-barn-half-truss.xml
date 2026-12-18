@@ -1,0 +1,58 @@
+<prefab version="2.0.4">
+	<group name="instance=MOD/prefab/open-barn-half-truss.xml" pos="0.0 0.0 0.0" rot="0.0 180.0 0.0">
+		<group name="truss" pos="5.5 5.8 0.0" prop0="color = 0.25 0.25 0.25" prop1="texture = 19" prop2="blendtexture = 3 0.2" prop3="material = metal">
+			<voxbox pos="-5.5 3.1 0.15" rot="-180.0 0.0 0.0" size="18 2 3" offset="0.0 0.0 0.0">
+				<voxbox pos="1.8 0.0 0.0" rot="0.0 0.0 4.0" size="10 2 3">
+					<voxbox pos="1.0 0.0 0.0" rot="0.0 0.0 4.0" size="10 2 3">
+						<voxbox pos="1.0 0.0 0.0" rot="0.0 0.0 5.0" size="10 2 3">
+							<voxbox pos="1.0 0.0 0.0" rot="0.0 0.0 2.0" size="10 2 3">
+								<voxbox pos="1.0 0.0 0.0" rot="0.0 0.0 3.0" size="10 2 3">
+									<voxbox pos="1.0 0.0 0.0" rot="0.0 0.0 2.0" size="10 2 3">
+										<voxbox pos="1.0 0.0 0.0" rot="0.0 0.0 4.0" size="10 2 3">
+											<voxbox pos="1.0 0.0 0.0" rot="0.0 0.0 2.0" size="10 2 3">
+												<voxbox pos="1.0 0.0 0.0" rot="0.0 0.0 3.0" size="10 2 3">
+													<voxbox pos="1.0 0.0 0.0" rot="0.0 0.0 4.0" size="4 2 3" offset="0.0 0.0 0.0"/>
+												</voxbox>
+											</voxbox>
+										</voxbox>
+									</voxbox>
+								</voxbox>
+							</voxbox>
+						</voxbox>
+					</voxbox>
+				</voxbox>
+			</voxbox>
+			<voxbox pos="-5.54841 4.53272 -0.15" rot="0.0 0.0 -15.0" size="110 2 3" offset="1.0 -0.0 0.0"/>
+			<voxbox pos="-5.6 4.6 -0.1" rot="0.0 0.0 -90.0" size="17 2 2" offset="-2.0 -0.0 0.0"/>
+			<voxbox pos="4.8 1.9 -0.1" rot="0.0 0.0 -90.0" size="16 2 2" offset="-2.0 0.0 0.0"/>
+			<voxbox pos="5.0 0.0 -0.2" rot="0.0 0.0 -90.0" size="1 4 4" offset="1.0 -2.0 -1.0"/>
+			<voxbox pos="5.0 0.5 -0.2" rot="0.0 0.0 -90.0" size="1 4 4" offset="1.0 -2.0 -1.0"/>
+			<voxbox pos="5.0 1.6 -0.2" rot="0.0 0.0 -90.0" size="1 4 4" offset="1.0 -2.0 -1.0"/>
+			<voxbox pos="-5.5 4.5 -0.05" rot="0.0 0.0 -43.0" size="22 1 1" offset="-2.0 0.0 0.0"/>
+			<voxbox pos="-3.8 4.05 -0.05" rot="0.0 0.0 -40.0" size="17 1 1" offset="-2.0 0.0 0.0"/>
+			<voxbox pos="-2.25 3.65 -0.05" rot="0.0 0.0 -41.0" size="15 1 1" offset="-2.0 0.0 0.0"/>
+			<voxbox pos="-0.9 3.25 -0.05" rot="0.0 0.0 -36.0" size="17 1 1" offset="-2.0 0.0 0.0"/>
+			<voxbox pos="0.75 2.85 -0.05" rot="0.0 0.0 -44.0" size="16 1 1" offset="-2.0 0.0 0.0"/>
+			<voxbox pos="2.2 2.45 -0.05" rot="0.0 0.0 -49.0" size="18 1 1" offset="-2.0 0.0 0.0"/>
+			<voxbox pos="3.85 2.0 -0.05" rot="0.0 0.0 -59.0" size="20 1 1" offset="-2.0 0.0 0.0"/>
+			<voxbox pos="-3.9 4.1 -0.1" rot="180.0 180.0 -87.0" size="11 2 2" offset="-2.0 0.0 0.0"/>
+			<voxbox pos="-2.4 3.7 -0.1" rot="-180.0 -180.0 -81.0" size="8 2 2" offset="-2.0 0.0 0.0"/>
+			<voxbox pos="-1.0 3.4 -0.1" rot="180.0 180.0 -77.0" size="7 2 2" offset="-2.0 0.0 0.0"/>
+			<voxbox pos="0.6 2.9 -0.1" rot="180.0 180.0 -75.0" size="6 2 2" offset="-2.0 0.0 0.0"/>
+			<voxbox pos="2.1 2.6 -0.1" rot="-180.0 -180.0 -73.0" size="8 2 2" offset="-2.0 0.0 0.0"/>
+			<voxbox pos="3.75 2.1 -0.1" rot="-180.0 -180.0 -69.0" size="11 2 2" offset="-2.0 0.0 0.0"/>
+		</group>
+		<group name="pillar" pos="10.8 0.0 0.0" rot="0.0 0.0 0.0">
+			<voxbox name="ground-support" pos="-0.35 0.0 -0.25" rot="0.0 0.0 0.0" texture="7" blendtexture="3 0.2" size="5 4 5" offset="-105.0 1.0 -299.0" material="masonry" color="0.66 0.6 0.57"/>
+			<voxbox name="ground-support" pos="-0.3 0.4 -0.2" rot="0.0 0.0 0.0" texture="7" blendtexture="3 0.2" size="4 2 4" offset="-105.0 1.0 -299.0" material="masonry" color="0.66 0.6 0.57"/>
+			<group name="metal-details" pos="-0.1 5.8 0.0" prop0="color = 0.25 0.25 0.25" prop1="texture = 19" prop2="blendtexture = 3 0.2" prop3="material=metal">
+				<voxbox pos="0.2 0.3 -0.1" rot="0.0 0.0 -90.0" size="2 2 2" offset="-2.0 2.0 0.0"/>
+				<voxbox pos="-0.3 0.4 -0.3" rot="0.0 0.0 -90.0" size="4 6 6" offset="-2.0 -3.0 -2.0"/>
+				<voxbox pos="-0.3 2.0 -0.3" rot="0.0 0.0 -90.0" size="4 6 6" offset="-2.0 -3.0 -2.0"/>
+				<voxbox pos="0.2 1.9 -0.1" rot="0.0 0.0 -90.0" size="2 2 2" offset="-2.0 2.0 -0.0"/>
+			</group>
+			<voxbox name="thick-wooden-support" pos="-0.3 0.6 -0.2" rot="0.0 0.0 0.0" texture="21" blendtexture="3 0.2" size="4 72 4" offset="-105.0 5.0 -299.0" material="wood" color="0.69 0.52 0.39"/>
+		</group>
+	</group>
+</prefab>
+

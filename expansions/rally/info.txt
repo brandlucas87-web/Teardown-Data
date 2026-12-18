@@ -1,0 +1,24 @@
+en_name = Rally
+ru_name = Ралли
+de_name = Rallye
+es_name = Rally
+it_name = Rally
+fr_name = Rallye
+jp_name = ラリー
+pl_name = Rajd
+sc_name = 拉力赛
+author = Tuxedo Labs
+en_description = Rally with some added chaos.
+ru_description = Ралли с изрядной долей хаоса.
+de_description = Eine Rallye mit zusätzlichem Chaos.
+es_description = Un rally con un poco más de caos.
+it_description = Rally con un pizzico di caos in più.
+fr_description = Un rallye avec une dose de chaos.
+jp_description = ちょっとしたドタバタを加えたラリー。
+pl_description = Wyścig z dodatkową dawką chaosu.
+sc_description = 增添混乱元素的拉力赛。
+
+preview = rally.png
+
+version = 2
+mod_manager = false

@@ -1,0 +1,14 @@
+<prefab version="2.0.4">
+	<group name="instance=MOD/prefab/moving_head_party_light.xml" pos="-6.6 1.5 0.0" rot="180.0 0.0 0.0">
+		<script pos="0.0 0.0 0.1" file="MOD/script/movingheads.lua">
+			<vox tags="nocull" pos="0.0 0.0 -0.1" prop="false" file="MOD/vox/moving_heads.vox" object="base"/>
+			<vox pos="0.0 0.3 -0.1" prop="true" file="MOD/vox/moving_heads.vox" object="body"/>
+			<vox tags="light" pos="0.0 0.8 -0.1" prop="true" file="MOD/vox/moving_heads.vox" object="head">
+				<light tags="light" pos="0.0 0.6 0.0" rot="270.0 0.0 0.0" type="cone" scale="30" angle="30" unshadowed="0.2" fogiter="4"/>
+			</vox>
+			<joint tags="body_joint" pos="0.0 0.3 -0.1" rot="270.0 0.0 0.0" type="hinge"/>
+			<joint tags="head_joint" pos="-0.3 1.1 -0.1" rot="0.0 90.0 90.0" type="hinge" limits="-30 30"/>
+		</script>
+	</group>
+</prefab>
+

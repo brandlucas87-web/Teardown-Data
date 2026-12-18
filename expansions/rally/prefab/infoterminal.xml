@@ -1,0 +1,15 @@
+<prefab version="2.0.4">
+	<group name="instance=MOD/prefab/infoterminal.xml" pos="35.3 0.5 -13.1" rot="0.0 -180.0 0.0">
+		<script pos="-0.05 0.0 0.1" file="MOD/script/infoterminal.lua">
+			<body tags="interact=loc@OPERATE unbreakable" pos="0.1 1.0 -0.5">
+				<vox tags="unbreakable" pos="-0.05 -1.0 0.3" rot="0.0 -180.0 0.0" texture="10 .5" file="MOD/vox/prop/info_terminal.vox" object="rally-terminal">
+					<screen tags="infoscreen" pos="0.05 1.5 0.0" rot="0.0 0.0 0.0" size="0.7 0.4" bulge="0.02" resolution="1920 1080" script="MOD/script/infoscreen.lua" enabled="true" interactive="true" fxraster="0" fxnoise="0" fxglitch="0.1"/>
+					<light pos="0.05 1.5 0.05" rot="0.0 0.0 0.0" type="area" color="0.71 1.0 1.0" scale=".5" angle="130" size=".7 .4"/>
+					<light pos="0.0 1.4384 0.21651" rot="50.0 0.0 0.0" color="0.71 1.0 1.0" scale="0.02" size="0.05"/>
+				</vox>
+				<vox tags="unbreakable" pos="0.15 0.1 -0.1" rot="70.0 -180.0 0.0" texture="10 .5" file="MOD/vox/prop/info_terminal.vox" object="wheel"/>
+			</body>
+		</script>
+	</group>
+</prefab>
+

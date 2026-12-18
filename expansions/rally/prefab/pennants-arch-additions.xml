@@ -1,0 +1,44 @@
+<prefab version="2.1.1">
+	<group name="instance=MOD/prefab/pennants-arch-additions.xml" pos="-8.5 6.6 6.8" rot="0.0 180.0 -30.0">
+		<group name="properties" prop0="tags=nocull">
+			<voxbox name="spurr" pos="0.03394 -0.21536 -0.04967" rot="-0.7 3.2 33.0" size="2 3 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="metal_handle"/>
+			<group name="ropes" pos="11.0 -0.15 0.0" rot="0.0 0.0 0.0" prop0="slack=-2">
+				<rope pos="-10.9 0.2 0.0" rot="0.0 0.0 0.0" color="0.26 0.18 0.12">
+					<location pos="-0.05 -0.05 0.0" rot="0.0 0.0 0.0"/>
+					<location pos="1.2 -0.05 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope pos="-9.1 0.15 0.0" rot="0.0 0.0 0.0" color="0.26 0.18 0.12">
+					<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location pos="1.2 0.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope pos="-7.3 0.15 0.0" rot="0.0 0.0 0.0" color="0.26 0.18 0.12">
+					<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location pos="1.2 0.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope pos="-5.5 0.15 0.0" rot="0.0 0.0 0.0" color="0.26 0.18 0.12">
+					<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location pos="1.2 0.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope pos="-3.7 0.15 0.0" rot="0.0 0.0 0.0" color="0.26 0.18 0.12">
+					<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location pos="1.05 0.0 -0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+			</group>
+			<body tags="awake" pos="0.8 -0.75 -0.0" rot="0.0 0.0 0.0" dynamic="true">
+				<voxbox name="pennats" pos="0.5 0.0 -0.05" rot="0.0 0.0 0.0" texture="27 0.5" density="5" size="6 8 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="pennant" color="0.28 0.59 0.69"/>
+			</body>
+			<body tags="awake" pos="3.0 -0.75 -0.0" rot="0.0 0.0 0.0" dynamic="true">
+				<voxbox name="pennats" pos="0.1 0.0 -0.05" rot="0.0 0.0 0.0" texture="27 0.5" size="6 8 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="pennant" color="0.68 0.26 0.18"/>
+			</body>
+			<body tags="awake" pos="4.6 -0.75 0.0" rot="0.0 0.0 0.0" dynamic="true">
+				<voxbox name="pennats" pos="0.3 0.0 -0.05" rot="0.0 0.0 0.0" texture="27 0.5" size="6 8 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="pennant" color="0.78 0.65 0.34"/>
+			</body>
+			<body tags="awake" pos="6.2 -0.75 0.0" rot="0.0 0.0 0.0" dynamic="true">
+				<voxbox name="pennats" pos="0.5 0.0 -0.05" rot="0.0 0.0 0.0" texture="27 0.5" size="6 8 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="pennant" color="0.38 0.56 0.47"/>
+			</body>
+			<voxbox name="support" pos="9.714 -1.9205 0.0453" rot="-33.0 92.0 0.0" blendtexture="4 0.7" size="2 29 2" brush="MOD/figureeigth/vox/pennants-poles.vox" object="wood_2" offset="0.0 0.0 0.0"/>
+			<voxbox name="spurr" pos="8.56332 -0.04415 0.0493" rot="0.0 -178.0 -33.0" size="2 3 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="metal_handle"/>
+		</group>
+	</group>
+</prefab>
+

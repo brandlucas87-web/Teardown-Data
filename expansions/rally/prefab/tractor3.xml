@@ -1,0 +1,46 @@
+<prefab version="1.5.2">
+	<group pos="8.5 0.0 1.9" rot="0.0 55.0 0.0">
+		<vehicle pos="0.0 0.6 2.45" rot="0.0 0.0 0.0" driven="false" sound="semitruck 2" spring="0.5" damping="0.5" topspeed="50" acceleration="3" strength="15" antispin="1" antiroll="0.6" difflock="0.5" steerassist="0.2">
+			<body pos="0.0 0.2 -0.4" rot="0.0 0.0 0.0" dynamic="true">
+				<vox pos="0.05 -0.5 -2.15" rot="180.0 0.0 180.0" texture="1" density="10" strength="3" file="MOD/vox/tractor_pulling_black.vox" object="body">
+					<location tags="player" pos="0.05 1.45 -2.0" rot="0.0 0.0 0.0"/>
+				</vox>
+				<vox pos="0.75 -0.3 -2.45" rot="180.0 0.0 180.0" density="1" strength="3" file="MOD/vox/tractor_pulling_black.vox" object="engine1"/>
+				<vox pos="-0.65 -0.3 -2.45" rot="180.0 0.0 180.0" density="1" strength="3" file="MOD/vox/tractor_pulling_black.vox" object="engine1"/>
+				<group pos="0.15 0.2 -2.45">
+					<wheel name="br2" pos="0.6 -0.15 2.75" drive="1" travel="-0.1 0.1">
+						<vox pos="0.4 -0.85 -0.05" rot="0.0 180.0 0.0" file="MOD/vox/tractor_pulling_black.vox" object="wheel_br1"/>
+					</wheel>
+					<wheel name="br2" pos="1.4 -0.15 2.75" drive="1" travel="-0.1 0.1">
+						<vox pos="0.4 -0.85 -0.05" rot="0.0 180.0 0.0" file="MOD/vox/tractor_pulling_black.vox" object="wheel_br1"/>
+					</wheel>
+					<wheel name="bl1" pos="-0.9 -0.15 2.75" drive="1" travel="-0.1 0.1">
+						<vox pos="-0.4 -0.85 -0.05" rot="0.0 180.0 0.0" file="MOD/vox/tractor_pulling_black.vox" object="wheel_bl1"/>
+					</wheel>
+					<wheel name="bl1" pos="-1.7 -0.15 2.75" drive="1" travel="-0.1 0.1">
+						<vox pos="-0.4 -0.85 -0.05" rot="0.0 180.0 0.0" file="MOD/vox/tractor_pulling_black.vox" object="wheel_bl1"/>
+					</wheel>
+					<wheel name="fl" pos="-0.9 -0.65 -2.05" steer=".6" travel="-0.1 0.1">
+						<vox pos="-0.2 -0.35 -0.05" rot="0.0 180.0 0.0" file="MOD/vox/tractor_pulling_black.vox" object="wheel_fl"/>
+					</wheel>
+					<wheel name="fr" pos="0.6 -0.65 -2.05" steer=".6" travel="-0.1 0.1">
+						<vox pos="0.3 -0.35 -0.05" rot="0 180 0" file="MOD/vox/tractor_pulling_black.vox" object="wheel_fr"/>
+					</wheel>
+				</group>
+				<vox pos="-0.65 -0.3 -3.85" rot="180.0 0.0 180.0" density="1" strength="3" file="MOD/vox/tractor_pulling_black.vox" object="engine1"/>
+				<vox pos="0.75 -0.3 -3.85" rot="180.0 0.0 180.0" density="1" strength="3" file="MOD/vox/tractor_pulling_black.vox" object="engine1"/>
+			</body>
+			<location tags="exhaust=5" pos="1.2 0.9 -4.3" rot="-90.0 0.0 0.0"/>
+			<location tags="vital" pos="0.0 0.5 -4.45" rot="-90.0 0.0 0.0"/>
+			<location tags="camera" pos="0.05 1.4 -3.45" rot="-90.0 0.0 0.0"/>
+			<location tags="exhaust=5" pos="-1.2 0.9 -4.3" rot="-90.0 0.0 0.0"/>
+			<location tags="exhaust=5" pos="1.2 0.9 -3.9" rot="-90.0 0.0 0.0"/>
+			<location tags="exhaust=5" pos="-1.2 0.9 -3.9" rot="-90.0 0.0 0.0"/>
+			<location tags="exhaust=5" pos="1.2 0.9 -2.9" rot="-90.0 0.0 0.0"/>
+			<location tags="exhaust=5" pos="-1.2 0.9 -2.9" rot="-90.0 0.0 0.0"/>
+			<location tags="exhaust=5" pos="1.2 0.9 -2.5" rot="-90.0 0.0 0.0"/>
+			<location tags="exhaust=5" pos="-1.2 0.9 -2.5" rot="-90.0 0.0 0.0"/>
+		</vehicle>
+	</group>
+</prefab>
+

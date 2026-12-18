@@ -1,0 +1,10 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/raceboat_tealspawner.xml" pos="5.75 2.1 -23.95" rot="0.0 -60.0 0.0">
+		<script file="MOD/script/vehiclerespawn.lua" param0="prefab=MOD/prefab/raceboat_teal.xml">
+			<trigger pos="0.0 0.3 0.0" type="box" size="4 1.8 12"/>
+			<location tags="loc"/>
+			<instance file="MOD/prefab/raceboat_teal.xml"/>
+		</script>
+	</group>
+</prefab>
+

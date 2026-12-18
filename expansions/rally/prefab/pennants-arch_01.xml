@@ -1,0 +1,116 @@
+<prefab version="2.1.1">
+	<group name="instance=MOD/prefab/pennants-arch_01.xml" pos="-8.2 -0.8 6.7" rot="0.0 0.0 0.0">
+		<group name="properties" prop0="tags=nocull">
+			<group name="pennants" pos="11.25 6.6 0.05" rot="0.0 0.0 0.0" prop0="texture=27 0.5">
+				<group name="ropes" pos="0.0 0.6 0.0" prop0="slack=-2">
+					<rope pos="-10.9 0.2 0.0" rot="0.0 0.0 0.0" color="0.26 0.18 0.12">
+						<location pos="-0.05 -0.05 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="1.2 -0.05 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="-9.1 0.15 0.0" rot="0.0 0.0 0.0" color="0.26 0.18 0.12">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="1.2 0.0 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="-7.3 0.15 0.0" rot="0.0 0.0 0.0" color="0.26 0.18 0.12">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="1.2 0.0 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="-5.5 0.15 0.0" rot="0.0 0.0 0.0" color="0.26 0.18 0.12">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="1.2 0.0 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="-3.7 0.15 0.0" rot="0.0 0.0 0.0" color="0.26 0.18 0.12">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="1.2 0.0 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="-1.9 0.15 0.0" rot="0.0 0.0 0.0" color="0.26 0.18 0.12">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="1.2 0.0 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="-0.1 0.15 0.0" rot="0.0 0.0 0.0" color="0.26 0.18 0.12">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="1.2 0.0 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="1.7 0.15 0.0" rot="0.0 0.0 0.0" color="0.26 0.18 0.12">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="1.2 0.0 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="3.5 0.15 0.0" rot="0.0 0.0 0.0" color="0.26 0.18 0.12">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="1.2 0.0 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="5.3 0.15 0.0" rot="0.0 0.0 0.0" color="0.26 0.18 0.12">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="1.2 0.0 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="7.1 0.15 0.0" rot="0.0 0.0 0.0" color="0.26 0.18 0.12">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="1.2 0.0 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="8.9 0.15 0.0" rot="0.0 0.0 0.0" color="0.26 0.18 0.12">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="1.2 0.0 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+				</group>
+				<body tags="awake" pos="-10.2 0.0 0.0" dynamic="true">
+					<voxbox name="pennats" pos="0.5 0.0 -0.05" rot="0.0 0.0 0.0" density="5" size="6 8 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="pennant" color="0.38 0.56 0.47"/>
+				</body>
+				<body tags="awake" pos="-8.0 0.0 0.0" dynamic="true">
+					<voxbox name="pennats" pos="0.1 0.0 -0.05" rot="0.0 0.0 0.0" size="6 8 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="pennant" color="0.78 0.65 0.34"/>
+				</body>
+				<body tags="awake" pos="-6.4 0.0 0.0" dynamic="true">
+					<voxbox name="pennats" pos="0.3 0.0 -0.05" rot="0.0 0.0 0.0" size="6 8 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="pennant" color="0.68 0.26 0.18"/>
+				</body>
+				<body tags="awake" pos="-4.8 0.0 0.0" dynamic="true">
+					<voxbox name="pennats" pos="0.5 0.0 -0.05" rot="0.0 0.0 0.0" size="6 8 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="pennant" color="0.28 0.59 0.69"/>
+				</body>
+				<body tags="awake" pos="-3.2 0.0 0.0" dynamic="true">
+					<voxbox name="pennats" pos="0.7 0.0 -0.05" rot="0.0 0.0 0.0" size="6 8 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="pennant" color="0.38 0.56 0.47"/>
+				</body>
+				<body tags="awake" pos="-1.6 0.0 0.0" dynamic="true">
+					<voxbox name="pennats" pos="0.9 0.0 -0.05" rot="0.0 0.0 0.0" size="6 8 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="pennant" color="0.78 0.65 0.34"/>
+				</body>
+				<body tags="awake" pos="0.0 0.0 0.0" dynamic="true">
+					<voxbox name="pennats" pos="1.1 0.0 -0.05" rot="0.0 0.0 0.0" size="6 8 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="pennant" color="0.68 0.26 0.18"/>
+				</body>
+				<body tags="awake" pos="1.6 0.0 0.0" dynamic="true">
+					<voxbox name="pennats" pos="1.3 0.0 -0.05" rot="0.0 0.0 0.0" size="6 8 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="pennant" color="0.28 0.59 0.69"/>
+				</body>
+				<body tags="awake" pos="3.2 0.0 0.0" dynamic="true">
+					<voxbox name="pennats" pos="1.5 0.0 -0.05" rot="0.0 0.0 0.0" size="6 8 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="pennant" color="0.38 0.56 0.47"/>
+				</body>
+				<body tags="awake" pos="4.8 0.0 0.0" dynamic="true">
+					<voxbox name="pennats" pos="1.7 0.0 -0.05" rot="0.0 0.0 0.0" size="6 8 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="pennant" color="0.78 0.65 0.34"/>
+				</body>
+				<body tags="awake" pos="6.4 0.0 0.0" dynamic="true">
+					<voxbox name="pennats" pos="1.9 0.0 -0.05" rot="0.0 0.0 0.0" size="6 8 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="pennant" color="0.68 0.26 0.18"/>
+				</body>
+			</group>
+			<compound name="pennants pole" pos="0.15 0.0 -0.1" rot="0.0 0.0 0.0">
+				<group pos="0.0 0.0 0.0">
+					<voxbox name="spurr" pos="0.0 7.2 0.1" size="2 3 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="metal_handle"/>
+					<voxbox name="pole" pos="-0.4 2.3 0.0" size="4 56 4" brush="MOD/figureeigth/vox/pennants-poles.vox" object="wood_1" offset="0.0 23.0 0.0"/>
+					<voxbox name="support" pos="-0.4 0.0 0.0" blendtexture="4 0.7" size="4 23 4" brush="MOD/figureeigth/vox/pennants-poles.vox" object="wood_1" offset="0.0 0.0 0.0"/>
+					<voxbox name="support" pos="-0.4 0.0 -0.4" blendtexture="4 0.7" size="4 19 4" brush="MOD/figureeigth/vox/pennants-poles.vox" object="wood_1" offset="0.0 0.0 0.0"/>
+					<voxbox name="support" pos="0.0 0.0 -0.1" blendtexture="4 0.7" size="4 13 4" brush="MOD/figureeigth/vox/pennants-poles.vox" object="wood_1" offset="0.0 11.0 0.0"/>
+					<voxbox name="Rope" pos="-0.2 0.7 -0.1" blendtexture="4 0.7" size="6 1 4" brush="MOD/figureeigth/vox/pennants-poles.vox" object="rope" offset="0.0 11.0 0.0"/>
+					<voxbox name="Rope" pos="-0.4 0.7 -0.4" blendtexture="4 0.7" size="4 1 5" brush="MOD/figureeigth/vox/pennants-poles.vox" object="rope" offset="1.0 11.0 1.0"/>
+					<voxbox name="Rope" pos="-0.4 0.7 -0.1" blendtexture="4 0.7" size="4 1 5" brush="MOD/figureeigth/vox/pennants-poles.vox" object="rope" offset="1.0 11.0 0.0"/>
+				</group>
+			</compound>
+			<compound name="pennants pole" pos="21.55 0.0 0.2" rot="0.0 180.0 0.0" collide="true">
+				<group pos="0.0 0.0 0.0">
+					<voxbox name="spurr" pos="0.0 7.2 0.1" size="2 3 1" brush="MOD/figureeigth/vox/pennants-poles.vox" object="metal_handle"/>
+					<voxbox name="pole" pos="-0.4 2.3 0.0" size="4 56 4" brush="MOD/figureeigth/vox/pennants-poles.vox" object="wood_1" offset="0.0 23.0 0.0"/>
+					<voxbox name="support" pos="-0.4 0.0 0.0" blendtexture="1 0.2" size="4 23 4" brush="MOD/figureeigth/vox/pennants-poles.vox" object="wood_1" offset="0.0 0.0 0.0"/>
+					<voxbox name="support" pos="-0.4 0.0 -0.4" blendtexture="1 0.2" size="4 19 4" brush="MOD/figureeigth/vox/pennants-poles.vox" object="wood_1" offset="0.0 0.0 0.0"/>
+					<voxbox name="support" pos="0.0 0.0 -0.1" blendtexture="1 0.2" size="4 13 4" brush="MOD/figureeigth/vox/pennants-poles.vox" object="wood_1" offset="0.0 11.0 0.0"/>
+					<voxbox name="Rope" pos="-0.2 0.7 -0.1" blendtexture="1 0.2" size="6 1 4" brush="MOD/figureeigth/vox/pennants-poles.vox" object="rope" offset="0.0 11.0 0.0"/>
+					<voxbox name="Rope" pos="-0.4 0.7 -0.4" blendtexture="1 0.2" size="4 1 5" brush="MOD/figureeigth/vox/pennants-poles.vox" object="rope" offset="1.0 11.0 1.0"/>
+					<voxbox name="Rope" pos="-0.4 0.7 -0.1" blendtexture="1 0.2" size="4 1 5" brush="MOD/figureeigth/vox/pennants-poles.vox" object="rope" offset="1.0 11.0 0.0"/>
+				</group>
+			</compound>
+		</group>
+	</group>
+</prefab>
+

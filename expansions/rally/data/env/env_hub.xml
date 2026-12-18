@@ -1,0 +1,8 @@
+<prefab version="2.1.1">
+	<group name="instance=MOD/data/env/env_hub.xml" pos="148.5 0.0 37.0" rot="0.0 0.0 0.0">
+		<environment name="env_hub" skybox="MOD/data/env/hdri/sunset_cedar_drama_land_1024_bch6.dds" skyboxbrightness="1.4" skyboxrot="320" ambient="2.5" fogColor="0.14 0.22 0.38" fogParams="0 200 0.2 15.0" sunBrightness="2" sunSpread="0.03" sunLength="48" sunFogScale="0.5" sunGlare="0.3" exposure="1.0 3.5">
+			<postprocessing name="pp" gamma="0.75" bloom=".8"/>
+		</environment>
+	</group>
+</prefab>
+

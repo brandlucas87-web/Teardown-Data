@@ -1,0 +1,7 @@
+<prefab version="2.1.1">
+	<group name="instance=MOD/prefab/rubble-north-small.xml" pos="-7.6 0.0 -56.6" rot="0.0 0.0 0.0">
+		<vox pos="-8.3 -0.1 -39.4" rot="0.0 0.0 0.0" texture="18 0.6" file="MOD/vox/rubble.vox" object="1"/>
+		<vox pos="15.39997 -0.1 -38.2" rot="0.0 0.0 0.0" texture="18 0.6" file="MOD/vox/rubble.vox" object="2"/>
+	</group>
+</prefab>
+
