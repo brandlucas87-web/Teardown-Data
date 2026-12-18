@@ -1,0 +1,8 @@
+<prefab version="3">
+	<group id_="1099040256" open_="true" name="instance=MOD/assets/prefab/painting/30x10_manonboat.xml" pos="7.9 2.3 -0.2" rot="0.0 -90.0 0.0">
+		<vox id_="1253583616" open_="true" pos="0.1 -1.0 0.0" rot="0.0 -90.0 0.0" prop="true" file="MOD/assets/vox/furniture/paintings_old.vox" object="30x10_manonboat">
+			<joint id_="499742496" pos="0.0 0.8 0.1" type="hinge" rotstrength="0.1" rotspring="0" collide="true" sound="true"/>
+		</vox>
+	</group>
+</prefab>
+

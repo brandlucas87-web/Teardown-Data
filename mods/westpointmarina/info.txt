@@ -1,0 +1,27 @@
+en_name = West Point Marina
+ru_name = Пристань Уэст-Пойнт
+de_name = Yachthafen West Point
+es_name = West Point Marina
+it_name = West Point Marina
+fr_name = Marina West Point
+jp_name = ウェストポイント・マリーナ
+pl_name = Przystań West Point
+sc_name = 西点码头
+
+author = Tuxedo Labs
+
+en_description = The oldest marina in Löckelle municipality. It features an industrial part and a separate section for leisure activities.
+ru_description = Старейшая пристань муниципалитета Лёкелле. Она разделена на две секции: промышленную и досуговую.
+de_description = Der älteste Yachthafen von Löckelle mit einem gewerblichen Teil und einem separaten Teil für Freizeitaktivitäten.
+es_description = El puerto más antiguo del municipio de Löckelle. Incorpora una sección industrial y otra aparte para actividades de ocio.
+it_description = Il porticciolo più antico del comune di Löckelle. È dotato di una parte industriale e una sezione per le imbarcazioni da diporto.
+fr_description = La plus vieille marina de la municipalité de Löckelle. Elle est divisée entre une partie industrielle et une zone de détente.
+jp_description = ルーケレー市最古のマリーナ。工業用のエリアと、レジャー用の区画が存在する。
+pl_description = Najstarsza przystań w gminie Löckelle. Obejmuje port przemysłowy i oddzielną część wypoczynkową.
+sc_description = 洛克勒市最老的码头。划分为工业区和单独的娱乐区。
+
+preview = preview.png
+
+tags = Map
+
+version = 2

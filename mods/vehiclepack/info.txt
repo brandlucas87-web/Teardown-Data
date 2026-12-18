@@ -1,0 +1,25 @@
+en_name = Vehicle Pack
+ru_name = Набор транспорта
+de_name = Fahrzeug-Paket
+es_name = Pack de vehículos
+it_name = Pacchetto veicoli
+fr_name = Pack de véhicules
+jp_name = 車両パック
+pl_name = Pakiet pojazdów
+sc_name = 载具包
+
+author = Tuxedo Labs
+
+en_description = Assortment of vehicles for spawning.
+ru_description = Набор доступного для создания транспорта.
+de_description = Diverse Fahrzeuge zum Spawnen.
+es_description = Una selección de vehículos que puedes hacer aparecer.
+it_description = Assortimento di veicoli da generare.
+fr_description = Assortiment de véhicules à faire apparaître.
+jp_description = スポーン用の車両の詰め合わせ。
+pl_description = Zestaw pojazdów do generowania.
+sc_description = 各种可生成载具。
+
+tags = Asset, Vehicle, Spawn, Map
+
+preview = preview.png

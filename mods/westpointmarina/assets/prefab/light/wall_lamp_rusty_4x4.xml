@@ -1,0 +1,6 @@
+<group id_="2020991488" open_="true" name="instance=MOD/assets/prefab/light/wall_lamp_rusty_4x4.xml" pos="53.4 3.6 13.1" rot="0.0 90.0 0.0">
+	<vox id_="1008332928" open_="true" pos="-0.0 0.1 0.2" file="MOD/assets/vox/lamp/wall_lamp_rusty.vox" object="4x4">
+		<light id_="1303000704" pos="0.0 0.1 0.0" rot="90.0 0.0 0.0" type="area" color="1.0 0.95 0.92" scale="2" angle="110" size=".2 .2" reach="9"/>
+	</vox>
+</group>
+

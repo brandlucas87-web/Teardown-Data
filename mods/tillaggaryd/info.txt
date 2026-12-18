@@ -1,0 +1,27 @@
+en_name = Tilläggaryd
+ru_name = Tilläggaryd
+de_name = Tilläggaryd
+es_name = Tilläggaryd
+it_name = Tilläggaryd
+fr_name = Tilläggaryd
+jp_name = Tilläggaryd
+pl_name = Tilläggaryd
+sc_name = Tilläggaryd
+
+author = Tuxedo Labs
+
+en_description = School's out for summer but no time to work on your tan when you play as Freya Woo helping your stepmum Enid in her rowdy plans.
+ru_description = Наступили летние каникулы, однако Фрее Ву некогда загорать, ей предстоит помочь своей мачехе Энид воплотить коварные планы в жизнь.
+de_description = Wir haben Sommerferien, doch du kannst nicht in Ruhe braun werden, wenn du als Freya Woo deiner Stiefmutter Enid bei ihren finsteren Plänen hilfst.
+es_description = En verano no hay clases, pero tampoco tiempo para broncearte mientras juegas con Freya Woo y ayudas a tu madrastra Enid con sus malvados planes.
+it_description = La scuola è chiusa per le vacanze estive, ma non c'è tempo per prendere il sole quando si gioca nei panni di Freya Woo, che aiuta la matrigna Enid nei suoi mirabolanti piani.
+fr_description = L'école est finie pour l'été mais pas le temps de bronzer quand tu incarnes Freya Woo, qui aide ta belle-mère Enid dans ses forfaits tapageurs.
+jp_description = 夏休みで学校はお休み。でも外で遊んで日焼けをする暇などありません。フレイア・ウーとしてプレイすると、義母エニドの物騒な計画を手伝うことになります。
+pl_description = Szkoła się skończyła, ale ty nie masz czasu na opalanie, bo jako Freya Woo pomagasz swojej macosze Enid w jej szalonych planach.
+sc_description = 扮演芙蕾雅·吴，帮助继母艾妮实施各种粗暴计划，就算学校放暑假你也没机会晒日光浴。
+
+tags = Map
+
+preview = preview.png
+
+version = 2

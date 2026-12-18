@@ -1,0 +1,28 @@
+<prefab version="0.5.1">
+	<group id_="1323580288" open_="true" name="instance=challenge/remote_explosive_blue.xml" pos="-0.07 1.2 25.81" rot="0.0 -90.0 0.0">
+		<script id_="1012789632" open_="true" pos="0.0 0.1 0.0" file="remotedetonator.lua">
+			<body id_="1369785984" open_="true" name="remote" tags="body unbreakable" pos="0.0 0.1 0.1" rot="0.0 90.0 0.0" dynamic="true" desc="loc@REMOTE_DESC">
+				<vox id_="1317812736" tags="remote" pos="0.0 0.0 0.05" file="MOD/vox/challenge/remote_explosive_box.vox" object="remote_blue"/>
+				<voxbox id_="692954432" name="button" tags="button" pos="0.1 0.1 -0.05" size="1 2 1" color="0.13 0.12 0.12"/>
+			</body>
+			<body id_="1301821056" open_="true" name="charge" tags="remote_explosive unbreakable" pos="-0.4 0.0 0.0" dynamic="true" desc="loc@CHARGE_DESC_2">
+				<script id_="1250306560" open_="true" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="blink.lua" param0="speed=1" param1="duration=0.5" param2="offset=0">
+					<vox id_="2003295616" open_="true" tags="remote_explosive blink" pos="0.0 0.1 0.1" rot="0.0 0.0 0.0" file="MOD/vox/challenge/remote_explosive_box.vox" object="explosive_blue">
+						<light id_="937418624" pos="-0.05 0.25 0.15" color="0 0 1" scale="0.75" size="0.05"/>
+					</vox>
+				</script>
+			</body>
+			<body id_="1379682560" open_="true" name="charge" tags="remote_explosive unbreakable" pos="0.4 0.0 0.0" dynamic="true" desc="loc@CHARGE_DESC_2">
+				<script id_="890491968" open_="true" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="blink.lua" param0="speed=1" param1="duration=0.5" param2="offset=0">
+					<vox id_="1524591488" open_="true" tags="remote_explosive blink" pos="0.1 0.1 0.1" rot="0.0 0.0 0.0" file="MOD/vox/challenge/remote_explosive_box.vox" object="explosive_blue">
+						<light id_="1096156544" pos="-0.05 0.25 0.15" color="0 0 1" scale="0.75" size="0.05"/>
+					</vox>
+				</script>
+			</body>
+		</script>
+		<vox id_="2106783360" pos="0.0 0.0 0.1" desc="loc@BOX_DESC_2" prop="true" file="MOD/vox/challenge/remote_explosive_box.vox" object="box_blue"/>
+		<vox id_="1962988544" pos="-0.0 0.6 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/challenge/remote_explosive_box.vox" object="lid_blue"/>
+		<vox id_="439838944" pos="-0.00001 0.5 0.1" rot="0.0 0.0 0.0" desc="loc@PACKSTUFF_DESC" prop="true" file="MOD/vox/challenge/remote_explosive_box.vox" object="packstuff"/>
+	</group>
+</prefab>
+

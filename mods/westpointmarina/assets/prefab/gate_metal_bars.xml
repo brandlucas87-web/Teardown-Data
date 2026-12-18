@@ -1,0 +1,10 @@
+<prefab version="3">
+	<group id_="914610688" open_="true" name="instance=MOD/assets/prefab/gate_metal_bars.xml" pos="-88.8 0.1 -101.6" rot="0.0 0.0 0.0">
+		<vox id_="748204672" pos="0.0 0.0 -0.1" file="MOD/assets/vox/building/door/gate_metal_bars.vox" object="frame"/>
+		<vox id_="2099246208" open_="true" pos="0.0 0.1 0.0" prop="true" file="MOD/assets/vox/building/door/gate_metal_bars.vox" object="door">
+			<joint id_="696952384" pos="2.9 0.5 0.0" rotstrength=".005" rotspring="0" collide="true" sound="true"/>
+			<joint id_="1245391104" pos="2.9 2.3 0.0" rotstrength=".005" rotspring="0" collide="true" sound="true"/>
+		</vox>
+	</group>
+</prefab>
+

@@ -1,0 +1,27 @@
+<prefab version="3">
+	<group id_="1528982656" open_="true" name="instance=MOD/assets/prefab/bridge.xml" pos="8.2 3.0 -16.7" rot="0.0 -135.0 0.0">
+		<script id_="1620673152" open_="true" pos="11.10158 0.4 -5.30331" file="MOD/assets/script/bridge_manual.lua" param0="timer=15" param1="speed=.1">
+			<vox id_="1248012672" pos="-6.7 -0.8 -0.8" rot="0.0 0.0 0.0" file="MOD/assets/vox/exterior/bridge.vox" object="sill"/>
+			<joint id_="1639220992" tags="motor" pos="-6.1 -0.3 -0.9" type="hinge" size=".2" collide="false" limits="0 70"/>
+			<vox id_="476344704" pos="0.2 -0.8 -0.8" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/exterior/bridge.vox" object="bridge"/>
+			<vox id_="530480768" open_="true" pos="-10.4 -0.4 4.8" rot="0.0 0.0 0.0" file="MOD/assets/vox/exterior/bridge.vox" object="controlpanel">
+				<vox id_="840353856" tags="up" pos="0.0 1.4 -0.4" rot="0.0 0.0 0.0" file="MOD/assets/vox/exterior/bridge.vox" object="button"/>
+				<vox id_="2117728512" tags="down" pos="0.0 1.1 -0.4" rot="0.0 0.0 0.0" file="MOD/assets/vox/exterior/bridge.vox" object="button"/>
+			</vox>
+			<vox id_="1651804672" pos="-10.4 -0.4 5.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/exterior/bridge.vox" object="controlpanel_back"/>
+			<vox id_="782285440" pos="-6.7 -3.4 5.7" rot="0.0 0.0 0.0" file="MOD/assets/vox/exterior/bridge.vox" object="base_side"/>
+			<vox id_="19465380" pos="-6.7 -3.4 -7.4" rot="0.0 0.0 0.0" file="MOD/assets/vox/exterior/bridge.vox" object="base_side"/>
+			<vox id_="653630400" pos="19.8 -0.8 -0.8" rot="0.0 -180.0 0.0" file="MOD/assets/vox/exterior/bridge.vox" object="sill"/>
+			<joint id_="1584495104" tags="motor2" pos="19.2 -0.3 -0.7" rot="0.0 180.0 0.0" type="hinge" size=".2" collide="false" limits="0 70"/>
+			<vox id_="1429230720" pos="12.9 -0.8 -0.8" rot="0.0 180.0 0.0" prop="true" file="MOD/assets/vox/exterior/bridge.vox" object="bridge"/>
+			<vox id_="1516923264" open_="true" pos="23.5 -0.4 -6.5" rot="0.0 -180.0 0.0" file="MOD/assets/vox/exterior/bridge.vox" object="controlpanel">
+				<vox id_="991620224" tags="down2" pos="-0.0 1.1 -0.4" rot="0.0 0.0 0.0" file="MOD/assets/vox/exterior/bridge.vox" object="button"/>
+				<vox id_="429287008" tags="up2" pos="-0.0 1.4 -0.4" rot="0.0 0.0 0.0" file="MOD/assets/vox/exterior/bridge.vox" object="button"/>
+				<vox id_="1435457024" pos="-0.0 0.0 0.3" rot="0.0 0.0 0.0" file="MOD/assets/vox/exterior/bridge.vox" object="controlpanel_back"/>
+			</vox>
+			<vox id_="1764729984" pos="19.8 -3.4 -7.4" rot="0.0 -180.0 0.0" file="MOD/assets/vox/exterior/bridge.vox" object="base_side"/>
+			<vox id_="1820963328" pos="19.8 -3.4 5.8" rot="0.0 -180.0 0.0" file="MOD/assets/vox/exterior/bridge.vox" object="base_side"/>
+		</script>
+	</group>
+</prefab>
+

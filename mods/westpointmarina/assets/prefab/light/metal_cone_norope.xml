@@ -1,0 +1,8 @@
+<prefab version="3">
+	<group id_="1419137664" open_="true" pos="5.6 3.1 -9.7" rot="0.0 0.0 0.0">
+		<vox id_="1548382464" open_="true" pos="-0.1 -0.0 -0.0" prop="true" file="BUILT-IN/vox/light/ceiling_metal_cone.vox" object="cone_lamp">
+			<light id_="1375291392" pos="0.05 0.0 -0.05" rot="90.0 0.0 0.0" type="area" color="1.0 0.9 0.8" scale="5" size=".3 .3"/>
+		</vox>
+	</group>
+</prefab>
+

@@ -1,0 +1,11 @@
+<prefab version="0.9.6">
+	<group id_="1366050176" open_="true" name="instance=MOD/prefab/door/inner_glass_regular.xml" pos="17.5 0.1 0.1" rot="0.0 0.0 0.0">
+		<vox id_="174795184" pos="0.0 0.1 0.0" file="MOD/vox/building/door/inner_glass_regular.vox" object="hole"/>
+		<vox id_="213463776" pos="0.0 0.0 0.0" file="MOD/vox/building/door/inner_glass_regular.vox" object="frame"/>
+		<vox id_="1288844160" open_="true" pos="0.0 0.1 0.0" prop="true" file="MOD/vox/building/door/inner_glass_regular.vox" object="door">
+			<joint id_="1110444160" pos="-0.6 0.3 -0.1" rotstrength="0.005" rotspring="0" sound="true"/>
+			<joint id_="1628537856" pos="-0.6 2.2 -0.1" rotstrength="0.005" rotspring="0"/>
+		</vox>
+	</group>
+</prefab>
+

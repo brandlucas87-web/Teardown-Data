@@ -1,0 +1,11 @@
+<prefab version="3">
+	<group id_="1064631744" open_="true" name="instance=MOD/assets/prefab/building/door/outer_fansy_wood_large.xml" pos="0.0 0.3 16.1" rot="0.0 0.0 0.0">
+		<vox id_="213463776" pos="0.0 -0.1 0.0" file="MOD/assets/vox/building/door/outer_fansy_wood_large.vox" object="frame_outer"/>
+		<vox id_="1423070080" pos="0.0 0.0 0.0" file="MOD/assets/vox/building/door/outer_fansy_wood_large.vox" object="frame_inner"/>
+		<vox id_="1288844160" open_="true" pos="0.0 0.1 0.1" prop="true" file="MOD/assets/vox/building/door/outer_fansy_wood_large.vox" object="door">
+			<joint id_="1110444160" pos="1.1 0.0 -0.1" rot="-90.0 0.0 0.0" type="hinge" rotstrength="0" rotspring="0" limits="0 100"/>
+			<joint id_="967042688" pos="1.1 4.5 -0.1" rot="-90.0 0.0 0.0" type="hinge" rotstrength="0" rotspring="0" limits="0 100"/>
+		</vox>
+	</group>
+</prefab>
+

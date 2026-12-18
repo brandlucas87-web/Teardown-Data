@@ -1,0 +1,8 @@
+<prefab version="3">
+	<group id_="573016192" open_="true" name="instance=MOD/assets/prefab/building/door/kitchen-shelf_white_door.xml" pos="-0.1 0.1 5.5" rot="0.0 0.0 0.0">
+		<voxbox id_="1206329216" open_="true" pos="0.0 0.0 -0.4" rot="0.0 0.0 0.0" prop="true" size="1 8 9" brush="MOD/assets/vox/furniture/kitchen_minimal_white.vox" object="shelf_door">
+			<joint id_="1432114560" pos="0.1 0.4 0.9" rot="-90.0 0.0 0.0" type="hinge" rotstrength="0.005" rotspring="0" limits="0 110"/>
+		</voxbox>
+	</group>
+</prefab>
+

@@ -1,0 +1,852 @@
+<scene version="2.0.0" shadowVolume="200 50 200">
+	<comment name="List of IK tags" pos="-2.8 0.0 12.2" text="Vehicle Node Tags:
+player_standing
+player_nogears
+player_nosteeringwheel
+nodrive
+
+NOTE: Vehicle Node tags applies to
+all Rig Nodes in a vehicle.
+
+Rig Node Tags:
+sort=0 (passenger index, 0 is driver)
+nogears
+nosteeringwheel
+relative_parent
+
+NOTE: Rig Node tags only apply to
+the Rig Node the tag is on.
+
+Location Node Tags:
+steeringwheel
+stand
+seat
+ik_head
+ik_hand_l
+ik_hand_r
+ik_foot_l
+ik_foot_r
+
+
+"/>
+	<comment name="INFO: Setup 1" pos="-30.9 0.1 7.4" rot="0.0 0.0 0.0" text='This is the bare minimum setup 
+that&apos;s required for any vehicle 
+to know what to do with the player 
+when they enter the vehicle.
+
+For the most basics of setups,
+all that is required is the 
+Location Node tagged "player".
+From this Location Node, the 
+game looks downward  to find 
+the seat and places the player&apos;s 
+hips on it.
+The player will then do the
+default driving animations.
+
+This is also the location that the
+"Drive Vehicle" text
+appears, as well as where the 
+driver&apos;s first person camera will 
+be located.
+
+For simple setups, this can often
+look good enough.
+
+NOTE: The Location Node tagged
+"player" can usually be found 
+childed below the "Vehicle Body" 
+Node, along with any IK Rigs.'/>
+	<group name="Default Vehicle" pos="-30.2 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.99999 0.0 -0.6" rot="0.0 0.0 0.0" size="19 1 24" offset="2.0 0.0 0.0">
+			<vox tags="nocull" pos="0.1 0.0 3.0" file="MOD/vox/numbers.vox" object="1"/>
+		</voxbox>
+		<vehicle name="vehicle" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="vehicle body" pos="0.1 -0.1 0.0" dynamic="true">
+				<vox pos="0.0 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="seat_default">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<location name="player" tags="player" pos="0.05 1.35 0.4" rot="0.0 0.0 0.0"/>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 2" pos="-25.9 0.1 7.4" rot="0.0 0.0 0.0" text="For setting up any IK Rig,
+we first need the Rig Node.
+
+There are two tags that 
+are commonly used on Rig Nodes 
+when they are used in vehicles.
+
+driver: indicates that this Rig
+is used for the driver.
+When this IK Rig is in use,
+the vehicle can be driven. 
+This then also enables all the
+default driver animations.
+
+sort=0: the order the Rigs
+get populated when players enter
+the vehicle. Starting at sort=0 
+where the driver is seated, 
+then sort=1 for the first 
+passenger, sort=2 for the second
+passenger and so forth.
+
+But on its own, the Rig Node
+won't do much of anything, 
+we first need to add some 
+IK Location Nodes."/>
+	<group name="IK Rig" pos="-25.2 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.99999 0.0 -0.6" rot="0.0 0.0 0.0" size="19 1 24" offset="2.0 0.0 0.0">
+			<vox tags="nocull" pos="0.2 0.0 3.0" file="MOD/vox/numbers.vox" object="2"/>
+		</voxbox>
+		<vehicle name="vehicle" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="vehicle body" pos="0.1 -0.1 0.0" dynamic="true">
+				<vox pos="0.0 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="seat_default">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<location name="player" tags="player" pos="0.05 1.35 0.4" rot="0.0 0.0 0.0"/>
+				<rig name="driver" tags="driver sort=0" pos="-0.0 0.1 0.0" rot="0.0 0.0 0.0"/>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 3a" pos="-20.9 0.1 7.4" rot="0.0 0.0 0.0" text='If the default hand positions
+don&apos;t fit the steering wheel, 
+we can add hand IK.
+
+For this we&apos;ll need two
+Location Nodes, one for each hand. 
+The left hand&apos;s Location Node 
+needs to be tagged "ik_hand_l" 
+and the right hand "ik_hand_r".
+
+This will lock the player&apos;s hands 
+to these Location Nodes.
+
+The Location Nodes has now also
+changed appearance to look
+like hands.
+
+For the hand IK to rotate around
+the steering wheel when the 
+vehicle is turning, we need to
+tell the IK system where the 
+steering wheel is. So we then need a 
+Location Node placed in the center 
+of the vehicle&apos;s steering wheel 
+tagged "steeringwheel".
+
+'/>
+	<group name="Adding Steering Wheel IK" pos="-20.2 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.99999 0.0 -0.6" rot="0.0 0.0 0.0" size="19 1 24" offset="2.0 0.0 0.0">
+			<vox tags="nocull" pos="0.2 0.0 3.0" file="MOD/vox/numbers.vox" object="3"/>
+		</voxbox>
+		<vehicle name="vehicle" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="vehicle body" pos="0.1 -0.1 0.0" dynamic="true">
+				<vox pos="0.0 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="seat_default">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<location name="player" tags="player" pos="0.05 1.25 0.45" rot="0.0 0.0 0.0"/>
+				<rig name="driver" tags="driver sort=0" pos="-0.1 0.1 0.0" rot="0.0 0.0 0.0">
+					<location name="steeringwheel" tags="steeringwheel" pos="0.15 0.85 0.1" rot="0.0 180.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.4 0.85 0.05" rot="0.0 90.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.1 0.85 0.05" rot="0.0 90.0 0.0"/>
+				</rig>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 3b" pos="-19.0 0.1 7.4" rot="0.0 0.0 0.0" text='We can also change the angle
+of the steering wheel by rotating
+the Location Node tagged 
+"steeringwheel".
+'/>
+	<group name="Steering Wheel Rotation" pos="-18.3 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.99999 0.0 -0.6" rot="0.0 0.0 0.0" size="19 1 24" offset="2.0 0.0 0.0"/>
+		<vehicle name="vehicle" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="vehicle body" pos="0.1 -0.1 0.0" dynamic="true">
+				<vox pos="0.0 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="seat_truck">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<location name="player" tags="player" pos="0.05 1.25 0.45" rot="0.0 0.0 0.0"/>
+				<rig name="driver" tags="driver sort=0" pos="-0.1 0.1 0.0" rot="0.0 0.0 0.0">
+					<location name="steeringwheel" tags="steeringwheel" pos="0.15 0.9 0.05" rot="90.0 180.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.4 0.85 0.05" rot="0.0 90.0 -90.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.1 0.85 0.05" rot="0.0 90.0 -90.0"/>
+				</rig>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 4" pos="-14.0 0.1 7.4" rot="0.0 0.0 0.0" text='Some vehicles are quite cramped and
+might require Head IK to keep the 
+player&apos;s head from going through
+the roof.
+
+For this we need a Location Node
+tagged "ik_head".
+This will force the player&apos;s head
+to this location.
+
+Adding this tag, the Location Node
+will also change its appearance.
+Here the Pink line is indicating UP, 
+while the Blue line indicates 
+FORWARD.
+'/>
+	<group name="Adding Head IK" pos="-13.3 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.99999 0.0 -0.6" rot="0.0 0.0 0.0" size="19 1 24" offset="2.0 0.0 0.0">
+			<vox tags="nocull" pos="0.2 0.0 3.0" file="MOD/vox/numbers.vox" object="4"/>
+		</voxbox>
+		<vehicle name="vehicle" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="vehicle body" pos="0.1 -0.1 0.0" dynamic="true">
+				<vox pos="0.0 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="seat_truck_low">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<location name="player" tags="player" pos="0.05 1.25 0.45" rot="0.0 0.0 0.0"/>
+				<rig name="driver" tags="driver sort=0" pos="-0.1 0.1 0.0" rot="0.0 0.0 0.0">
+					<location name="steeringwheel" tags="steeringwheel" pos="0.15 0.85 0.1" rot="0.0 -180.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.4 0.85 0.05" rot="0.0 90.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.1 0.85 0.05" rot="0.0 90.0 0.0"/>
+					<location name="ik_head" tags="ik_head" pos="0.15 1.15 0.25" rot="0.0 90.0 0.0"/>
+				</rig>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 5" pos="-9.0 0.1 7.4" rot="0.0 0.0 0.0" text='Some vehicles don&apos;t have a lot of
+leg room and will make the default
+animation poke through parts where 
+we might not want them to.
+
+To fix this we need one Location 
+Node for each foot that we want
+IK for.
+For the left foot, we need a 
+Location Node tagged "ik_foot_l" 
+and one Location Node tagged 
+"ik_foot_r" for the right foot.
+
+This will also change the 
+Location Node&apos;s appearance to 
+resemble feet. Here the Pink
+line indicates UP and the Blue
+line indicates FORWARD.
+'/>
+	<group name="Adding Foot IK" pos="-8.3 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.99999 0.0 -0.6" rot="0.0 0.0 0.0" size="19 1 24" offset="2.0 0.0 0.0">
+			<vox tags="nocull" pos="0.2 0.0 3.0" file="MOD/vox/numbers.vox" object="5"/>
+		</voxbox>
+		<vehicle name="vehicle" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="vehicle body" pos="0.1 -0.1 0.0" dynamic="true">
+				<vox pos="0.0 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="seat_leg-room">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<location name="player" tags="player" pos="0.05 1.25 0.45" rot="0.0 0.0 0.0"/>
+				<rig name="driver" tags="driver sort=0" pos="-0.1 0.1 0.0" rot="0.0 0.0 0.0">
+					<location name="steeringwheel" tags="steeringwheel" pos="0.15 0.85 0.1" rot="0.0 -180.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.1 0.85 0.05" rot="0.0 90.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.4 0.85 0.05" rot="0.0 90.0 0.0"/>
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.0 0.1 0.05" rot="0.0 90.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.3 0.1 0.05" rot="0.0 90.0 0.0"/>
+				</rig>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 6" pos="-4.0 0.1 7.4" rot="0.0 0.0 0.0" text='The passenger Rigs are very similar
+to the driver Rigs.
+For the tags,
+we don&apos;t need the "driver" tag.
+And to indicate what order the
+Rigs gets filled as players enter
+the vehicle, we just need a 
+higher number in the "sort=0" tag
+for each Rig.
+
+On the driver, we have the 
+tag "sort=0". this means that the 
+first player to enter the vehicle 
+will use this IK Rig. 
+Passenger one would then 
+be "sort=1" and passenger two 
+"sort=2" and so forth.
+
+Since the Location Node tagged
+"player" is only for the driver,
+we need to tell the Rigs where
+the passengers will sit.
+To do this, we need a 
+Location Node tagged "seat" 
+childed below to the Rig Node 
+of each passenger Rig and positioned
+on the vehicle&apos;s seats.'/>
+	<group name="Passengers" pos="-3.3 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.99999 0.0 -2.1" rot="0.0 0.0 0.0" size="27 1 39" offset="2.0 0.0 -15.0">
+			<vox tags="nocull" pos="0.2 0.0 4.5" file="MOD/vox/numbers.vox" object="6"/>
+		</voxbox>
+		<vehicle name="vehicle" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="vehicle body" pos="-0.3 -0.1 0.7" dynamic="true">
+				<vox pos="0.0 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="seat_passenger">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<location name="player" tags="player" pos="-0.35 1.25 -0.25" rot="0.0 0.0 0.0"/>
+				<rig name="driver" tags="driver sort=0" pos="-0.4 0.2 -0.3" rot="0.0 0.0 0.0">
+					<location name="seat" tags="seat" pos="0.05 0.4 0.05" rot="0.0 0.0 0.0"/>
+				</rig>
+				<rig name="passenger" tags="sort=1" pos="0.4 0.1 -0.3" rot="0.0 0.0 0.0">
+					<location name="seat" tags="seat" pos="0.05 0.5 0.05" rot="0.0 0.0 0.0"/>
+				</rig>
+				<rig name="passenger" tags="sort=2" pos="-0.4 0.1 0.7" rot="0.0 0.0 0.0">
+					<location name="seat" tags="seat" pos="0.05 0.5 0.05" rot="0.0 0.0 0.0"/>
+				</rig>
+				<rig name="passenger" tags="sort=3" pos="0.4 0.1 0.7" rot="0.0 0.0 0.0">
+					<location name="seat" tags="seat" pos="0.05 0.5 0.05" rot="0.0 0.0 0.0"/>
+				</rig>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 7a" pos="1.8 0.1 7.4" rot="0.0 0.0 0.0" text='Some vehicles are quite low and
+have more laid back seats.
+These require the hips to
+be more horizontal than how
+they are in the default animation.
+
+To control the hips we can use
+the Location Node tagged "seat",
+and rotate the it to a more
+leaned back position.
+
+Since the hips are now rotated,
+you can see that the upper body
+follows this rotation and clips
+through the seat.
+Let&apos;s fix that in the next example.
+'/>
+	<group name="Adding Hip IK and Low Vehicle" pos="2.5 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.99999 0.0 -0.6" rot="0.0 0.0 0.0" size="19 1 24" offset="2.0 0.0 0.0">
+			<vox tags="nocull" pos="0.2 0.0 3.0" file="MOD/vox/numbers.vox" object="7"/>
+		</voxbox>
+		<vehicle name="vehicle" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="vehicle body" pos="0.1 -0.1 0.0" dynamic="true">
+				<vox pos="0.0 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="seat_low">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+			</body>
+			<location name="player" tags="player" pos="0.15 1.05 0.35" rot="0.0 0.0 0.0"/>
+			<rig name="driver" tags="driver sort=0">
+				<location name="seat" tags="seat" pos="0.15 0.5 0.15" rot="70.0 0.0 0.0"/>
+				<location name="steeringwheel" tags="steeringwheel" pos="0.15 0.75 -0.0" rot="0.0 -180.0 0.0"/>
+				<location name="ik_hand_l" tags="ik_hand_l" pos="-0.1 0.75 -0.05" rot="0.0 90.0 0.0"/>
+				<location name="ik_hand_r" tags="ik_hand_r" pos="0.4 0.75 -0.05" rot="0.0 90.0 0.0"/>
+				<location name="ik_foot_l" tags="ik_foot_l" pos="0.0 0.1 -0.35" rot="0.0 90.0 30.0"/>
+				<location name="ik_foot_r" tags="ik_foot_r" pos="0.3 0.1 -0.35" rot="0.0 90.0 30.0"/>
+			</rig>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 7b" pos="3.7 0.1 7.4" rot="0.0 0.0 0.0" text="Here's the same setup, but with 
+a head IK Location Node.
+
+This will bend the upper body 
+towards the head IK Location Node 
+to force the player's head to 
+reach the Location Node.
+
+Note: This will look slightly 
+different on different characters, 
+as there's a variety of character 
+proportions.
+So it's a good habit to test your 
+setup with as many characters 
+as you can.
+"/>
+	<group name="Fixing the Torso in a Low Vehicle" pos="4.4 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.99999 0.0 -0.6" rot="0.0 0.0 0.0" size="19 1 24" offset="2.0 0.0 0.0"/>
+		<vehicle name="vehicle" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="vehicle body" pos="0.1 -0.1 0.0" dynamic="true">
+				<vox pos="0.0 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="seat_low">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<location name="player" tags="player" pos="0.05 1.15 0.35" rot="0.0 0.0 0.0"/>
+				<rig name="driver" tags="driver sort=0" pos="-0.1 0.1 0.0" rot="0.0 0.0 0.0">
+					<location name="seat" tags="seat" pos="0.15 0.5 0.15" rot="70.0 0.0 0.0"/>
+					<location name="steeringwheel" tags="steeringwheel" pos="0.15 0.75 -0.0" rot="0.0 -180.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.1 0.75 -0.05" rot="0.0 90.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.4 0.75 -0.05" rot="0.0 90.0 0.0"/>
+					<location name="ik_foot_l" tags="ik_foot_l" pos="0.0 0.1 -0.35" rot="0.0 90.0 30.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.3 0.1 -0.35" rot="0.0 90.0 30.0"/>
+					<location name="ik_head" tags="ik_head" pos="0.15 1.15 0.35" rot="0.0 90.0 0.0"/>
+				</rig>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 8a" pos="9.1 0.1 7.4" rot="0.0 0.0 0.0" text='In some vehicles the driver
+won&apos;t have a seat and should
+instead be standing.
+We can achieve this in two ways:
+
+1. Adding the tag "player_standing" 
+to the Vehicle Node. This will 
+change the default leg animation 
+to a standing position and 
+automatically position the hips a 
+set height from the ground below 
+the Location Node tagged "player".
+
+2. Adding a Location Node tagged
+"stand" to the Rig Node.
+
+NOTE: Since solution 1 is on the
+Vehicle Node, a Rig Node isn&apos;t 
+required. So for simple setups 
+solution 1 is often enough.
+
+Solution 2 is most commonly used
+if we want more precise hip control
+or if we want to add foot IK to
+the Rig Node.
+'/>
+	<group name="Standing Vehicle Tag" pos="9.8 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.89999 0.0 -0.6" rot="0.0 0.0 0.0" size="19 1 24" offset="2.0 0.0 0.0">
+			<vox tags="nocull" pos="0.2 0.0 3.0" file="MOD/vox/numbers.vox" object="8"/>
+		</voxbox>
+		<vehicle name="vehicle" tags="player_standing" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="vehicle body" pos="0.1 -0.1 0.0" dynamic="true">
+				<vox pos="0.0 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="standing">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<location name="player" tags="player" pos="-0.05 1.6 0.35" rot="0.0 0.0 0.0"/>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 8b" pos="11.0 0.1 7.4" rot="0.0 0.0 0.0" text='In this setup the vehicle doesn&apos;t
+have the tag "player_standing".
+Instead it has been given a 
+Location Node tagged "stand" on 
+the floor where the player 
+should be standing.
+
+NOTE: using tags on the 
+Vehicle Node effects all applicable 
+Rig Nodes in the vehicle.
+
+So if our setup would have a 
+standing driver and a sitting
+passenger. The driver&apos;s 
+Rig Node would then need to use the 
+Location Node tagged "stand", 
+and the passenger would have 
+the Location Node tagged
+"seat".'/>
+	<group name="Standing Vehicle IK" pos="11.7 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.89999 0.0 -0.6" rot="0.0 0.0 0.0" size="19 1 24" offset="2.0 0.0 0.0"/>
+		<vehicle name="vehicle" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="vehicle body" pos="0.1 -0.1 0.0" dynamic="true">
+				<vox pos="0.0 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="standing">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<location name="player" tags="player" pos="-0.05 1.6 0.35" rot="0.0 0.0 0.0"/>
+				<rig name="driver" tags="driver sort=0" pos="-0.1 0.1 0.0" rot="0.0 0.0 0.0">
+					<location name="stand" tags="stand" pos="0.05 0.1 0.35" rot="0.0 0.0 0.0"/>
+				</rig>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 9a" pos="16.0 0.1 7.4" rot="0.0 0.0 0.0" text='for setups with no Rig Node,
+just like with the "player_standing"
+tag on a Vehicle Node. We can
+modify the driver&apos;s animations
+by adding the tag 
+"player_nosteeringwheel" to the 
+Vehicle Node.
+
+This will position the driver&apos;s arms
+by their sides in a neutral position.
+'/>
+	<group name="No Steering Wheel Vehicle Tag" pos="16.7 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.89999 0.0 -0.6" rot="0.0 0.0 0.0" size="19 1 24" offset="2.0 0.0 0.0">
+			<vox tags="nocull" pos="0.2 0.0 3.0" file="MOD/vox/numbers.vox" object="9"/>
+		</voxbox>
+		<vehicle name="vehicle" tags="player_standing player_nosteeringwheel" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="vehicle body" pos="0.0 -0.1 0.0" dynamic="true">
+				<vox pos="0.0 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="standing_table">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<vox pos="0.05 1.1 -0.4" rot="0.0 -180.0 0.0" prop="true" file="MOD/vox/vehicle-seats.vox" object="hotdog_bun">
+					<vox pos="0.0 0.04 0.05" rot="0.0 0.0 0.0" file="MOD/vox/vehicle-seats.vox" object="hotdog_sausage"/>
+				</vox>
+				<vox pos="0.1 1.1 -0.7" rot="0.0 -180.0 0.0" prop="true" file="MOD/vox/vehicle-seats.vox" object="glass"/>
+				<location name="player" tags="player" pos="0.05 1.6 0.35" rot="0.0 0.0 0.0"/>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 9b" pos="17.9 0.1 7.4" rot="0.0 0.0 0.0" text='Alternatively if we are using a 
+Rig Node setup and we want to just
+effect a single Rig Node, we can 
+use the tag "nosteeringwheel" 
+on the Rig Node.'/>
+	<group name="No Steering Wheel Rig Node Tag" pos="18.6 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.89999 0.0 -0.6" rot="0.0 0.0 0.0" size="19 1 24" offset="2.0 0.0 0.0"/>
+		<vehicle name="vehicle" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="vehicle body" pos="0.0 -0.1 0.0" dynamic="true">
+				<vox pos="0.0 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="standing_table">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<vox pos="0.05 1.1 -0.4" rot="0.0 -180.0 0.0" prop="true" file="MOD/vox/vehicle-seats.vox" object="hotdog_bun">
+					<vox pos="0.0 0.04 0.05" rot="0.0 0.0 0.0" file="MOD/vox/vehicle-seats.vox" object="hotdog_sausage"/>
+				</vox>
+				<vox pos="0.1 1.1 -0.7" rot="0.0 -180.0 0.0" prop="true" file="MOD/vox/vehicle-seats.vox" object="glass"/>
+				<location name="player" tags="player" pos="0.05 1.6 0.2" rot="0.0 0.0 0.0"/>
+				<rig name="driver" tags="driver sort=0 nosteeringwheel" pos="0.0 0.1 0.0" rot="0.0 0.0 0.0">
+					<location name="stand" tags="stand" pos="0.05 0.1 0.3" rot="0.0 0.0 0.0"/>
+				</rig>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 9c" pos="19.8 0.1 7.4" rot="0.0 0.0 0.0" text='Alternatively if we&apos;re using a
+Rig Node, we can create a hand IK 
+pose to override the driving 
+animations on the arms, and 
+skip the "player_nosteeringwheel" 
+or "nosteeringwheel" tags.
+
+Note: Notice how the Location Node
+tagged "stand" is below the ground.
+Since the hips are positioned a
+set height from this Location Node,
+we can use that in combination
+with Foot IK Nodes to control how 
+bent the knees should be.
+'/>
+	<group name="No Steering Wheel Animation Override" pos="20.5 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.89999 0.0 -0.6" rot="0.0 0.0 0.0" size="19 1 24" offset="2.0 0.0 0.0"/>
+		<vehicle name="vehicle" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="vehicle body" pos="0.0 -0.2 0.0" dynamic="true">
+				<vox pos="0.0 0.2 0.0" file="MOD/vox/vehicle-seats.vox" object="standing_table">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<vox pos="0.05 1.2 -0.4" rot="0.0 -180.0 0.0" prop="true" file="MOD/vox/vehicle-seats.vox" object="hotdog_bun">
+					<vox pos="0.0 0.04 0.05" rot="0.0 0.0 0.0" file="MOD/vox/vehicle-seats.vox" object="hotdog_sausage"/>
+				</vox>
+				<vox pos="0.1 1.2 -0.7" rot="0.0 -180.0 0.0" prop="true" file="MOD/vox/vehicle-seats.vox" object="glass"/>
+				<location name="player" tags="player" pos="0.05 1.7 0.2" rot="0.0 0.0 0.0"/>
+				<rig name="driver" tags="driver sort=0 " pos="0.0 0.2 0.0" rot="0.0 0.0 0.0">
+					<location name="stand" tags="stand" pos="0.05 -0.1 0.3" rot="0.0 0.0 0.0"/>
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.15 0.1 0.1" rot="0.0 100.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.25 0.1 0.4" rot="0.0 80.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.3 1.0 -0.3" rot="0.0 90.0 -40.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.25 1.2 -0.3" rot="-45.9 69.6 22.5"/>
+					<location name="ik_head" tags="ik_head" pos="0.0 1.4 -0.0" rot="0.0 90.0 -40.0"/>
+				</rig>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 10a" pos="24.8 0.1 7.4" rot="0.0 0.0 0.0" text='You might have noticed that the 
+player character sometimes plays
+an animation for shifting gears.
+
+For setups without a Rig Node
+this can be turned off by adding
+the tag "player_nogears" to the 
+Vehicle Node.'/>
+	<group name="No Gears" pos="25.5 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.89999 0.0 -0.6" rot="0.0 0.0 0.0" size="19 1 24" offset="2.0 0.0 0.0">
+			<vox tags="nocull" pos="0.2 0.0 3.0" file="MOD/vox/numbers.vox" object="1"/>
+			<vox tags="nocull" pos="0.7 0.0 3.0" file="MOD/vox/numbers.vox" object="0"/>
+		</voxbox>
+		<vehicle name="vehicle" tags="player_nogears" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="vehicle body" pos="0.0 -0.1 0.0" dynamic="true">
+				<vox pos="0.0 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="standing_sticks_no-gear">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<location name="player" tags="player" pos="0.05 1.6 0.35" rot="0.0 0.0 0.0"/>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 10b" pos="26.7 0.1 7.4" rot="0.0 0.0 0.0" text='And if we&apos;re using a Rig Node,
+we can also use the tag "nogears"
+on the driver&apos;s Rig Node to
+turn off the gear shifting 
+animations.'/>
+	<group name="No Gears Rig Node" pos="27.40001 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.89999 0.0 -0.6" rot="0.0 0.0 0.0" size="19 1 24" offset="2.0 0.0 0.0"/>
+		<vehicle name="vehicle" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="vehicle body" pos="0.1 -0.1 0.0" dynamic="true">
+				<vox pos="-0.1 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="standing_sticks_no-gear">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<location name="player" tags="player" pos="-0.05 1.6 0.35" rot="0.0 0.0 0.0"/>
+				<rig name="driver" tags="driver sort=0 nogears" pos="-0.1 0.1 0.0" rot="0.0 0.0 0.0">
+					<location name="stand" tags="stand" pos="0.05 0.1 0.45" rot="0.0 0.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.2 1.35 -0.05" rot="0.0 90.0 30.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.3 1.35 -0.05" rot="0.0 90.0 30.0"/>
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.15 0.1 0.35" rot="0.0 100.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.25 0.1 0.55" rot="0.0 80.0 0.0"/>
+				</rig>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 11a" pos="31.7 0.1 7.4" rot="0.0 0.0 0.0" text='In some rare instances, the player 
+might not even sit on the Body 
+where the player presses E to enter
+the vehicle.
+
+For this setup, we need
+a Location Node tagged "player"
+on the body we want our player
+to interact with.
+Then on our second body where 
+we want the player to sit, we then
+add a Rig Node tagged 
+"driver sort=0 relative_parent"
+this will make the IK Rig:
+the driver,
+the first Rig to be used
+and to follow the Body it&apos;s 
+childed to.
+
+This Rig Node will work like 
+the Rig Node used in the other
+examples and can be complemented 
+with head, hands and feet IK.
+'/>
+	<group name="Relative Parent Sitting" pos="32.39985 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.89999 0.0 -2.5" rot="0.0 0.0 0.0" size="19 1 43" offset="2.0 0.0 -19.0">
+			<vox tags="nocull" pos="0.5 0.0 4.9" file="MOD/vox/numbers.vox" object="1"/>
+			<vox tags="nocull" pos="0.1 0.0 4.9" file="MOD/vox/numbers.vox" object="1"/>
+		</voxbox>
+		<vehicle name="vehicle" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="body for interacting" pos="0.0 -0.1 0.0" dynamic="true">
+				<vox pos="0.0 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="seat_no-sitting">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<location name="player" tags="player" pos="0.05 1.3 0.35" rot="0.0 0.0 0.0"/>
+			</body>
+			<body name="body with Rig" pos="0.0 -0.1 1.65" dynamic="true">
+				<vox pos="0.0 0.1 0.05" file="MOD/vox/vehicle-seats.vox" object="seat_default">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<rig name="driver" tags="driver relative_parent" pos="-0.1 0.1 0.2">
+					<location name="seat" tags="seat" pos="0.15 0.5 0.2" rot="0.0 0.0 0.0"/>
+					<location name="steeringwheel" tags="steeringwheel" pos="0.15 0.85 -0.05" rot="0.0 -180.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.1 0.85 -0.1" rot="0.0 90.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.4 0.85 -0.1" rot="0.0 90.0 0.0"/>
+				</rig>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 11b" pos="33.6 0.1 7.4" rot="0.0 0.0 0.0" text='If the player should be standing,
+we only need to modify the
+Location Node with the tag
+"seat" and change it to "stand".
+Or like in the previous examples,
+add the tag "player_standing" to
+the Vehicle Node.'/>
+	<group name="Relative Parent Standing" pos="34.29982 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.89999 0.0 -2.5" rot="0.0 0.0 0.0" size="19 1 43" offset="2.0 0.0 -19.0"/>
+		<vehicle name="vehicle" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="body for interacting" pos="0.0 -0.1 0.0" dynamic="true">
+				<vox pos="0.0 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="seat_no-sitting">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<location name="player" tags="player" pos="0.05 1.3 0.35" rot="0.0 0.0 0.0"/>
+			</body>
+			<body name="body with Rig" pos="0.0 -0.1 1.65" dynamic="true">
+				<rig name="driver relative_parent" tags="driver relative_parent" pos="0.05 0.2 0.4">
+					<location name="stand" tags="stand" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location name="steeringwheel" tags="steeringwheel" pos="0.0 1.15 -0.35" rot="0.0 -180.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.25 1.15 -0.4" rot="0.0 90.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.25 1.15 -0.4" rot="0.0 90.0 0.0"/>
+				</rig>
+				<vox pos="0.1 0.1 0.05" rot="0.0 0.0 0.0" file="MOD/vox/vehicle-seats.vox" object="standing">
+					<joint name="joint to platform" pos="-0.05 0.0 -0.2" collide="true"/>
+				</vox>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="INFO: Setup 12" pos="38.6 0.1 7.4" rot="0.0 0.0 0.0" text='Some vehicles have no driver at all.
+This is often usefull for vehicles
+pulled behind other vehicles,
+like train cars or trailers wtih
+passengers.
+
+To turn off the vehicle 
+functionality like steering, throttle
+and breaking, we can add the tag
+"nodrive" to the vehicle.
+
+Then, on the Rig Node where
+we usually have the tag "driver"
+we can just remove it and only
+keep the tag "sort=0", so the IK
+system treats it as a passenger,
+but that it should still be 
+filled first when players
+enter the vehicle.'/>
+	<group name="Vehicles With No Driver" pos="39.4 0.0 5.8" rot="0.0 0.0 0.0">
+		<voxbox name="platform" pos="-0.99999 0.0 -2.1" rot="0.0 0.0 0.0" size="27 1 39" offset="2.0 0.0 -15.0">
+			<vox tags="nocull" pos="0.1 0.0 4.5" file="MOD/vox/numbers.vox" object="1"/>
+			<vox tags="nocull" pos="0.6 0.0 4.5" file="MOD/vox/numbers.vox" object="2"/>
+		</voxbox>
+		<vehicle name="vehicle" tags="nodrive" pos="0.1 0.1 0.5" rot="0.0 -180.0 0.0" driven="false">
+			<body name="vehicle body" pos="-0.3 -0.1 0.7" dynamic="true">
+				<vox pos="0.0 0.1 0.0" file="MOD/vox/vehicle-seats.vox" object="seat_no-driver">
+					<joint name="joint to platform" pos="0.05 0.0 -0.2" collide="true"/>
+				</vox>
+				<location name="player" tags="player" pos="-0.35 1.25 -0.65" rot="0.0 0.0 0.0"/>
+				<rig name="passenger" tags="sort=0" pos="-0.3 0.2 -0.6" rot="0.0 180.0 0.0">
+					<location name="seat" tags="seat" pos="0.05 0.4 0.05" rot="0.0 0.0 0.0"/>
+					<location name="ik_head" tags="ik_head" pos="0.05 1.3 0.0" rot="0.0 90.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.45 1.0 -0.2" rot="49.7 31.6 17.3"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.35 1.1 -0.15" rot="-79.6 148.39999 17.2"/>
+				</rig>
+				<rig name="passenger" tags="sort=1" pos="0.5 0.1 -0.6" rot="0.0 180.0 0.0">
+					<location name="seat" tags="seat" pos="0.05 0.5 0.05" rot="0.0 0.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.2 0.8 -0.4" rot="90.0 30.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.4 0.75 -0.2" rot="-70.0 70.0 20.0"/>
+					<location name="ik_head" tags="ik_head" pos="0.05 1.3 -0.05" rot="0.0 40.0 0.0"/>
+				</rig>
+				<rig name="passenger" tags="sort=2" pos="-0.4 0.1 0.5" rot="0.0 0.0 0.0">
+					<location name="seat" tags="seat" pos="0.1 0.5 0.05" rot="0.0 -10.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="0.35 0.85 -0.25" rot="48.8 27.6 -12.2"/>
+					<location name="ik_head" tags="ik_head" pos="0.3 1.3 0.0" rot="0.0 30.0 -10.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.65 1.0 0.0" rot="-66.1 10.7 54.4"/>
+				</rig>
+				<rig name="passenger" tags="sort=3" pos="0.4 0.1 0.5" rot="0.0 0.0 0.0">
+					<location name="seat" tags="seat" pos="0.05 0.5 0.05" rot="0.0 0.0 0.0"/>
+					<location name="ik_head" tags="ik_head" pos="0.0 1.2 -0.3" rot="20.0 90.0 -50.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.05 1.1 -0.35" rot="46.3 94.2 16.2"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.2 0.8 -0.25" rot="90.0 70.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.25 0.1 -0.5" rot="0.0 80.0 40.0"/>
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.25 0.2 -0.2" rot="0.0 120.0 -30.0"/>
+				</rig>
+			</body>
+		</vehicle>
+	</group>
+	<comment name="V Scenery V" pos="-6.8 0.0 6.9"/>
+	<voxagon name="ground" pos="-10.6 -1.5 7.3" rot="0.0 0.0 0.0" brush="BUILT-IN/brush/outerwall/concrete_block.vox" extrude="15">
+		<vertex pos="-26.5 -3.3"/>
+		<vertex pos="-24.1 -4.7"/>
+		<vertex pos="-23.0 -5.2"/>
+		<vertex pos="-22.4 -6.1"/>
+		<vertex pos="-22.4 -7.0"/>
+		<vertex pos="-22.3 -7.9"/>
+		<vertex pos="-22.8 -9.3"/>
+		<vertex pos="-23.4 -11.0"/>
+		<vertex pos="-24.1 -12.1"/>
+		<vertex pos="-24.3 -13.6"/>
+		<vertex pos="-24.7 -15.2"/>
+		<vertex pos="-24.0 -15.9"/>
+		<vertex pos="-23.8 -17.5"/>
+		<vertex pos="-23.8 -20.5"/>
+		<vertex pos="-23.6 -21.7"/>
+		<vertex pos="-22.3 -22.0"/>
+		<vertex pos="-20.5 -22.0"/>
+		<vertex pos="-19.1 -22.9"/>
+		<vertex pos="-14.5 -22.6"/>
+		<vertex pos="-12.7 -21.4"/>
+		<vertex pos="-11.5 -20.7"/>
+		<vertex pos="-7.4 -19.4"/>
+		<vertex pos="-5.5 -19.5"/>
+		<vertex pos="-4.3 -19.9"/>
+		<vertex pos="-2.8 -20.5"/>
+		<vertex pos="-1.5 -20.9"/>
+		<vertex pos="0.1 -21.7"/>
+		<vertex pos="2.3 -22.4"/>
+		<vertex pos="4.0 -22.8"/>
+		<vertex pos="7.1 -23.0"/>
+		<vertex pos="9.8 -23.1"/>
+		<vertex pos="11.3 -23.4"/>
+		<vertex pos="14.3 -24.9"/>
+		<vertex pos="16.8 -25.3"/>
+		<vertex pos="19.0 -25.2"/>
+		<vertex pos="21.9 -24.5"/>
+		<vertex pos="23.0 -21.6"/>
+		<vertex pos="25.5 -17.4"/>
+		<vertex pos="28.6 -16.7"/>
+		<vertex pos="31.3 -16.6"/>
+		<vertex pos="34.0 -18.0"/>
+		<vertex pos="36.1 -19.0"/>
+		<vertex pos="37.5 -18.3"/>
+		<vertex pos="38.9 -16.0"/>
+		<vertex pos="39.8 -15.2"/>
+		<vertex pos="40.7 -14.8"/>
+		<vertex pos="41.6 -14.7"/>
+		<vertex pos="42.0 -14.3"/>
+		<vertex pos="42.2 -13.4"/>
+		<vertex pos="43.1 -10.5"/>
+		<vertex pos="44.2 -8.7"/>
+		<vertex pos="45.45 -7.8"/>
+		<vertex pos="46.7 -7.5"/>
+		<vertex pos="48.3 -7.8"/>
+		<vertex pos="49.3 -8.0"/>
+		<vertex pos="50.2 -8.5"/>
+		<vertex pos="51.7 -9.4"/>
+		<vertex pos="53.4 -9.9"/>
+		<vertex pos="54.9 -10.5"/>
+		<vertex pos="55.7 -10.3"/>
+		<vertex pos="56.4 -9.9"/>
+		<vertex pos="56.7 -8.4"/>
+		<vertex pos="56.8 -7.6"/>
+		<vertex pos="55.9 -3.4"/>
+		<vertex pos="55.6 -2.3"/>
+		<vertex pos="55.6 -0.8"/>
+		<vertex pos="56.1 0.5"/>
+		<vertex pos="55.8 1.6"/>
+		<vertex pos="55.3 2.3"/>
+		<vertex pos="54.5 2.8"/>
+		<vertex pos="53.9 3.1"/>
+		<vertex pos="46.5 4.25"/>
+		<vertex pos="44.45 5.1"/>
+		<vertex pos="40.5 6.1"/>
+		<vertex pos="39.5 6.5"/>
+		<vertex pos="38.1 6.5"/>
+		<vertex pos="36.2 6.6"/>
+		<vertex pos="34.0 6.4"/>
+		<vertex pos="32.2 6.2"/>
+		<vertex pos="30.3 5.9"/>
+		<vertex pos="28.7 5.8"/>
+		<vertex pos="27.4 5.9"/>
+		<vertex pos="21.8 6.3"/>
+		<vertex pos="14.1 5.9"/>
+		<vertex pos="12.4 5.6"/>
+		<vertex pos="8.7 5.8"/>
+		<vertex pos="7.6 6.0"/>
+		<vertex pos="5.2 5.7"/>
+		<vertex pos="2.0 5.9"/>
+		<vertex pos="0.3 6.4"/>
+		<vertex pos="-3.6 6.2"/>
+		<vertex pos="-5.2 6.1"/>
+		<vertex pos="-8.7 6.5"/>
+		<vertex pos="-11.9 6.7"/>
+		<vertex pos="-15.9 6.8"/>
+		<vertex pos="-19.4 6.5"/>
+		<vertex pos="-20.9 6.2"/>
+		<vertex pos="-22.3 5.5"/>
+		<vertex pos="-23.3 4.8"/>
+		<vertex pos="-24.4 4.6"/>
+		<vertex pos="-27.0 5.0"/>
+		<vertex pos="-27.6 3.8"/>
+		<vertex pos="-28.1 2.9"/>
+		<vertex pos="-28.0 -1.8"/>
+	</voxagon>
+	<environment template="sunny" pos="-6.8 0.0 6.9"/>
+	<boundary pos="0.0 0.0 0.05">
+		<vertex pos="-100.0 -100.0"/>
+		<vertex pos="100.0 -100.0"/>
+		<vertex pos="100.0 100.0"/>
+		<vertex pos="-100.0 100.0"/>
+	</boundary>
+	<water pos="-7.3 -0.2 7.3" rot="0.0 0.0 0.0"/>
+	<spawnpoint name="spawn" pos="-34.5 0.0 8.9" rot="0.0 120.0 0.0"/>
+	<group name="Vehicle" pos="-6.8 0.0 6.9" prop0="texture=1 .4">
+		<instance pos="-27.4 -0.2 10.9" rot="0.0 -110.0 0.0" file="BUILT-IN/prefab/vehicle/sea/deckboat_caribbean_neon.xml"/>
+		<instance pos="-31.6 -0.8 -15.0" rot="0.0 -10.0 0.0" file="BUILT-IN/prefab/vehicle/sea/partyboat_white_yellow.xml"/>
+		<instance pos="30.35 0.0 -8.2" rot="0.0 -130.0 0.0" file="BUILT-IN/prefab/vehicle/land/skylift_green.xml"/>
+		<instance pos="-5.2 0.0 -11.4" rot="0.0 -130.0 0.0" file="BUILT-IN/prefab/vehicle/land/bumpercar_green.xml"/>
+		<instance pos="-11.0 0.0 -6.3" rot="0.0 30.0 0.0" file="BUILT-IN/prefab/vehicle/land/classic_pink.xml"/>
+		<instance pos="-18.5 0.0 -8.2" rot="0.0 110.0 0.0" file="BUILT-IN/prefab/vehicle/land/foodtruck_grill.xml"/>
+		<instance pos="10.65 0.0 -14.95" rot="0.0 100.0 0.0" file="BUILT-IN/prefab/vehicle/land/musclecar_green.xml"/>
+		<instance pos="18.8 0.0 -8.05" rot="0.0 -60.0 0.0" file="BUILT-IN/prefab/vehicle/land/van_gardener_red_trailer.xml"/>
+		<instance pos="-0.1 -0.45 -24.6" rot="0.0 90.0 0.0" file="BUILT-IN/prefab/vehicle/sea/speedboat_white.xml"/>
+		<instance pos="44.1 -0.5 -11.5" rot="0.0 30.0 0.0" file="BUILT-IN/prefab/vehicle/sea/swanboat.xml"/>
+		<instance pos="4.1 0.0 -6.4" rot="0.0 70.0 0.0" file="BUILT-IN/prefab/vehicle/land/racingcar_red.xml"/>
+	</group>
+</scene>
+

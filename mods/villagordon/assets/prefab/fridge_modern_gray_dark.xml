@@ -1,0 +1,13 @@
+<prefab version="0.9.6">
+	<group id_="400973728" open_="true" name="instance=MOD/assets/prefab/fridge_modern_gray_dark.xml" pos="-0.4 0.0 0.6" rot="0.0 0.0 0.0">
+		<vox id_="1423659904" open_="true" pos="0.1 0.0 -0.1" rot="0.0 -180.0 0.0" file="MOD/assets/vox/furniture/kitchen_minimal_white.vox" object="fridge">
+			<vox id_="2060905344" open_="true" pos="0.0 0.1 -0.5" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/furniture/kitchen_minimal_white.vox" object="fridge_door_r">
+				<joint id_="891475072" pos="-0.6 0.5 0.1" rotstrength=".005" rotspring="0" collide="true"/>
+				<joint id_="548504256" pos="-0.6 2.0 0.1" rotstrength=".005" rotspring="0" collide="true"/>
+				<light id_="1897186432" pos="0.05 1.45 -0.1" rot="180.0 0.0 0.0" type="area" color="0.0 0.67 1.0" scale="0.35" size=".3 .1" fogscale="0.5"/>
+			</vox>
+			<light id_="1601338880" pos="0.05 2.4 -0.15" rot="90.0 0.0 0.0" type="area" size=".7 .3" fogscale="0.5" sound="fridge0.ogg 0.25"/>
+		</vox>
+	</group>
+</prefab>
+

@@ -1,0 +1,8 @@
+<prefab version="3">
+	<group id_="134881312" open_="true" name="instance=MOD/assets/prefab/painting/14x10_family.xml" pos="3.3 2.3 1.3" rot="0.0 -90.0 0.0">
+		<vox id_="622630016" open_="true" pos="0.1 -1.0 0.0" rot="0.0 -90.0 0.0" prop="true" file="MOD/assets/vox/furniture/paintings_old.vox" object="14x10_family">
+			<joint id_="834193152" pos="0.0 0.8 0.1" type="hinge" rotstrength="0.1" rotspring="0" collide="true" sound="true"/>
+		</vox>
+	</group>
+</prefab>
+

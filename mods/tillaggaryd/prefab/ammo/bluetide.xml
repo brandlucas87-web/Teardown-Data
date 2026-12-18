@@ -1,0 +1,16 @@
+<prefab version="1.2.0">
+	<group name="instance=MOD/prefab/ammo/bluetide.xml" pos="-5.5 12.9 89.3" rot="0.0 -21.0 0.0">
+		<script pos="0.0 0.0 0.1" rot="0.0 0.0 0.0" file="MOD/script/ammo.lua" param0="tool=steroid" param1="amount=6">
+			<body tags="ammo unbreakable" pos="-0.03 0.6 -0.02" rot="0.0 0.0 0.0" dynamic="true">
+				<vox pos="0.03 -0.6 0.02" file="MOD/vox/prop/toolcrate_open.vox" object="medium"/>
+				<vox pos="0.295 0.013 -0.061" rot="-6.7 0.4 0.5" file="MOD/vox/tool/steroid.vox"/>
+				<vox pos="0.281 0.104 0.104" rot="-179.8 -4.5 -1.1" file="MOD/vox/tool/steroid.vox"/>
+				<vox pos="0.099 0.011 -0.047" rot="110.6 -89.1 -22.2" file="MOD/vox/tool/steroid.vox"/>
+				<vox pos="0.029 -0.199 0.105" rot="0.0 -178.60001 -90.0" file="MOD/vox/tool/steroid.vox"/>
+				<vox pos="-0.018 -0.1 -0.101" rot="-90.0 -86.5 0.1" file="MOD/vox/tool/steroid.vox"/>
+				<vox pos="-0.302 0.09 -0.207" rot="56.0 6.6 11.6" file="MOD/vox/tool/steroid.vox"/>
+			</body>
+		</script>
+	</group>
+</prefab>
+

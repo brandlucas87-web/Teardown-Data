@@ -1,0 +1,10 @@
+<prefab version="3">
+	<group id_="1339047680" open_="true" name="instance=MOD/assets/prefab/table_greenhouse.xml" pos="0.1 0.0 0.1" rot="0.0 0.0 0.0">
+		<compound id_="1778427904" open_="true" name="table" pos="-0.1 0.0 -0.1" prop="true">
+			<vox id_="1781115008" open_="true" pos="0.1 0.0 0.1" file="MOD/assets/vox/furniture/greenhouse_props.vox" object="table_30x10">
+				<voxbox id_="83629040" pos="-1.4 0.6 -0.4" size="28 1 8" brush="MOD/assets/brush/floor/wood_planks_old_no-gap_1thick.vox" offset="0 0 2"/>
+			</vox>
+		</compound>
+	</group>
+</prefab>
+

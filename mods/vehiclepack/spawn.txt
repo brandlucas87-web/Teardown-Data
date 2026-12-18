@@ -1,0 +1,51 @@
+#Boat
+assets/vehicle/boat/mediumboat.xml : SPAWN_BOAT/SPAWN_BOAT_MEDIUM
+assets/vehicle/boat/speedboat.xml : SPAWN_BOAT/SPAWN_BOAT_SPEED
+assets/vehicle/boat/smallboat.xml : SPAWN_BOAT/SPAWN_BOAT_SMALL
+assets/vehicle/boat/woodboat.xml : SPAWN_BOAT/SPAWN_BOAT_WOODEN
+assets/vehicle/boat/mediumboat_fishing.xml : SPAWN_BOAT/SPAWN_BOAT_FISHING
+assets/vehicle/boat/mediumboat_caribbean.xml : SPAWN_BOAT/SPAWN_BOAT_TROPICAL
+assets/vehicle/boat/patrolboat.xml : SPAWN_BOAT/SPAWN_BOAT_PATROL
+assets/vehicle/boat/yacht_caribbean.xml : SPAWN_BOAT/SPAWN_BOAT_YACHT
+
+#Cars
+assets/vehicle/car/castanet.xml : SPAWN_CAR/SPAWN_CAR_CASTANET
+assets/vehicle/car/crownzygot.xml : SPAWN_CAR/SPAWN_CAR_CROWNZYGOT
+assets/vehicle/car/stationwagon.xml : SPAWN_CAR/SPAWN_CAR_STATION_WAGON
+assets/vehicle/car/taskmaster-4wd.xml : SPAWN_CAR/SPAWN_CAR_TASKMASTER
+assets/vehicle/car/van.xml : SPAWN_CAR/SPAWN_CAR_VAN
+assets/vehicle/car/musclecar.xml : SPAWN_CAR/SPAWN_CAR_MUSCLE_CAR
+assets/vehicle/car/gaussseidel.xml : SPAWN_CAR/SPAWN_CAR_GAUSSE_SEIDEL
+assets/vehicle/car/van_lts.xml : SPAWN_CAR/SPAWN_CAR_LTS_VAN
+assets/vehicle/car/pickup_monstertruck.xml : SPAWN_CAR/SPAWN_CAR_MONSTER_TRUCK
+assets/vehicle/car/suv1.xml : SPAWN_CAR/SPAWN_CAR_SUV
+assets/vehicle/car/suv2.xml : SPAWN_CAR/SPAWN_CAR_OUTDOOR_4X4
+assets/vehicle/car/suv3.xml : SPAWN_CAR/SPAWN_CAR_GORDO_PATHTRACER
+assets/vehicle/car/suv4.xml : SPAWN_CAR/SPAWN_CAR_JACOBI
+
+#Heavy machinery
+assets/vehicle/heavymachinery/crane.xml : SPAWN_HEAVY_MACHINERY/SPAWN_HEAVY_CRANE
+assets/vehicle/heavymachinery/dumptruck.xml : SPAWN_HEAVY_MACHINERY/SPAWN_HEAVY_DUMP_TRUCK
+assets/vehicle/heavymachinery/excavator.xml : SPAWN_HEAVY_MACHINERY/SPAWN_HEAVY_EXCAVATOR
+assets/vehicle/heavymachinery/crane2.xml : SPAWN_HEAVY_MACHINERY/SPAWN_HEAVY_CRANE_BIG
+assets/vehicle/heavymachinery/excavator_big.xml : SPAWN_HEAVY_MACHINERY/SPAWN_HEAVY_EXCAVATOR_BIG
+assets/vehicle/heavymachinery/forklift_small.xml : SPAWN_HEAVY_MACHINERY/SPAWN_HEAVY_FORKLIFT_SMALL
+assets/vehicle/heavymachinery/forklift_big.xml : SPAWN_HEAVY_MACHINERY/SPAWN_HEAVY_FORKLIFT_BIG
+assets/vehicle/heavymachinery/frontloader1.xml : SPAWN_HEAVY_MACHINERY/SPAWN_HEAVY_FRONT_LOADER
+assets/vehicle/heavymachinery/telehandler.xml : SPAWN_HEAVY_MACHINERY/SPAWN_HEAVY_TELEHANDLER
+assets/vehicle/heavymachinery/tractor.xml : SPAWN_HEAVY_MACHINERY/SPAWN_HEAVY_TRACTOR
+
+#Military
+assets/vehicle/military/mil-atv-launcher.xml : SPAWN_MILITARY/SPAWN_MILITARY_ATV_LAUNCHER
+assets/vehicle/military/mil-tracked.xml : SPAWN_MILITARY/SPAWN_MILITARY_TROOP_TRANSPORTER
+assets/vehicle/military/mil-truck.xml : SPAWN_MILITARY/SPAWN_MILITARY_MILITARY_TRUCK
+assets/vehicle/military/mil-tank.xml : SPAWN_MILITARY/SPAWN_MILITARY_TANK
+
+#Truck
+assets/vehicle/truck/truck1.xml : SPAWN_TRUCK/SPAWN_TRUCK_BOX_TRUCK
+assets/vehicle/truck/semitruck-us.xml : SPAWN_TRUCK/SPAWN_TRUCK_AMERICAN
+assets/vehicle/truck/semitruck-eu.xml : SPAWN_TRUCK/SPAWN_TRUCK_EUROPEAN
+assets/vehicle/truck/semitruck-propane.xml : SPAWN_TRUCK/SPAWN_TRUCK_PROPANE
+
+
+

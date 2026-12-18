@@ -1,0 +1,11 @@
+<prefab version="3">
+	<group id_="663461440" open_="true" name="instance=LEVEL/prefab/cctv_20-reach.xml" pos="14.0 -1.2 -2.3" rot="0.0 0.0 40.0">
+		<body id_="1742970752" open_="true" pos="0.1 0.0 0.0">
+			<vox id_="2038359552" open_="true" pos="-0.04642 0.8 0.45359" rot="60.0 0.0 0.0" file="camera.vox">
+				<light id_="565479104" tags="cctv" pos="0.0 0.0 0.8" type="cone" color=".8 .8 1" scale="80" angle="70" penumbra="10" reach="20" fogscale="0.1"/>
+			</vox>
+			<voxbox id_="837404608" pos="-0.14641 0.8 0.15359" rot="0.0 0.0 0.0" size="1 1 2" material="metal" color=".1 .1 .1"/>
+		</body>
+	</group>
+</prefab>
+

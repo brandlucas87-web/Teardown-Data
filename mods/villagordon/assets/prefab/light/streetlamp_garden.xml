@@ -1,0 +1,8 @@
+<prefab version="1.5.2">
+	<group name="instance=MOD/assets/prefab/light/streetlamp_garden.xml" pos="36.39998 0.1 -91.10001" rot="0.0 0.0 0.0">
+		<vox pos="0.1 0.0 0.2" rot="0.0 0.0 0.0" file="BUILT-IN/vox/light/floor_lamppost1.vox">
+			<light tags="night" pos="-0.05 3.75 -0.15" color="1 .8 .6" scale="4" size=".3" glare="0.5"/>
+		</vox>
+	</group>
+</prefab>
+

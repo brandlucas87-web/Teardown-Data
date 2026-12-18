@@ -1,0 +1,29 @@
+<prefab version="1.2.0">
+	<group name="instance=MOD/prefab/car_mechanics/door-auto.xml" pos="-3.2 0.7 3.3" rot="0.0 0.0 0.0">
+		<script pos="0.0 0.0 0.0" file="MOD/script/car_mechanics/door_auto.lua">
+			<group name="left" pos="0.0 0.0 0.0">
+				<vox tags="dcoll" pos="-0.6 -0.2 0.0" rot="0.0 -90.0 0.0" prop="true" file="MOD/vox/car_mechanics/door.vox" object="part1_1">
+					<joint tags="door1" pos="0.05 2.6 0.4" rot="-90.0 -90.0 0.0" type="hinge" rotstrength="0.1" limits="0 90" sound="true"/>
+				</vox>
+				<vox tags="dcoll" pos="0.3 -0.2 0.0" rot="0.0 -90.0 0.0" prop="true" file="MOD/vox/car_mechanics/door.vox" object="part1_2">
+					<joint tags="door2" pos="0.0 2.6 0.4" rot="-90.0 -90.0 0.0" type="hinge" rotstrength="0.1" limits="0 170" sound="true"/>
+				</vox>
+			</group>
+			<group name="right" pos="1.8 0.0 0.0">
+				<vox tags="dcoll" pos="-0.6 -0.2 0.0" rot="0.0 -90.0 0.0" prop="true" file="MOD/vox/car_mechanics/door.vox" object="part2_1">
+					<joint tags="door1" pos="0.05 2.6 -1.4" rot="90.0 -90.0 0.0" type="hinge" rotstrength="0.1" limits="0 90" sound="true"/>
+				</vox>
+				<vox tags="dcoll" pos="0.3 -0.2 0.0" rot="0.0 -90.0 0.0" prop="true" file="MOD/vox/car_mechanics/door.vox" object="part2_1">
+					<joint tags="door2" pos="0.0 2.6 0.4" rot="-90.0 -90.0 0.0" type="hinge" rotstrength="0.1" limits="0 170" sound="true"/>
+				</vox>
+			</group>
+			<vox tags="dcoll" pos="0.8 -0.3 -0.1" rot="0.0 -90.0 0.0" file="MOD/vox/car_mechanics/door.vox" object="frame"/>
+			<group pos="-1.2 0.9 -0.2" rot="0.0 90.0 0.0">
+				<vox file="MOD/vox/car_mechanics/door.vox" object="panel">
+					<vox tags="close interact=loc@CLOSE" pos="0.1 0.3 0.0" rot="0.0 0.0 0.0" file="MOD/vox/car_mechanics/door.vox" object="btn-close"/>
+					<vox tags="open interact=loc@OPEN" pos="0.1 0.1 0.0" rot="0.0 0.0 0.0" file="MOD/vox/car_mechanics/door.vox" object="btn-open"/>
+				</vox>
+			</group>
+		</script>
+	</group>
+</prefab>

@@ -1,0 +1,8 @@
+<prefab version="3">
+	<group id_="852740928" open_="true" name="instance=MOD/assets/prefab/light/strip_wedge_6.xml" pos="10.0 1.9 0.2" rot="0.0 0.0 90.0">
+		<vox id_="490632448" open_="true" pos="0.1 0.4 -0.1" rot="0.0 180.0 0.0" prop="false" file="MOD/assets/vox/light/fixtures.vox" object="strip_wedge_6">
+			<light id_="653040576" pos="0.0 0.1 -0.1" rot="130.0 0.0 0.0" type="area" color="1 .9 .8" scale="7" size=".3 .1"/>
+		</vox>
+	</group>
+</prefab>
+
