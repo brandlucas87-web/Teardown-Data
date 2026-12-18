@@ -1,0 +1,19 @@
+<haptic_effect>
+	<lifetime>0.3</lifetime>
+	<keypoints index="0" type="motor">
+		<point pos="0 0.5"/>
+		<point pos="0.1 0.025"/>
+		<point pos="0.2 0.1"/>
+		<point pos="1 0.01"/>
+	</keypoints>
+	<keypoints index="1" type="motor">
+		<point pos="0 0.5"/>
+		<point pos="0.1 0.025"/>
+		<point pos="0.2 0.1"/>
+		<point pos="1 0.01"/>
+	</keypoints>
+<advanced_vibration>
+	<lifetime>0.1</lifetime>
+	<file src="advanced/vehicles/skid-gravel-loop.wav"/>
+</advanced_vibration>
+</haptic_effect>

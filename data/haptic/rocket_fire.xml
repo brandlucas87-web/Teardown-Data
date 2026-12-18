@@ -1,0 +1,16 @@
+<haptic_effect>
+<lifetime>0.3</lifetime>
+<keypoints type="motor" index="0">
+	<point pos="0.1 1"/>
+	<point pos="0.4 1"/>
+	<point pos="0.9 0.3"/>
+</keypoints>
+<keypoints type="motor" index="1">
+	<point pos="0.1 1"/>
+	<point pos="0.4 1"/>
+	<point pos="0.9 0.3"/>
+</keypoints>
+<advanced_vibration>
+	<file src="advanced/tools/launcher0.wav"/>
+</advanced_vibration>
+</haptic_effect>
