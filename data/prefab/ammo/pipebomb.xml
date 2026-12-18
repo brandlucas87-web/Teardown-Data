@@ -1,0 +1,13 @@
+<prefab version="1.5.4">
+	<group name="instance=ammo/pipebomb.xml" pos="-2.3 3.0 4.2" rot="0.0 0.0 0.0">
+		<script pos="0.1 0.0 0.0" rot="0.0 0.0 0.0" file="ammo.lua" param0="tool=pipebomb" param1="amount=12">
+			<body tags="ammo unbreakable" pos="0.0 0.6 -0.1" rot="0.0 0.0 0.0" dynamic="true">
+				<vox pos="0.0 -0.6 0.1" file="prop/toolcrate_open.vox" object="small"/>
+				<vox pos="0.23 0.01 0.15" rot="26.0 -3.4 -2.0" collide="false" file="tool/pipebomb.vox"/>
+				<vox pos="0.03 0.11 0.1" rot="-13.9 -3.9 0.7" collide="false" file="tool/pipebomb.vox"/>
+				<vox pos="-0.22 0.21 0.15" rot="-26.8 -152.0 -15.2" collide="false" file="tool/pipebomb.vox"/>
+			</body>
+		</script>
+	</group>
+</prefab>
+

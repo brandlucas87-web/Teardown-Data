@@ -1,0 +1,18 @@
+<prefab version="1.6.0">
+	<group name="instance=tool/plank.xml" pos="1.075 0.8 2.1" rot="0.0 0.0 0.0">
+		<group name="eye_space">
+			<location name="fp_action" tags="name=fp_action" pos="0.1 -0.5 0.0" rot="15 -20 -7.5"/>
+			<location name="tp_action" template="17.188736 28.647894 0.000000" tags="name=tp_action" pos="0.2 -0.6 -0.2" rot="37.5 74.0 -11"/>
+			<location name="tp_jump" tags="name=tp_jump" pos="0.2 -0.55 -0.2" rot="22.5 74.0 -11.0"/>
+			<location name="tp_crouch" template="37.5 74.0 -11" tags="name=tp_crouch" pos="0.2 -0.7 -0.15" rot="30.0 65.0 -15.0"/>
+		</group>
+		<group name="tool_space">
+			<body dynamic="false">
+				<vox pos="0.0 0.0 -0.25" texture="12 0.75" blendtexture="3 0.1" file="tool/plank.vox" scale="0.5"/>
+			</body>
+			<location name="tp_action_lh" tags="name=tp_action_lh ik_hand" pos="0.1 0.025 -0.6" rot="0.0 270.0 90.0"/>
+			<location name="tp_action_rh" tags="name=tp_action_rh ik_hand" pos="0.1 0.025 0.15" rot="0.0 90.0 -90.0"/>
+		</group>
+	</group>
+</prefab>
+

@@ -1,0 +1,109 @@
+<prefab version="1.2.0">
+	<group name="instance=player/player_rallyskuggan.xml">
+		<group prop0="texture=12 0.5" prop1="density=4.000000">
+			<animator name="animator" file="playeranims_rallyskuggan.bin">
+				<body name="Bip001" dynamic="false" tags="bone=Bip001 Bip001 nomerge" pos="0.0 0.875 -0.05" rot="-89.99999 -89.99999 0.00001">
+					<body name="pelvis" dynamic="false" tags="bone=pelvis pelvis nomerge" pos="-0.0 -0.0 0.0" rot="-90.0 -89.99998 -0.0">
+						<vox pos="-0.075 0.025 -0.025" rot="-89.99998 -89.99998 -0.00001" file="player/player_rallyskuggan.vox" object="pelvis" tags="unbreakable nocull bone" scale="0.5"/>
+						<joint tags="bone" type="ball" size="0.1"/>
+						<body name="stomach" dynamic="false" tags="bone=stomach stomach nomerge" pos="0.15 0.0 -0.0" rot="-0.00001 -0.00001 -0.00004">
+							<vox pos="-0.075 0.075 -0.025" rot="-89.99991 -89.99994 -0.00002" file="player/player_rallyskuggan.vox" object="stomach" tags="unbreakable nocull bone" scale="0.5"/>
+							<joint iklimits="60 20" rot="0.0 90 0" rotspring="0.005" type="cone" tags="bone" rotstrength="0.00001" pos="0.0 0.0 0.0" limits="30 10"/>
+							<body name="chest" dynamic="false" tags="bone=chest chest nomerge" pos="0.1 -0.00024 -0.0" rot="0.0 -0.0 -0.00006">
+								<vox pos="-0.025 0.02524 -0.025" rot="-89.99979 -89.99989 -0.00002" file="player/player_rallyskuggan.vox" object="chest" tags="unbreakable nocull bone" scale="0.5"/>
+								<joint rotstrength="0.00001" type="cone" rot="0.0 90 0" limits="30 10" rotspring="0.005" iklimits="60 20" tags="bone"/>
+								<body name="neck" dynamic="false" tags="bone=neck neck nomerge" pos="0.3 -0.02476 -0.0" rot="-0.0 -0.0 -0.00012">
+									<vox pos="-0.075 0.0 0.0" rot="-89.99957 -89.99978 -0.00002" file="player/player_rallyskuggan.vox" object="neck" tags="unbreakable nocull bone" scale="0.5"/>
+									<joint rotstrength="0.0002" type="cone" rot="0.0 90 0" limits="20 5" rotspring="0.005" iklimits="50 30" tags="bone"/>
+									<body name="head" dynamic="false" tags="bone=head head nomerge" pos="0.1 0.0 0.0" rot="0.0 0.0 -0.00022">
+										<vox pos="-0.025 0.075 -0.025" rot="-89.99913 -89.99956 -0.00002" file="player/player_rallyskuggan.vox" object="head" tags="unbreakable nocull bone" scale="0.5"/>
+										<joint rotstrength="0.0002" type="cone" rot="-90.0 180.0 70.0" limits="30 15" rotspring="0.005" iklimits="60 45" tags="bone"/>
+										<location name="ik_head" pos="0.175 0.075 0.0" rot="0.0 180.0 90.0" tags="name=ik_head"/>
+									</body>
+								</body>
+								<body name="shoulder_l" dynamic="false" tags="bone=shoulder_l shoulder_l nomerge" pos="0.275 -0.02476 0.075" rot="179.95456 -89.99978 0.00008">
+									<vox pos="0.05 0.00004 -0.05" rot="90.04532 0.00011 0.0001" file="player/player_rallyskuggan.vox" object="shoulder_l" tags="unbreakable nocull bone" scale="0.5"/>
+									<joint rotstrength="0.0002" type="cone" rot="90.0 0.0 80.0" limits="15 5" rotspring="0.01" iklimits="30 5" tags="bone"/>
+									<body name="arm_upper_l" dynamic="false" tags="bone=arm_upper_l arm_upper_l nomerge" pos="0.125 0.0 -0.0" rot="0.04554 0.00007 0.01944">
+										<vox pos="0.125 -0.00004 -0.05" rot="89.99954 0.00003 -0.01934" file="player/player_rallyskuggan.vox" object="arm_upper_l" tags="unbreakable nocull bone" scale="0.5"/>
+										<joint rotstrength="0.00001" type="cone" rot="45.0 90.0 45.0" limits="90 15" rotspring="0.01" iklimits="120 90" tags="bone"/>
+										<body name="arm_lower_l" dynamic="false" tags="bone=arm_lower_l arm_lower_l nomerge" pos="0.3 0.0 0.0" rot="0.00001 -0.00001 -0.05977">
+											<vox pos="0.02501 -0.00008 -0.0475" rot="89.9991 0.00004 0.04043" file="player/player_rallyskuggan.vox" object="arm_lower_l" tags="unbreakable nocull bone" scale="0.5"/>
+											<vox pos="0.17501 0.00002 -0.022" rot="89.9991 0.00004 0.04043" file="player/player_rallyskuggan.vox" object="wrist_l" tags="unbreakable nocull noproxyshape" scale="0.5"/>
+											<vox pos="0.17502 -0.02498 -0.01" rot="89.9991 0.00004 0.04043" file="player/player_rallyskuggan.vox" object="watch" tags="unbreakable nocull noproxyshape" scale="0.5"/>
+											<vox pos="-0.025 0.01238 -0.045" rot="89.9991 0.00004 0.04043" file="player/player_rallyskuggan.vox" object="elbow_pad_l" tags="unbreakable nocull noproxyshape" scale="0.5"/>
+											<joint rotstrength="0.00001" type="hinge" rot="180 0 0" limits="0 150" rotspring="0.0001" size="0.05" tags="bone"/>
+											<body name="hand_l" dynamic="false" tags="bone=hand_l hand_l nomerge" pos="0.22499 0.0 -0.0" rot="-89.9982 -0.00087 0.03956">
+												<vox pos="0.05002 0.075 0.00005" rot="179.99905 -0.00087 0.0009" file="player/player_rallyskuggan.vox" object="hand_l" tags="unbreakable nocull bone" scale="0.5"/>
+												<joint rotstrength="0.00001" type="cone" rot="0.0 90.0 90.0" limits="30 10" rotspring="0.005" iklimits="60 90" tags="bone"/>
+												<location name="ik_hand_l" pos="0.075 0.05 0.0" rot="-90.0 0.0 0.0" tags="name=ik_hand_l"/>
+											</body>
+										</body>
+									</body>
+								</body>
+								<body name="shoulder_r" dynamic="false" tags="bone=shoulder_r shoulder_r nomerge" pos="0.275 -0.02476 -0.075" rot="-179.95461 89.99979 0.00012">
+									<vox pos="0.1 0.00004 0.05" rot="90.04527 179.99989 -0.0001" file="player/player_rallyskuggan.vox" object="shoulder_r" tags="unbreakable nocull bone" scale="0.5"/>
+									<joint rotstrength="0.0002" type="cone" rot="90.0 0.0 80.0" limits="15 5" rotspring="0.01" iklimits="30 5" tags="bone"/>
+									<body name="arm_upper_r" dynamic="false" tags="bone=arm_upper_r arm_upper_r nomerge" pos="0.125 0.0 0.0" rot="-0.0455 -0.00007 0.01942">
+										<vox pos="0.175 -0.00006 0.05" rot="89.99954 179.99998 0.01932" file="player/player_rallyskuggan.vox" object="arm_upper_r" tags="unbreakable nocull bone" scale="0.5"/>
+										<joint rotstrength="0.00001" type="cone" rot="45.0 90.0 -45" limits="90 15" rotspring="0.01" iklimits="120 90" tags="bone"/>
+										<body name="arm_lower_r" dynamic="false" tags="bone=arm_lower_r arm_lower_r nomerge" pos="0.3 0.0 -0.0" rot="0.00002 -0.00002 -0.0598">
+											<vox pos="0.075 -0.00005 0.0475" rot="89.9991 -180.0 -0.04048" file="player/player_rallyskuggan.vox" object="arm_lower_r" tags="unbreakable nocull bone" scale="0.5"/>
+											<vox pos="0.175 0.00002 0.023" rot="89.9991 -180.0 -0.04048" file="player/player_rallyskuggan.vox" object="wrist_r" tags="unbreakable nocull noproxyshape" scale="0.5"/>
+											<vox pos="0.02499 0.01242 0.045" rot="89.9991 -180.0 -0.04048" file="player/player_rallyskuggan.vox" object="elbow_pad_r" tags="unbreakable nocull noproxyshape" scale="0.5"/>
+											<joint rotstrength="0.00001" type="hinge" rot="180 0 0" limits="0 150" rotspring="0.0001" size="0.05" tags="bone"/>
+											<body name="hand_r" dynamic="false" tags="bone=hand_r hand_r nomerge" pos="0.22499 0.0 0.0" rot="89.99816 0.0009 0.03957">
+												<vox pos="0.10001 0.075 -0.00006" rot="179.99908 -179.9991 -0.0009" file="player/player_rallyskuggan.vox" object="hand_r" tags="unbreakable nocull bone" scale="0.5"/>
+												<joint rotstrength="0.00001" type="cone" rot="0.0 90.0 0.0" limits="30 10" rotspring="0.005" iklimits="60 90" tags="bone"/>
+												<location name="ik_hand_r" pos="0.075 0.05 -0.0" rot="90.0 0.0 0.0" tags="name=ik_hand_r"/>
+											</body>
+										</body>
+									</body>
+								</body>
+							</body>
+						</body>
+						<body name="leg_upper_l" dynamic="false" tags="bone=leg_upper_l leg_upper_l nomerge" pos="-0.0 -0.0 0.1" rot="-0.00001 179.99998 0.00062">
+							<vox pos="0.425 0.025 0.025" rot="-89.99934 89.99997 0.0" file="player/player_rallyskuggan.vox" object="leg_upper_l" tags="unbreakable nocull bone" scale="0.5"/>
+							<vox pos="0.45 -0.0 -0.0" rot="-89.99934 89.99997 0.0" file="player/player_rallyskuggan.vox" object="knee_l" tags="unbreakable nocull noproxyshape" scale="0.5"/>
+							<joint rotstrength="0.00001" type="cone" rot="-30.0 120.0 0.0" limits="45 10" rotspring="0.005" iklimits="120 45" tags="bone"/>
+							<body name="leg_lower_l" dynamic="false" tags="bone=leg_lower_l leg_lower_l nomerge" pos="0.4 0.0 -0.0" rot="0.00001 0.00001 -4.08692">
+								<vox pos="0.372 0.052 0.023" rot="-94.08622 89.99992 -0.0" file="player/player_rallyskuggan.vox" object="leg_lower_l" tags="unbreakable nocull bone" scale="0.5"/>
+								<joint rotstrength="0.00001" type="hinge" rot="180 0 0" limits="0 110" rotspring="0.0001" size="0.05" tags="bone"/>
+								<body name="foot_l" dynamic="false" tags="bone=foot_l foot_l nomerge" pos="0.35089 0.0 0.0" rot="0.0 0.00001 4.08614">
+									<vox pos="0.125 0.05 -0.0" rot="-90.0 89.99983 -0.00001" file="player/player_rallyskuggan.vox" object="foot_l" tags="unbreakable nocull bone" scale="0.5"/>
+									<vox pos="0.025 0.025 -0.0" rot="-90.0 89.99983 -0.00001" file="player/player_rallyskuggan.vox" object="sock_l" tags="unbreakable nocull noproxyshape" scale="0.5"/>
+									<joint rotstrength="0.00001" type="cone" rot="-90.0 0.0 -90.0" limits="30 10" rotspring="0.005" iklimits="45 10" tags="bone"/>
+									<location name="ik_foot_l" pos="0.125 0.025 0.0" rot="0.0 0.0 90.0" tags="name=ik_foot_l"/>
+									<body name="toes_l" dynamic="false" tags="bone=toes_l toes_l nomerge" pos="0.125 0.1 -0.0" rot="0.0 -0.00002 90.0">
+										<vox pos="0.05 -0.0 -0.0" rot="-0.00059 89.99966 -0.00001" file="player/player_rallyskuggan.vox" object="toes_l" tags="unbreakable nocull bone" scale="0.5"/>
+										<joint rotstrength="0.001" type="hinge" rot="0.0 0.0 0.0" limits="-10 30" rotspring="0.01" size="0.05" tags="bone"/>
+									</body>
+								</body>
+							</body>
+						</body>
+						<body name="leg_upper_r" dynamic="false" tags="bone=leg_upper_r leg_upper_r nomerge" pos="-0.0 0.0 -0.1" rot="-0.00001 179.99998 -0.00059">
+							<vox pos="0.425 0.025 0.025" rot="-90.00053 89.99996 0.0" file="player/player_rallyskuggan.vox" object="leg_upper_r" tags="unbreakable nocull bone" scale="0.5"/>
+							<vox pos="0.45 0.00001 -0.0" rot="-90.00053 89.99996 0.0" file="player/player_rallyskuggan.vox" object="knee_r" tags="unbreakable nocull noproxyshape" scale="0.5"/>
+							<joint rotstrength="0.00001" type="cone" rot="-30.0 60.0 0.0" limits="45 10" rotspring="0.005" iklimits="120 45" tags="bone"/>
+							<body name="leg_lower_r" dynamic="false" tags="bone=leg_lower_r leg_lower_r nomerge" pos="0.4 0.0 -0.0" rot="0.00001 0.00001 -4.08467">
+								<vox pos="0.372 0.052 0.028" rot="-94.08514 89.99989 -0.00001" file="player/player_rallyskuggan.vox" object="leg_lower_r" tags="unbreakable nocull bone" scale="0.5"/>
+								<joint rotstrength="0.00001" type="hinge" rot="180 0 0" limits="0 110" rotspring="0.0001" size="0.05" tags="bone"/>
+								<body name="foot_r" dynamic="false" tags="bone=foot_r foot_r nomerge" pos="0.35089 0.0 0.0" rot="-0.0 -0.0 4.08502">
+									<vox pos="0.125 0.05 -0.0" rot="-90.0 89.99978 -0.00001" file="player/player_rallyskuggan.vox" object="foot_r" tags="unbreakable nocull bone" scale="0.5"/>
+									<vox pos="0.025 0.025 -0.0" rot="-90.0 89.99978 -0.00001" file="player/player_rallyskuggan.vox" object="sock_r" tags="unbreakable nocull noproxyshape" scale="0.5"/>
+									<joint rotstrength="0.00001" type="cone" rot="-90.0 0.0 -90.0" limits="30 10" rotspring="0.005" iklimits="45 10" tags="bone"/>
+									<location name="ik_foot_r" pos="0.125 0.025 0.0" rot="0.0 0.0 90.0" tags="name=ik_foot_r"/>
+									<body name="toes_r" dynamic="false" tags="bone=toes_r toes_r nomerge" pos="0.125 0.1 -0.0" rot="0.0 -0.00002 90.0">
+										<vox pos="0.05 -0.0 -0.0" rot="-0.00088 89.99954 0.00001" file="player/player_rallyskuggan.vox" object="toes_r" tags="unbreakable nocull bone" scale="0.5"/>
+										<joint rotstrength="0.001" type="hinge" rot="0.0 0.0 0.0" limits="-10 30" rotspring="0.01" size="0.05" tags="bone"/>
+									</body>
+								</body>
+							</body>
+						</body>
+					</body>
+				</body>
+			</animator>
+		</group>
+	</group>
+</prefab>
+

@@ -1,0 +1,11 @@
+<prefab version="2.0.0">
+	<group name="instance=ammo/mp/extinguisher.xml" pos="-0.1 0.0 4.0" rot="0.0 0.0 0.0">
+		<body tags="mp-builtin-ammo unbreakable nomerge tool=extinguisher interact=loc@PICK_UP" pos="-0.03 0.26 -0.24" dynamic="true" desc="loc@TOOL_NAME_FIRE_EXTINGUISHER">
+			<vox tags="nocull" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="prop/toolcrate_open.vox" object="small_rarity-low">
+				<light pos="0.0 1.7 0.0"/>
+			</vox>
+			<vox tags="nocull" pos="0.03 1.0 0.24" file="tool/extinguisher.vox" scale=".7"/>
+		</body>
+	</group>
+</prefab>
+

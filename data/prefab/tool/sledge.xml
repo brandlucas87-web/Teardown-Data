@@ -1,0 +1,13 @@
+<prefab version="1.6.0">
+	<group name="instance=tool/sledge.xml" pos="-1.6 0.5 1.6" rot="0.0 0.0 0.0">
+		<location name="eye_space" tags="eye_space" pos="0.1 0.0 0.0"/>
+		<group name="tool_space">
+			<body dynamic="false">
+				<vox texture="12 0.65" file="tool/sledge.vox" scale="0.5"/>
+			</body>
+			<location name="tp_action_rh" tags="name=tp_action_rh ik_hand" pos="0.0 -0.025 -0.25" rot="0.0 90.0 -90.0"/>
+			<location name="tp_action_lh" tags="name=tp_action_lh ik_hand" pos="-0.05 -0.025 0.3" rot="-90.0 0.0 -60.0"/>
+		</group>
+	</group>
+</prefab>
+

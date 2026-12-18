@@ -1,0 +1,13 @@
+<prefab version="2.0.0">
+	<group name="instance=ammo/mp/custom.xml" pos="4.4 0.0 1.9" rot="0.0 0.0 0.0">
+		<body tags="mp-builtin-ammo unbreakable" pos="0.0 0.5 0.0 interact=loc@PICK_UP" dynamic="true">
+			<compound tags="nocull" pos="0.0 -0.5 0.0">
+				<vox pos="0.0 0.2 0.0" rot="0.0 0.0 0.0" file="prop/toolcrate_open.vox" object="packing-peanuts"/>
+				<vox pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="prop/toolcrate_open.vox" object="small_no-prefab_fallback">
+					<light pos="0.0 1.7 0.0"/>
+				</vox>
+			</compound>
+		</body>
+	</group>
+</prefab>
+

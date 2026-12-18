@@ -1,0 +1,111 @@
+<prefab version="2.0.0">
+	<group name="instance=player/player_keiko_lagom.xml" pos="1.3 0.3 0.15" rot="0.0 0.0 0.0">
+		<group prop0="texture=12 0.5" prop1="density=4.000000">
+			<animator name="animator" file="playeranims_keiko_lagom.bin">
+				<body name="Bip001" tags="bone=Bip001 Bip001 nomerge" pos="0.000000 0.950000 -0.074999" rot="-90.000000 -90.000000 0.000149" dynamic="false">
+					<body name="pelvis" tags="bone=pelvis pelvis nomerge" pos="0.000000 0.000000 0.000000" rot="-90.000000 -90.000000 0.000000" dynamic="false">
+						<vox tags="unbreakable nocull noproxyshape" pos="-0.050000 0.099998 -0.025000" rot="-89.999863 -90.000000 0.000007" file="player/player_keiko_lagom.vox" object="pelvis_flat" scale="0.5"/>
+						<vox tags="unbreakable nocull bone" pos="-0.100000 -0.025002 -0.025000" rot="-89.999863 -90.000000 0.000007" file="player/player_keiko_lagom.vox" object="pelvis" scale="0.5"/>
+						<joint tags="bone" type="ball" size="0.1"/>
+						<body name="stomach" tags="bone=stomach stomach nomerge" pos="0.125000 -0.000000 -0.000000" rot="0.000000 0.000000 -0.000000" dynamic="false">
+							<vox tags="unbreakable nocull bone" pos="-0.075000 -0.000001 0.000000" rot="-89.999863 -90.000000 0.000007" file="player/player_keiko_lagom.vox" object="stomach" scale="0.5"/>
+							<joint tags="bone" rot="0.0 90 0" type="cone" rotstrength="0.00001" rotspring="0.005" limits="30 10" iklimits="60 20"/>
+							<body name="chest" tags="bone=chest chest nomerge" pos="0.150000 -0.000180 -0.000000" rot="-0.000000 0.000000 0.000000" dynamic="false">
+								<vox tags="unbreakable nocull bone" pos="-0.025000 0.050179 -0.025000" rot="-89.999863 -90.000000 0.000007" file="player/player_keiko_lagom.vox" object="chest" scale="0.5"/>
+								<joint tags="bone" rot="0.0 90 0" type="cone" rotstrength="0.00001" rotspring="0.005" limits="30 10" iklimits="60 20"/>
+								<joint name="joint_backpack" tags="attachment" pos="0.25 -0.1 0.1" rot="180.0 180.0 0.0" type="hinge" size="0.05" rotstrength="0.00025" rotspring="0.25" collide="false" limits="0 25">
+									<vox tags="attachment unbreakable nocull noproxyshape" pos="0.35 0.05 -0.125" rot="90.0 -90.0 0.0" density="2.5" collide="false" prop="true" file="player/player_keiko_lagom.vox" object="backpack" scale="0.5"/>
+								</joint>
+								<body name="neck" tags="bone=neck neck nomerge" pos="0.225000 -0.024820 0.000000" rot="0.000000 -0.000000 0.000000" dynamic="false">
+									<vox tags="unbreakable nocull bone" pos="-0.05 0.025 0.0" rot="-89.999863 -90.000000 0.000007" density="6" file="player/player_keiko_lagom.vox" object="neck" scale="0.5"/>
+									<joint tags="bone" rot="0.0 90 0" type="cone" rotstrength="0.0002" rotspring="0.005" limits="20 5" iklimits="50 30"/>
+									<body name="head" tags="bone=head head nomerge" pos="0.125000 -0.000000 -0.000000" rot="-0.000000 -0.000000 0.000000" dynamic="false">
+										<vox tags="unbreakable nocull bone" pos="-0.075 0.05 -0.025" rot="-89.999863 -90.000000 0.000007" density="0.8" file="player/player_keiko_lagom.vox" object="head" scale="0.5"/>
+										<joint tags="bone" rot="-90.0 180.0 70.0" type="cone" rotstrength="0.0002" rotspring="0.005" limits="30 15" iklimits="60 45"/>
+										<location name="ik_head" tags="name=ik_head" pos="0.125 0.1 0.0" rot="0.0 180.0 90.0"/>
+									</body>
+								</body>
+								<body name="shoulder_l" tags="bone=shoulder_l shoulder_l nomerge" pos="0.225000 0.000180 0.100000" rot="179.954376 -89.999992 0.000000" dynamic="false">
+									<vox tags="unbreakable nocull bone" pos="0.025000 0.000040 -0.050000" rot="90.045769 0.000009 -0.000009" file="player/player_keiko_lagom.vox" object="shoulder_l" scale="0.5"/>
+									<joint tags="bone" rot="90.0 0.0 80.0" type="cone" rotstrength="0.0002" rotspring="0.01" limits="15 5" iklimits="30 5"/>
+									<body name="arm_upper_l" tags="bone=arm_upper_l arm_upper_l nomerge" pos="0.100000 -0.000000 0.000000" rot="0.045630 0.000000 0.000003" dynamic="false">
+										<vox tags="unbreakable nocull bone" pos="0.125000 0.000000 -0.050000" rot="90.000137 0.000008 -0.000012" file="player/player_keiko_lagom.vox" object="arm_upper_l" scale="0.5"/>
+										<joint tags="bone" rot="45.0 90.0 45.0" type="cone" rotstrength="0.00001" rotspring="0.01" limits="90 15" iklimits="120 90"/>
+										<body name="arm_lower_l" tags="bone=arm_lower_l arm_lower_l nomerge" pos="0.300000 -0.000000 0.000000" rot="0.000000 -0.000000 -5.194455" dynamic="false">
+											<vox tags="unbreakable nocull bone" pos="0.027161 -0.022634 -0.050000" rot="90.000130 0.000008 5.194443" file="player/player_keiko_lagom.vox" object="arm_lower_l" scale="0.5"/>
+											<vox tags="unbreakable nocull noproxyshape selfcollide" pos="0.226 -0.005 -0.025" rot="90.000130 0.000008 5.194443" file="player/player_keiko_lagom.vox" object="wrist_l" scale="0.5"/>
+											<joint tags="bone" rot="180 0 0" type="hinge" size="0.05" rotstrength="0.00001" rotspring="0.0001" limits="0 150"/>
+											<body name="hand_l" tags="bone=hand_l hand_l nomerge" pos="0.276134 0.000000 -0.000000" rot="-89.999817 -0.000005 5.194458" dynamic="false">
+												<vox tags="unbreakable nocull bone selfcollide" pos="0.05 0.075 0.0" rot="179.999954 0.000015 0.000014" file="player/player_keiko_lagom.vox" object="hand_l" scale="0.5"/>
+												<joint tags="bone" rot="0.0 90.0 90.0" type="cone" rotstrength="0.00001" rotspring="0.005" limits="30 10" iklimits="60 90"/>
+												<location name="ik_hand_l" tags="name=ik_hand_l" pos="0.075 0.05 -0.0" rot="-90.0 0.0 0.0"/>
+											</body>
+										</body>
+									</body>
+								</body>
+								<body name="shoulder_r" tags="bone=shoulder_r shoulder_r nomerge" pos="0.225000 0.000180 -0.100000" rot="-179.954376 89.999992 0.000000" dynamic="false">
+									<vox tags="unbreakable nocull bone" pos="0.075000 0.000040 0.050000" rot="90.045776 180.000000 -0.000012" file="player/player_keiko_lagom.vox" object="shoulder_r" scale="0.5"/>
+									<joint tags="bone" rot="90.0 0.0 80.0" type="cone" rotstrength="0.0002" rotspring="0.01" limits="15 5" iklimits="30 5"/>
+									<body name="arm_upper_r" tags="bone=arm_upper_r arm_upper_r nomerge" pos="0.100000 0.000000 -0.000000" rot="-0.045616 0.000000 0.000064" dynamic="false">
+										<vox tags="unbreakable nocull bone" pos="0.175000 0.000000 0.050000" rot="90.000153 180.000000 0.000053" file="player/player_keiko_lagom.vox" object="arm_upper_r" scale="0.5"/>
+										<joint tags="bone" rot="45.0 90.0 -45" type="cone" rotstrength="0.00001" rotspring="0.01" limits="90 15" iklimits="120 90"/>
+										<body name="arm_lower_r" tags="bone=arm_lower_r arm_lower_r nomerge" pos="0.300000 0.000000 0.000000" rot="-0.000000 0.000000 -5.194372" dynamic="false">
+											<vox tags="unbreakable nocull bone" pos="0.076955 -0.018107 0.050000" rot="90.000145 180.000000 -5.194320" file="player/player_keiko_lagom.vox" object="arm_lower_r" scale="0.5"/>
+											<vox tags="unbreakable nocull noproxyshape selfcollide" pos="0.226 -0.005 0.025" rot="90.000145 180.000000 -5.194320" file="player/player_keiko_lagom.vox" object="wrist_r" scale="0.5"/>
+											<joint tags="bone" rot="180 0 0" type="hinge" size="0.05" rotstrength="0.00001" rotspring="0.0001" limits="0 150"/>
+											<body name="hand_r" tags="bone=hand_r hand_r nomerge" pos="0.276134 -0.000000 0.000000" rot="89.999832 0.000000 5.194305" dynamic="false">
+												<vox tags="unbreakable nocull bone selfcollide" pos="0.1 0.075 0.0" rot="180.000000 -180.000000 -0.000015" file="player/player_keiko_lagom.vox" object="hand_r" scale="0.5"/>
+												<joint tags="bone" rot="0.0 90.0 0.0" type="cone" rotstrength="0.00001" rotspring="0.005" limits="30 10" iklimits="60 90"/>
+												<location name="ik_hand_r" tags="name=ik_hand_r" pos="0.075 0.05 0.0" rot="90.0 0.0 0.0"/>
+											</body>
+										</body>
+									</body>
+								</body>
+							</body>
+						</body>
+						<body name="leg_upper_l" tags="bone=leg_upper_l leg_upper_l nomerge" pos="-0.000000 0.000000 0.100000" rot="0.000010 180.000000 3.366489" dynamic="false">
+							<vox tags="unbreakable nocull noproxyshape" pos="0.477116 0.022018 -0.005000" rot="-86.633377 90.000000 0.000000" file="player/player_keiko_lagom.vox" object="knee_l" scale="0.5"/>
+							<vox tags="unbreakable nocull bone" pos="0.450691 -0.001471 0.025000" rot="-86.633377 90.000000 0.000000" file="player/player_keiko_lagom.vox" object="leg_upper_l" scale="0.5"/>
+							<joint tags="bone" rot="-30.0 120.0 0.0" type="cone" rotstrength="0.00001" rotspring="0.005" limits="45 10" iklimits="120 45"/>
+							<joint name="joint_tape" tags="attachment" pos="0.1 -0.006 -0.075" rot="0.0 0.0 -3.4" type="hinge" size="0.05" rotstrength="0.00001" collide="false" limits="-60 60">
+								<vox tags="attachment unbreakable nocull noproxyshape" pos="0.125 0.025 0.0" rot="-90.0 90.0 0.0" collide="false" prop="true" file="player/player_keiko_lagom.vox" object="tape" scale="0.5"/>
+							</joint>
+							<body name="leg_lower_l" tags="bone=leg_lower_l leg_lower_l nomerge" pos="0.425735 -0.000000 -0.000000" rot="0.000000 -0.000000 -6.943148" dynamic="false">
+								<vox tags="unbreakable nocull bone" pos="0.375829 -0.001561 0.000000" rot="-93.576523 90.000000 0.000000" file="player/player_keiko_lagom.vox" object="leg_lower_l" scale="0.5"/>
+								<joint tags="bone" rot="180 0 0" type="hinge" size="0.05" rotstrength="0.00001" rotspring="0.0001" limits="0 110"/>
+								<body name="foot_l" tags="bone=foot_l foot_l nomerge" pos="0.400780 0.000000 0.000000" rot="-0.000010 0.000010 3.576661" dynamic="false">
+									<vox tags="unbreakable nocull bone selfcollide" pos="0.125 0.05 0.0" rot="-89.999855 89.999992 0.000010" file="player/player_keiko_lagom.vox" object="foot_l" scale="0.5"/>
+									<joint tags="bone" rot="-90.0 0.0 -90.0" type="cone" rotstrength="0.00001" rotspring="0.005" limits="30 10" iklimits="45 10"/>
+									<location name="ik_foot_l" tags="name=ik_foot_l" pos="0.125 0.025 0.0" rot="0.0 0.0 90.0"/>
+									<body name="toes_l" tags="bone=toes_l toes_l nomerge" pos="0.125000 0.099997 0.000000" rot="0.000000 -0.000002 90.000000" dynamic="false">
+										<vox tags="unbreakable nocull bone" pos="0.050002 -0.000000 0.000000" rot="0.000152 89.999985 -0.000017" file="player/player_keiko_lagom.vox" object="toes_l" scale="0.5"/>
+										<joint tags="bone" rot="0.0 0.0 0.0" type="hinge" size="0.05" rotstrength="0.001" rotspring="0.01" limits="-10 30"/>
+									</body>
+								</body>
+							</body>
+						</body>
+						<body name="leg_upper_r" tags="bone=leg_upper_r leg_upper_r nomerge" pos="0.000000 -0.000000 -0.100000" rot="0.000010 180.000000 3.366256" dynamic="false">
+							<vox tags="unbreakable nocull noproxyshape" pos="0.477116 0.022020 0.005000" rot="-86.633606 90.000008 -0.000003" file="player/player_keiko_lagom.vox" object="knee_r" scale="0.5"/>
+							<vox tags="unbreakable nocull bone" pos="0.447755 -0.051383 0.025000" rot="-86.633606 90.000008 -0.000003" file="player/player_keiko_lagom.vox" object="leg_upper_r" scale="0.5"/>
+							<joint tags="bone" rot="-30.0 60.0 0.0" type="cone" rotstrength="0.00001" rotspring="0.005" limits="45 10" iklimits="120 45"/>
+							<body name="leg_lower_r" tags="bone=leg_lower_r leg_lower_r nomerge" pos="0.425735 -0.000000 -0.000000" rot="0.000000 -0.000000 -6.942464" dynamic="false">
+								<vox tags="unbreakable nocull bone" pos="0.375829 -0.001562 -0.000000" rot="-93.576065 90.000000 -0.000003" file="player/player_keiko_lagom.vox" object="leg_lower_r" scale="0.5"/>
+								<joint tags="bone" rot="180 0 0" type="hinge" size="0.05" rotstrength="0.00001" rotspring="0.0001" limits="0 110"/>
+								<body name="foot_r" tags="bone=foot_r foot_r nomerge" pos="0.400780 -0.000000 0.000000" rot="-0.000000 0.000000 3.576210" dynamic="false">
+									<vox tags="unbreakable nocull bone selfcollide" pos="0.125 0.05 0.0" rot="-89.999863 90.000008 0.000000" file="player/player_keiko_lagom.vox" object="foot_r" scale="0.5"/>
+									<joint tags="bone" rot="-90.0 0.0 -90.0" type="cone" rotstrength="0.00001" rotspring="0.005" limits="30 10" iklimits="45 10"/>
+									<location name="ik_foot_r" tags="name=ik_foot_r" pos="0.125 0.025 0.0" rot="0.0 0.0 90.0"/>
+									<body name="toes_r" tags="bone=toes_r toes_r nomerge" pos="0.125000 0.099997 -0.000000" rot="0.000000 0.000002 90.000000" dynamic="false">
+										<vox tags="unbreakable nocull bone" pos="0.050000 -0.000000 -0.000000" rot="0.000150 90.000023 0.000014" file="player/player_keiko_lagom.vox" object="toes_r" scale="0.5"/>
+										<joint tags="bone" rot="0.0 0.0 0.0" type="hinge" size="0.05" rotstrength="0.001" rotspring="0.01" limits="-10 30"/>
+									</body>
+								</body>
+							</body>
+						</body>
+					</body>
+				</body>
+			</animator>
+		</group>
+	</group>
+</prefab>
+

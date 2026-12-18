@@ -1,0 +1,16 @@
+<prefab version="1.5.4">
+	<group name="instance=ammo/planks.xml" pos="0.7 3.0 4.2" rot="0.0 0.0 0.0">
+		<script file="ammo.lua" param0="tool=plank" param1="amount=24">
+			<body tags="ammo unbreakable" pos="0.0 0.6 0.0" rot="0.0 0.0 0.0" dynamic="true">
+				<group pos="0.0 -0.6 0.0">
+					<vox file="prop/toolcrate_open.vox" object="small"/>
+					<voxbox name="Plank" pos="0.1 0.19 0.21" rot="-75.1 90.6 -0.5" size="3 1 12" brush="../vox/tool/plank.vox"/>
+					<voxbox name="Plank" pos="0.17 0.4 0.06" rot="-104.4 179.10001 -10.2" size="3 1 15" brush="../vox/tool/plank.vox"/>
+					<voxbox name="Plank" pos="0.28 0.18 -0.05" rot="-66.3 177.40001 0.0" size="3 1 12" brush="../vox/tool/plank.vox"/>
+					<voxbox name="Plank" pos="-0.07 0.45 0.1" rot="-109.3 75.7 -7.1" size="3 1 11" brush="../vox/tool/plank.vox"/>
+				</group>
+			</body>
+		</script>
+	</group>
+</prefab>
+

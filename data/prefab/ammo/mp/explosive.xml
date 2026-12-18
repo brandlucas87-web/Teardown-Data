@@ -1,0 +1,11 @@
+<prefab version="2.0.0">
+	<group name="instance=ammo/mp/explosive.xml" pos="6.1 0.0 1.9" rot="0.0 0.0 0.0">
+		<body tags="mp-builtin-ammo unbreakable tool=explosive amount=4 interact=loc@PICK_UP" pos="0.0 0.5 0.0" dynamic="true" desc="loc@TOOL_NAME_NITROGLYCERIN">
+			<vox tags="nocull" pos="0.0 -0.5 0.0" rot="0.0 0.0 0.0" file="prop/toolcrate_open.vox" object="small_rarity-high">
+				<light pos="0.0 1.7 0.0" color="1 .8 .5"/>
+			</vox>
+			<vox tags="nocull" pos="-0.117 0.41 -0.15" rot="-105.6 50.1 -73.6" collide="false" file="tool/explosive.vox"/>
+		</body>
+	</group>
+</prefab>
+
