@@ -1,0 +1,66 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/vehicle/sea/yacht_medium_white.xml" pos="54.6 10.7 -30.5" rot="0.0 0.0 0.0">
+		<group name="carib yacht " pos="0.69999 -0.65 -4.54013" rot="0.0 0.0 0.0" prop0="texture=1 0.5">
+			<vehicle tags="boat" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" sound="yacht" spring="1.5" topspeed="50" acceleration=".6" strength="0.7" steerassist="0.05">
+				<body pos="-0.05 0.45 9.6" rot="0.0 0.0 0.0" dynamic="true">
+					<vox tags="autobreak" pos="0.05 -0.6 4.1" rot="0.0 90.0 0.0" file="BUILT-IN/vox/vehicle/sea/yacht_medium_white.vox" object="engines_back"/>
+					<vox tags="autobreak" pos="0.05 -0.6 -9.3" rot="0.0 90.0 0.0" file="BUILT-IN/vox/vehicle/sea/yacht_medium_white.vox" object="engines_front"/>
+					<vox tags="autobreak" pos="0.05 -0.9 -3.0" rot="0.0 90.0 0.0" file="BUILT-IN/vox/vehicle/sea/yacht_medium_white.vox" object="hull">
+						<location tags="exit" pos="-0.7 5.5 0.7" rot="0.0 0.0 0.0"/>
+						<location tags="propeller" pos="-12.35 -0.25 -0.14999"/>
+						<location name="player" tags="player" pos="-0.9 6.9 -0.05" rot="0.0 90.0 0.0"/>
+					</vox>
+					<body pos="-0.00001 1.9 6.6" rot="-130.0 0.0 0.0" dynamic="true">
+						<vox tags="autobreak" pos="0.05 -1.2 0.6" rot="0.0 90.0 0.0" file="BUILT-IN/vox/vehicle/sea/yacht_medium_white.vox" object="engine_room_hatch">
+							<joint pos="0.6 1.2 -0.4" rot="180.0 180.0 80.0" type="hinge" rotstrength="0.05" rotspring="0" limits="0 130"/>
+						</vox>
+					</body>
+					<vox tags="autobreak" pos="0.05 3.6 -6.3" rot="0.0 90.0 0.0" file="BUILT-IN/vox/vehicle/sea/yacht_medium_white.vox" object="front_window"/>
+					<vox tags="autobreak" pos="0.05 1.4 -3.2" rot="0.0 90.0 0.0" file="BUILT-IN/vox/vehicle/sea/yacht_medium_white.vox" object="ship_top"/>
+					<vox tags="autobreak" pos="0.05 0.8 -2.3" rot="0.0 90.0 0.0" file="BUILT-IN/vox/vehicle/sea/yacht_medium_white.vox" object="glass"/>
+					<vox tags="autobreak" pos="0.05 -0.7 10.1" rot="0.0 90.0 0.0" file="BUILT-IN/vox/vehicle/sea/yacht_medium_white.vox" object="steps"/>
+				</body>
+				<vox tags="autobreak" pos="0.8 2.05 11.7" rot="0.0 90.0 0.0" prop="true" file="BUILT-IN/vox/vehicle/sea/yacht_medium_white.vox" object="slide_door">
+					<joint pos="0.15 1.9 -0.7" rot="0.0 0.0 0.0" type="prismatic" size=".2" rotstrength="0.3" rotspring="0" limits="-1.4 0" sound="true"/>
+				</vox>
+				<rig name="driver" tags="driver sort=0">
+					<location name="seat" tags="seat" pos="-0.05 5.65 7.25" rot="0.0 0.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.2 5.9 6.85" rot="0.0 90.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.3 5.9 6.85" rot="0.0 90.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.15 5.05 7.0" rot="0.0 90.0 0.0"/>
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.25 5.05 7.0" rot="0.0 90.0 0.0"/>
+					<location name="steeringwheel" tags="steeringwheel" pos="-0.05 5.9 6.9" rot="0.0 180.0 0.0"/>
+				</rig>
+				<rig name="passenger" tags="sort=1" pos="0.8 5.05 7.95" rot="0.0 90.0 0.0">
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.2 0.0 0.0" rot="0.0 100.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.2 0.0 0.05" rot="0.0 80.0 0.0"/>
+					<location name="seat" tags="seat" pos="0.0 0.4 0.3" rot="0.0 0.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.375 0.4 0.125" rot="-90.0 70.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.3 0.4 0.125" rot="90.0 90.0 0.0"/>
+				</rig>
+				<rig name="passenger" tags="sort=2" pos="0.85 5.05 9.6" rot="0.0 120.0 0.0">
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.11888 0.0 -0.11585" rot="0.0 100.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.29848 0.0 0.11736" rot="0.0 60.0 0.0"/>
+					<location name="seat" tags="seat" pos="-0.05 0.4 0.25" rot="0.0 -20.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.3133 0.4 0.27544" rot="-90.0 30.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.34462 0.4 0.1433" rot="90.0 100.0 0.0"/>
+				</rig>
+				<rig name="passenger" tags="sort=3" pos="-1.25 5.05 9.8" rot="0.0 0.0 0.0">
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.15 0.4 -0.2" rot="0.0 90.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.15 0.4 0.1" rot="0.0 90.0 0.0"/>
+					<location name="seat" tags="seat" pos="-0.05 0.45 0.4" rot="30.0 0.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.225 0.4 0.35" rot="-90.0 60.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.3 0.7 0.1" rot="90.0 90.0 0.0"/>
+				</rig>
+				<rig name="passenger" tags="sort=4" pos="-0.95 5.05 7.95" rot="0.0 -110.0 0.0">
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.2 0.0 0.05" rot="0.0 120.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.11858 0.0 -0.08085" rot="0.0 90.0 0.0"/>
+					<location name="seat" tags="seat" pos="0.0 0.45 0.25" rot="0.0 0.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.35 0.4 0.25" rot="-90.0 80.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.33731 0.4 0.22626" rot="90.0 110.0 0.0"/>
+				</rig>
+			</vehicle>
+		</group>
+	</group>
+</prefab>
+

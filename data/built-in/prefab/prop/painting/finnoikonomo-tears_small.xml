@@ -1,0 +1,8 @@
+<prefab version="1.5.2">
+	<group name="instance=BUILT-IN/prefab/prop/painting/finnoikonomo-tears_small.xml" pos="22.6 0.0 2.3" rot="0.0 0.0 0.0">
+		<vox pos="0.0 0.0 0.1" prop="true" file="BUILT-IN/vox/prop/painting/finnoikonomo-tears.vox" object="finnoikonomo-tears-small">
+			<joint pos="0.0 1.6 -0.1" collide="true"/>
+		</vox>
+	</group>
+</prefab>
+

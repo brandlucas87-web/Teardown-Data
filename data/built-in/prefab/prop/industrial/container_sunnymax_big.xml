@@ -1,0 +1,11 @@
+<prefab version="1.5.2">
+	<group pos="32.6 0.4 5.3" rot="0.0 0.0 0.0">
+		<vox name="container_sunnymax_big" texture="13 0.75" blendtexture="3 0.25" density="0.5" prop="true" file="BUILT-IN/vox/prop/industrial/container_sunnymax.vox" object="container_tan">
+			<vox pos="0.0 0.6 4.2" texture="13 0.75" blendtexture="3 0.25" density="0.2" prop="true" file="BUILT-IN/vox/prop/industrial/container_sunnymax.vox" object="container_tan_door">
+				<joint pos="-0.55 0.0 -0.1" rot="0.0 -270.0 90.0" type="hinge" rotstrength="0.01" limits="0 110"/>
+				<joint pos="0.65 0.0 -0.1" rot="0.0 -270.0 90.0" type="hinge" rotstrength="0.01" limits="0 110"/>
+			</vox>
+		</vox>
+	</group>
+</prefab>
+

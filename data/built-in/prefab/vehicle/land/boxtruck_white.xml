@@ -1,0 +1,56 @@
+<prefab version="2.0.0">
+	<group name="instance=BUILT-IN/prefab/vehicle/land/boxtruck_white.xml" pos="-47.4 10.8 43.6" rot="0.0 0.0 0.0">
+		<vehicle tags="dumptruck reversebeep" rot="0.0 0.0 0.0" driven="false" sound="semitruck2" spring="0.4" damping="0.4" topspeed="60" acceleration="0.5" strength="2" antiroll="0.3" difflock="0.5">
+			<body pos="0.0 1.2 -0.2" rot="0.0 0.0 0.0" dynamic="true">
+				<vox pos="0.0 -0.7 0.3" rot="0.00001 180.0 -0.00001" file="BUILT-IN/vox/vehicle/land/boxtruck_white.vox" object="body">
+					<light pos="1.0 0.4 -4.1" rot="0.00001 180.0 -0.00001" type="area" color="1 .1 .1" size="0.2 0.2" unshadowed="0.2" glare="0.2"/>
+					<light pos="-1.0 0.4 -4.1" rot="0.00001 180.0 -0.00001" type="area" color="1 .1 .1" size="0.2 0.2" unshadowed="0.2" glare="0.2"/>
+					<light pos="-1.15 0.4 -4.1" rot="0.00001 180.0 -0.00001" type="area" size="0.1 0.2" unshadowed="0.2"/>
+					<light pos="1.15 0.4 -4.1" rot="0.00001 180.0 -0.00001" type="area" size="0.1 0.2" unshadowed="0.2"/>
+					<light pos="-0.8 0.8 3.9" rot="0.0 0.0 0.0" type="cone" color="1 .9 .8" scale="30" angle="90" penumbra="30" size="0.1" unshadowed="0.3" glare="0.4"/>
+					<light pos="0.8 0.8 3.9" rot="0.0 0.0 0.0" type="cone" color="1 .9 .8" scale="30" angle="90" penumbra="30" size="0.1" unshadowed="0.3" glare="0.4"/>
+					<location name="player" tags="player" pos="0.65 1.85 3.15" rot="0.0 0.0 0.0"/>
+				</vox>
+				<group pos="0.1 0.0 -0.5" rot="0.0 0.0 0.0">
+					<wheel name="bl2" pos="-1.2 -0.7 3.0" rot="0.0 0.0 0.0" drive="1" travel="-0.1 0.2">
+						<vox pos="-0.2 -0.5 0.0" rot="0.0 -179.99998 0.0" file="BUILT-IN/vox/vehicle/land/boxtruck_white.vox" object="wheel_bl"/>
+					</wheel>
+					<wheel name="br2" pos="1.0 -0.7 3.0" rot="0.0 0.0 0.0" drive="1" travel="-0.1 0.2">
+						<vox pos="0.2 -0.5 0.0" rot="0.0 -179.99998 0.0" file="BUILT-IN/vox/vehicle/land/boxtruck_white.vox" object="wheel_br"/>
+					</wheel>
+					<wheel name="br2" pos="1.0 -0.7 1.7" rot="0.0 0.0 0.0" drive="1" travel="-0.1 0.2">
+						<vox pos="0.2 -0.5 0.0" rot="0.0 -179.99998 0.0" file="BUILT-IN/vox/vehicle/land/boxtruck_white.vox" object="wheel_mr"/>
+					</wheel>
+					<wheel name="bl1" pos="-1.2 -0.7 1.7" rot="0.0 0.0 0.0" drive="1" travel="-0.1 0.2">
+						<vox pos="-0.2 -0.5 0.0" rot="0.0 -179.99998 0.0" file="BUILT-IN/vox/vehicle/land/boxtruck_white.vox" object="wheel_ml"/>
+					</wheel>
+					<wheel name="fl" pos="-1.2 -0.7 -1.7" rot="0.0 0.0 0.0" steer="1" travel="-0.1 0.2">
+						<vox pos="-0.2 -0.5 0.0" rot="0.0 -179.99998 0.0" file="BUILT-IN/vox/vehicle/land/boxtruck_white.vox" object="wheel_fl"/>
+					</wheel>
+					<wheel name="fr" pos="1.0 -0.7 -1.7" rot="0.0 0.0 0.0" steer="1" travel="-0.1 0.2">
+						<vox pos="0.2 -0.5 0.0" rot="0.0 -179.99998 0.0" file="BUILT-IN/vox/vehicle/land/boxtruck_white.vox" object="wheel_fr"/>
+					</wheel>
+				</group>
+			</body>
+			<body pos="0.0 1.5 4.1" rot="0.0 0.0 0.0" dynamic="true">
+				<vox pos="0.0 -0.2 0.0" rot="0.00001 180.0 -0.00001" file="BUILT-IN/vox/vehicle/land/boxtruck_white.vox" object="back_door">
+					<joint pos="-1.2 0.0 -0.1" rot="0.0 90.0 90.0" type="hinge" rotstrength="0.002" rotspring="0" limits="-120 0"/>
+					<joint pos="1.2 0.0 -0.10001" rot="0.0 90.0 90.0" type="hinge" rotstrength="0.002" rotspring="0" limits="-120 0"/>
+				</vox>
+			</body>
+			<location tags="exhaust" pos="-1.3 0.7 -0.9" rot="0.0 -30.0 0.0"/>
+			<location tags="exhaust" pos="1.3 0.7 -0.9" rot="0.0 30.0 0.0"/>
+			<location tags="vital" pos="0.0 1.0 -3.25" rot="0.0 0.0 0.0"/>
+			<rig name="driver" tags="driver sort=0">
+				<location name="ik_hand_r" tags="ik_hand_r" pos="-0.4 1.75 -3.35" rot="0.0 90.0 0.0"/>
+				<location name="seat" tags="seat" pos="-0.65 1.5 -2.85" rot="0.0 0.0 0.0"/>
+				<location name="ik_hand_l" tags="ik_hand_l" pos="-0.9 1.75 -3.35" rot="0.0 90.0 0.0"/>
+				<location name="steeringwheel" tags="steeringwheel" pos="-0.65 1.75 -3.3" rot="0.0 -180.0 0.0"/>
+			</rig>
+			<rig name="passenger" tags="sort=1" pos="1.3 0.0 -0.0">
+				<location name="seat" tags="seat" pos="-0.65 1.5 -2.85" rot="0.0 0.0 0.0"/>
+			</rig>
+		</vehicle>
+	</group>
+</prefab>
+

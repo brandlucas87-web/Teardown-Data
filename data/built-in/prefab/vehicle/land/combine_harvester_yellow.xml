@@ -1,0 +1,68 @@
+<prefab version="2.0.0">
+	<group name="instance=BUILT-IN/prefab/vehicle/land/combine_harvester_yellow.xml" pos="-1.5 10.8 2.7" rot="0.0 0.0 0.0">
+		<script pos="0.0 0.2 0.0" rot="0.0 0.0 0.0" file="BUILT-IN/script/vehicle/combine_harvester.lua">
+			<vehicle name="combine" tags="combine" pos="0.1 2.2 -0.6" sound="dumptruck" damping="2.0" topspeed="30" acceleration="0.1" strength="3.0" antispin="0.3" antiroll="0.3" difflock="1.0">
+				<body name="main body" pos="-0.3 -1.3 1.5" dynamic="true">
+					<vox pos="0.2 -0.8 -0.55" rot="0.0 -180.0 0.0" density="2.0" strength="2.0" file="BUILT-IN/vox/vehicle/land/combine_harvester_yellow.vox" object="base">
+						<light pos="-0.95 3.15 2.4" rot="20.0 0.0 0.0" type="cone" scale="15" glare="0.4"/>
+						<light pos="-0.95 2.75 2.4" rot="30.0 0.0 0.0" type="cone" scale="15" glare="0.4"/>
+						<light pos="1.25 2.75 2.4" rot="30.0 0.0 0.0" type="cone" scale="15" glare="0.4"/>
+						<light pos="1.25 3.15 2.4" rot="20.0 0.0 0.0" type="cone" scale="15" glare="0.4"/>
+					</vox>
+					<location name="exit" tags="exit" pos="-1.25 2.15 -2.9" rot="0.0 0.0 0.0"/>
+					<wheel pos="-1.8 -0.35 -1.9" drive="1">
+						<vox pos="0.0 -0.75 -0.05" rot="0.0 -180.0 0.0" file="BUILT-IN/vox/vehicle/land/combine_harvester_yellow.vox" object="wheel_big"/>
+					</wheel>
+					<wheel pos="-1.8 -0.6 1.55" drive="1" steer="-1">
+						<vox pos="0.0 -0.5 0.0" rot="0.0 -180.0 0.0" file="BUILT-IN/vox/vehicle/land/combine_harvester_yellow.vox" object="wheel_small"/>
+					</wheel>
+					<wheel pos="1.8 -0.35 -1.9" drive="1">
+						<vox pos="0.0 -0.75 0.05" file="BUILT-IN/vox/vehicle/land/combine_harvester_yellow.vox" object="wheel_big"/>
+					</wheel>
+					<wheel pos="1.9 -0.6 1.55" drive="1" steer="-1">
+						<vox pos="0.0 -0.5 0.0" file="BUILT-IN/vox/vehicle/land/combine_harvester_yellow.vox" object="wheel_small"/>
+					</wheel>
+					<location name="player" tags="player" pos="0.15 2.2 -2.8" rot="0.0 -180.0 0.0"/>
+				</body>
+				<body name="plow" pos="0.0 -2.3 -2.85" rot="0.0 -180.0 0.0" dynamic="true">
+					<vox pos="0.0 0.0 0.0" density="2.0" strength="6" file="BUILT-IN/vox/vehicle/land/combine_harvester_yellow.vox" object="plow"/>
+					<vox pos="-2.9 0.0 0.9" density="2.0" strength="6" file="BUILT-IN/vox/vehicle/land/combine_harvester_yellow.vox" object="sideguard right"/>
+					<vox pos="3.0 0.0 0.9" density="2.0" strength="6" file="BUILT-IN/vox/vehicle/land/combine_harvester_yellow.vox" object="sideguard left"/>
+					<joint pos="-0.9 1.3 -1.1" rot="0.0 270.0 0.0" type="hinge" rotstrength="0" collide="false" limits="0 35"/>
+					<joint pos="1.1 1.3 -1.1" rot="0.0 270.0 0.0" type="hinge" rotstrength="0" collide="false" limits="0 35"/>
+				</body>
+				<rig name="driver" tags="driver sort=0">
+					<location name="seat" tags="seat" pos="-0.15 0.05 -1.3" rot="0.0 0.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.1 0.35 -1.6" rot="0.0 90.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.4 0.35 -1.6" rot="0.0 90.0 0.0"/>
+					<location name="steeringwheel" tags="steeringwheel" pos="-0.15 0.35 -1.55" rot="0.0 180.0 0.0"/>
+				</rig>
+				<rig name="passenger" tags="sort=1" pos="0.6 0.0 0.0">
+					<location name="seat" tags="seat" pos="-0.15 0.05 -1.3" rot="0.0 0.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.1 0.05 -1.4" rot="0.0 90.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.4 0.05 -1.4" rot="0.0 90.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.0 -0.15 -1.7" rot="0.0 90.0 0.0"/>
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.3 -0.15 -1.7" rot="0.0 90.0 0.0"/>
+				</rig>
+				<rig name="passenger" tags="sort=2" pos="-0.6 0.0 0.0">
+					<location name="seat" tags="seat" pos="-0.15 0.05 -1.3" rot="0.0 0.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.1 0.05 -1.4" rot="0.0 90.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.4 0.05 -1.4" rot="0.0 90.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.0 -0.15 -1.7" rot="0.0 90.0 0.0"/>
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.3 -0.15 -1.7" rot="0.0 90.0 0.0"/>
+				</rig>
+			</vehicle>
+			<body name="tresher" pos="0.0 0.9 -3.85" rot="0.0 0.0 0.0" dynamic="true">
+				<vox pos="0.0 -0.6 0.0" strength="8" file="BUILT-IN/vox/vehicle/land/combine_harvester_yellow.vox" object="destroyer"/>
+				<joint tags="thresher" pos="-2.4 0.05 0.0" rot="0.0 -90.0 0.0" type="hinge"/>
+				<joint tags="thresher" pos="2.5 0.05 0.0" rot="0.0 -90.0 0.0" type="hinge"/>
+			</body>
+			<body pos="-1.2 2.1 0.05" rot="0.0 0.0 0.0" dynamic="true">
+				<vox pos="0.0 -0.4 2.4" rot="0.0 180.0 0.0" file="BUILT-IN/vox/vehicle/land/combine_harvester_yellow.vox" object="pipe">
+					<joint pos="0.05 0.4 2.45" rot="-90.0 90.0 0.0" type="hinge" size="0.25" rotstrength="0.1" collide="true" limits="-90 0"/>
+				</vox>
+			</body>
+		</script>
+	</group>
+</prefab>
+

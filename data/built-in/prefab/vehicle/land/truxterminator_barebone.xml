@@ -1,0 +1,71 @@
+<prefab version="2.0.0">
+	<group name="instance=BUILT-IN/prefab/vehicle/land/truxterminator_barebone.xml" pos="-47.3 10.8 -0.1" rot="0.0 0.0 0.0">
+		<group name="vehicle" pos="0.0 0.6 0.8" rot="0.0 0.0 0.0" prop0="texture=1 0.5">
+			<vehicle tags="noroll" pos="0.0 0.1 0.0" rot="0.0 0.0 0.0" sound="military" spring="0.8" damping="0.8" topspeed="8" acceleration="1" strength="8" antispin="1" antiroll="0.5" difflock="1" steerassist="0" friction="0.6">
+				<body name="trux body" pos="-0.05 0.4 0.4" rot="0.0 0.0 0.0" dynamic="true">
+					<group name="truck" pos="0.05 -0.8 -0.19999" rot="0.0 -180.0 0.0">
+						<group name="main_truck" pos="0.0 0.0 0.0">
+							<compound tags="nosnow unbreakable autobreak" pos="0.0 0.0 0.9" texture="12 0.65" blendtexture="3 0.25" density="5">
+								<vox tags="nosnow unbreakable autobreak" pos="0.0 0.1 1.6" rot="0.0 0.0 0.0" texture="12 0.65" blendtexture="3 0.25" density="3" strength="10" file="BUILT-IN/vox/vehicle/land/truxterminator_barebone.vox" object="trux_front">
+									<light name="headlight left" pos="0.75 1.35 0.90001" rot="0.0 0.0 0.0" type="cone" color="1.0 0.85 0.6" scale="8" penumbra="30" size="0.1" unshadowed="0.3" glare="0.25"/>
+									<light name="headlight right" pos="-0.65 1.35 0.90001" rot="0.0 0.0 0.0" type="cone" color="1.0 0.85 0.6" scale="8" penumbra="30" size="0.1" unshadowed="0.3" glare="0.25"/>
+									<group name="cabin_cable" pos="0.7 1.3 0.0" rot="0.0 0.0 0.0">
+										<rope name="cabin_cable" pos="0.85 0.25 -0.3" color="0.4 0.1 0.05" slack="-.3">
+											<location pos="-0.2 0.0 0.1" rot="0.0 0.0 0.0"/>
+											<location pos="-0.85 0.2 0.85" rot="0.0 0.0 0."/>
+										</rope>
+									</group>
+								</vox>
+								<vox tags="nosnow unbreakable autobreak" pos="0.0 0.1 -0.7" rot="0.0 0.0 0.0" texture="12 0.65" blendtexture="3 0.25" density="3" strength="10" file="BUILT-IN/vox/vehicle/land/truxterminator_barebone.vox" object="trux_mid"/>
+								<vox tags="nosnow unbreakable autobreak" pos="0.0 0.1 -3.0" rot="0.0 0.0 0.0" texture="12 0.65" blendtexture="3 0.25" density="3" strength="10" file="BUILT-IN/vox/vehicle/land/truxterminator_barebone.vox" object="trux_back">
+									<light name="brake left" pos="0.75 0.5 -1.49999" rot="0.0 180.0 0.0" type="area" color="1.0 0.25 0.01" scale="0.1" size="0.3 0.2"/>
+									<light name="brake right" pos="-0.65 0.5 -1.49999" rot="0.0 180.0 0.0" type="area" color="1.0 0.25 0.01" scale="0.1" size="0.3 0.2"/>
+									<light name="indicator left" pos="1.4 0.85 -1.70001" rot="0.0 135.0 0.0" type="area" color="1.0 0.5 0.01" scale="0.1" size="0.3 0.1" unshadowed="0.1"/>
+									<light name="indicator right" pos="-1.3 0.85 -1.70002" rot="0.0 -135.0 0.0" type="area" color="1.0 0.5 0.01" scale="0.1" size="0.3 0.1" unshadowed="0.1"/>
+								</vox>
+								<vox tags="nosnow unbreakable autobreak" pos="0.00001 1.2 -3.7" rot="0.0 0.0 0.0" texture="12 0.65" blendtexture="3 0.25" density="2.5" strength="10" file="BUILT-IN/vox/vehicle/land/truxterminator.vox" object="trux_back_weight"/>
+							</compound>
+							<group name="swinging_door" pos="0.9 1.9 3.2" rot="0.0 0 0.0">
+								<vox name="swinging_door" tags="nosnow" pos="0.0 -0.7 -0.3" rot="0.0 0.0 0.0" texture="12 0.65" blendtexture="3 0.25" density="0.5" prop="true" file="BUILT-IN/vox/vehicle/land/truxterminator_barebone.vox" object="door">
+									<joint name="door_joint" pos="0.0 0.7 0.3" rot="90.0 115.0 0.0" type="hinge" limits="0 45"/>
+								</vox>
+							</group>
+						</group>
+						<group name="wheels" pos="1.30002 -0.3 1.8" rot="0.0 0.0 0.0">
+							<wheel name="front_left" pos="0.0 0.65 0.05" rot="0 180" drive="0.5" steer=".5">
+								<vox tags="nosnow" pos="0.0 -0.65 -0.05" rot="0.0 180.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="BUILT-IN/vox/vehicle/land/truxterminator_barebone.vox" object="wheel"/>
+							</wheel>
+							<wheel name="mid_left" pos="0.0 0.65 -1.55" rot="0 180" drive="0.5">
+								<vox tags="nosnow" pos="0.0 -0.65 -0.05" rot="0.0 180.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="BUILT-IN/vox/vehicle/land/truxterminator_barebone.vox" object="wheel"/>
+							</wheel>
+							<wheel name="back_left" pos="0.0 0.65 -4.35" rot="0 180" drive="0.5" steer="-0.5">
+								<vox tags="nosnow" pos="0.0 -0.65 -0.05" rot="0.0 180.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="BUILT-IN/vox/vehicle/land/truxterminator_barebone.vox" object="wheel"/>
+							</wheel>
+							<wheel name="front_right" pos="-2.5 0.65 0.05" rot="0.0 -180.0 0.0" drive="0.5" steer=".5">
+								<vox tags="nosnow" pos="0.0 -0.65 0.05" rot="0.0 0.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="BUILT-IN/vox/vehicle/land/truxterminator_barebone.vox" object="wheel"/>
+							</wheel>
+							<wheel name="mid_right" pos="-2.5 0.65 -1.55" rot="0.0 180.0 0.0" drive="0.5">
+								<vox tags="nosnow" pos="0.0 -0.65 0.05" rot="0.0 0.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="BUILT-IN/vox/vehicle/land/truxterminator_barebone.vox" object="wheel"/>
+							</wheel>
+							<wheel name="back_right" pos="-2.5 0.65 -4.35" rot="0.0 180.0 0.0" drive="0.5" steer="-0.5">
+								<vox tags="nosnow" pos="0.0 -0.65 0.05" rot="0.0 0.0 0.0" texture="12 0.5" blendtexture="3 0.25" file="BUILT-IN/vox/vehicle/land/truxterminator_barebone.vox" object="wheel"/>
+							</wheel>
+						</group>
+						<group name="locations" pos="0.0 0.3 0.4" rot="0.0 0.0 0.0">
+							<location name="vital" tags="vital" pos="0.05 0.85 3.05" rot="-90.0 180.0 0.0"/>
+							<location name="exhaust" tags="exhaust" pos="-0.50002 0.35 -0.5" rot="28.1 -130.60001 2.6"/>
+							<location name="player" tags="player" pos="0.05 1.95 2.05" rot="0.0 0.0 0.0"/>
+						</group>
+					</group>
+				</body>
+				<rig name="driver" tags="driver sort=0">
+					<location name="seat" tags="seat" pos="-0.05 1.1 -2.04999" rot="0.0 0.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.2 1.45 -2.44999" rot="0.0 90.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.3 1.45 -2.44999" rot="0.0 90.0 0.0"/>
+					<location name="steeringwheel" tags="steeringwheel" pos="-0.05 1.45 -2.4" rot="0.0 180.0 0.0"/>
+				</rig>
+			</vehicle>
+		</group>
+	</group>
+</prefab>
+

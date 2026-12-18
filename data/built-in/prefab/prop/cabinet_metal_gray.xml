@@ -1,0 +1,13 @@
+<prefab version="1.5.2">
+	<group name="cabinet_metal_gray.xml" pos="6.1 0.0 0.3" rot="0.0 0.0 0.0">
+		<vox pos="0.1 0.1 0.1" rot="0.0 180.0 0.0" file="BUILT-IN/vox/furniture/other/storage_industrial_set.vox" object="cabinet">
+			<vox pos="0.4 0.1 -0.5" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/other/storage_industrial_set.vox" object="cabinet_door_l">
+				<joint pos="0.4 1.0 0.1" rot="-90.0 0.0 0.0" type="hinge" rotstrength="0.01" rotspring="0" limits="-130 0"/>
+			</vox>
+			<vox pos="-0.4 0.1 -0.5" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/other/storage_industrial_set.vox" object="cabinet_door_r">
+				<joint pos="-0.3 1.0 0.1" rot="-90.0 0.0 0.0" type="hinge" rotstrength="0.01" rotspring="0" limits="0 130"/>
+			</vox>
+		</vox>
+	</group>
+</prefab>
+

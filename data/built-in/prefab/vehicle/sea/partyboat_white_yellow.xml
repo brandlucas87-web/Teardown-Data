@@ -1,0 +1,140 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/vehicle/sea/partyboat_white_yellow.xml" pos="43.2 9.5 17.5" rot="0.0 0.0 0.0">
+		<group pos="0.10001 1.05 0.7" rot="0.0 0.0 0.0">
+			<vehicle tags="boat dumptruck breakthreshold=0.5 player_nogears" pos="-0.1 -0.65 -3.15" rot="0.0 0.0 0.0" sound="fishingboat 1.3" spring="1.1" topspeed="17" acceleration="0.1" strength="0.7" steerassist="0.1">
+				<body tags="boat" pos="0.0 0.3 3.5" rot="0.0 0.0 0.0" dynamic="true">
+					<vox pos="0.05 -0.6 -1.0" rot="0.0 90.0 0.0" texture="6 0.5" density="1.4" strength="3" file="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="boat">
+						<location tags="exit" pos="2.6 2.2 -0.74999" rot="0.0 90.0 0.0"/>
+						<location tags="propeller" pos="-6.15 0.45 -0.05" rot="0.0 -90.0 0.0"/>
+						<group name="power_lever" pos="3.9 2.3 0.4" rot="0.0 0.0 -40.0">
+							<vox pos="-0.2 0.0 0.1" rot="0.0 0.0 0.0" texture="22 0.5" blendtexture="3 0.75" density="0.1" strength="25" file="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="power_stick"/>
+						</group>
+						<location name="player" tags="player" pos="3.55 2.8 -0.05" rot="0.0 90.0 0.0"/>
+					</vox>
+					<vox name="spotlight" pos="0.05 3.3 -5.9" rot="0.0 90.0 0.0" texture="22 0.5" blendtexture="3 0.75" density="0.1" strength="25" file="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="boat_spotlight">
+						<light name="boat_spotlight" pos="0.15 0.1 -0.05" rot="15.0 90.0 0.0" type="cone" color="1.0 0.8 0.6" scale="10" angle="150" penumbra="50" size="0.2" unshadowed="0.15" fogscale="1" fogiter="5" glare="0.35"/>
+					</vox>
+					<vox pos="0.05 0.9 5.0" rot="0.0 -180.0 0.0" desc="loc@SCURVY_TOM_SMALL_DESC" file="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="scurvy_tom_small"/>
+				</body>
+				<group name="signs" pos="-0.1 2.5 3.4" prop0="rotstrength=0.00003" prop1="rotspring=0">
+					<voxbox pos="1.65 0.1 0.7" rot="0.0 270.0 0.0" prop="true" size="13 7 1" brush="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="scurvy_tom_tiny">
+						<joint pos="0.0 0.7 0.05"/>
+						<joint pos="1.3 0.7 0.05"/>
+					</voxbox>
+					<voxbox pos="1.65 0.1 -2.0" rot="0.0 270.0 0.0" prop="true" size="13 7 1" brush="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="scurvy_tom_tiny">
+						<joint pos="0.0 0.7 0.05"/>
+						<joint pos="1.3 0.7 0.05"/>
+					</voxbox>
+					<voxbox pos="-1.45 0.1 2.0" rot="0.0 90.0 0.0" prop="true" size="13 7 1" brush="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="scurvy_tom_tiny">
+						<joint pos="0.0 0.7 0.05"/>
+						<joint pos="1.3 0.7 0.05"/>
+					</voxbox>
+					<voxbox pos="-1.45 -0.1 -0.3" rot="0.0 90.0 0.0" prop="true" size="19 9 1" brush="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="banner">
+						<joint pos="0.15 0.9 0.05"/>
+						<joint pos="1.8 0.9 0.05"/>
+					</voxbox>
+				</group>
+				<voxbox name="lantern" pos="-0.15 2.6 2.2" rot="0.0 90.0 0.0" prop="true" size="3 7 3" brush="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="lantern">
+					<joint pos="0.15 0.7 0.15" rotstrength="0.0001" rotspring="0"/>
+					<light name="lantern_light" pos="0.15 0.35 0.15" color="0.35 1.0 0.3" scale="1" unshadowed="0.25" glare="0.15"/>
+				</voxbox>
+				<voxbox name="lantern" pos="-0.15 2.6 5.0" rot="0.0 90.0 0.0" prop="true" size="3 7 3" brush="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="lantern">
+					<joint pos="0.15 0.7 0.15" rotstrength="0.0001" rotspring="0"/>
+					<light name="lantern_light" pos="0.15 0.35 0.15" color="0.3 0.48 1.0" scale="1" unshadowed="0.25" glare="0.15"/>
+				</voxbox>
+				<voxbox name="lantern" pos="-0.15 2.9 8.9" rot="0.0 90.0 0.0" prop="true" size="3 7 3" brush="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="lantern">
+					<joint pos="0.15 0.7 0.15" rotstrength="0.0001" rotspring="0"/>
+					<light name="lantern_light" pos="0.15 0.35 0.15" color="1.0 0.3 0.3" scale="2" unshadowed="0.25" glare="0.15"/>
+				</voxbox>
+				<rig name="driver" tags="driver sort=0">
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.2 1.1 -0.95" rot="0.0 100.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.25 2.05 -1.25" rot="0.0 90.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.2 1.1 -0.75" rot="0.0 80.0 0.0"/>
+					<location name="stand" tags="stand" pos="0.0 1.1 -0.85" rot="0.0 0.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.25 2.05 -1.25" rot="0.0 90.0 0.0"/>
+					<location name="steeringwheel" tags="steeringwheel" pos="0.0 2.05 -1.25" rot="0.0 180.0 0.0"/>
+				</rig>
+				<rig name="passenger" tags="sort=1" pos="0.9 1.0 2.75" rot="0.0 90.0 0.0">
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.2 0.0 -0.05" rot="0.0 100.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.2 0.0 0.05" rot="0.0 80.0 0.0"/>
+					<location name="seat" tags="seat" pos="0.0 0.5 0.175" rot="0.0 0.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.4 0.5 0.175" rot="90.0 90.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.4 0.4975 0.175" rot="-90.0 90.0 0.0"/>
+				</rig>
+				<rig name="passenger" tags="sort=2" pos="0.9 1.0 4.8" rot="0.0 100.0 0.0">
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.2 0.0 0.1" rot="0.0 100.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.2 0.0 -0.1" rot="0.0 80.0 0.0"/>
+					<location name="seat" tags="seat" pos="0.0 0.5 0.2" rot="0.0 0.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.391 0.5 0.126" rot="90.0 80.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.391 0.5 0.224" rot="-90.0 80.0 0.0"/>
+				</rig>
+				<rig name="passenger" tags="sort=3" pos="-0.9 1.0 4.3" rot="0.0 -100.0 0.0">
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.24924 0.0 -0.04132" rot="0.0 100.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.24924 0.0 -0.10868" rot="0.0 100.0 0.0"/>
+					<location name="seat" tags="seat" pos="0.0 0.5 0.2" rot="0.0 0.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.38698 0.4975 0.24886" rot="90.0 100.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.39132 0.4975 0.12576" rot="-90.0 100.0 0.0"/>
+				</rig>
+				<rig name="passenger" tags="sort=4" pos="-0.9 1.0 1.65" rot="0.0 -100.0 0.0">
+					<location name="ik_foot_l" tags="ik_foot_l" pos="-0.24924 0.0 -0.04132" rot="0.0 100.0 0.0"/>
+					<location name="ik_foot_r" tags="ik_foot_r" pos="0.24924 0.0 -0.10868" rot="0.0 100.0 0.0"/>
+					<location name="seat" tags="seat" pos="0.0 0.5 0.2" rot="0.0 0.0 0.0"/>
+					<location name="ik_hand_l" tags="ik_hand_l" pos="-0.39132 0.4975 0.22424" rot="90.0 100.0 0.0"/>
+					<location name="ik_hand_r" tags="ik_hand_r" pos="0.39132 0.4975 0.12576" rot="-90.0 100.0 0.0"/>
+				</rig>
+			</vehicle>
+			<group name="buoys" pos="-0.2 0.1 -1.7" prop0="maxstretch=1.5">
+				<body name="buoyancy_ball_orange" tags="awake" pos="-2.3 0.15 3.7" rot="0.0 0.0 0.0" dynamic="true">
+					<rope pos="0.2 0.7 -0.2" color="0.1 0.25 0.7">
+						<location pos="0.0 0.1 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="0.5 0.4 0.1" rot="0.0 0.0 0.0"/>
+					</rope>
+					<vox pos="0.0 0.3 0.0" rot="0.0 0.0 0.0" density="0.2" strength="25" file="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="buoyancy_ball_orange_6x6x6"/>
+				</body>
+				<body name="buoyancy_ball_orange" tags="awake" pos="2.5 0.15 3.3" rot="0.0 -180.0 0.0" dynamic="true">
+					<rope pos="0.2 0.7 -0.2" color="0.1 0.25 0.7">
+						<location pos="0.0 0.1 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="0.5 0.3 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<vox pos="0.0 0.3 0.0" rot="0.0 0.0 0.0" density="0.2" strength="25" file="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="buoyancy_ball_orange_6x6x6"/>
+				</body>
+				<body name="buoyancy_ball_orange" tags="awake" pos="2.4 0.25 0.0" rot="0.0 -180.0 0.0" dynamic="true">
+					<rope pos="0.2 0.7 -0.2" color="0.1 0.25 0.7">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="0.4 0.3 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<vox pos="0.3 -0.2 -0.2" rot="0.0 90.0 0.0" desc="loc@CANISTER_DESC" density="0.2" strength="25" prop="true" file="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="canister"/>
+				</body>
+				<body name="buoyancy_ball_pink" tags="awake" pos="-2.1 0.25 -1.4" rot="0.0 0.0 0.0" dynamic="true">
+					<rope pos="0.2 0.5 -0.2" color="0.1 0.25 0.7">
+						<location pos="0.0 0.1 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="0.3 0.6 -0.1" rot="0.0 0.0 0.0"/>
+					</rope>
+					<vox pos="0.0 0.1 0.0" rot="0.0 0.0 0.0" density="0.2" strength="25" file="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="buoyancy_ball_pink_6x6x6"/>
+				</body>
+				<body name="buoyancy_ball_pink" tags="awake" pos="2.2 0.15 -1.8" rot="0.0 -180.0 0.0" dynamic="true">
+					<rope pos="0.2 0.7 -0.2" color="0.1 0.25 0.7">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="0.2 0.5 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<vox pos="0.0 0.2 0.0" rot="0.0 0.0 0.0" density="0.2" strength="25" file="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="buoyancy_ball_pink_6x6x6"/>
+				</body>
+				<body name="buoyancy_ball_orange" tags="awake" pos="-2.2 0.25 0.4" rot="0.0 0.0 0.0" dynamic="true">
+					<rope pos="0.2 0.6 -0.2" color="0.1 0.25 0.7">
+						<location pos="0.0 0.1 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="0.3 0.4 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<vox pos="0.0 0.2 0.0" rot="0.0 0.0 0.0" density="0.2" strength="25" file="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="buoyancy_ball_orange_6x6x6"/>
+				</body>
+			</group>
+			<group name="props">
+				<vox pos="0.7 1.16 4.7" rot="0.0 130.0 0.0" desc="loc@SANGRIA_DESC" prop="true" file="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="sangria"/>
+				<vox pos="0.0 1.15 4.7" rot="0.0 130.0 0.0" desc="loc@SANGRIA2_DESC" prop="true" file="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="sangria2"/>
+				<vox pos="-0.7 1.15 4.7" rot="0.0 90.0 0.0" desc="loc@CANISTER_DESC" prop="true" file="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="canister"/>
+				<vox pos="-1.1 1.15 4.7" rot="0.0 90.0 0.0" desc="loc@CANISTER_DESC_2" prop="true" file="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="canister"/>
+				<vox pos="-0.4 0.65 4.5" rot="0.0 170.0 -90.0" desc="loc@BLUETIDE_BOX_DESC_2" prop="true" file="BUILT-IN/vox/vehicle/sea/partyboat_white_yellow.vox" object="bluetide_box"/>
+			</group>
+		</group>
+	</group>
+</prefab>
+

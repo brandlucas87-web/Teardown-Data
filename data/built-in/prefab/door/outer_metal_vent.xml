@@ -1,0 +1,12 @@
+<prefab version="1.2.0">
+	<group name="instance=BUILT-IN/prefab/door/outer_vent.xml" pos="0.3 -0.4 -1.4" rot="0.0 0.0 0.0">
+		<voxbox name="vent" pos="0.6 0.0 -0.1" rot="0.0 -90.0 0.0" size="5 13 13" brush="BUILT-IN/brush/pipe/vent_crawlspace_set.vox" object="straight"/>
+		<voxbox name="hatch frame" pos="0.7 -0.1 -0.2" rot="0.0 -90.0 0.0" size="1 15 15" brush="BUILT-IN/brush/pipe/vent_crawlspace_set.vox" object="hatch_frame">
+			<voxbox name="hatch" pos="-0.1 0.1 0.1" rot="0.0 0.0 0.0" prop="true" size="1 13 13" brush="BUILT-IN/brush/pipe/vent_crawlspace_set.vox" object="hatch">
+				<joint pos="0.1 1.3 0.3" rotstrength=".009" rotspring="0" sound="true"/>
+				<joint pos="0.1 1.3 1.0" rotstrength=".009" rotspring="0" sound="true"/>
+			</voxbox>
+		</voxbox>
+	</group>
+</prefab>
+

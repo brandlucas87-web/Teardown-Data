@@ -1,0 +1,129 @@
+<prefab version="2.0.0">
+	<group name="instance=BUILT-IN/prefab/vehicle/land/van_gardener_red_trailer.xml" pos="-23.8 10.8 -22.4" rot="0.0 0.0 0.0">
+		<group name="van" pos="-0.05 0.6 2.75" rot="0.0 0.0 0.0">
+			<vehicle pos="0.15 -0.6 -2.55" rot="0.0 0.0 0.0" driven="false" sound="van" spring="0.5" damping="0.7" topspeed="55" acceleration="2" strength="2.5" antispin="1" antiroll="0.25" difflock="1">
+				<body pos="-0.1 0.8 -0.4" rot="0.0 0.0 0.0" dynamic="true" desc="loc@CHARLIES_GARDENING_DESC">
+					<vox tags="nosnow" pos="0.05 -0.55 0.1" rot="0.0 180.0 0.0" texture="6 0.8" density="1.2" strength="2" file="BUILT-IN/vox/vehicle/land/van_gardener_red.vox" object="body">
+						<location tags="exhaust" pos="-0.5 0.1 -2.5" rot="0.0 180.0 0.0"/>
+						<location tags="vital" pos="0.05 0.75 1.9"/>
+						<light pos="0.85 0.95 2.4" rot="0.0 0.0 0.0" type="cone" color="1 .9 .8" scale="20" angle="90" penumbra="30" size="0.1" unshadowed="0.3" glare="0.3"/>
+						<light pos="0.95 1.2 -2.6" rot="0.0 180.0 0.0" type="area" color="1 .1 .1" size="0.1 0.2" unshadowed="0.3" glare="0.2"/>
+						<light pos="0.95 1.0 -2.6" rot="0.0 180.0 0.0" type="area" size="0.1 0.2" unshadowed="0.3"/>
+						<light pos="-0.85 1.2 -2.6" rot="0.0 180.0 0.0" type="area" color="1 .1 .1" size="0.1 0.2" unshadowed="0.3" glare="0.2"/>
+						<light pos="-0.85 1.0 -2.6" rot="0.0 180.0 0.0" type="area" size="0.1 0.2" unshadowed="0.3"/>
+						<light pos="-0.75 0.95 2.4" rot="0.0 0.0 0.0" type="cone" color="1 .9 .8" scale="20" angle="90" penumbra="30" size="0.1" unshadowed="0.3" glare="0.3"/>
+						<location name="player" tags="player" pos="0.5 1.6 1.0" rot="0.0 0.0 0.0"/>
+					</vox>
+					<wheel name="bl" pos="-0.75 -0.45 1.7" drive="1" travel="-0.1 0.2">
+						<vox pos="-0.1 -0.35 -0.05" rot="0.0 -180.0 0.0" file="BUILT-IN/vox/vehicle/land/van_gardener_red.vox" object="wheel_bl"/>
+					</wheel>
+					<wheel name="br" pos="0.85 -0.45 1.7" drive="1" travel="-0.1 0.2">
+						<vox pos="0.1 -0.35 -0.05" rot="0 180 0" file="BUILT-IN/vox/vehicle/land/van_gardener_red.vox" object="wheel_br"/>
+					</wheel>
+					<wheel name="fl" pos="-0.75 -0.45 -1.6" drive="1" steer="1" travel="-0.1 0.2">
+						<vox pos="-0.1 -0.35 -0.05" rot="0 180 0" file="BUILT-IN/vox/vehicle/land/van_gardener_red.vox" object="wheel_fl"/>
+					</wheel>
+					<wheel name="fr" pos="0.85 -0.45 -1.6" drive="1" steer="1" travel="-0.1 0.2">
+						<vox pos="0.1 -0.35 -0.05" rot="0.0 -180.0 0.0" file="BUILT-IN/vox/vehicle/land/van_gardener_red.vox" object="wheel_fr"/>
+					</wheel>
+					<rig name="driver" tags="driver sort=0" pos="0.1 -0.8 0.4" rot="0.0 0.0 0.0">
+						<location name="seat" tags="seat" pos="-0.55 1.0 -1.3" rot="0.0 0.0 0.0"/>
+						<location name="ik_hand_r" tags="ik_hand_r" pos="-0.35 1.3 -1.75" rot="0.0 90.0 0.0"/>
+						<location name="ik_hand_l" tags="ik_hand_l" pos="-0.85 1.3 -1.75" rot="0.0 90.0 0.0"/>
+						<location name="steeringwheel" tags="steeringwheel" pos="-0.6 1.3 -1.7" rot="0.0 -180.0 0.0"/>
+					</rig>
+					<rig name="passenger" tags="sort=1" pos="1.0 -0.8 0.4" rot="0.0 0.0 0.0">
+						<location name="seat" tags="seat" pos="-0.55 1.0 -1.3" rot="0.0 0.0 0.0"/>
+					</rig>
+				</body>
+			</vehicle>
+		</group>
+		<group name="woodchipper" pos="-0.1 -0.1 4.8">
+			<body pos="0.0 0.65 0.6" dynamic="true">
+				<group pos="0.0 0.0 0.0">
+					<group name="woodchipper" pos="-0.0 0.0 -0.3" rot="0.0 0.0 0.0">
+						<vehicle tags="dumptruck player_nogears" pos="0.05 1.35 0.3" rot="0.0 0.0 0.0" driven="false" sound="excavator 1.4" spring="1" damping="2" topspeed="3" acceleration="0.5" strength="5" difflock="1" steerassist="1">
+							<body pos="0.0 -0.45 0.25" rot="0.0 0.0 0.0" dynamic="true" desc="loc@WOODCHIPPER_DESC">
+								<vox pos="0.05 -0.75 0.0" rot="0.0 -179.99998 0.0" density="2" strength="4" file="BUILT-IN/vox/vehicle/land/van_gardener_red.vox" object="chipper_body">
+									<location tags="exhaust" pos="-0.55 0.65 0.5" rot="68.3 -34.0 53.6"/>
+									<location tags="vital" pos="-0.1 0.6 -0.3" rot="-89.99999 180.0 0.00001"/>
+									<location name="player" tags="player" pos="0.05 1.8 -0.95" rot="0.0 0.0 0.0"/>
+								</vox>
+								<wheel name="bl" pos="-0.4 -0.7 0.35" rot="0.0 0.0 0.0" drive="1" steer="-0.3" travel="-0.1 0.1">
+									<vox pos="-0.1 -0.2 0.0" rot="0.0 -180.0 0.0" file="BUILT-IN/vox/vehicle/land/van_gardener_red.vox" object="wheel_cl4"/>
+								</wheel>
+								<wheel name="bl" pos="-0.4 -0.7 -0.05" rot="0.0 0.0 0.0" drive="1" steer="-0.2" travel="-0.1 0.1">
+									<vox pos="-0.1 -0.2 0.0" rot="0.0 -180.0 0.0" file="BUILT-IN/vox/vehicle/land/van_gardener_red.vox" object="wheel_cl3"/>
+								</wheel>
+								<wheel name="bl" pos="-0.4 -0.7 -0.45" rot="0.0 0.0 0.0" drive="1" steer="0.2" travel="-0.1 0.1">
+									<vox pos="-0.1 -0.2 0.0" rot="0.0 -180.0 0.0" file="BUILT-IN/vox/vehicle/land/van_gardener_red.vox" object="wheel_cl2"/>
+								</wheel>
+								<wheel name="bl" pos="-0.4 -0.7 -0.85" rot="0.0 0.0 0.0" drive="1" steer="0.3" travel="-0.1 0.1">
+									<vox pos="-0.1 -0.2 0.0" rot="0.0 -180.0 0.0" file="BUILT-IN/vox/vehicle/land/van_gardener_red.vox" object="wheel_cl1"/>
+								</wheel>
+								<wheel name="br" pos="0.4 -0.7 0.35" rot="0.0 0.0 0.0" drive="1" steer="-0.3" travel="-0.1 0.1">
+									<vox pos="0.2 -0.2 0.0" rot="0.0 -180.0 0.0" file="BUILT-IN/vox/vehicle/land/van_gardener_red.vox" object="wheel_cr4"/>
+								</wheel>
+								<wheel name="br" pos="0.4 -0.7 -0.05" rot="0.0 0.0 0.0" drive="1" steer="-0.2" travel="-0.1 0.1">
+									<vox pos="0.2 -0.2 0.0" rot="0.0 -180.0 0.0" file="BUILT-IN/vox/vehicle/land/van_gardener_red.vox" object="wheel_cr3"/>
+								</wheel>
+								<wheel name="br" pos="0.4 -0.7 -0.45" rot="0.0 0.0 0.0" drive="1" steer="0.2" travel="-0.1 0.1">
+									<vox pos="0.2 -0.2 0.0" rot="0.0 -180.0 0.0" file="BUILT-IN/vox/vehicle/land/van_gardener_red.vox" object="wheel_cr2"/>
+								</wheel>
+								<wheel name="br" pos="0.4 -0.7 -0.85" rot="0.0 0.0 0.0" drive="1" steer="0.3" travel="-0.1 0.1">
+									<vox pos="0.2 -0.2 0.0" rot="0.0 -180.0 0.0" file="BUILT-IN/vox/vehicle/land/van_gardener_red.vox" object="wheel_cr1"/>
+								</wheel>
+							</body>
+							<body pos="-0.05 -0.6 -0.8" rot="0.0 0.0 0.0" dynamic="true">
+								<vox pos="0.05 0.095 -0.474" rot="0.0 -180.0 0.0" density="0.6" strength="2.0" file="BUILT-IN/vox/vehicle/land/van_gardener_red.vox" object="chipper_funnel">
+									<joint pos="-0.0 0.0 -0.5" rot="0.0 -90.0 40.0" type="hinge" rotstrength="0" rotspring="0" collide="false" limits="-20 15"/>
+								</vox>
+							</body>
+							<rig name="driver" tags="driver sort=0">
+								<location name="ik_foot_l" tags="ik_foot_l" pos="-0.2 -0.8 1.3" rot="0.0 100.0 0.0"/>
+								<location name="ik_hand_r" tags="ik_hand_r" pos="0.25 0.05 1.0" rot="-90.0 90.0 0.0"/>
+								<location name="ik_foot_r" tags="ik_foot_r" pos="0.2 -0.8 1.3" rot="0.0 80.0 0.0"/>
+								<location name="stand" tags="stand" pos="-0.0 -0.85 1.3" rot="0.0 0.0 0.0"/>
+								<location name="ik_hand_l" tags="ik_hand_l" pos="-0.25 0.05 1.0" rot="90.0 90.0 0.0"/>
+							</rig>
+						</vehicle>
+					</group>
+				</group>
+			</body>
+		</group>
+		<group name="trailer" pos="-0.1 -0.15 4.8" rot="0.0 0.0 0.0">
+			<vehicle tags="nodrive" spring="25" damping="25" strength="0">
+				<body pos="0.0 0.1 0.0" rot="0.0 0.0 0.0" dynamic="true">
+					<vox pos="0.1 0.3 0.0" rot="0.0 180.0 0.0" density="3" strength="3" prop="false" file="BUILT-IN/vox/vehicle/land/trailer_flat_small.vox" object="trailer">
+						<group pos="0.0 0.4 -0.8" prop0="slack=-0.4" prop1="maxstretch=1.2" prop2="color=0.48 0.23 0.57" prop3="strength=3">
+							<rope pos="-0.75 0.1 1.45" rot="0.0 0.0 0.0">
+								<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+								<location pos="0.35 0.6 -0.65" rot="0.0 0.0 0.0"/>
+							</rope>
+							<rope pos="0.85 0.1 1.45" rot="0.0 0.0 0.0">
+								<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+								<location pos="-0.35 0.6 -0.65" rot="0.0 0.0 0.0"/>
+							</rope>
+							<rope pos="0.85 0.1 -1.35" rot="0.0 0.0 0.0">
+								<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+								<location pos="-0.25 0.6 1.05" rot="0.0 0.0 0.0"/>
+							</rope>
+							<rope pos="-0.75 0.1 -1.35" rot="0.0 0.0 0.0">
+								<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+								<location pos="0.25 0.6 1.05" rot="0.0 0.0 0.0"/>
+							</rope>
+						</group>
+					</vox>
+					<joint pos="0.05 0.65 -2.1" rot="270.0 180.0 0.0" type="hinge" size="0.2"/>
+					<wheel pos="-0.85001 0.35 0.75001">
+						<vox pos="-0.1 -0.3 0.0" rot="0.0 -180.0 0.0" prop="false" file="BUILT-IN/vox/vehicle/land/trailer_flat_small.vox" object="wheel_tl"/>
+					</wheel>
+					<wheel pos="0.90001 0.35 0.75">
+						<vox pos="0.15 -0.3 0.0" rot="0.0 0.0 0.0" prop="false" file="BUILT-IN/vox/vehicle/land/trailer_flat_small.vox" object="wheel_tl"/>
+					</wheel>
+				</body>
+			</vehicle>
+		</group>
+	</group>
+</prefab>
+
