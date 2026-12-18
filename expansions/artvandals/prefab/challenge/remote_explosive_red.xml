@@ -1,0 +1,28 @@
+<prefab version="1.2.0">
+	<group name="instance=MOD/prefab/challenge/remote_explosive_red.xml" pos="114.55359 -1.3 21.54115" rot="0.0 -50.0 0.0">
+		<script pos="0.0 0.1 0.0" file="remotedetonator.lua">
+			<body name="remote" tags="body unbreakable" pos="0.05 0.1 0.0" rot="0.0 90.0 0.0" dynamic="true" desc="loc@REMOTE_DESC">
+				<vox tags="remote" pos="-0.1 0.0 0.05" file="MOD/vox/challenge/remote_explosive_box.vox" object="remote_red"/>
+				<voxbox name="button" tags="button" pos="0.0 0.1 -0.05" size="1 2 1" color="0.13 0.12 0.12"/>
+			</body>
+			<body name="charge" tags="remote_explosive unbreakable" pos="-0.4 0.1 0.1" rot="0.0 0.0 0.0" dynamic="true" desc="loc@CHARGE_DESC_2">
+				<script pos="0.0 0.0 0.0" file="blink.lua" param0="speed=1" param1="duration=0.5" param2="offset=0">
+					<vox tags="remote_explosive blink" pos="0.0 0.0 0.0" file="MOD/vox/challenge/remote_explosive_box.vox" object="explosive_red">
+						<light pos="-0.05 0.25 0.15" color="1.0 0.0 0.0" scale="0.5" size="0.05"/>
+					</vox>
+				</script>
+			</body>
+			<body name="charge" tags="remote_explosive unbreakable" pos="0.5 0.1 0.1" rot="0.0 0.0 0.0" dynamic="true" desc="loc@CHARGE_DESC_2">
+				<script pos="0.0 0.0 0.0" file="blink.lua" param0="speed=1" param1="duration=0.5" param2="offset=0">
+					<vox tags="remote_explosive blink" pos="0.0 0.0 0.0" file="MOD/vox/challenge/remote_explosive_box.vox" object="explosive_red">
+						<light pos="-0.05 0.25 0.15" color="1.0 0.0 0.0" scale="0.5" size="0.05"/>
+					</vox>
+				</script>
+			</body>
+		</script>
+		<vox pos="0.0 0.0 0.1" desc="loc@BOX_DESC_2" prop="true" file="MOD/vox/challenge/remote_explosive_box.vox" object="box_red"/>
+		<vox pos="0.0 0.6 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/challenge/remote_explosive_box.vox" object="lid_red"/>
+		<vox pos="0.0 0.5 0.1" rot="0.0 0.0 0.0" desc="loc@PACKSTUFF_DESC" prop="true" file="MOD/vox/challenge/remote_explosive_box.vox" object="packstuff"/>
+	</group>
+</prefab>
+

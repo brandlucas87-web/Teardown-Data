@@ -1,0 +1,25 @@
+name = Quilez R0113R
+
+author = Tuxedo Labs
+
+en_description = The spawn function is available to create an object in the sandbox. To see it in action, use spawn menu on any sandbox level! The Quilez RO113R is the latest addition to the autonomous robot security system. RO113R can patrol the most remote locations and traverse the toughest terrain, given its two-form formula paired with its powerful grappling.
+ru_description = Функция спавна объекта доступна для использования в песочнице. Чтобы увидеть ее в действии, используйте меню спавна в песочнице на любом уровне! Quilez RO113R — это новейшее дополнение к автономной роботизированной системе безопасности. RO113R может патрулировать в самых отдаленных местах и пересекать самую труднопроходимую местность, благодаря своей двухсоставной форме в сочетании с мощным захватом.
+de_description = Die Spawn-Funktion steht zur Verfügung, um ein Objekt in der Sandbox zu erstellen. Um sie in Aktion zu sehen, verwenden Sie das Spawn-Menü auf jeder Sandbox-Ebene! Der Quilez RO113R ist die letzte Addition zu den autonomen Roboter-Sicherheitssystemen. Der RO113R kann aufgrund seiner zweigeteilten Bauweise und mit Hilfe seines Greifarms die abgelegensten Bereiche patrouillieren und selbst in schwierigstem Gelände manövrieren.
+es_description = La función de spawn está disponible para crear un objeto en el sandbox. Para verla en acción, usa el menú de spawn en cualquier nivel del sandbox. El Quilez RO113R es la última incorporación en robots autónomos para sistemas de seguridad. El RO113R puede patrullar en ubicaciones remotas y atravesar los terrenos más duros gracias a su poderoso doble sistema de desplazamiento y brazo de agarre.
+it_description = La funzione di spawn è disponibile per creare un oggetto nella sandbox. Per vederla in azione, utilizza il menu di spawn su qualsiasi livello della sandbox! Il Quilez RO113R è la nuovissima aggiunta al sistema autonomo robotizzato di sicurezza. RO113R può pattugliare nelle zone più remote e attraversare i terreni più impervi grazie al connubio tra la sua struttura in due formati ed il suo potente rampino.
+fr_description = La fonction de spawn est disponible pour créer un objet dans le bac à sable. Pour la voir en action, utilisez le menu de spawn sur n'importe quel niveau de bac à sable! Le Quilez RO113R est la dernière nouveauté du système de sécurité de la technologie de robotique autonome. RO113R peut patrouiller dans les endroits les plus reculés et traverser les terrains les plus difficiles grâce à son puissant système à double grappins.
+jp_description = スポーン機能を使用してサンドボックス内でオブジェクトを作成できます。それをアクションで見るには、任意のサンドボックスレベルでスポーンメニューを使用してください！Quilez RO113Rは、自律型ロボットセキュリティシステムの最新モデルだ。RO113Rは、強力なグラップリング機構を備えた2つの形態により、どれほど人里離れた場所でもパトロールし、この上なく過酷な地形をも横断できる。
+pl_description = Funkcja spawn jest dostępna do tworzenia obiektu w piaskownicy. Aby ją zobaczyć w działaniu, użyj menu spawn na dowolnym poziomie piaskownicy! Quilez RO113R to najnowszy dodatek do autonomicznego systemu bezpieczeństwa robotów. RO113R jest w stanie patrolować najodleglejsze miejsca i przemierzać najtrudniejszy teren dzięki formule dwóch form w połączeniu z potężnym chwytakiem.
+sc_description = 刷怪功能可用于在沙盒中创建物体。要查看其效果，请在任何沙盒级别上使用刷怪菜单！Quilez RO113R是最新加入的自主式安保机器人系统。Quilez RO113R可以在最偏远的地方巡逻，穿越最艰难的地形。它由两部分组成，具有强有力的抓取臂。
+
+preview_image=ModBrowser_Robot.png
+
+tags = Spawn, Vehicle
+
+# If description contains [noupload] the description on Steam workshop will not be overwritten.
+# Available tags (comma-separated):
+# Map      - A custom map with no particular gameplay
+# Gameplay - Mod has a mission, objective or other gameplay
+# Asset    - A collection of assets for others to use
+# Vehicle  - Mod contains drivable, custom vehicles
+# Tool     - Mod adds a custom weapon or other tool

@@ -1,0 +1,17 @@
+<prefab version="3">
+	<group id_="698918528" open_="true" name="instance=MOD/prefab/trackgate.xml" pos="36.00002 -4.9 55.9" rot="0.0 165.0 0.0">
+		<voxbox id_="61214360" open_="true" pos="0.5 1.0 -8.8" rot="0.0 180.0 0.0" prop="true" size="10 68 10" brush="MOD/brush/construction/metal_bare.vox">
+			<voxbox id_="571443264" pos="-0.3 -1.0 -0.3" texture="1" size="16 10 16" material="masonry" color=".5 .5 .5"/>
+		</voxbox>
+		<voxbox id_="1139085184" open_="true" pos="0.5 1.0 9.9" rot="0.0 180.0 0.0" prop="true" size="10 68 10" brush="MOD/brush/construction/metal_bare.vox">
+			<voxbox id_="356078816" pos="-0.3 -1.0 -0.3" texture="1" size="16 10 16" material="masonry" color=".5 .5 .5"/>
+		</voxbox>
+		<voxbox id_="794410368" open_="true" pos="-0.5 6.8 8.9" rot="-90.0 0.0 0.0" prop="true" size="10 177 10" brush="MOD/brush/construction/metal_bare.vox">
+			<joint id_="1791601408" pos="0.1 17.7 1.0" rotstrength="0.5"/>
+			<joint id_="1049098752" pos="0.9 17.7 1.0" rotstrength="0.5"/>
+			<joint id_="840419392" pos="0.1 0.0 1.0" rotstrength="0.5"/>
+			<joint id_="1211179264" pos="0.9 0.0 1.0" rotstrength="0.5"/>
+		</voxbox>
+	</group>
+</prefab>
+

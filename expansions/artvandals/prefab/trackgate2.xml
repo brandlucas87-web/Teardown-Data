@@ -1,0 +1,15 @@
+<prefab version="3">
+	<group id_="1046477184" open_="true" name="instance=MOD/prefab/trackgate2.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<body id_="501905312" open_="true" tags="unbreakable gate" pos="0.01 17.3 -0.03" rot="-90.0 -15.0 0.0" dynamic="true">
+			<vox id_="1512204416" open_="true" tags="light" pos="-0.08 -0.02 -0.4" rot="0.0 -90.0 -90.0" file="MOD/vox/gate.vox" object="lights">
+				<trigger id_="333991840" tags="trigger" pos="0.0 -6.9 0.0"/>
+				<light id_="2005196288" pos="-1.4 0.4 0.0" rot="0.0 0.0 0.0" color="1 .9 .5" scale="2" size="0.3 0.3" glare=".5"/>
+				<light id_="394288640" pos="1.5 0.4 0.0" rot="0.0 0.0 0.0" color="1 .9 .5" scale="2" size="0.3 0.3" glare=".5"/>
+			</vox>
+			<vox id_="357324096" open_="true" tags="gate" pos="0.02 -0.02 -0.5" rot="0.0 -90.0 -90.0" file="MOD/vox/gate.vox" object="sign">
+				<joint id_="1232348672" pos="0.05 0.5 -0.3" rot="0.0 0.0 0.0" rotstrength="1" rotspring="1"/>
+			</vox>
+		</body>
+	</group>
+</prefab>
+

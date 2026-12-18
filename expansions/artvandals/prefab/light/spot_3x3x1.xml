@@ -1,0 +1,8 @@
+<prefab version="3">
+	<group id_="606769344" open_="true" name="instance=MOD/prefab/light/spot_3x3x1.xml" pos="8.2 1.8 -0.5" rot="0.0 0.0 0.0">
+		<vox id_="67440656" open_="true" pos="0.1 -0.1 0.0" rot="0.0 180.0 0.0" prop="false" file="MOD/vox/light/fixtures.vox" object="spot_3x3x1">
+			<light id_="30017320" pos="0.05 0.0 -0.05" rot="90 0 0" type="area" color="1.0 0.96 0.87" scale="6" size=".1 .1"/>
+		</vox>
+	</group>
+</prefab>
+

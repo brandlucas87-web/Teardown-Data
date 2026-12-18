@@ -1,0 +1,70 @@
+<prefab version="1.3.0">
+	<group name="instance=MOD/prefab/new_exterior_lights.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<group name="street_lights" pos="37.1 6.4 -8.1">
+			<instance pos="-92.7 5.2 16.8" rot="0.0 -150.0 0.0" file="MOD/prefab/lamppost_01_tall.xml"/>
+			<instance pos="-102.0 5.2 7.1" rot="0.0 0.0 0.0" file="MOD/prefab/lamppost_01_tall.xml"/>
+			<instance pos="-87.5 7.7 24.4" rot="0.0 140.0 0.0" file="MOD/prefab/lamppost_01_tall.xml"/>
+			<instance pos="-69.0 0.4 -56.9" rot="0.0 -135.0 0.0" file="MOD/prefab/lamppost_01_tall.xml"/>
+			<instance pos="-98.8 0.4 -65.6" rot="0.0 -180.0 0.0" file="MOD/prefab/lamppost_01_tall.xml"/>
+			<instance pos="-116.10001 0.8 -57.1" rot="0.0 -120.0 0.0" file="MOD/prefab/lamppost_01_tall.xml"/>
+			<instance pos="-2.8 0.8 -55.5" rot="0.0 -20.0 0.0" file="MOD/prefab/lamppost_01_tall.xml"/>
+			<instance pos="58.59999 0.5 -68.8" rot="0.0 -140.0 0.0" file="MOD/prefab/lamppost_01_tall.xml"/>
+			<instance pos="65.59999 0.8 -59.2" rot="0.0 130.0 0.0" file="MOD/prefab/lamppost_01_tall.xml"/>
+			<instance pos="99.89999 0.8 -56.0" rot="0.0 150.0 0.0" file="MOD/prefab/lamppost_01_tall.xml"/>
+			<instance pos="117.7 0.8 -25.8" rot="0.0 -90.0 0.0" file="MOD/prefab/lamppost_01_tall.xml"/>
+			<instance pos="19.4 0.8 -57.9" rot="0.0 -100.0 0.0" file="MOD/prefab/lamppost_01_tall.xml"/>
+			<instance pos="-20.0 0.7 -39.0" rot="0.0 -70.0 0.0" file="MOD/prefab/lamppost_01_tall.xml"/>
+			<instance pos="-20.9 7.0 16.1" rot="0.0 -80.0 0.0" file="MOD/prefab/lamppost_01_tall.xml"/>
+			<instance pos="-31.2 5.5 48.0" rot="0.0 90.0 0.0" file="MOD/prefab/lamppost_01_tall.xml"/>
+			<instance pos="-3.1 6.6 70.1" rot="0.0 -90.0 0.0" file="MOD/prefab/lamppost_01_tall.xml"/>
+		</group>
+		<group name="watchtower_lights" pos="-7.5 23.5 -45.1" rot="0.0 0.0 0.0">
+			<group name="lamp_standing" pos="-0.59425 1.1 -2.54773" rot="0.0 -122.0 0.0" prop0="texture=12 0.5" prop1="blendtexture=3 0.25">
+				<vox name="lamp_stand" density="3" prop="true" file="MOD/vox/light/cottage_interior_lights.vox" object="lamp_table_01">
+					<light name="light" tags="night" pos="0.05 0.75 -0.05" color="1 0.6 0.3" scale="0.5" size="0.15" unshadowed="0.55" fogscale="0.5"/>
+				</vox>
+			</group>
+			<instance pos="0.4662 0.0 2.35995" rot="0.0 -122.0 0.0" file="MOD/prefab/lamp_standing_01.xml"/>
+		</group>
+		<group name="mechanic_lights" pos="49.3 10.1 -81.3" rot="0.0 64.0 0.0">
+			<instance pos="-2.89407 0.6 4.89836" rot="0.0 0.0 0.0" file="MOD/prefab/ceiling_light_flat.xml"/>
+			<group name="toilet_light" pos="-0.49399 0.4 1.39799">
+				<vox texture="12 0.3" file="MOD/vox/light/light_restroom_ceiling.vox" object="light_restroom">
+					<light name="light" pos="0.05 -0.85 -0.05" rot="90.0 -90.0 0.0" type="sphere" color="1.0 0.9 0.8" scale="0.6" size="0.2" fogscale="0"/>
+				</vox>
+			</group>
+			<group name="toilet_light" pos="-17.894 0.8 -2.70198">
+				<vox texture="12 0.3" file="MOD/vox/light/light_restroom_ceiling.vox" object="light_restroom">
+					<light name="light" pos="0.05 -0.85 -0.05" rot="90.0 -90.0 0.0" type="sphere" color="1.0 0.9 0.8" size="0.2" fogscale="0"/>
+				</vox>
+			</group>
+			<group name="house_garage_light" pos="1.3 -1.2 10.7">
+				<vox name="garage_light_red" tags="nocull" pos="1.106 0.5 0.098" rot="0.0 90.0 0.0" texture="12 0.65" blendtexture="3 0.15" file="MOD/vox/prop/art_display_box_01.vox" object="wall_light_dark_red">
+					<light name="key" tags="night" pos="0.05 0.25 -0.15" rot="0.0 180.0 0.0" type="cone" color="1.0 0.5 0.25" scale="3" penumbra="30" size=".15">
+						<light name="fill" tags="night" pos="0.0 0.0 1.8" color="1.0 0.5 0.25" size=".2" unshadowed="0.5" fogscale="0.0"/>
+					</light>
+				</vox>
+			</group>
+			<group name="porch_light" pos="-14.9 -0.5 -1.0" rot="0.0 180.0 0.0">
+				<vox name="garage_light_red" tags="nocull" pos="0.006 -0.2 0.098" rot="0.0 90.0 0.0" texture="12 0.65" blendtexture="3 0.15" file="MOD/vox/prop/art_display_box_01.vox" object="wall_light_dark_red">
+					<light name="key" tags="night" pos="0.05 0.25 -0.15" rot="0.0 180.0 0.0" type="cone" color="1.0 0.5 0.25" scale="3" penumbra="30" size=".15">
+						<light name="fill" tags="night" pos="0.0 0.0 1.8" color="1.0 0.5 0.25" size=".2" unshadowed="0.5" fogscale="0.0"/>
+					</light>
+				</vox>
+			</group>
+			<group name="garage_workshop_lights">
+				<vox pos="-12.90001 2.1 -14.79998" texture="12 0.75" blendtexture="3 0.25" file="MOD/vox/car_mechanics/light_fixtures_garage.vox" object="light_fixture_01">
+					<light name="light" tags="night" pos="0.0 0.0 0.0" rot="90.0 0.0 0.0" type="area" color="1 0.8 0.6" scale="6" size="1 1"/>
+				</vox>
+				<vox pos="-18.70001 2.1 -14.79997" texture="12 0.75" blendtexture="3 0.25" file="MOD/vox/car_mechanics/light_fixtures_garage.vox" object="light_fixture_01">
+					<light name="light" tags="night" pos="0.0 0.0 0.0" rot="90.0 0.0 0.0" type="area" color="1 0.8 0.6" scale="6" size="1 1"/>
+				</vox>
+				<vox pos="-12.90002 2.1 -8.39998" texture="12 0.75" blendtexture="3 0.25" file="MOD/vox/car_mechanics/light_fixtures_garage.vox" object="light_fixture_01">
+					<light name="light" tags="night" pos="0.0 0.0 0.0" rot="90.0 0.0 0.0" type="area" color="1 0.8 0.6" scale="6" size="1 1"/>
+				</vox>
+				<vox pos="-18.6 2.1 -8.4" texture="12 0.75" blendtexture="3 0.25" file="MOD/vox/car_mechanics/light_fixtures_garage.vox" object="light_fixture_broken_01"/>
+			</group>
+		</group>
+	</group>
+</prefab>
+

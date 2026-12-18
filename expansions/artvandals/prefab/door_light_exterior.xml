@@ -1,0 +1,10 @@
+<prefab version="1.2.0">
+	<group name="door_light_exterior" pos="0.0 0.3 -0.2">
+		<group name="exterior_door_light" pos="0.0 -0.3 0.2" prop0="texture=12 0.25" prop1="blendtexture=0 0">
+			<vox name="wall_light" file="MOD/vox/light/cottage_interior_lights.vox" object="door_light_exterior">
+				<light name="light" tags="night" pos="0.0 0.05 0.15" rot="40.0 0.0 0.0" type="cone" color="1 0.6 0.3" scale="3" angle="160" penumbra="40" size="0.1" unshadowed="0.25"/>
+			</vox>
+		</group>
+	</group>
+</prefab>
+

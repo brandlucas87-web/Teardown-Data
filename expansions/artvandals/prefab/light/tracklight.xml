@@ -1,0 +1,13 @@
+<prefab version="0.9.6">
+	<group id_="128720560" open_="true" name="instance=MOD/prefab/light/tracklight.xml" pos="-31.0 2.15 -88.45" rot="0.0 -135.0 0.0">
+		<compound id_="2084892928" open_="true" pos="0.0 0.0 0.1">
+			<voxbox id_="2067393792" pos="-0.2 0.0 -1.0" rot="0.0 0.0 0.0" size="3 90 3" material="metal" color=".16 .16 .16" pbr="0.025 0.75 0 0"/>
+			<voxbox id_="31393660" open_="true" pos="-0.2 8.7 -0.7" rot="-30.0 0.0 0.0" size="3 3 15" material="metal" color=".16 .16 .16" pbr="0.025 0.75 0 0">
+				<voxbox id_="2136145280" open_="true" pos="0.0 -0.1 0.7" rot="0.0 0.0 0.0" size="3 1 8" material="glass" color=".9 .9 1" pbr="0 0 0 5">
+					<light id_="1943850880" tags="night tracklight" pos="0.15 0.0 0.4" rot="100.0 0.0 0.0" type="cone" scale="100" angle="100" penumbra="30" size=".4" reach="40" glare=".9"/>
+				</voxbox>
+			</voxbox>
+		</compound>
+	</group>
+</prefab>
+

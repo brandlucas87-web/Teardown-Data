@@ -1,0 +1,10 @@
+<prefab version="1.2.0">
+	<group name="instance=MOD/prefab/wall_light_short.xml" pos="0.42646 3.9 11.60526" rot="0.0 88.7 0.0">
+		<group name="wall_light" pos="0.0 -0.9 0.7" prop0="texture=12 0.75" prop1="blendtexture=3 0.15">
+			<vox file="MOD/vox/prop/brackets_signs_01.vox" object="wall_light_short">
+				<light name="light" tags="night" pos="0.05 0.4 0.45" rot="90.0 0.0 0.0" type="cone" color="1.0 0.8 0.6" scale="3" angle="120" penumbra="30" size="0.15" unshadowed="0.5"/>
+			</vox>
+		</group>
+	</group>
+</prefab>
+

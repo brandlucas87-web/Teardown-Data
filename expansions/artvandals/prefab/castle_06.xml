@@ -1,0 +1,184 @@
+<prefab version="1.3.0">
+	<group name="instance=MOD/prefab/castle_06.xml" pos="-56.79999 14.1 32.9" rot="0.0 0.0 0.0">
+		<group name="wood_roof" pos="0.86092 1.3 -1.5782" rot="0.0 0.0 0.0">
+			<group name="roof" pos="-2.1 2.1 -2.3" rot="0.0 0.0 0.0" prop0="texture=13 0.85" prop1="blendtexture=4 0.45">
+				<group name="roof_tiles_tint" pos="0.0 0.0 0.0" prop0="color=1 1 1">
+					<compound name="roof" pos="-0.1 0.9 -1.8">
+						<group name="wooden_beams" pos="-4.6 0.3 3.0" rot="0.0 180.0 0.0" prop0="color=1 1 1">
+							<voxbox name="wooden_beam" pos="-12.7 0.8 -0.3" rot="180.0 0.0 0.0" size="119 7 5" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam_apex" offset="14 0 0"/>
+							<voxbox name="roof_cladding" pos="-12.6 -0.4 -3.20001" rot="0.0 0.0 0.0" size="117 8 24" brush="MOD/vox/building/roof_tiles_supports.vox" object="roof_cladding_stippled" offset="40 0 0" color="1 1 1"/>
+							<voxbox name="roof_cladding" pos="-12.5 -0.3 -3.20001" rot="0.0 0.0 0.0" size="115 8 24" brush="MOD/vox/building/roof_tiles_supports.vox" object="roof_cladding_stippled" color="1 1 1"/>
+							<voxbox name="roof_cladding" pos="-7.9 -1.0 -5.0" rot="0.0 0.0 0.0" size="65 6 18" brush="MOD/vox/building/roof_tiles_supports.vox" object="roof_cladding_stippled" offset="30" color="1 1 1"/>
+							<voxbox name="roof_cladding" pos="-7.8 -1.0 -5.3" rot="0.0 0.0 0.0" size="63 7 21" brush="MOD/vox/building/roof_tiles_supports.vox" object="roof_cladding_stippled" offset="40 0 0" color="1 1 1"/>
+							<voxbox name="roof_fascia" pos="-8.0 -1.3 -4.8" rot="0.0 0.0 0.0" size="70 3 1" brush="MOD/vox/building/roof_tiles_supports.vox" object="roof_cladding_fascia" color="1 1 1"/>
+							<voxbox name="cross_beam" pos="-1.9 -1.0 -1.2" rot="-90.0 180.0 0.0" size="107 3 1" brush="MOD/vox/building/roof_tiles_supports.vox" object="roof_cladding_fascia" color="1 1 1"/>
+							<voxbox name="cross_beam" pos="-1.9 -1.0 -1.9" rot="-90.0 -180.0 0.0" size="87 3 1" brush="MOD/vox/building/roof_tiles_supports.vox" object="roof_cladding_fascia" offset="75 0 0" color="1 1 1"/>
+							<voxbox name="roof_supports" pos="-2.3 -1.2 -5.0" rot="0.0 0.0 0.0" size="3 15 42" brush="MOD/vox/building/roof_tiles_supports.vox" object="roof_support_18_degree_wood"/>
+							<voxbox name="roof_supports" pos="-5.1 -1.2 -5.0" rot="0.0 0.0 0.0" size="3 15 42" brush="MOD/vox/building/roof_tiles_supports.vox" object="roof_support_18_degree_wood"/>
+							<voxbox name="roof_supports" pos="-7.9 -1.2 -5.0" rot="0.0 0.0 0.0" size="3 15 42" brush="MOD/vox/building/roof_tiles_supports.vox" object="roof_support_18_degree_wood"/>
+						</group>
+					</compound>
+				</group>
+			</group>
+			<group name="lights" pos="-0.5 0.0 -0.4">
+				<group name="interior_light" pos="0.0 2.6 2.0" rot="0.0 0.0 0.0" prop0="texture=12 0.5" prop1="blendtexture=3 0.25">
+					<vox name="light" pos="0.0 -0.8 0.0" file="MOD/vox/light/cottage_interior_lights.vox" object="wood_metal_light_01">
+						<light name="light" tags="night" pos="0.05 0.2 -0.05" rot="90.0 0.0 0.0" type="cone" color="1 0.7 0.5" scale="5" angle="160" penumbra="40" size="0.15" unshadowed="0.3">
+							<light name="light_fill" tags="night" pos="0.0 0.0 1.7" rot="0.0 0.0 0.0" color="1 0.6 0.3" scale="2.5" angle="160" penumbra="40" size="0.3" unshadowed="0.3" fogscale="0"/>
+						</light>
+					</vox>
+				</group>
+			</group>
+		</group>
+		<group name="walls" pos="1.26092 -0.5 -0.7782" prop0="texture=13 0.6" prop1="blendtexture=3 0.15">
+			<group name="wooden_supports" pos="-2.3 0.0 -1.2" rot="0.0 0.0 0.0">
+				<voxbox name="wooden_beam" pos="-2.6 0.5 -0.2" rot="0.0 0.0 90.0" size="48 3 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam" offset="20 0 0"/>
+				<voxbox name="wooden_beam" pos="0.2 0.5 -0.2" rot="0.0 0.0 90.0" size="48 3 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam"/>
+				<voxbox name="wooden_beam" pos="3.0 0.5 -0.2" rot="0.0 0.0 90.0" size="47 3 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam"/>
+			</group>
+			<compound name="wall_side" pos="0.9 0.0 0.1" rot="0.0 -90.0 0.0">
+				<group name="wall_brick" pos="-1.9 0.0 0.2">
+					<voxagon name="brickwork" pos="5.3 1.1 -0.5" rot="90.0 0.0 0.0" brush="MOD/vox/wall/stone_castle_tower_02.vox" object="stone_castle_01" offset="108 0 0" axis="y" extrude="5">
+						<vertex pos="-5.1 -3.4"/>
+						<vertex pos="-4.5 -3.4"/>
+						<vertex pos="-4.6 -3.0"/>
+						<vertex pos="-4.4 -3.0"/>
+						<vertex pos="-4.2 -2.5"/>
+						<vertex pos="-3.9 -2.3"/>
+						<vertex pos="-4.0 -1.7"/>
+						<vertex pos="-3.8 -1.6"/>
+						<vertex pos="-3.6 -0.9"/>
+						<vertex pos="-3.3 -0.8"/>
+						<vertex pos="-3.2 -0.9"/>
+						<vertex pos="-3.3 -1.1"/>
+						<vertex pos="-3.3 -1.5"/>
+						<vertex pos="-2.5 -1.6"/>
+						<vertex pos="-2.5 -1.7"/>
+						<vertex pos="-2.7 -1.7"/>
+						<vertex pos="-2.9 -2.0"/>
+						<vertex pos="-2.9 -2.4"/>
+						<vertex pos="-2.5 -2.5"/>
+						<vertex pos="-2.5 -2.7"/>
+						<vertex pos="-1.8 -2.7"/>
+						<vertex pos="-1.8 -0.5"/>
+						<vertex pos="-2.2 -0.2"/>
+						<vertex pos="-1.9 -0.2"/>
+						<vertex pos="-1.9 0.3"/>
+						<vertex pos="-1.8 0.6"/>
+						<vertex pos="-5.1 0.6"/>
+					</voxagon>
+				</group>
+			</compound>
+			<compound name="wall_side" pos="4.7 0.0 -0.0" rot="0.0 -90.0 0.0">
+				<group name="wall_brick" pos="1.7 0.0 -0.1" rot="0.0 -180.0 0.0">
+					<voxagon name="brickwork" pos="5.3 1.1 -0.5" rot="90.0 0.0 0.0" brush="MOD/vox/wall/stone_castle_tower_02.vox" object="stone_castle_01" offset="108 0 0" axis="y" extrude="5">
+						<vertex pos="-5.3 -2.7"/>
+						<vertex pos="-4.4 -2.7"/>
+						<vertex pos="-4.2 -2.5"/>
+						<vertex pos="-3.9 -2.3"/>
+						<vertex pos="-4.0 -1.7"/>
+						<vertex pos="-3.5 -1.4"/>
+						<vertex pos="-3.3 -2.2"/>
+						<vertex pos="-2.9 -2.3"/>
+						<vertex pos="-3.1 -2.7"/>
+						<vertex pos="-3.1 -2.9"/>
+						<vertex pos="-3.0 -3.0"/>
+						<vertex pos="-2.5 -3.0"/>
+						<vertex pos="-2.5 -3.2"/>
+						<vertex pos="-2.7 -3.2"/>
+						<vertex pos="-2.7 -3.5"/>
+						<vertex pos="-2.6 -3.7"/>
+						<vertex pos="-2.0 -3.8"/>
+						<vertex pos="-2.0 0.6"/>
+						<vertex pos="-5.3 0.6"/>
+					</voxagon>
+				</group>
+				<group name="beams" pos="-0.2 0.0 -0.2" rot="0.0 180.0 0.0">
+					<voxbox name="wooden_beam" pos="-0.90001 0.5 0.2" rot="0.0 270.0 90.0" size="43 3 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam" offset="40 0 0"/>
+					<voxbox name="wooden_beam" pos="-0.9 1.7 0.1" rot="-90.0 0.0 0.0" size="19 1 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam" offset="40 0 0"/>
+					<voxbox name="wooden_beam" pos="-0.9 3.2 0.1" rot="-90.0 0.0 37.5" size="27 1 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam" offset="40 0 0"/>
+					<voxbox name="wooden_beam" pos="-1.0 4.0 0.3" rot="-90.0 0.0 12.5" size="22 1 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam" offset="40 0 0"/>
+					<voxbox name="wooden_beam" pos="-1.1 2.3 0.3" rot="-90.0 0.0 -22.5" size="24 1 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam" offset="40 0 0"/>
+					<voxbox name="wooden_beam" pos="-1.4 0.9 0.3" rot="-90.0 0.0 0" size="26 1 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam" offset="40 0 0"/>
+					<voxbox name="wooden_beam" pos="1.3 0.5 0.2" rot="0.0 270.0 90.0" size="50 3 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam" offset="40 0 0"/>
+				</group>
+			</compound>
+			<compound name="wall_end" pos="2.8 0.0 -0.0" rot="0.0 -90.0 0.0">
+				<group name="wall_end" pos="1.7 0.0 2.1" rot="0.0 90.0 0.0">
+					<voxagon name="brickwork" pos="5.3 1.1 -0.5" rot="90.0 0.0 0.0" brush="MOD/vox/wall/stone_castle_tower_02.vox" object="stone_castle_01" offset="108 0 0" axis="y" extrude="5">
+						<vertex pos="-5.3 -3.5"/>
+						<vertex pos="-4.5 -3.4"/>
+						<vertex pos="-4.2 -2.5"/>
+						<vertex pos="-4.1 -1.9"/>
+						<vertex pos="-2.5 -1.9"/>
+						<vertex pos="-2.5 -2.6"/>
+						<vertex pos="-2.3 -2.8"/>
+						<vertex pos="-2.5 -3.0"/>
+						<vertex pos="-2.4 -3.1"/>
+						<vertex pos="-2.0 -3.1"/>
+						<vertex pos="-1.8 -3.0"/>
+						<vertex pos="-1.9 -2.8"/>
+						<vertex pos="-1.6 -2.9"/>
+						<vertex pos="-1.4 -2.7"/>
+						<vertex pos="-1.4 0.6"/>
+						<vertex pos="-5.3 0.6"/>
+					</voxagon>
+					<voxbox name="corner" pos="0.6 0.5 -0.6" rot="0.0 -90.0 0.0" size="6 44 6" brush="MOD/vox/wall/stone_castle_tower_02.vox" object="stone_wall_corner_03" offset="0 7 0"/>
+					<voxbox name="corner" pos="3.50001 0.5 -0.6" rot="0.0 0.0 0.0" size="6 35 6" brush="MOD/vox/wall/stone_castle_tower_02.vox" object="stone_wall_corner_03" offset="0 1 0"/>
+				</group>
+				<group name="door" pos="1.1 0.0 0.1" rot="0.0 -90.0 0.0" prop0="color=0.975 0.975 0.925">
+					<voxbox name="window_frame" pos="-1.09 4.1 0.0" rot="-180.0 0.0 0.0" size="21 36 7" brush="MOD/vox/wall/stone_stairs.vox" object="arch_x21" offset="0 0 2"/>
+					<voxbox name="window_frame" pos="-1.09 4.1 2.9" rot="-180.0 0.0 0.0" size="21 36 7" brush="MOD/vox/wall/stone_stairs.vox" object="arch_x21" offset="0 0 2"/>
+				</group>
+			</compound>
+			<group name="angled_wooden_beams" pos="-3.6 1.2 -1.2">
+				<voxbox name="wooden_beam" pos="4.0 1.2 0.0" rot="0.0 180.0 10.0" size="27 3 1" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam"/>
+				<voxbox name="wooden_beam" pos="-1.3 2.0 -0.1" rot="0.0 0.0 5.0" size="27 3 1" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam"/>
+				<voxbox name="wooden_beam" pos="1.5 -0.2 -0.1" rot="0.0 0.0 20.0" size="29 3 1" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam"/>
+			</group>
+		</group>
+		<group name="floors" pos="0.66092 0.0 -1.7782" prop0="texture=18 0.85" prop1="blendtexture=3 0.1">
+			<group name="barriers" pos="4.3 0.9 0.0" rot="0.0 0.0 0.0" prop0="texture=13 0.5" prop1="blendtexture=3 0.25">
+				<group name="barrier" pos="-5.3 -0.6 2.2" rot="0.0 180.0 0.0">
+					<compound name="barrier" pos="-0.5 0.0 -0.6">
+						<voxbox name="barrier" pos="4.1 -0.0 -0.1" rot="0.0 -90.0 0.0" size="2 9 54" brush="MOD/vox/building/cottage_wood.vox" object="br_interior_barrier_01"/>
+						<voxbox name="post" pos="4.3 0.0 -0.1" rot="0.0 -90.0 0.0" size="2 11 2" brush="MOD/vox/building/cottage_wood.vox" object="post_01"/>
+						<voxbox name="post" pos="-1.3 0.0 -0.1" rot="0.0 -90.0 0.0" size="2 11 2" brush="MOD/vox/building/cottage_wood.vox" object="post_01"/>
+						<voxbox name="post" pos="-1.3 0.0 1.4" rot="0.0 -90.0 0.0" size="2 11 2" brush="MOD/vox/building/cottage_wood.vox" object="post_01"/>
+					</compound>
+					<voxbox name="barrier" pos="-2.0 0.0 -0.5" rot="0.0 0.0 0.0" size="2 9 13" brush="MOD/vox/building/cottage_wood.vox" object="br_interior_barrier_01" offset="0 0 0"/>
+				</group>
+			</group>
+			<group name="barriers" pos="-6.1 0.0 0.20001" rot="0.0 -90.0 0.0" prop0="texture=13 0.5" prop1="blendtexture=3 0.25">
+				<group name="barrier" pos="-0.1 0.0 -0.0" rot="0.0 180.0 0.0">
+					<compound name="barrier" pos="-0.0 0.0 0.0">
+						<voxbox name="barrier" pos="0.3 0.0 -1.3" rot="0.0 -90.0 0.0" size="2 9 7" brush="MOD/vox/building/cottage_wood.vox" object="br_interior_barrier_01" offset="0 0 2"/>
+						<voxbox name="post" pos="0.5 0.0 -1.30001" rot="0.0 -90.0 0.0" size="2 11 2" brush="MOD/vox/building/cottage_wood.vox" object="post_01"/>
+						<voxbox name="post" pos="-0.4 0.0 -1.3" rot="0.0 -90.0 0.0" size="2 11 2" brush="MOD/vox/building/cottage_wood.vox" object="post_01"/>
+						<voxbox name="barrier" pos="0.3 0.0 -1.1" rot="0.0 0.0 0.0" size="2 9 23" brush="MOD/vox/building/cottage_wood.vox" object="br_interior_barrier_01" offset="0 0 0"/>
+						<voxbox name="post" pos="0.5 0.0 1.2" rot="0.0 -90.0 0.0" size="2 11 2" brush="MOD/vox/building/cottage_wood.vox" object="post_01"/>
+					</compound>
+				</group>
+			</group>
+			<group name="exterior_wooden_floor" pos="-1.9 0.0 1.8">
+				<compound name="exterior_wood_floor" pos="-0.7 0.0 0.2" rot="0.0 0.0 0.0">
+					<voxbox name="floorboards" pos="-2.3 0.2 1.0" rot="0.0 90.0 0.0" size="32 1 59" brush="MOD/vox/building/cottage_wood.vox" object="br_planks_slatted" offset="0 0 1"/>
+					<group name="ceiling_beams" pos="0.0 0.0 0.0" prop0="color=1 1 1">
+						<voxbox name="wooden_beam" pos="1.1 0.0 -2.0" rot="0.0 -90.0 0.0" size="35 2 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam"/>
+						<voxbox name="wooden_beam" pos="-1.7 0.0 -2.0" rot="0.0 -90.0 0.0" size="35 2 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam"/>
+						<voxbox name="wooden_beam" pos="-0.3 0.0 -2.0" rot="0.0 -90.0 0.0" size="30 2 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam"/>
+						<voxbox name="wooden_beam" pos="3.7 0.0 -2.0" rot="0.0 -90.0 0.0" size="30 2 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam"/>
+						<voxbox name="wooden_beam" pos="-2.3 0.0 0.2" rot="0.0 0.0 0.0" size="57 2 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam"/>
+						<voxbox name="wooden_beam" pos="-2.4 -0.0 -2.3" rot="0.0 0.0 0.0" size="61 2 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam"/>
+					</group>
+					<voxbox name="stair" pos="-2.90001 0.0 0.7" rot="0.0 90.0 0.0" size="15 3 9" brush="MOD/vox/building/wooden_stairs_simple.vox" offset="0 3 2"/>
+				</compound>
+			</group>
+		</group>
+		<group name="wooden_pillars" pos="-0.93908 -0.5 -2.1782">
+			<voxbox name="wooden_beam" pos="-2.7 0.7 3.5" rot="0.0 0.0 90.0" size="32 3 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam"/>
+			<voxbox name="wooden_beam" pos="0.1 0.7 3.5" rot="0.0 0.0 90.0" size="32 3 3" brush="MOD/vox/building/roof_tiles_supports.vox" object="wooden_beam" offset="40 0 0"/>
+		</group>
+	</group>
+</prefab>
+

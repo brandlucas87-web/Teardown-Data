@@ -1,0 +1,10 @@
+<prefab version="3">
+	<group id_="229062304" open_="true" name="locker_red_carrepair" pos="-10.2 0.0 25.0">
+		<vox id_="1943916416" open_="true" pos="-0.1 0.1 0.1" rot="0.0 90.0 0.0" file="MOD/vox/furniture/car_repair_set.vox" object="locker_1">
+			<joint id_="1455840000" pos="-0.3 1.5 0.4" rot="-90.0 0.0 0.0" type="hinge" rotstrength="0.005" rotspring="0" limits="-140 0"/>
+			<joint id_="1833481472" pos="-0.3 0.4 0.4" rot="-90.0 0.0 0.0" type="hinge" rotstrength="0.005" rotspring="0" limits="-140 0"/>
+			<vox id_="1925958400" pos="0.0 0.1 0.5" rot="0.0 0.0 0.0" prop="true" file="MOD/vox/furniture/car_repair_set.vox" object="locker_1_door"/>
+		</vox>
+	</group>
+</prefab>
+

@@ -1,0 +1,10 @@
+<prefab version="1.2.0">
+	<group name="candekabra_simple">
+		<group name="candekabra" prop0="texture=12 0.25" prop1="blendtexture=0 0">
+			<vox name="candles" density="3" prop="true" file="MOD/vox/light/cottage_interior_lights.vox" object="candles_x3">
+				<light name="light" tags="night" pos="0.05 0.4 -0.05" rot="0.0 90.0 0.0" type="capsule" color="1 0.6 0.3" scale="0.5" size="0.5 0.2" unshadowed="0.4" fogscale="2.5"/>
+			</vox>
+		</group>
+	</group>
+</prefab>
+

@@ -1,0 +1,63 @@
+<prefab version="0.6.0">
+	<group id_="961996096" open_="true" name="instance=MOD/assets/low-palm-plant-dense-1.xml" pos="-34.3 7.0 26.2" rot="0.0 35.0 0.0">
+		<vox id_="25429520" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/assets/palmtree.vox" object="ground-trunk-1"/>
+		<vox id_="266682256" pos="0.0 4.0 0.0" rot="0.0 0.0 0.0" file="MOD/assets/palmtree.vox" object="ground_head-1"/>
+		<group id_="943120576" name="fronds" pos="0.0 0.8 -0.1" rot="0.0 0.0 0.0">
+			<compound id_="1455250176" pos="0.0 0.0 0.0">
+				<group id_="2127493888" open_="true" name="fronds" pos="0.0 0.2 0.0" rot="0.0 90.0 0.0">
+					<vox id_="1499489664" pos="-0.05 4.8 -2.35" file="MOD/assets/jungleplants.vox" object="frond-1"/>
+					<vox id_="32376760" pos="-0.05 3.5 -3.25" file="MOD/assets/jungleplants.vox" object="frond-2"/>
+					<vox id_="1214259584" pos="-0.05 3.1 -3.25" file="MOD/assets/jungleplants.vox" object="frond-3"/>
+					<vox id_="970909568" pos="-0.05 -0.1 -2.95" file="MOD/assets/jungleplants.vox" object="frond-5"/>
+				</group>
+				<group id_="1448434048" open_="true" name="fronds" pos="0.0 0.2 0.0">
+					<vox id_="1115425280" pos="-0.05 4.8 -2.25" file="MOD/assets/jungleplants.vox" object="frond-1"/>
+					<vox id_="1198464384" pos="-0.05 3.6 -3.15" file="MOD/assets/jungleplants.vox" object="frond-2"/>
+					<vox id_="1166874112" pos="-0.05 3.1 -3.25" file="MOD/assets/jungleplants.vox" object="frond-3"/>
+					<vox id_="683582208" pos="-0.05 -0.1 -2.95" file="MOD/assets/jungleplants.vox" object="frond-5"/>
+				</group>
+				<group id_="422667456" open_="true" name="fronds" pos="0.0 0.2 0.0" rot="0.0 -90.0 0.0">
+					<vox id_="565020352" pos="-0.05 4.8 -2.25" file="MOD/assets/jungleplants.vox" object="frond-1"/>
+					<vox id_="1122962304" pos="-0.05 3.6 -3.15" file="MOD/assets/jungleplants.vox" object="frond-2"/>
+					<vox id_="377641472" pos="-0.05 3.0 -3.25" file="MOD/assets/jungleplants.vox" object="frond-3"/>
+					<vox id_="2138177024" pos="-0.05 -0.1 -2.95" file="MOD/assets/jungleplants.vox" object="frond-5"/>
+				</group>
+				<group id_="1016263232" open_="true" name="fronds" pos="0.0 0.2 0.1" rot="0.0 -180.0 0.0">
+					<vox id_="1956237952" pos="-0.05 4.8 -2.35" file="MOD/assets/jungleplants.vox" object="frond-1"/>
+					<vox id_="951247552" pos="-0.05 3.5 -3.25" file="MOD/assets/jungleplants.vox" object="frond-2"/>
+					<vox id_="949084736" pos="-0.05 3.0 -3.25" file="MOD/assets/jungleplants.vox" object="frond-3"/>
+					<vox id_="1650755968" pos="-0.05 -0.1 -2.95" file="MOD/assets/jungleplants.vox" object="frond-5"/>
+				</group>
+			</compound>
+		</group>
+		<group id_="224736656" name="fronds" pos="-0.1 0.8 0.0" rot="0.0 45.0 0.0">
+			<compound id_="1276588160" pos="0.0 0.0 0.0">
+				<group id_="1364936064" open_="true" name="fronds" pos="0.0 0.2 0.0">
+					<vox id_="308955552" pos="-0.05 4.8 -2.25" file="MOD/assets/jungleplants.vox" object="frond-1"/>
+					<vox id_="39913860" pos="-0.05 3.6 -3.15" file="MOD/assets/jungleplants.vox" object="frond-2"/>
+					<vox id_="1262103808" pos="-0.05 3.1 -3.25" file="MOD/assets/jungleplants.vox" object="frond-3"/>
+					<vox id_="1341013888" pos="-0.05 -0.1 -2.95" file="MOD/assets/jungleplants.vox" object="frond-5"/>
+				</group>
+				<group id_="574064832" open_="true" name="fronds" pos="0.0 0.2 0.0" rot="0.0 90.0 0.0">
+					<vox id_="1448237440" pos="-0.05 4.8 -2.35" file="MOD/assets/jungleplants.vox" object="frond-1"/>
+					<vox id_="1984223488" pos="-0.05 3.5 -3.25" file="MOD/assets/jungleplants.vox" object="frond-2"/>
+					<vox id_="1201413760" pos="-0.05 3.1 -3.25" file="MOD/assets/jungleplants.vox" object="frond-3"/>
+					<vox id_="1312504064" pos="-0.05 -0.1 -2.95" file="MOD/assets/jungleplants.vox" object="frond-5"/>
+				</group>
+				<group id_="1741397760" open_="true" name="fronds" pos="0.0 0.2 0.0" rot="0.0 -90.0 0.0">
+					<vox id_="590974208" pos="-0.05 4.8 -2.25" file="MOD/assets/jungleplants.vox" object="frond-1"/>
+					<vox id_="1225335808" pos="-0.05 3.6 -3.15" file="MOD/assets/jungleplants.vox" object="frond-2"/>
+					<vox id_="1807265536" pos="-0.05 3.0 -3.25" file="MOD/assets/jungleplants.vox" object="frond-3"/>
+					<vox id_="839501888" pos="-0.05 -0.1 -2.95" file="MOD/assets/jungleplants.vox" object="frond-5"/>
+				</group>
+				<group id_="1407668096" open_="true" name="fronds" pos="0.0 0.2 0.1" rot="0.0 -180.0 0.0">
+					<vox id_="1342717952" pos="-0.05 4.8 -2.35" file="MOD/assets/jungleplants.vox" object="frond-1"/>
+					<vox id_="904583104" pos="-0.05 3.5 -3.25" file="MOD/assets/jungleplants.vox" object="frond-2"/>
+					<vox id_="925097088" pos="-0.05 3.0 -3.25" file="MOD/assets/jungleplants.vox" object="frond-3"/>
+					<vox id_="364992256" pos="-0.05 -0.1 -2.95" file="MOD/assets/jungleplants.vox" object="frond-5"/>
+				</group>
+			</compound>
+		</group>
+	</group>
+</prefab>
+

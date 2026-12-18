@@ -1,0 +1,1192 @@
+<prefab version="1.3.0">
+	<group name="instance=MOD/prefab/missions.xml" pos="29.5 31.3 170.7" rot="0.0 0.0 0.0">
+		<group pos="29.1 -13.1 -248.3" layer="-intro">
+			<script pos="-29.1 13.1 248.3" file="MOD/script/mapsetup.lua"/>
+			<script pos="-29.1 13.1 248.3" file="MOD/script/missiontitle.lua"/>
+			<group name="cellphone" pos="-29.1 12.9 248.3" layer="-sandbox">
+				<script pos="0.0 0.2 0.0" file="MOD/script/cellphone.lua"/>
+				<script pos="-29.1 13.1 248.3" file="MOD/script/pausemenu.lua"/>
+			</group>
+			<script pos="-29.1 13.1 248.3" file="MOD/script/unlockbasictools.lua"/>
+			<script name="jackhammer" pos="-29.1 13.1 248.3" file="MOD/script/jackhammer.lua"/>
+			<group name="Paper boy" pos="-29.1 13.1 248.3" layer="paperboy">
+				<spawnpoint name="spawnpoint" pos="-50.3 21.2 -243.00002" rot="0.0 70.0 0.0"/>
+				<group name="Escape Vehicle" pos="-43.6 21.2 -242.40001" rot="0.0 -140.0 0.0">
+					<script pos="5.9 1.3 -0.4" rot="0.0 0.0 0.0" file="MOD/script/escapepaperboy.lua" param0="sound=escape-car.ogg" param1="message=loc@PMESSAGE_WAIT" param2="map=loc@DESC_YOUR_CAR">
+						<script pos="0.4 -1.3 0.8" file="MOD/script/paperboy.lua">
+							<body tags="escapevehicle unbreakable" pos="0.21032 1.0 0.12214" rot="0.0 30.0 0.0">
+								<vox pos="0.2366 -1.0 2.89019" rot="0.0 180.0 0.0" texture="1 .4" file="MOD/vox/vehicle/small1_freya.vox">
+									<location name="Arrow" tags="arrow" pos="0.0 2.4 2.7" rot="0.0 162.0 0.0"/>
+								</vox>
+							</body>
+							<location name="Escape camera" tags="escapecamera" pos="36.37945 7.0 7.90797" rot="0.0 70.0 0.0"/>
+						</script>
+					</script>
+				</group>
+				<script pos="-139.60001 -12.9 -9.6" rot="0.0 0.0 0.0" file="MOD/script/main.lua"/>
+				<script pos="-139.60001 -12.9 -9.6" rot="0.0 0.0 0.0" file="heist.lua" param0="music=custom" param1="required=5" param2="firealarm=false"/>
+				<script file="MOD/script/disablealarms.lua"/>
+				<script file="MOD/script/papergun.lua"/>
+				<group name="papertarget" pos="16.4 21.2 -226.0" rot="0.0 0.0 0.0">
+					<script pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/script/papertarget.lua">
+						<trigger name="deliverytrigger" tags="deliverytrigger" pos="0.0 0.0" size="3"/>
+                        <location tags="arrow" pos="0.0 0.2 0.0"/>
+                        <body tags="target=custom " dynamic="false" desc="loc@DESC_DELIVERY_POINT ; loc@NAME_MECHANIC ; loc@INFO_MECHANIC ;"/>
+					</script>
+				</group>
+				<group name="papertarget" pos="-141.10002 18.1 -114.6" rot="0.0 0.0 0.0">
+					<script pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/script/papertarget.lua">
+						<trigger name="deliverytrigger" tags="deliverytrigger" pos="0.0 0.0" size="3"/>
+						<location tags="arrow" pos="0.0 0.2 0.0"/>
+						<body tags="target=custom" dynamic="false" desc="loc@DESC_DELIVERY_POINT ; loc@NAME_VILLAGE ; loc@INFO_VILLAGE ;"/>
+					</script>
+				</group>
+				<group name="papertarget" pos="-116.6 21.2 -195.60001" rot="0.0 0.0 0.0">
+					<script pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/script/papertarget.lua">
+						<trigger name="deliverytrigger" tags="deliverytrigger" pos="0.0 0.0" size="3"/>
+						<location tags="arrow" pos="0.0 0.2 0.0"/>
+						<body tags="target=custom" dynamic="false" desc="loc@DESC_DELIVERY_POINT ; loc@NAME_FACTORY ; loc@INFO_FACTORY_22 ;"/>
+					</script>
+				</group>
+				<group name="papertarget" pos="-80.3 23.1 -91.00002" rot="0.0 0.0 0.0">
+					<script pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/script/papertarget.lua">
+						<trigger name="deliverytrigger" tags="deliverytrigger" pos="0.0 0.0" size="3"/>
+						<location tags="arrow" pos="0.0 0.2 0.0"/>
+						<body tags="target=custom" dynamic="false" desc="loc@DESC_DELIVERY_POINT ; loc@NAME_VILLAGE ; loc@INFO_VILLAGE ;"/>
+					</script>
+				</group>
+				<group name="papertarget" pos="-10.7 27.0 -92.2" rot="0.0 0.0 0.0">
+					<script pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/script/papertarget.lua">
+						<trigger name="deliverytrigger" tags="deliverytrigger" pos="0.0 0.0" size="3"/>
+						<location tags="arrow" pos="0.0 0.2 0.0"/>
+						<body tags="target=custom" dynamic="false" desc="loc@DESC_DELIVERY_POINT ; loc@NAME_KERSTINS_STUDIO_2 ; loc@INFO_KERSTINS_STUDIO_2 ;"/>
+					</script>
+				</group>
+				<group name="Vehicles" pos="24.4 34.1 -67.1" rot="0.0 0.0 0.0" prop0="texture=1 .5">
+					<instance pos="-3.7 -12.9 -156.8" rot="0.0 -40.0 0.0" file="MOD/prefab/vehicle/musclecar.xml"/>
+					<instance pos="-23.9 -12.9 -173.3" rot="0.0 -90.0 0.0" file="MOD/prefab/vehicle/suv4.xml"/>
+					<instance pos="-27.0 -7.1 -31.3" rot="0.0 80.0 0.0" file="MOD/prefab/vehicle/pickup_monstertruck.xml"/>
+					<instance pos="-134.2 -12.9 -147.8" rot="0.0 -110.0 0.0" file="MOD/prefab/vehicle/suv2.xml"/>
+					<instance pos="-145.7 -12.9 -155.7" rot="0.0 170.0 0.0" file="MOD/prefab/vehicle/stationwagon1.xml"/>
+					<instance pos="-144.2 -12.9 -143.3" rot="0.0 160.0 0.0" file="MOD/prefab/vehicle/stationwagon2.xml"/>
+					<instance pos="-85.3 -12.9 -175.70001" rot="0.0 90.0 0.0" file="MOD/prefab/vehicle/van1_yellow.xml"/>
+					<instance pos="-50.3 -7.4 -56.2" rot="0.0 0.0 5.0" file="MOD/prefab/vehicle/pickup1.xml"/>
+					<instance pos="-39.6 -7.0 -22.7" rot="0.0 -160.0 0.0" file="MOD/prefab/vehicle/classic1.xml"/>
+					<instance pos="-110.8 -8.5 -105.0" rot="0.0 0.0 0.0" file="MOD/prefab/vehicle/pickup1.xml"/>
+					<instance pos="-125.59999 -12.9 -131.29999" rot="0.0 0.0 0.0" file="MOD/prefab/vehicle/semitruck1_propane.xml"/>
+					<instance pos="85.2 -12.9 -130.89999" rot="0.0 80.0 0.0" file="MOD/prefab/vehicle/stationwagon2.xml"/>
+					<instance pos="85.4 -12.9 -134.0" rot="0.0 90.0 0.0" file="MOD/prefab/vehicle/suv3.xml"/>
+					<instance pos="85.1 -12.9 -127.5" rot="0.0 90.0 0.0" file="MOD/prefab/vehicle/van1.xml"/>
+					<instance pos="85.0 -12.9 -123.9" rot="0.0 90.0 0.0" file="MOD/prefab/vehicle/suv1.xml"/>
+					<instance pos="87.4 -12.8 -139.5" rot="0.0 110.0 0.0" file="MOD/prefab/vehicle/forklift_big.xml"/>
+					<instance pos="-23.2 -12.9 -149.5" rot="0.0 -120.0 0.0" file="MOD/prefab/vehicle/crane2.xml"/>
+					<instance pos="2.2 -13.0 -154.60004" rot="0.0 140.0 -5.0" file="MOD/prefab/vehicle/truck1.xml"/>
+					<instance pos="-52.89999 -12.9 -149.8" rot="0.0 -150.0 -5.0" file="MOD/prefab/vehicle/forklift_big.xml"/>
+					<instance pos="-122.00002 -16.5 -2.40007" rot="0.0 -90.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="-121.90001 -16.5 0.99995" rot="0.0 85.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="-121.80002 -16.5 4.79994" rot="0.0 -87.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="-134.20001 -16.5 10.39994" rot="0.0 98.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="-134.20001 -16.5 3.19995" rot="0.0 98.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="-134.39999 -16.5 -0.30005" rot="0.0 87.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="-134.00002 -16.4 7.19995" rot="0.0 80.0 0.0" file="MOD/prefab/vehicle/boat/woodboat.xml"/>
+					<instance pos="-139.8 -12.9 -123.0" rot="0.0 -130.0 0.0" file="MOD/prefab/vehicle/truck1_ontarget.xml"/>
+					<instance pos="-180.58701 -17.6 -137.70604" rot="0.0 -179.0 0.0" file="MOD/prefab/vehicle/boat/patrolboat.xml"/>
+					<instance pos="-165.8 -12.9 -149.0" rot="0 83.0 0.0" file="MOD/prefab/vehicle/crane1.xml"/>
+					<instance pos="-175.40001 -16.5 -9.60001" rot="0.0 -125.0 0.0" file="MOD/prefab/vehicle/boat/speedboat.xml"/>
+					<instance pos="-147.10001 -16.5 6.4" rot="0.0 -95.0 0.0" file="MOD/prefab/vehicle/boat/mediumboat.xml"/>
+					<instance pos="-147.20001 -16.5 12.4" rot="0.0 -85.0 0.0" file="MOD/prefab/vehicle/boat/mediumboat.xml"/>
+					<instance pos="-174.287 -16.9 -73.80602" rot="0.0 139.0 0.0" file="MOD/prefab/vehicle/boat/fishingboat.xml"/>
+					<instance pos="-97.10001 -13.0 -175.09999" rot="0.0 120.0 -5.0" file="MOD/prefab/vehicle/musclecar2.xml"/>
+					<instance pos="-31.7 -13.3 -118.20004" rot="0.0 -80.0 0.0" file="MOD/prefab/vehicle/combine.xml"/>
+					<instance pos="-163.60001 -16.0 -24.50003" rot="0.0 4.0 0.0" file="MOD/prefab/vehicle/gelatovehicle.xml"/>
+				</group>
+				<script pos="-42.2 21.2 -248.20001" rot="0.0 0.0 0.0" file="MOD/script/oldnewspaper.lua">
+					<body tags="oldnewspaper unbreakable" pos="-1.1 0.9 4.1" rot="0.0 0.0 0.0" dynamic="false">
+						<group pos="-0.0 -0.9 -0.1" rot="0.0 0.0 0.0">
+							<vox pos="-0.1 -0.5 0.0" rot="0.0 40.0 0.0" file="MOD/vox/paperbox.vox"/>
+							<vox pos="-0.009 0.74 -0.166" rot="70.2 -11.6 12.3" prop="false" file="MOD/vox/paper.vox"/>
+							<vox pos="0.257 0.717 0.198" rot="99.0 -12.5 -31.8" prop="false" file="MOD/vox/paper.vox"/>
+							<vox pos="-0.244 0.691 -0.019" rot="70.2 67.1 -18.3" prop="false" file="MOD/vox/paper.vox"/>
+							<vox pos="-0.071 0.755 0.493" rot="-123.9 -150.0 -6.4" prop="false" file="MOD/vox/paper.vox"/>
+						</group>
+						<body tags="map" pos="-0.1 -0.2 0.0" rot="0.0 0.0 0.0" dynamic="true" desc="loc@DESC_YESTERDAYS_PAPER; loc@NAME_OLD_NEWSPAPERS; loc@INFO_OLD_NEWSPAPERS;"/>
+					</body>
+					<location tags="arrow" pos="-1.1 1.0 4.1" rot="0.0 0.0 0.0"/>
+				</script>
+				<script pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/script/removecellphonemessage.lua" param0="mess=cell1"/>
+				<script pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/script/sendcellphonemessage.lua" param0="message=cell1" param1="timer=3"/>
+				<instance file="MOD/prefab/env_1.3_sunrise.xml"/>
+			</group>
+			<group name="Art Disruptors" pos="145.99986 31.3 37.10011" rot="0.0 180.0 0.0" layer="museum_heist">
+				<group name="Script" pos="-0.2 68.7 -2.2" rot="0.0 0.0 0.0">
+					<script pos="0.2 2.3 2.2" file="MOD/script/main.lua" param0="disabletools=true"/>
+					<script pos="-0.1 0.2 -2.2" file="heist.lua" param0="firealarm=true" param1="music=MOD/music/tillaggaryd.ogg" param2="required=4"/>
+				</group>
+				<group name="Targets" pos="103.9 -7.6 0.5" rot="0.0 0.0 0.0">
+                    <group pos="-16.1 12.6 -84.6">
+						<body name="target" tags="target unbreakable" pos="0.0 0.3 -1.4" rot="0.0 0.0 0.0" dynamic="true" desc="loc@DESC_INVERSE_DYNAMICS_IV ; loc@NAME_WOODEN_WING ; loc@STEAL_THIS ;">
+							<vox pos="-0.0 -0.6 0.0" rot="0.0 -80.0 0.0" prop="false" file="MOD/vox/furniture/office_murky.vox" object="chair"/>
+						</body>
+						<body tags="unbreakable" pos="-4.8 3.3 -0.2" rot="0.0 -90.0 0.0" dynamic="true">
+							<script pos="0.3 -1.9 -0.2" file="alarmbox.lua">
+								<vox tags="alarmbox" pos="-0.2 1.7 -0.1" rot="0.0 -179.99998 0.0" texture="0" file="MOD/vox/prop/alarmbox.vox">
+									<light tags="alarm=1" pos="-0.05 0.25 -0.05" rot="0.0 0.0 0.0" color="1 .3 .3" scale="4" unshadowed="0.2"/>
+									<rope pos="-0.15 0.0 0.0" color="1 .1 .1" slack="4" maxstretch="0.5">
+										<location pos="0.2 0.0 -0.2" rot="0.0 0.0 0.0"/>
+										<location pos="1.1 -2.9 4.3" rot="0.0 0.0 0.0"/>
+									</rope>
+									<joint pos="0.05 0.2 -0.3" rotstrength="1" collide="false"/>
+								</vox>
+							</script>
+						</body>
+					</group>
+					<group pos="42.8 15.1 -77.2">
+						<body name="target" tags="target unbreakable" pos="-0.8 3.9 1.8" rot="0.0 40.0 0.0" dynamic="true" desc="loc@DESC_ARACHNID_MEMORIA ; loc@NAME_CORRIDOR_CEILING ; loc@STEAL_THIS ;">
+							<vox pos="0.0 -0.0 -0.6" rot="90.0 0.0 0.0" file="MOD/vox/art/ks_paintings_targets.vox" object="spider">
+								<joint pos="-0.05 0.55 -0.2" size=".3" rotstrength="1" collide="true"/>
+							</vox>
+						</body>
+						<body tags="unbreakable" pos="-1.9 2.8 0.3" rot="0.0 -90.0 0.0" dynamic="true">
+							<script pos="0.3 -1.9 -0.2" file="alarmbox.lua">
+								<vox tags="alarmbox" pos="-0.2 1.7 -0.1" rot="0.0 -179.99998 0.0" texture="0" file="MOD/vox/prop/alarmbox.vox">
+									<light tags="alarm=1" pos="-0.05 0.25 -0.05" rot="0.0 0.0 0.0" color="1 .3 .3" scale="4" unshadowed="0.2"/>
+									<rope pos="-0.15 0.0 0.0" color="1 .1 .1" slack="2" maxstretch="0.5">
+										<location pos="0.2 0.0 -0.2" rot="0.0 0.0 0.0"/>
+										<location pos="-0.9 1.4 0.6" rot="0.0 0.0 0.0"/>
+									</rope>
+									<joint pos="0.05 0.2 -0.3" rotstrength="1" collide="false"/>
+								</vox>
+							</script>
+						</body>
+					</group>
+					<group pos="4.3 26.6 -58.1">
+						<rope pos="1.3 2.2 0.0" rot="0.0 0.0 0.0" slack="-0.2" strength="4" maxstretch=".5">
+							<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 2.6 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<rope pos="-1.2 2.2 0.0" rot="0.0 0.0 0.0" slack="-0.2" strength="4" maxstretch=".5">
+							<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 2.6 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<body name="target" tags="target=heavy unbreakable" pos="0.1 1.1 0.1" rot="0.0 0.0 0.0" dynamic="true" desc="loc@DESC_BRING_THIS_TO_YOUR_ESCAPE_VEHICLE; loc@NAME_TOP_FLOOR__HEAVY; loc@INFO_TOP_FLOOR__HEAVY ;">
+							<vox pos="-0.1 -1.1 -0.0" file="MOD/vox/art/ks_paintings_targets.vox" object="framed_40x22"/>
+						</body>
+						<body tags="unbreakable" pos="-5.0 4.3 0.5" rot="0.0 270.0 0.0" dynamic="true">
+							<script pos="0.3 -1.9 -0.2" file="alarmbox.lua">
+								<vox tags="alarmbox" pos="-0.2 1.7 -0.1" rot="0.0 -179.99998 0.0" texture="0" file="MOD/vox/prop/alarmbox.vox">
+									<light tags="alarm=1" pos="-0.05 0.25 -0.05" rot="0.0 0.0 0.0" color="1 .3 .3" scale="4" unshadowed="0.2"/>
+									<rope pos="-0.15 0.0 0.0" color="1 .1 .1" slack="2" maxstretch="0.5">
+										<location pos="0.2 0.0 -0.2" rot="0.0 0.0 0.0"/>
+										<location pos="0.6 -2.0 2.5" rot="0.0 0.0 0.0"/>
+									</rope>
+									<joint pos="0.05 0.2 -0.3" rotstrength="1" collide="false"/>
+								</vox>
+							</script>
+						</body>
+					</group>
+					<group pos="22.1 14.6 -59.24999">
+						<body name="target" tags="target=heavy unbreakable optional" pos="0.0 2.1 -0.1" rot="0.0 0.0 0.0" dynamic="true" desc="loc@DESC_CAGED__HEAVY ; loc@NAME_SUSPENDED_OVER_THE_POOL__HEAVY; loc@INFO_TOP_FLOOR__HEAVY ;">
+							<vox pos="-0.1 -1.1 0.0" file="MOD/vox/art/ks_paintings_targets.vox" object="bird">
+								<rope pos="0.1 7.1 0.1" rot="0.0 0.0 0.0" color=".05 .05 .05" slack="-0.2" strength="7" maxstretch="2">
+									<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+									<location pos="-0.1 -4.8 -0.1" rot="0.0 0.0 0.0"/>
+								</rope>
+							</vox>
+						</body>
+						<body tags="unbreakable" pos="0.1 -0.7 -5.65" rot="0.0 -90.0 0.0" dynamic="true">
+							<script pos="0.3 -1.9 -0.2" file="alarmbox.lua">
+								<vox tags="alarmbox" pos="-0.2 1.7 -0.1" rot="0.0 -179.99998 0.0" texture="0" file="MOD/vox/prop/alarmbox.vox">
+									<light tags="alarm=1" pos="-0.05 0.25 -0.05" rot="0.0 0.0 0.0" color="1 .3 .3" scale="4" unshadowed="0.2"/>
+									<rope pos="-0.15 0.0 0.0" color="1 .1 .1" slack="4" maxstretch="0.5">
+										<location pos="0.2 0.0 -0.2" rot="0.0 0.0 0.0"/>
+										<location pos="-4.5 1.9 -0.3" rot="0.0 0.0 0.0"/>
+									</rope>
+									<joint pos="0.05 0.2 -0.3" rotstrength="1" collide="false"/>
+								</vox>
+							</script>
+						</body>
+					</group>
+					<group pos="-19.1 24.5 -4.1" rot="0.0 90.0 0.0">
+						<group pos="-0.6 0.0 -0.7" rot="0.0 60.0 0.0">
+							<rope pos="0.6 2.6 -0.1" rot="0.0 0.0 0.0" slack="-0.1" strength="2" maxstretch=".5">
+								<location pos="0.0 -0.7 0.0" rot="0.0 0.0 0.0"/>
+								<location pos="0.0 1.2 0.0" rot="0.0 0.0 0.0"/>
+							</rope>
+							<body name="target" tags="target unbreakable" pos="0.0 1.3 0.0" rot="0.0 0.0 0.0" dynamic="true" desc="loc@DESC_AT_AN_ANGLE ; loc@NAME_TOP_FLOOR ; loc@STEAL_THIS ;">
+								<vox pos="-0.0 -0.8 0.0" file="MOD/vox/art/ks_paintings_targets.vox" object="framed_22x16"/>
+							</body>
+							<rope pos="-0.6 2.6 -0.1" rot="0.0 0.0 0.0" slack="-0.1" strength="2" maxstretch=".5">
+								<location pos="0.0 -0.7 0.0" rot="0.0 0.0 0.0"/>
+								<location pos="0.0 1.2 0.0" rot="0.0 0.0 0.0"/>
+							</rope>
+						</group>
+						<body tags="unbreakable" pos="1.7 -1.2 -1.8" rot="0.0 180.0 0.0" dynamic="true">
+							<script pos="0.3 -1.9 -0.2" file="alarmbox.lua">
+								<vox tags="alarmbox" pos="-0.2 1.7 -0.1" rot="0.0 -179.99998 0.0" texture="0" file="MOD/vox/prop/alarmbox.vox">
+									<light tags="alarm=1" pos="-0.05 0.25 -0.05" rot="0.0 0.0 0.0" color="1 .3 .3" scale="4" unshadowed="0.2"/>
+									<rope pos="-0.15 0.0 0.0" color="1 .1 .1" slack="2" maxstretch="0.5">
+										<location pos="0.2 0.0 -0.2" rot="0.0 0.0 0.0"/>
+										<location pos="-1.8 1.9 0.1" rot="0.0 0.0 0.0"/>
+									</rope>
+									<joint pos="0.05 0.2 -0.3" rotstrength="1" collide="false"/>
+								</vox>
+							</script>
+						</body>
+					</group>
+					<group pos="-45.8 7.3 -89.0" rot="0.0 90.0 0.0">
+						<body name="target" tags="target unbreakable optional" pos="0.33714 0.77489 -0.10916" rot="0.0 18.5 29.9" dynamic="true" desc="loc@DESC_SUNRISE_IIX; loc@NAME_MUSEUM_STORAGE; loc@STEAL_THIS ;">
+							<vox pos="0.0 -0.8 0.0" rot="0.0 90.0 0.0" file="MOD/vox/art/ks_paintings_targets.vox" object="framed_16x16"/>
+						</body>
+						<body tags="unbreakable" pos="-0.0 2.3 1.7" rot="0.0 0.0 0.0" dynamic="true">
+							<script pos="0.3 -1.9 -0.2" file="alarmbox.lua">
+								<vox tags="alarmbox" pos="-0.2 1.7 -0.1" rot="0.0 -179.99998 0.0" texture="0" file="MOD/vox/prop/alarmbox.vox">
+									<light tags="alarm=1" pos="-0.05 0.25 -0.05" rot="0.0 0.0 0.0" color="1 .3 .3" scale="4" unshadowed="0.2"/>
+									<rope pos="-0.15 0.0 0.0" color="1 .1 .1" slack="4" maxstretch="0.5">
+										<location pos="0.2 0.0 -0.2" rot="0.0 0.0 0.0"/>
+										<location pos="0.1 -1.0 0.8" rot="0.0 0.0 0.0"/>
+									</rope>
+									<joint pos="0.05 0.2 -0.3" rotstrength="1" collide="false"/>
+								</vox>
+							</script>
+						</body>
+					</group>
+				</group>
+				<group name="Escape vehicle" pos="37.99998 0.0 29.8" rot="0.0 -83.0 0.0" prop0="texture=1 .9">
+					<script pos="-2.87245 2.9 23.91852" file="escape.lua">
+						<location name="Camera" tags="escapecamera" pos="-51.70368 10.3 -40.00478" rot="0.0 -50.0 0.0"/>
+						<body name="Vehicle" tags="escapevehicle unbreakable" pos="3.70001 1.2 -64.5" rot="0.0 -20.0 0.0" dynamic="false">
+							<location name="Arrow" tags="arrow" pos="0.31301 0.4 0.501" rot="0.0 0.0 0.0"/>
+							<vox pos="0.287 -1.1 3.259" rot="0 180 0" texture="1 .4" density="1.5" strength="2" file="MOD/vox/vehicle/small1_freya.vox"/>
+							<vox pos="1.287 -1.1 5.259" rot="0 180 0" density="1.5" strength="2" file="MOD/vox/vehicle/small1_freya.vox" object="wheel_br"/>
+							<vox pos="-0.513 -1.1 5.259" rot="0 180 0" density="1.5" strength="2" file="MOD/vox/vehicle/small1_freya.vox" object="wheel_bl"/>
+							<vox pos="0.438 -0.9 4.202" rot="0.0 90.0 0.0" texture="1 .4" file="MOD/vox/prop/woo-trailer.vox" object="base"/>
+							<group pos="0.44 -0.5 6.4" rot="0.0 0.0 0.0"/>
+							<voxbox pos="-0.47526 -0.9 5.30748" rot="0.0 90.0 0.0" size="0 0 14" color="0.28 0.28 0.28"/>
+						</body>
+						<trigger tags="goal" pos="0.92946 0.1 -56.13673" rot="0.0 30.0 0.0" type="sphere" size="3">
+							<script pos="0.0 0.1 0.0" file="goalarea.lua" param0="radius=2.5">
+								<location tags="pos" pos="0.0 -0.0 0.0" rot="0.0 0.0 0.0"/>
+							</script>
+						</trigger>
+					</script>
+					<spawnpoint name="Spawnpoint" pos="0.84679 3.0 -30.36043" rot="0.0 -142.0 0.0"/>
+					<script pos="81.73944 -16.4 -46.09163" rot="0.0 0.0 0.0" file="alarmchopper.lua">
+						<instance pos="-141.5 0.0 34.3" file="MOD/prefab/chopper.xml"/>
+						<location tags="start" pos="157.70001 85.99999 193.89999" rot="0.0 0.0 0.0"/>
+						<location tags="end" pos="-81.9 42.5 11.3" rot="0.0 0.0 0.0"/>
+					</script>
+				</group>
+				<group name="Environment" pos="-102.8 -14.7 81.5" rot="0.0 0.0 0.0">
+					<instance file="MOD/prefab/env_1.3_sunset.xml"/>
+				</group>
+				<group name="Vehicles" pos="25.5 16.0 100.1" rot="0.0 0.0 0.0" prop0="texture=1 .5">
+					<instance pos="149.0 -13.0 -93.5" rot="0.0 -110.0 0.0" file="MOD/prefab/vehicle/musclecar.xml"/>
+					<instance pos="129.40001 -13.0 -86.3" rot="0.0 0.0 0.0" file="MOD/prefab/vehicle/musclecar2.xml"/>
+					<instance pos="238.90001 -8.6 -157.90001" rot="0.0 170.0 0.0" file="MOD/prefab/vehicle/suv2.xml"/>
+					<instance pos="164.10001 -7.1 -222.2" rot="0.0 0.0 0.0" file="MOD/prefab/vehicle/pickup1.xml"/>
+					<instance pos="244.20001 -13.0 -71.80001" rot="0.0 90.0 0.0" file="MOD/prefab/vehicle/semitruck1_propane.xml"/>
+					<instance pos="40.3 -13.0 -118.1" rot="0.0 270.0 0.0" file="MOD/prefab/vehicle/stationwagon2.xml"/>
+					<instance pos="40.1 -13.0 -122.3" rot="0.0 -100.0 0.0" file="MOD/prefab/vehicle/suv3.xml"/>
+					<instance pos="35.8 -12.9 -70.0" rot="0.0 -130.0 0.0" file="MOD/prefab/vehicle/forklift_big.xml"/>
+					<instance pos="255.2 -13.0 -124.30002" rot="0.0 -80.0 0.0" file="MOD/prefab/vehicle/crane2.xml"/>
+					<instance pos="167.0 -13.15 -83.9" rot="0.0 80.0 8.0" file="MOD/prefab/vehicle/truck1.xml"/>
+					<instance pos="307.41302 -17.6 -96.80595" rot="0.0 -179.0 0.0" file="MOD/prefab/vehicle/boat/patrolboat.xml"/>
+					<instance pos="275.39999 -13.0 -96.0" rot="0.0 75.0 0.0" file="MOD/prefab/vehicle/crane1.xml"/>
+					<instance pos="311.70001 -16.7 -219.49998" rot="0.0 30.0 0.0" file="MOD/prefab/vehicle/boat/speedboat.xml"/>
+					<instance pos="299.71301 -16.9 -166.40598" rot="0.0 139.0 0.0" file="MOD/prefab/vehicle/boat/fishingboat.xml"/>
+					<instance pos="270.10001 -16.4 -249.50006" rot="0.0 -100.0 0.0" file="MOD/prefab/vehicle/boat/woodboat.xml"/>
+					<instance pos="247.19998 -16.6 -249.00002" rot="0.0 -82.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="268.60001 -16.6 -245.30002" rot="0.0 -82.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="256.39999 -16.6 -242.09999" rot="0.0 90.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="256.30002 -16.6 -245.50002" rot="0.0 -95.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="256.5 -16.6 -249.30002" rot="0.0 93.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="152.19987 -7.2 -212.89987" rot="0.0 -100.0 0.0" file="MOD/prefab/vehicle/pickup_monstertruck.xml"/>
+					<instance pos="156.89987 -13.4 -125.99982" rot="0.0 100.0 0.0" file="MOD/prefab/vehicle/combine.xml"/>
+					<instance pos="149.09985 -13.0 -70.89986" rot="0.0 90.0 0.0" file="MOD/prefab/vehicle/suv4.xml"/>
+					<instance pos="274.39987 -13.0 -126.39985" rot="0.0 -50.0 0.0" file="MOD/prefab/vehicle/stationwagon1.xml"/>
+					<instance pos="253.19986 -13.0 -95.89986" rot="0.0 90.0 0.0" file="MOD/prefab/vehicle/stationwagon2.xml"/>
+					<instance pos="288.7999 -16.1 -219.69983" rot="0.0 -176.0 0.0" file="MOD/prefab/vehicle/gelatovehicle.xml"/>
+				</group>
+			</group>
+			<group name="The photo shoot" pos="146.10001 31.3 37.10001" rot="0.0 180.0 0.0" layer="museum_cam_heist">
+				<group name="Script" pos="-0.2 68.7 -2.2" rot="0.0 0.0 0.0">
+					<script pos="0.2 2.3 2.2" file="MOD/script/main.lua" param0="disabletools=true"/>
+					<script pos="-0.1 0.2 -2.2" file="heist.lua" param0="firealarm=true" param1="music=MOD/music/tillaggaryd.ogg" param2="required=4"/>
+				</group>
+				<group name="Targets" pos="103.9 -7.6 0.5" rot="0.0 0.0 0.0">
+					<group name="target" pos="-1.3 20.8 -59.5" rot="0.0 180.0 0.0">
+						<body tags="unbreakable" pos="-0.2 0.2 -0.3" rot="0.0 270.0 0.0" dynamic="true">
+							<script pos="0.3 -1.1 0.0" file="alarmbox.lua">
+								<vox tags="alarmbox" pos="-0.2 1.7 -0.1" rot="0.0 -179.99998 0.0" texture="0" file="MOD/vox/prop/alarmbox.vox">
+									<light tags="alarm=1" pos="-0.05 0.25 -0.05" rot="0.0 0.0 0.0" color="1 .3 .3" scale="4" unshadowed="0.2"/>
+									<rope pos="-0.15 0.0 0.0" color="1 .1 .1" slack=".5" maxstretch="0.5">
+										<location pos="0.2 0.0 -0.2" rot="0.0 0.0 0.0"/>
+										<location pos="-0.3 -0.4 0.1" rot="0.0 0.0 0.0"/>
+									</rope>
+									<joint pos="0.05 0.2 -0.3" rotstrength="1" collide="false"/>
+								</vox>
+							</script>
+						</body>
+						<body name="target" tags="target unbreakable optional" pos="0.1 0.3 0.3" rot="0.0 90.0 0.0" dynamic="true" desc="loc@DESC_SECURITY_CAMERA ; loc@NAME_CENTER_WING_OUTSIDE ; loc@STEAL_THIS ;">
+							<vox pos="0.0 -0.0 -0.1" rot="0.0 -90.0 -10.0" file="MOD/vox/security_camera.vox"/>
+							<voxbox tags="tube" pos="-0.05 0.09 -0.187" rot="150.0 0.0 0.0" size="1 1 3" color="0.34 0.32 0.28"/>
+							<voxbox tags="tube" pos="-0.15 -0.26 -0.4" rot="-90.0 0.0 0.0" size="3 1 4" color="0.39 0.39 0.4">
+								<joint pos="0.15 0.1 0.2" rotstrength="1" collide="false"/>
+							</voxbox>
+						</body>
+					</group>
+					<group name="target" pos="-21.1 20.3 -1.4" rot="0.0 180.0 0.0">
+						<body tags="unbreakable" pos="0.2 -0.0 -0.59999" rot="0.0 270.0 0.0" dynamic="true">
+							<script pos="0.3 -1.1 0.0" file="alarmbox.lua">
+								<vox tags="alarmbox" pos="-0.2 1.7 -0.1" rot="0.0 -179.99998 0.0" texture="0" file="MOD/vox/prop/alarmbox.vox">
+									<light tags="alarm=1" pos="-0.05 0.25 -0.05" rot="0.0 0.0 0.0" color="1 .3 .3" scale="4" unshadowed="0.2"/>
+									<rope pos="-0.15 0.0 0.0" color="1 .1 .1" slack=".5" maxstretch="0.5">
+										<location pos="0.2 0.0 -0.2" rot="0.0 0.0 0.0"/>
+										<location pos="-0.3 -0.4 0.1" rot="0.0 0.0 0.0"/>
+									</rope>
+									<joint pos="0.05 0.2 -0.3" rotstrength="1" collide="false"/>
+								</vox>
+							</script>
+						</body>
+						<body name="target" tags="target unbreakable optional" pos="0.5 0.1 0.0" rot="0.0 90.0 0.0" dynamic="true" desc="loc@DESC_SECURITY_CAMERA ; loc@NAME_EAST_WING_OUTSIDE ; loc@STEAL_THIS ;">
+							<vox pos="0.0 0.0 -0.1" rot="0.0 -90.0 -10.0" file="MOD/vox/security_camera.vox"/>
+							<voxbox tags="tube" pos="-0.05 0.09 -0.187" rot="150.0 0.0 0.0" size="1 1 3" color="0.34 0.32 0.28"/>
+							<voxbox tags="tube" pos="-0.15 -0.26 -0.4" rot="-90.0 0.0 0.0" size="3 1 4" color="0.39 0.39 0.4">
+								<joint pos="0.15 0.1 0.2" rotstrength="1" collide="false"/>
+							</voxbox>
+						</body>
+					</group>
+					<group name="target" pos="-41.8 14.4 -91.44999" rot="0.0 0.0 0.0">
+						<body tags="unbreakable" pos="0.2 -0.3 -1.44999" rot="0.0 270.0 0.0" dynamic="true">
+							<script pos="0.3 -1.1 0.0" file="alarmbox.lua">
+								<vox tags="alarmbox" pos="-0.2 1.7 -0.1" rot="0.0 -179.99998 0.0" texture="0" file="MOD/vox/prop/alarmbox.vox">
+									<light tags="alarm=1" pos="-0.05 0.25 -0.05" rot="0.0 0.0 0.0" color="1 .3 .3" scale="4" unshadowed="0.2"/>
+									<rope pos="-0.15 0.0 0.0" color="1 .1 .1" slack=".5" maxstretch="0.5">
+										<location pos="0.2 0.0 -0.2" rot="0.0 0.0 0.0"/>
+										<location pos="-1.1 -0.2 -0.1" rot="0.0 0.0 0.0"/>
+									</rope>
+									<joint pos="0.05 0.2 -0.3" rotstrength="1" collide="false"/>
+								</vox>
+							</script>
+						</body>
+						<body name="target" tags="target unbreakable optional" pos="0.4 0.1 0.0" rot="0.0 90.0 0.0" dynamic="true" desc="loc@DESC_SECURITY_CAMERA ; loc@NAME_MUSEUM_STORAGE_OUTSIDE ; loc@STEAL_THIS ;">
+							<vox pos="0.0 0.0 -0.1" rot="0.0 -90.0 -10.0" file="MOD/vox/security_camera.vox"/>
+							<voxbox tags="tube" pos="-0.05 0.09 -0.187" rot="150.0 0.0 0.0" size="1 1 3" color="0.34 0.32 0.28"/>
+							<voxbox tags="tube" pos="-0.15 -0.26 -0.4" rot="-90.0 0.0 0.0" size="3 1 4" color="0.39 0.39 0.4">
+								<joint pos="0.15 0.1 0.2" rotstrength="1" collide="false"/>
+							</voxbox>
+						</body>
+					</group>
+					<group name="target" pos="-10.8 23.4 -83.89999" rot="0.0 180.0 0.0">
+						<body tags="unbreakable" pos="0.2 -0.0 -0.59999" rot="0.0 270.0 0.0" dynamic="true">
+							<script pos="0.3 -1.1 0.0" file="alarmbox.lua">
+								<vox tags="alarmbox" pos="-0.2 1.7 -0.1" rot="0.0 -179.99998 0.0" texture="0" file="MOD/vox/prop/alarmbox.vox">
+									<light tags="alarm=1" pos="-0.05 0.25 -0.05" rot="0.0 0.0 0.0" color="1 .3 .3" scale="4" unshadowed="0.2"/>
+									<rope pos="-0.15 0.0 0.0" color="1 .1 .1" slack=".5" maxstretch="0.5">
+										<location pos="0.2 0.0 -0.2" rot="0.0 0.0 0.0"/>
+										<location pos="-0.3 -0.4 0.1" rot="0.0 0.0 0.0"/>
+									</rope>
+									<joint pos="0.05 0.2 -0.3" rotstrength="1" collide="false"/>
+								</vox>
+							</script>
+						</body>
+						<body name="target" tags="target unbreakable" pos="0.5 0.1 0.0" rot="0.0 90.0 0.0" dynamic="true" desc="loc@DESC_SECURITY_CAMERA ; loc@NAME_SOUTH_WING_INSIDE ; loc@STEAL_THIS ;">
+							<vox pos="0.0 0.0 -0.1" rot="0.0 -90.0 -10.0" file="MOD/vox/security_camera.vox"/>
+							<voxbox tags="tube" pos="-0.05 0.09 -0.187" rot="150.0 0.0 0.0" size="1 1 3" color="0.34 0.32 0.28"/>
+							<voxbox tags="tube" pos="-0.15 -0.26 -0.4" rot="-90.0 0.0 0.0" size="3 1 4" color="0.39 0.39 0.4">
+								<joint pos="0.15 0.1 0.2" rotstrength="1" collide="false"/>
+							</voxbox>
+						</body>
+					</group>
+					<group name="target" pos="53.1 18.0 -36.7" rot="0.0 180.0 0.0">
+						<body tags="unbreakable" pos="0.2 -0.2 -1.9" rot="0.0 270.0 0.0" dynamic="true">
+							<script pos="0.3 -1.1 0.0" file="alarmbox.lua">
+								<vox tags="alarmbox" pos="-0.2 1.7 -0.1" rot="0.0 -179.99998 0.0" texture="0" file="MOD/vox/prop/alarmbox.vox">
+									<light tags="alarm=1" pos="-0.05 0.25 -0.05" rot="0.0 0.0 0.0" color="1 .3 .3" scale="4" unshadowed="0.2"/>
+									<rope pos="-0.15 0.0 0.0" color="1 .1 .1" slack=".5" maxstretch="0.5">
+										<location pos="0.2 0.0 -0.2" rot="0.0 0.0 0.0"/>
+										<location pos="-0.9 -0.3 -0.1" rot="0.0 0.0 0.0"/>
+									</rope>
+									<joint pos="0.05 0.2 -0.3" rotstrength="1" collide="false"/>
+								</vox>
+							</script>
+						</body>
+						<body name="target" tags="target unbreakable" pos="0.5 0.1 -0.7" rot="0.0 90.0 0.0" dynamic="true" desc="loc@DESC_SECURITY_CAMERA ; loc@NAME_WEST_WING_INSIDE ; loc@STEAL_THIS ;">
+							<voxbox tags="tube" pos="-0.05 0.09 -0.187" rot="150.0 0.0 0.0" size="1 1 3" color="0.34 0.32 0.28"/>
+							<voxbox tags="tube" pos="-0.15 -0.26 -0.4" rot="-90.0 0.0 0.0" size="3 1 4" color="0.39 0.39 0.4">
+								<joint pos="0.15 0.1 0.2" rotstrength="1" collide="false"/>
+							</voxbox>
+							<vox pos="0.0 0.0 -0.1" rot="0.0 -90.0 -10.0" file="MOD/vox/security_camera.vox"/>
+						</body>
+					</group>
+					<group name="target" pos="-19.1 20.6 -26.0" rot="0.0 90.0 0.0">
+						<body tags="unbreakable" pos="0.2 0.5 1.00001" rot="0.0 270.0 0.0" dynamic="true">
+							<script pos="0.3 -1.1 0.0" file="alarmbox.lua">
+								<vox tags="alarmbox" pos="-0.2 1.7 -0.1" rot="0.0 -179.99998 0.0" texture="0" file="MOD/vox/prop/alarmbox.vox">
+									<light tags="alarm=1" pos="-0.05 0.25 -0.05" rot="0.0 0.0 0.0" color="1 .3 .3" scale="4" unshadowed="0.2"/>
+									<rope pos="-0.15 0.0 0.0" color="1 .1 .1" slack=".5" maxstretch="0.5">
+										<location pos="0.2 0.0 -0.2" rot="0.0 0.0 0.0"/>
+										<location pos="1.2 -1.0 0.0" rot="0.0 0.0 0.0"/>
+									</rope>
+									<joint pos="0.05 0.2 -0.3" rotstrength="1" collide="false"/>
+								</vox>
+							</script>
+						</body>
+						<body name="target" tags="target unbreakable" pos="0.5 0.1 0.0" rot="0.0 90.0 0.0" dynamic="true" desc="loc@DESC_SECURITY_CAMERA ; loc@NAME_EAST_WING_INSIDE ; loc@STEAL_THIS ;">
+							<vox pos="0.0 0.0 -0.1" rot="0.0 -90.0 -10.0" file="MOD/vox/security_camera.vox"/>
+							<voxbox tags="tube" pos="-0.05 0.09 -0.187" rot="150.0 0.0 0.0" size="1 1 3" color="0.34 0.32 0.28"/>
+							<voxbox tags="tube" pos="-0.15 -0.26 -0.4" rot="-90.0 0.0 0.0" size="3 1 4" color="0.39 0.39 0.4">
+								<joint pos="0.15 0.1 0.2" rotstrength="1" collide="false"/>
+							</voxbox>
+						</body>
+					</group>
+					<group name="target" pos="9.3 26.8 -35.8" rot="0.0 180.0 0.0">
+						<body tags="unbreakable" pos="0.2 -0.0 -0.59999" rot="0.0 270.0 0.0" dynamic="true">
+							<script pos="0.3 -1.1 0.0" file="alarmbox.lua">
+								<vox tags="alarmbox" pos="-0.2 1.7 -0.1" rot="0.0 -179.99998 0.0" texture="0" file="MOD/vox/prop/alarmbox.vox">
+									<light tags="alarm=1" pos="-0.05 0.25 -0.05" rot="0.0 0.0 0.0" color="1 .3 .3" scale="4" unshadowed="0.2"/>
+									<rope pos="-0.15 0.0 0.0" color="1 .1 .1" slack=".5" maxstretch="0.5">
+										<location pos="0.2 0.0 -0.2" rot="0.0 0.0 0.0"/>
+										<location pos="-0.3 -0.4 0.1" rot="0.0 0.0 0.0"/>
+									</rope>
+									<joint pos="0.05 0.2 -0.3" rotstrength="1" collide="false"/>
+								</vox>
+							</script>
+						</body>
+						<body name="target" tags="target unbreakable" pos="0.5 0.1 0.0" rot="0.0 90.0 0.0" dynamic="true" desc="loc@DESC_SECURITY_CAMERA ; loc@NAME_CENTER_WING_INSIDE; loc@STEAL_THIS ;">
+							<vox pos="0.0 0.0 -0.1" rot="0.0 -90.0 -10.0" file="MOD/vox/security_camera.vox"/>
+							<voxbox tags="tube" pos="-0.05 0.09 -0.187" rot="150.0 0.0 0.0" size="1 1 3" color="0.34 0.32 0.28"/>
+							<voxbox tags="tube" pos="-0.15 -0.26 -0.4" rot="-90.0 0.0 0.0" size="3 1 4" color="0.39 0.39 0.4">
+								<joint pos="0.15 0.1 0.2" rotstrength="1" collide="false"/>
+							</voxbox>
+						</body>
+					</group>
+				</group>
+				<group name="Escape vehicle" pos="128.49998 3.0 26.80001" rot="0.0 -83.0 0.0" prop0="texture=1 .9">
+					<script pos="-21.63 -0.1 16.679" file="escape.lua" param0="followcam=0">
+						<location name="Camera" tags="escapecamera" pos="32.3 2.3 -6.4" rot="0.0 100.0 0.0"/>
+						<body name="Vehicle" tags="escapevehicle unbreakable" pos="22.96051 1.1 -4.04706" rot="0.0 30.0 0.0" dynamic="false">
+							<location name="Arrow" tags="arrow" pos="0.3634 1.5 0.18302" rot="0.0 0.0 0.0"/>
+							<vox pos="0.313 -1.0 2.883" rot="0 180 0" texture="1 .4" density="1.5" strength="2" file="MOD/vox/vehicle/small1_freya.vox"/>
+						</body>
+						<trigger tags="goal" pos="24.55628 0.1 -1.84519" rot="0.0 30.0 0.0" type="sphere" size="3">
+							<script pos="0.0 0.1 0.0" file="goalarea.lua" param0="radius=2.5">
+								<location tags="pos" pos="0.0 -0.0 0.0" rot="0.0 0.0 0.0"/>
+							</script>
+						</trigger>
+					</script>
+					<spawnpoint name="Spawnpoint" pos="6.157 -1.5 15.384" rot="0.0 -75.0 0.0"/>
+					<script pos="73.7 -19.4 43.99999" rot="0.0 0.0 0.0" file="alarmchopper.lua">
+						<instance pos="-141.5 0.0 34.3" file="MOD/prefab/chopper.xml"/>
+						<location tags="start" pos="157.70001 90.7 193.89999" rot="0.0 0.0 0.0"/>
+						<location tags="end" pos="-71.69995 39.5 -21.2" rot="0.0 0.0 0.0"/>
+					</script>
+				</group>
+				<group name="Environment" pos="-102.8 -14.7 81.5" rot="0.0 0.0 0.0">
+					<instance pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/prefab/env_1.3_stormy_day.xml"/>
+				</group>
+				<group name="Vehicles" pos="25.5 16.0 100.1" rot="0.0 0.0 0.0" prop0="texture=1 .5">
+					<instance pos="203.60001 -13.0 -68.39999" rot="0.0 -90.0 0.0" file="MOD/prefab/vehicle/musclecar.xml"/>
+					<instance pos="137.3 -13.0 -91.1" rot="0.0 -120.0 0.0" file="MOD/prefab/vehicle/musclecar2.xml"/>
+					<instance pos="238.90001 -8.6 -157.90001" rot="0.0 170.0 0.0" file="MOD/prefab/vehicle/suv2.xml"/>
+					<instance pos="164.10001 -7.1 -222.2" rot="0.0 0.0 0.0" file="MOD/prefab/vehicle/pickup1.xml"/>
+					<instance pos="202.2 -13.0 -73.6" rot="0.0 90.0 0.0" file="MOD/prefab/vehicle/semitruck1_propane.xml"/>
+					<instance pos="40.1 -13.0 -113.0" rot="0.0 270.0 0.0" file="MOD/prefab/vehicle/stationwagon2.xml"/>
+					<instance pos="39.9 -13.0 -109.3" rot="0.0 270.0 0.0" file="MOD/prefab/vehicle/suv3.xml"/>
+					<instance pos="40.0 -13.0 -144.3" rot="0.0 170.0 0.0" file="MOD/prefab/vehicle/forklift_big.xml"/>
+					<instance pos="250.0 -13.1 -78.6" rot="0.0 90.0 -5.0" file="MOD/prefab/vehicle/crane2.xml"/>
+					<instance pos="37.4 -13.0 -103.79999" rot="0.0 100.0 0.0" file="MOD/prefab/vehicle/truck1.xml"/>
+					<instance pos="263.80002 -13.0 -110.0" rot="0.0 360.0 0.0" file="MOD/prefab/vehicle/truck1_ontarget.xml"/>
+					<instance pos="307.41302 -17.6 -96.80595" rot="0.0 -179.0 0.0" file="MOD/prefab/vehicle/boat/patrolboat.xml"/>
+					<instance pos="252.40001 -13.0 -118.1" rot="0.0 -160.0 0.0" file="MOD/prefab/vehicle/crane1.xml"/>
+					<instance pos="311.70001 -16.7 -219.49998" rot="0.0 30.0 0.0" file="MOD/prefab/vehicle/boat/speedboat.xml"/>
+					<instance pos="299.71301 -16.9 -166.40598" rot="0.0 139.0 0.0" file="MOD/prefab/vehicle/boat/fishingboat.xml"/>
+					<instance pos="152.30002 -7.2 -212.89999" rot="0.0 -100.0 0.0" file="MOD/prefab/vehicle/pickup_monstertruck.xml"/>
+					<instance pos="275.70001 -13.0 -96.39998" rot="0.0 73.0 0.0" file="MOD/prefab/vehicle/stationwagon1.xml"/>
+					<instance pos="260.69998 -13.0 -125.59998" rot="0.0 80.0 0.0" file="MOD/prefab/vehicle/stationwagon2.xml"/>
+					<instance pos="149.20001 -13.0 -70.89999" rot="0.0 90.0 0.0" file="MOD/prefab/vehicle/suv4.xml"/>
+					<instance pos="159.40001 -13.4 -112.3" rot="0.0 -50.0 0.0" file="MOD/prefab/vehicle/combine.xml"/>
+					<instance pos="288.90005 -16.1 -219.69995" rot="0.0 -176.0 0.0" file="MOD/prefab/vehicle/gelatovehicle.xml"/>
+					<instance pos="270.20013 -16.4 -249.50015" rot="0.0 -100.0 0.0" file="MOD/prefab/vehicle/boat/woodboat.xml"/>
+					<instance pos="268.70013 -16.6 -245.30011" rot="0.0 -82.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="256.50012 -16.6 -242.10008" rot="0.0 90.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="256.40015 -16.6 -245.50011" rot="0.0 -95.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="256.60013 -16.6 -249.30011" rot="0.0 93.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="247.30011 -16.6 -249.00011" rot="0.0 -82.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+				</group>
+				<group name="military stuff" prop0="texture=1 .5">
+					<group pos="157.10001 4.0 -7.4">
+						<vox pos="1.60952 0.25787 -0.37696" rot="87.8 -61.2 8.1" desc="loc@EXPLOSIVE_SIGN_DESC" prop="true" file="MOD/vox/military_props.vox" object="explosive sign"/>
+						<vox pos="0.71355 0.07361 -0.51421" rot="-89.8 90.3 -8.1" desc="loc@EXPLOSIVE_SIGN_DESC" prop="true" file="MOD/vox/military_props.vox" object="explosive sign"/>
+						<vox pos="0.40107 -0.05412 -0.0013" rot="65.2 67.6 5.9" desc="loc@EXPLOSIVE_SIGN2_DESC" prop="true" file="MOD/vox/military_props.vox" object="explosive sign2"/>
+						<vox pos="1.42229 0.07152 -0.96312" rot="-89.9 128.3 -7.7" desc="loc@EXPLOSIVE_SIGN3_DESC" prop="true" file="MOD/vox/military_props.vox" object="explosive sign3"/>
+					</group>
+					<vox pos="154.90002 2.6 -4.29999" rot="-0.2 23.7 0.1" desc="loc@EXPLOSIVE_SIGN3_DESC" prop="false" file="MOD/vox/military_props.vox" object="explosive sign3"/>
+					<group pos="152.8 2.6 -19.1" rot="0.0 -110.0 0.0">
+						<instance pos="9.55703 0.0 -7.08589" rot="0.0 -170.0 0.0" file="MOD/prefab/vehicle/mil-truck.xml"/>
+						<group pos="-1.2 0.0 -1.7" rot="0.0 50.0 0.0"/>
+					</group>
+					<group pos="175.89999 3.2 -7.1" rot="0.0 170.0 0.0" prop0="rotstrength=0.2">
+						<group name="barbed wire" pos="-0.9 0.9 0.9">
+							<vox pos="0.33694 -1.49525 -2.61492" rot="-0.2 -87.8 -0.5" prop="true" file="MOD/vox/military_props.vox" object="wire">
+								<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+							</vox>
+						</group>
+						<group name="barbed wire" pos="0.0 0.9 0.9">
+							<vox pos="0.34547 -1.49737 -2.64651" rot="0.0 -88.2 -0.5" prop="true" file="MOD/vox/military_props.vox" object="wire">
+								<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+							</vox>
+						</group>
+						<group name="barbed wire" pos="-1.8 0.9 0.9">
+							<vox pos="0.32358 -1.48851 -2.57748" rot="-0.5 -87.0 -0.7" prop="true" file="MOD/vox/military_props.vox" object="wire">
+								<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+							</vox>
+						</group>
+						<group name="barbed wire" pos="-2.7 0.9 0.9">
+							<vox pos="0.31993 -1.47685 -2.53017" rot="-0.5 -86.5 -0.8" prop="true" file="MOD/vox/military_props.vox" object="wire">
+								<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+							</vox>
+						</group>
+						<group name="barbed wire" pos="-3.6 0.9 0.9">
+							<vox pos="0.59886 -1.44927 -2.60066" rot="-1.8 -104.2 -1.2" prop="true" file="MOD/vox/military_props.vox" object="wire">
+								<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+							</vox>
+						</group>
+						<group name="barbed wire" pos="-4.5 0.9 0.9">
+							<vox pos="0.29135 -1.49522 -2.58572" rot="1.6 -79.4 2.3" prop="true" file="MOD/vox/military_props.vox" object="wire">
+								<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+							</vox>
+						</group>
+						<group name="barbed wire" pos="-5.4 0.9 0.9">
+							<vox pos="0.3775 -1.48084 -2.50287" rot="-6.9 -93.1 4.8" prop="true" file="MOD/vox/military_props.vox" object="wire">
+								<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+							</vox>
+						</group>
+						<group name="barbed wire" pos="-6.3 0.9 0.9">
+							<vox pos="0.52971 -1.44269 -2.55722" rot="0.7 -94.8 5.1" prop="true" file="MOD/vox/military_props.vox" object="wire">
+								<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+							</vox>
+						</group>
+						<group name="barbed wire" pos="-7.2 0.9 0.9">
+							<vox pos="0.53385 -1.45705 -2.62783" rot="0.9 -94.6 5.3" prop="true" file="MOD/vox/military_props.vox" object="wire">
+								<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+							</vox>
+						</group>
+						<group name="barbed wire" pos="-8.1 0.9 0.9">
+							<vox pos="0.53578 -1.47175 -2.69605" rot="0.9 -94.4 5.4" prop="true" file="MOD/vox/military_props.vox" object="wire">
+								<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+							</vox>
+						</group>
+						<group name="barbed wire" pos="-9.0 0.9 0.9">
+							<vox pos="0.53675 -1.48662 -2.76191" rot="1.0 -94.3 5.4" prop="true" file="MOD/vox/military_props.vox" object="wire">
+								<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+							</vox>
+						</group>
+						<group name="barbed wire" pos="-9.9 0.9 0.9">
+							<vox pos="0.24524 -1.48002 -2.65457" rot="-3.5 -77.2 6.3" prop="true" file="MOD/vox/military_props.vox" object="wire">
+								<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+							</vox>
+						</group>
+					</group>
+				</group>
+			</group>
+			<group name="Out with a bang" pos="-4.7 47.2 181.20001" layer="museum_destroy">
+				<spawnpoint name="spawnpoint" pos="-17.1704 -12.9 -144.84334" rot="0.0 66.0 0.0"/>
+				<group name="Escape Vehicle" pos="-16.2 -12.9 -141.60001" rot="0.0 50.0 0.0">
+					<script pos="5.9 1.3 -0.4" file="escape.lua">
+						<body tags="escapevehicle unbreakable" pos="-1.8 -0.1 -1.09999" rot="0.0 40.0 0.0">
+							<vox pos="0.387 -1.2 3.005" rot="0.0 180.0 0.0" texture="1 .4" file="MOD/vox/vehicle/small1_freya.vox">
+								<location name="Arrow" tags="arrow" pos="0.03511 2.35 2.65453" rot="0.0 162.0 0.0"/>
+							</vox>
+						</body>
+						<location name="Escape camera" tags="escapecamera" pos="-14.9 1.5 26.2" rot="0.0 -20.0 0.0"/>
+					</script>
+				</group>
+				<script pos="-164.0 -47.0 57.5" rot="0.0 0.0 0.0" file="MOD/script/main.lua" param0="firealarm=false"/>
+				<script pos="-164.0 -47.0 57.5" rot="0.0 0.0 0.0" file="heist.lua" param0="music=MOD/music/tillaggaryd_noheist.ogg" param1="firealarm=false"/>
+				<script pos="83.0 7.9 -128.2" rot="0.0 -90.0 0.0" file="demolish.lua" param0="sprite=gfx/rect.png" param1="spritey=20" param2="spritex=66.8">
+					<trigger name="Demolish area" tags="demolish" pos="16.85001 -12.8 40.45" rot="0.0 0.0 0.0" type="box" size="62 18 10.1"/>
+					<body name="Demolish limit" tags="target=custom" pos="16.75 -6.4 40.8" rot="-90.0 0.0 0.0" desc='loc@NAME_CENTER_GONDOLE ; loc@NAME_KERSTIN_WING; loc@DEMOLISH_THIS;'/>
+				</script>
+				<location name="flyover" tags="flyover" pos="42.2 7.9 -108.8" rot="0.0 0.0 0.0"/>
+				<group name="Vehicles" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" prop0="texture=1 .5">
+					<instance pos="-36.6 -12.9 -157.60001" rot="0.0 70.0 0.0" file="MOD/prefab/vehicle/musclecar.xml"/>
+					<instance pos="-30.0 -12.9 -154.7" rot="0.0 60.0 0.0" file="MOD/prefab/vehicle/musclecar2.xml"/>
+					<instance pos="-10.2232 -12.9 -160.88277" rot="0.0 120.0 0.0" file="MOD/prefab/vehicle/suv4.xml"/>
+					<instance pos="-149.10001 -12.9 -154.20001" rot="0.0 160.0 0.0" file="MOD/prefab/vehicle/suv2.xml"/>
+					<instance pos="-35.6 -7.1 -26.6" rot="0.0 20.0 0.0" file="MOD/prefab/vehicle/pickup1.xml"/>
+					<instance pos="-155.2 -12.9 -148.59999" rot="0.0 -90.0 0.0" file="MOD/prefab/vehicle/semitruck1_propane.xml"/>
+					<instance pos="85.2 -12.9 -130.89999" rot="0.0 80.0 0.0" file="MOD/prefab/vehicle/stationwagon2.xml"/>
+					<instance pos="-74.2 -12.9 -176.3" rot="0.0 90.0 0.0" file="MOD/prefab/vehicle/suv3.xml"/>
+					<instance pos="84.9 -12.9 -91.5" rot="0.0 -10.0 0.0" file="MOD/prefab/vehicle/forklift_big.xml"/>
+					<instance pos="86.5 -12.9 -107.4" rot="0.0 -160.0 0.0" file="MOD/prefab/vehicle/crane2.xml"/>
+					<instance pos="18.9 -13.0 -169.90001" rot="0.0 130.0 -5.0" file="MOD/prefab/vehicle/truck1.xml"/>
+					<instance pos="-33.4 -13.3 -133.8" rot="0.0 150.0 0" file="MOD/prefab/vehicle/mil-atv-launcher.xml"/>
+					<instance pos="-28.0 -13.3 -133.89999" rot="0.0 -160.0 0" file="MOD/prefab/vehicle/mil-atv-launcher.xml"/>
+					<group name="military exercise" pos="-4.8 -13.3 -124.5">
+						<group pos="2.8 0.0 -0.50001" rot="0.0 70.0 0.0">
+							<instance pos="0.0 0.0 0.00002" rot="0.0 -40.0 0.0" file="MOD/prefab/vehicle/mil-truck.xml"/>
+							<group pos="-1.2 0.0 -1.7" rot="0.0 50.0 0.0">
+								<script pos="0.1 0.0 -0.4" rot="0.0 -40.0 0.0" file="MOD/script/ammo.lua" param0="tool=bomb" param1="amount=10">
+									<body tags="ammo unbreakable" pos="0.0 0.6 0.0" rot="0.0 0.0 0.0" dynamic="true" desc="loc@BOMB_DESC">
+										<group pos="0.0 -0.6 0.0">
+											<vox file="MOD/vox/prop/toolcrate_open.vox" object="medium"/>
+											<voxbox name="Plank" pos="-0.47976 0.2 -0.34339" rot="0.0 0.0 0.0" size="4 3 4" brush="MOD/vox/tool/bomb.vox"/>
+											<voxbox name="Plank" pos="0.02024 0.2 -0.1434" rot="0.0 0.0 0.0" size="4 3 4" brush="MOD/vox/tool/bomb.vox"/>
+											<voxbox name="Plank" pos="0.09684 0.5 -0.30768" rot="0.0 -20.0 0.0" size="4 3 4" brush="MOD/vox/tool/bomb.vox"/>
+											<voxbox name="Plank" pos="-0.47976 0.5 -0.1434" rot="30.0 0.0 0.0" size="4 3 4" brush="MOD/vox/tool/bomb.vox"/>
+											<voxbox name="Plank" pos="-0.05316 0.8 -0.04787" rot="0.0 20.0 0.0" size="4 3 4" brush="MOD/vox/tool/bomb.vox"/>
+											<voxbox name="Plank" pos="-0.17976 0.7 -0.34339" rot="0.0 0.0 70.0" size="4 3 4" brush="MOD/vox/tool/bomb.vox"/>
+										</group>
+									</body>
+								</script>
+							</group>
+							<group pos="-0.0 1.4 0.30001" rot="0.0 0.0 0.0">
+								<script pos="0.1 0.0 -0.4" rot="0.0 -40.0 0.0" file="MOD/script/ammo.lua" param0="tool=bomb" param1="amount=10">
+									<body tags="ammo unbreakable" pos="0.0 0.6 0.0" rot="0.0 0.0 0.0" dynamic="true" desc="loc@BOMB_DESC">
+										<group pos="0.0 -0.6 0.0">
+											<vox file="MOD/vox/prop/toolcrate_open.vox" object="medium"/>
+											<voxbox name="Plank" pos="-0.47976 0.2 -0.34339" rot="0.0 0.0 0.0" size="4 3 4" brush="MOD/vox/tool/bomb.vox"/>
+											<voxbox name="Plank" pos="0.02024 0.2 -0.1434" rot="0.0 0.0 0.0" size="4 3 4" brush="MOD/vox/tool/bomb.vox"/>
+											<voxbox name="Plank" pos="0.09684 0.5 -0.30768" rot="0.0 -20.0 0.0" size="4 3 4" brush="MOD/vox/tool/bomb.vox"/>
+											<voxbox name="Plank" pos="-0.47976 0.5 -0.1434" rot="30.0 0.0 0.0" size="4 3 4" brush="MOD/vox/tool/bomb.vox"/>
+											<voxbox name="Plank" pos="-0.17976 0.7 -0.34339" rot="0.0 0.0 70.0" size="4 3 4" brush="MOD/vox/tool/bomb.vox"/>
+											<voxbox name="Plank" pos="-0.05316 0.8 -0.04787" rot="0.0 20.0 0.0" size="4 3 4" brush="MOD/vox/tool/bomb.vox"/>
+										</group>
+									</body>
+								</script>
+							</group>
+						</group>
+						<group pos="-2.96652 0.0 1.16607" rot="0.0 80.0 0.0">
+							<instance pos="0.0 0.0 0.0" rot="0.0 -30.0 0.0" file="MOD/prefab/vehicle/mil-truck.xml"/>
+							<group pos="-0.3 1.4 0.4" rot="0.0 0.0 0.0">
+								<script file="MOD/script/ammo.lua" param0="tool=explosive" param1="amount=10">
+									<body tags="ammo unbreakable" pos="0.0 0.6 0.0" rot="0.0 0.0 0.0" dynamic="true" desc="loc@NITROGLYCERIN_DESC_2">
+										<group pos="0.0 -0.6 0.0">
+											<vox file="MOD/vox/prop/toolcrate_open.vox" object="medium"/>
+											<voxbox name="Plank" pos="0.82 1.0 -0.09" rot="-105.0 178.8 -40.2" size="10 5 5" brush="MOD/vox/tool/explosive.vox"/>
+											<voxbox name="Plank" pos="0.42 1.0 -0.49" rot="-55.5 -149.5 -52.6" size="10 5 5" brush="MOD/vox/tool/explosive.vox"/>
+										</group>
+									</body>
+								</script>
+							</group>
+							<group pos="-1.1 1.4 1.9" rot="0.0 -40.0 0.0">
+								<script file="MOD/script/ammo.lua" param0="tool=explosive" param1="amount=10">
+									<body tags="ammo unbreakable" pos="0.0 0.6 0.0" rot="0.0 0.0 0.0" dynamic="true" desc="loc@NITROGLYCERIN_DESC_2">
+										<group pos="0.0 -0.6 0.0">
+											<vox file="MOD/vox/prop/toolcrate_open.vox" object="medium"/>
+											<voxbox name="Plank" pos="0.82 1.0 -0.09" rot="-105.0 178.8 -40.2" size="10 5 5" brush="MOD/vox/tool/explosive.vox"/>
+											<voxbox name="Plank" pos="0.42 1.0 -0.49" rot="-55.5 -149.5 -52.6" size="10 5 5" brush="MOD/vox/tool/explosive.vox"/>
+										</group>
+									</body>
+								</script>
+							</group>
+						</group>
+						<group pos="-11.7 0.6 -5.9" prop0="rotstrength=0.2">
+							<group pos="-8.6 0.0 -6.6" rot="0.0 -10.0 0.0">
+								<group name="barbed wire" pos="-0.9 0.9 0.9">
+									<vox pos="0.33694 -1.49525 -2.61492" rot="-0.2 -87.8 -0.5" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="0.0 0.9 0.9">
+									<vox pos="0.34547 -1.49737 -2.64651" rot="0.0 -88.2 -0.5" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-1.8 0.9 0.9">
+									<vox pos="0.32358 -1.48851 -2.57748" rot="-0.5 -87.0 -0.7" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-2.7 0.9 0.9">
+									<vox pos="0.31993 -1.47685 -2.53017" rot="-0.5 -86.5 -0.8" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-3.6 0.9 0.9">
+									<vox pos="0.59886 -1.44927 -2.60066" rot="-1.8 -104.2 -1.2" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-4.5 0.9 0.9">
+									<vox pos="0.29135 -1.49522 -2.58572" rot="1.6 -79.4 2.3" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-5.4 0.9 0.9">
+									<vox pos="0.3775 -1.48084 -2.50287" rot="-6.9 -93.1 4.8" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-6.3 0.9 0.9">
+									<vox pos="0.52971 -1.44269 -2.55722" rot="0.7 -94.8 5.1" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-7.2 0.9 0.9">
+									<vox pos="0.53385 -1.45705 -2.62783" rot="0.9 -94.6 5.3" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-8.1 0.9 0.9">
+									<vox pos="0.53578 -1.47175 -2.69605" rot="0.9 -94.4 5.4" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-9.0 0.9 0.9">
+									<vox pos="0.53675 -1.48662 -2.76191" rot="1.0 -94.3 5.4" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-9.9 0.9 0.9">
+									<vox pos="0.24524 -1.48002 -2.65457" rot="-3.5 -77.2 6.3" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+							</group>
+							<group pos="20.1 0.0 -8.4" rot="0.0 20.0 0.0">
+								<group name="barbed wire" pos="-0.9 0.9 0.9">
+									<vox pos="1.04219 -1.49935 -3.79403" rot="-0.2 -86.3 0.1" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="0.0 0.9 0.9">
+									<vox pos="1.32893 -1.47604 -3.69987" rot="1.6 -103.5 -0.6" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-1.8 0.9 0.9">
+									<vox pos="1.05712 -1.49953 -3.73519" rot="0.1 -86.6 0.2" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-2.7 0.9 0.9">
+									<vox pos="1.06584 -1.49981 -3.68402" rot="0.2 -87.0 0.2" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-3.6 0.9 0.9">
+									<vox pos="0.82053 -1.49969 -3.44517" rot="-0.1 -69.4 0.1" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-4.5 0.9 0.9">
+									<vox pos="0.88589 -1.49989 -3.13571" rot="0.0 -70.0 0.1" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-5.4 0.9 0.9">
+									<vox pos="0.94761 -1.50021 -2.83695" rot="0.2 -70.6 0.0" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-6.3 0.9 0.9">
+									<vox pos="1.01036 -1.49995 -2.55416" rot="0.1 -71.9 -0.1" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-7.2 0.9 0.9">
+									<vox pos="1.06037 -1.49972 -2.28363" rot="0.3 -72.4 -0.3" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-8.1 0.9 0.9">
+									<vox pos="1.37127 -1.49488 -2.20502" rot="0.6 -90.7 -0.9" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-9.0 0.9 0.9">
+									<vox pos="1.38206 -1.49766 -2.22708" rot="0.8 -91.1 -1.3" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-9.9 0.9 0.9">
+									<vox pos="1.69474 -1.49162 -2.34633" rot="0.2 -109.9 -2.1" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+							</group>
+							<group pos="2.0 0.0 -4.7" rot="0.0 -10.0 0.0">
+								<group name="barbed wire" pos="-0.9 0.9 0.9">
+									<vox pos="0.33924 -1.4998 -2.65832" rot="0.0 -90.8 0.0" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="0.0 0.9 0.9">
+									<vox pos="0.33782 -1.49976 -2.64568" rot="-0.1 -90.7 0.0" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-1.8 0.9 0.9">
+									<vox pos="0.34436 -1.49965 -2.67457" rot="0.0 -90.7 -0.1" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-2.7 0.9 0.9">
+									<vox pos="0.35125 -1.49964 -2.68969" rot="0.1 -90.6 -0.2" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-3.6 0.9 0.9">
+									<vox pos="0.3569 -1.49958 -2.70292" rot="0.1 -90.5 -0.2" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-4.5 0.9 0.9">
+									<vox pos="0.36132 -1.49942 -2.71397" rot="0.1 -90.2 -0.2" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-5.4 0.9 0.9">
+									<vox pos="0.36376 -1.49913 -2.71979" rot="0.1 -90.0 -0.3" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-6.3 0.9 0.9">
+									<vox pos="0.36415 -1.49892 -2.72104" rot="0.1 -89.6 -0.3" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-7.2 0.9 0.9">
+									<vox pos="0.3632 -1.49875 -2.71549" rot="0.1 -89.3 -0.3" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-8.1 0.9 0.9">
+									<vox pos="0.35992 -1.49825 -2.70328" rot="0.0 -89.1 -0.3" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-9.0 0.9 0.9">
+									<vox pos="0.35446 -1.49792 -2.6881" rot="0.0 -88.8 -0.4" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-9.9 0.9 0.9">
+									<vox pos="0.34781 -1.49816 -2.6701" rot="-0.1 -88.5 -0.5" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+							</group>
+							<group pos="-20.3 0.0 -0.3" rot="0.0 90.0 0.0">
+								<group name="barbed wire" pos="-0.9 0.9 0.9">
+									<vox pos="0.58033 -1.44096 -2.01265" rot="0.2 -84.4 21.7" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="0.0 0.9 0.9">
+									<vox pos="0.57584 -1.43827 -2.1023" rot="0.2 -84.4 21.7" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-1.8 0.9 0.9">
+									<vox pos="0.58454 -1.44152 -1.92727" rot="0.3 -84.4 21.5" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-2.7 0.9 0.9">
+									<vox pos="0.58747 -1.44225 -1.84297" rot="0.3 -84.2 21.3" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-3.6 0.9 0.9">
+									<vox pos="0.58466 -1.44279 -1.75303" rot="0.2 -83.7 21.1" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-4.5 0.9 0.9">
+									<vox pos="0.57777 -1.44235 -1.64922" rot="-0.2 -83.0 21.1" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-5.4 0.9 0.9">
+									<vox pos="0.57265 -1.43801 -1.53881" rot="-0.5 -82.3 21.1" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-6.3 0.9 0.9">
+									<vox pos="0.56916 -1.4275 -1.4207" rot="-0.8 -81.7 21.0" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-7.2 0.9 0.9">
+									<vox pos="0.56775 -1.41113 -1.2959" rot="-1.1 -81.1 20.8" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-8.1 0.9 0.9">
+									<vox pos="0.56909 -1.39035 -1.16417" rot="-1.3 -80.5 20.5" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-9.0 0.9 0.9">
+									<vox pos="0.58599 -1.37874 -1.01987" rot="-1.0 -80.6 20.8" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+								<group name="barbed wire" pos="-9.9 0.9 0.9">
+									<vox pos="0.98173 -1.42863 -0.99713" rot="15.2 -94.0 18.2" prop="true" file="MOD/vox/military_props.vox" object="wire">
+										<joint pos="0.9 0.9 0.45" rot="0.0 0.0 0.0"/>
+									</vox>
+								</group>
+							</group>
+						</group>
+						<vox pos="-0.3 0.0 -14.3" rot="-0.2 -156.3 0.1" desc="loc@EXPLOSIVE_SIGN_DESC" prop="false" file="MOD/vox/military_props.vox" object="explosive sign"/>
+						<vox pos="-32.9 0.0 4.7" rot="-0.2 -86.3 0.1" desc="loc@EXPLOSIVE_SIGN_DESC" prop="false" file="MOD/vox/military_props.vox" object="explosive sign"/>
+						<vox pos="-7.7 0.0 -13.3" rot="-0.2 173.7 0.1" desc="loc@EXPLOSIVE_SIGN2_DESC" prop="false" file="MOD/vox/military_props.vox" object="explosive sign2"/>
+						<vox pos="-8.4 -0.1 10.7" rot="-0.2 -176.3 0.1" prop="false" file="MOD/vox/military_props.vox" object="tank_sign"/>
+						<vox pos="-19.4 -0.1 19.6" rot="-0.2 163.7 0.1" prop="false" file="MOD/vox/military_props.vox" object="tank_sign"/>
+						<vox pos="-23.9 -0.1 9.3" rot="-0.2 173.7 0.1" prop="false" file="MOD/vox/military_props.vox" object="tank_sign"/>
+						<vox pos="0.7 0.0 -15.3" rot="-0.2 -156.3 0.1" desc="loc@EXPLOSIVE_SIGN3_DESC" prop="false" file="MOD/vox/military_props.vox" object="explosive sign3"/>
+						<vox pos="-34.9 -0.3 -7.5" rot="-0.2 -86.3 0.1" desc="loc@EXPLOSIVE_SIGN3_DESC" prop="false" file="MOD/vox/military_props.vox" object="explosive sign3"/>
+					</group>
+					<instance pos="-6.7 -12.8 -156.40001" rot="0.0 30.0 0.0" file="MOD/prefab/vehicle/forklift_big.xml"/>
+					<instance pos="-122.00002 -16.5 -2.40007" rot="0.0 -90.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="-121.90001 -16.5 0.99995" rot="0.0 85.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="-121.80002 -16.5 4.79994" rot="0.0 -87.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="-134.20001 -16.5 10.39994" rot="0.0 98.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="-134.20001 -16.5 3.19995" rot="0.0 98.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="-134.39999 -16.5 -0.30005" rot="0.0 87.0 0.0" file="MOD/prefab/vehicle/boat/smallboat.xml"/>
+					<instance pos="-134.00002 -16.4 7.19995" rot="0.0 80.0 0.0" file="MOD/prefab/vehicle/boat/woodboat.xml"/>
+					<instance pos="-138.7 -12.9 -140.2" rot="0.0 0.0 0.0" file="MOD/prefab/vehicle/truck1_ontarget.xml"/>
+					<instance pos="-179.68701 -17.6 -137.70604" rot="0.0 -179.0 0.0" file="MOD/prefab/vehicle/boat/patrolboat.xml"/>
+					<instance pos="-147.39999 -12.9 -120.1" rot="0.0 110.0 0.0" file="MOD/prefab/vehicle/crane1.xml"/>
+					<instance pos="-175.40001 -16.4 -9.60001" rot="0.0 -125.0 0.0" file="MOD/prefab/vehicle/boat/speedboat.xml"/>
+					<instance pos="-174.287 -16.9 -73.80602" rot="0.0 139.0 0.0" file="MOD/prefab/vehicle/boat/fishingboat.xml"/>
+					<instance pos="-27.0 -7.1 -31.3" rot="0.0 80.0 0.0" file="MOD/prefab/vehicle/pickup_monstertruck.xml"/>
+					<instance pos="-130.39999 -12.9 -121.3" rot="0.0 -180.0 0.0" file="MOD/prefab/vehicle/stationwagon2.xml"/>
+					<instance pos="-126.7 -12.9 -120.3" rot="0.0 -180.0 0.0" file="MOD/prefab/vehicle/stationwagon1.xml"/>
+					<instance pos="-163.60002 -16.0 -24.50002" rot="0.0 4.0 0.0" file="MOD/prefab/vehicle/gelatovehicle.xml"/>
+				</group>
+				<instance file="MOD/prefab/env_1.3_sunrise.xml"/>
+			</group>
+			<instance pos="-66.8 35.6 23.39999" rot="0.0 -60.0 0.0" file="MOD/prefab/trapper_camp.xml"/>
+			<group name="sound zones" pos="-29.1 13.1 248.3" layer="-sandbox">
+				<trigger name="dragspel" pos="-146.10001 14.8 -95.0" rot="0.0 0.0 0.0" type="polygon" size="36" sound="MOD/music/zon_dragspel.ogg">
+					<vertex pos="-12.5 -16.5"/>
+					<vertex pos="-12.1 -35.9"/>
+					<vertex pos="8.5 -59.3"/>
+					<vertex pos="25.6 -66.8"/>
+					<vertex pos="45.1 -66.5"/>
+					<vertex pos="48.5 -85.4"/>
+					<vertex pos="62.7 -85.2"/>
+					<vertex pos="66.9 -65.8"/>
+					<vertex pos="76.3 -60.2"/>
+					<vertex pos="90.4 -47.8"/>
+					<vertex pos="96.5 -23.6"/>
+					<vertex pos="94.9 -0.9"/>
+					<vertex pos="71.2 25.6"/>
+					<vertex pos="57.9 25.2"/>
+					<vertex pos="53.6 41.5"/>
+					<vertex pos="27.2 41.4"/>
+					<vertex pos="23.5 24.1"/>
+					<vertex pos="14.9 24.6"/>
+					<vertex pos="6.8 19.8"/>
+					<vertex pos="-4.7 20.9"/>
+					<vertex pos="-22.9 -4.4"/>
+				</trigger>
+				<trigger name="piano" pos="71.2 21.9 -166.89999" rot="0.0 0.0 0.0" type="polygon" size="30" sound="MOD/music/zon_piano.ogg">
+					<vertex pos="-37.2 66.1"/>
+					<vertex pos="-44.5 55.8"/>
+					<vertex pos="-56.5 54.9"/>
+					<vertex pos="-55.1 16.3"/>
+					<vertex pos="-61.5 5.9"/>
+					<vertex pos="-62.8 -17.9"/>
+					<vertex pos="-43.9 -30.7"/>
+					<vertex pos="-43.3 -59.0"/>
+					<vertex pos="-25.2 -76.6"/>
+					<vertex pos="3.1 -85.1"/>
+					<vertex pos="49.0 -81.3"/>
+					<vertex pos="51.3 -2.2"/>
+					<vertex pos="42.7 64.6"/>
+					<vertex pos="15.4 69.9"/>
+					<vertex pos="2.0 85.8"/>
+					<vertex pos="-21.7 82.5"/>
+				</trigger>
+			</group>
+			<group name="DESC_SECURITY_CAMERAs" pos="42.2 23.7 36.60001" rot="0.0 -180.0 0.0" layer="-museum_cam_heist -museum_destroy">
+				<group name="target" pos="-1.3 20.8 -59.5" rot="0.0 180.0 0.0">
+					<body name="target" pos="-0.4 0.2 0.3" rot="0.0 90.0 0.0" dynamic="true">
+						<vox pos="0.0 0.1 0.4" rot="0.0 -90.0 -10.0" file="MOD/vox/security_camera.vox"/>
+						<voxbox tags="tube" pos="-0.05 0.19 0.313" rot="150.0 0.0 0.0" size="1 1 3" color="0.34 0.32 0.28"/>
+						<voxbox tags="tube" pos="-0.15 -0.16 0.1" rot="-90.0 0.0 0.0" size="3 1 4" color="0.39 0.39 0.4">
+							<joint pos="0.15 0.1 0.2" rotstrength="1" collide="false"/>
+						</voxbox>
+					</body>
+				</group>
+				<group name="target" pos="-21.1 20.3 -1.4" rot="0.0 180.0 0.0">
+					<body pos="0.0 0.0 0.0" rot="0.0 90.0 0.0" dynamic="true">
+						<vox pos="0.0 0.1 0.4" rot="0.0 -90.0 -10.0" file="MOD/vox/security_camera.vox"/>
+						<voxbox tags="tube" pos="-0.05 0.19 0.313" rot="150.0 0.0 0.0" size="1 1 3" color="0.34 0.32 0.28"/>
+						<voxbox tags="tube" pos="-0.15 -0.16 0.1" rot="-90.0 0.0 0.0" size="3 1 4" color="0.39 0.39 0.4">
+							<joint pos="0.15 0.1 0.2" rotstrength="1" collide="false"/>
+						</voxbox>
+					</body>
+				</group>
+				<group name="target" pos="-41.9 14.4 -91.45" rot="0.0 0.0 0.0">
+					<body pos="0.0 0.0 0.0" rot="0.0 90.0 0.0" dynamic="true">
+						<vox pos="0.0 0.1 0.4" rot="0.0 -90.0 -10.0" file="MOD/vox/security_camera.vox"/>
+						<voxbox tags="tube" pos="-0.05 0.19 0.313" rot="150.0 0.0 0.0" size="1 1 3" color="0.34 0.32 0.28"/>
+						<voxbox tags="tube" pos="-0.15 -0.16 0.1" rot="-90.0 0.0 0.0" size="3 1 4" color="0.39 0.39 0.4">
+							<joint pos="0.15 0.1 0.2" rotstrength="1" collide="false"/>
+						</voxbox>
+					</body>
+				</group>
+				<group name="target" pos="-10.8 23.4 -83.89999" rot="0.0 180.0 0.0">
+					<body pos="0.0 0.0 0.0" rot="0.0 90.0 0.0" dynamic="true">
+						<vox pos="0.0 0.1 0.4" rot="0.0 -90.0 -10.0" file="MOD/vox/security_camera.vox"/>
+						<voxbox tags="tube" pos="-0.05 0.19 0.313" rot="150.0 0.0 0.0" size="1 1 3" color="0.34 0.32 0.28"/>
+						<voxbox tags="tube" pos="-0.15 -0.16 0.1" rot="-90.0 0.0 0.0" size="3 1 4" color="0.39 0.39 0.4">
+							<joint pos="0.15 0.1 0.2" rotstrength="1" collide="false"/>
+						</voxbox>
+					</body>
+				</group>
+				<group name="target" pos="53.1 18.0 -36.7" rot="0.0 180.0 0.0">
+					<body pos="0.0 0.0 -0.7" rot="0.0 90.0 0.0" dynamic="true">
+						<vox pos="0.0 0.1 0.4" rot="0.0 -90.0 -10.0" file="MOD/vox/security_camera.vox"/>
+						<voxbox tags="tube" pos="-0.05 0.19 0.313" rot="150.0 0.0 0.0" size="1 1 3" color="0.34 0.32 0.28"/>
+						<voxbox tags="tube" pos="-0.15 -0.16 0.1" rot="-90.0 0.0 0.0" size="3 1 4" color="0.39 0.39 0.4">
+							<joint pos="0.15 0.1 0.2" rotstrength="1" collide="false"/>
+						</voxbox>
+					</body>
+				</group>
+				<group name="target" pos="-19.1 20.6 -26.0" rot="0.0 90.0 0.0">
+					<body pos="0.0 0.0 0.0" rot="0.0 90.0 0.0" dynamic="true">
+						<vox pos="0.0 0.1 0.4" rot="0.0 -90.0 -10.0" file="MOD/vox/security_camera.vox"/>
+						<voxbox tags="tube" pos="-0.05 0.19 0.313" rot="150.0 0.0 0.0" size="1 1 3" color="0.34 0.32 0.28"/>
+						<voxbox tags="tube" pos="-0.15 -0.16 0.1" rot="-90.0 0.0 0.0" size="3 1 4" color="0.39 0.39 0.4">
+							<joint pos="0.15 0.1 0.2" rotstrength="1" collide="false"/>
+						</voxbox>
+					</body>
+				</group>
+				<group name="target" pos="9.3 26.8 -35.8" rot="0.0 180.0 0.0">
+					<body pos="0.0 0.0 0.0" rot="0.0 90.0 0.0" dynamic="true">
+						<vox pos="0.0 0.1 0.4" rot="0.0 -90.0 -10.0" file="MOD/vox/security_camera.vox"/>
+						<voxbox tags="tube" pos="-0.05 0.19 0.313" rot="150.0 0.0 0.0" size="1 1 3" color="0.34 0.32 0.28"/>
+						<voxbox tags="tube" pos="-0.15 -0.16 0.1" rot="-90.0 0.0 0.0" size="3 1 4" color="0.39 0.39 0.4">
+							<joint pos="0.15 0.1 0.2" rotstrength="1" collide="false"/>
+						</voxbox>
+					</body>
+				</group>
+			</group>
+			<group name="art vandals non rigged targets" pos="42.1 23.7 36.60001" rot="0.0 180.0 0.0" layer="-museum_destroy -museum_heist -museum_cam_heist">
+				<group pos="-16.1 12.6 -84.6">
+					<body name="target" pos="0.0 0.3 -1.4" rot="0.0 0.0 0.0" dynamic="true">
+						<vox pos="-0.0 -0.6 0.0" rot="0.0 -80.0 0.0" prop="false" file="MOD/vox/furniture/office_murky.vox" object="chair"/>
+					</body>
+				</group>
+				<group pos="42.8 15.1 -77.2">
+					<body name="target" pos="-0.8 3.9 1.8" rot="0.0 40.0 0.0" dynamic="true">
+						<vox pos="0.0 -0.0 -0.6" rot="90.0 0.0 0.0" file="MOD/vox/art/ks_paintings_targets.vox" object="spider">
+							<joint pos="-0.05 0.55 -0.2" size=".3" rotstrength="1" collide="true"/>
+						</vox>
+					</body>
+				</group>
+				<group pos="4.3 26.6 -58.1">
+					<rope pos="1.3 2.2 0.0" rot="0.0 0.0 0.0" slack="-0.2" strength="4" maxstretch=".5">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="0.0 2.6 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<rope pos="-1.2 2.2 0.0" rot="0.0 0.0 0.0" slack="-0.2" strength="4" maxstretch=".5">
+						<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location pos="0.0 2.6 0.0" rot="0.0 0.0 0.0"/>
+					</rope>
+					<body pos="0.1 1.1 0.1" rot="0.0 0.0 0.0" dynamic="true">
+						<vox pos="-0.1 -1.1 -0.0" file="MOD/vox/art/ks_paintings_targets.vox" object="framed_40x22"/>
+					</body>
+				</group>
+				<group pos="22.1 14.6 -59.24999">
+					<body pos="0.0 2.1 -0.1" rot="0.0 0.0 0.0" dynamic="true">
+						<vox pos="-0.1 -1.1 0.0" file="MOD/vox/art/ks_paintings_targets.vox" object="bird">
+							<rope pos="0.1 7.1 0.1" rot="0.0 0.0 0.0" color=".05 .05 .05" slack="-0.2" strength="7" maxstretch="2">
+								<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+								<location pos="-0.1 -4.8 -0.1" rot="0.0 0.0 0.0"/>
+							</rope>
+						</vox>
+					</body>
+				</group>
+				<group pos="-19.1 24.5 -4.1" rot="0.0 90.0 0.0">
+					<group pos="-0.6 0.0 -0.7" rot="0.0 60.0 0.0">
+						<rope pos="0.6 2.6 -0.1" rot="0.0 0.0 0.0" slack="-0.1" strength="2" maxstretch=".5">
+							<location pos="0.0 -0.7 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 1.2 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+						<body pos="0.0 1.3 0.0" rot="0.0 0.0 0.0" dynamic="true">
+							<vox pos="-0.0 -0.8 0.0" file="MOD/vox/art/ks_paintings_targets.vox" object="framed_22x16"/>
+						</body>
+						<rope pos="-0.6 2.6 -0.1" rot="0.0 0.0 0.0" slack="-0.1" strength="2" maxstretch=".5">
+							<location pos="0.0 -0.7 0.0" rot="0.0 0.0 0.0"/>
+							<location pos="0.0 1.2 0.0" rot="0.0 0.0 0.0"/>
+						</rope>
+					</group>
+				</group>
+				<group pos="-45.8 7.3 -89.0" rot="0.0 90.0 0.0">
+					<body pos="0.337 0.775 -0.109" rot="0.0 18.5 29.9" dynamic="true">
+						<vox pos="0.0 -0.8 0.0" rot="0.0 90.0 0.0" file="MOD/vox/art/ks_paintings_targets.vox" object="framed_16x16"/>
+					</body>
+				</group>
+			</group>
+			<trigger name="lake" pos="-29.1 30.2 163.3" type="polygon" size="6" sound="outdoor/lake.ogg">
+				<vertex pos="-144.40001 -204.60001"/>
+				<vertex pos="-142.90001 -116.9"/>
+				<vertex pos="-130.60001 -91.4"/>
+				<vertex pos="-87.2 -94.1"/>
+				<vertex pos="-86.4 -71.1"/>
+				<vertex pos="-117.2 -70.6"/>
+				<vertex pos="-118.3 -65.9"/>
+				<vertex pos="-125.8 -66.4"/>
+				<vertex pos="-126.6 -61.4"/>
+				<vertex pos="-130.90001 -61.6"/>
+				<vertex pos="-149.40001 -40.2"/>
+				<vertex pos="-149.60001 -34.3"/>
+				<vertex pos="-148.90001 -26.2"/>
+				<vertex pos="-156.2 -16.1"/>
+				<vertex pos="-144.2 2.3"/>
+				<vertex pos="-135.0 3.1"/>
+				<vertex pos="-123.6 8.0"/>
+				<vertex pos="-119.1 10.1"/>
+				<vertex pos="-109.3 9.5"/>
+				<vertex pos="-89.6 9.3"/>
+				<vertex pos="-79.3 9.1"/>
+				<vertex pos="-78.3 1.7"/>
+				<vertex pos="-68.4 -8.1"/>
+				<vertex pos="-58.3 -17.3"/>
+				<vertex pos="-58.2 -23.9"/>
+				<vertex pos="-57.0 -29.5"/>
+				<vertex pos="-60.5 -33.4"/>
+				<vertex pos="-62.3 -51.9"/>
+				<vertex pos="-71.2 -57.0"/>
+				<vertex pos="-76.7 -66.6"/>
+				<vertex pos="-86.1 -71.1"/>
+				<vertex pos="-86.9 -94.1"/>
+				<vertex pos="-73.1 -96.6"/>
+				<vertex pos="-57.4 -93.7"/>
+				<vertex pos="-44.7 -86.9"/>
+				<vertex pos="-34.4 -77.4"/>
+				<vertex pos="-34.0 -39.8"/>
+				<vertex pos="-28.5 -18.2"/>
+				<vertex pos="-17.7 -8.1"/>
+				<vertex pos="-7.8 -3.8"/>
+				<vertex pos="12.4 2.5"/>
+				<vertex pos="28.9 -0.1"/>
+				<vertex pos="33.9 -13.5"/>
+				<vertex pos="38.6 -20.5"/>
+				<vertex pos="41.5 -134.3"/>
+				<vertex pos="105.9 -135.5"/>
+				<vertex pos="107.4 -28.3"/>
+				<vertex pos="90.8 -22.4"/>
+				<vertex pos="85.7 -17.4"/>
+				<vertex pos="77.9 -11.9"/>
+				<vertex pos="81.6 -1.4"/>
+				<vertex pos="91.3 6.8"/>
+				<vertex pos="113.1 6.4"/>
+				<vertex pos="164.0 7.1"/>
+				<vertex pos="163.60001 61.3"/>
+				<vertex pos="-233.7 60.2"/>
+				<vertex pos="-231.3 -205.90001"/>
+			</trigger>
+		</group>
+	</group>
+</prefab>
+

@@ -1,0 +1,6 @@
+<prefab version="0.9.0">
+	<group id_="1944113024" open_="true" name="instance=MOD/assets/prefab/low-palm-plant-1.xml" pos="-8.72381 1.7 -12.07085" rot="0.0 -62.0 0.0">
+		<vox id_="151200784" pos="-0.1 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/assets/jungleplants.vox" object="palm_tree_01"/>
+	</group>
+</prefab>
+

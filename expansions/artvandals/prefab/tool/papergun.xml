@@ -1,0 +1,27 @@
+<prefab version="1.6.0">
+	<group name="instance=MOD/prefab/tool/papergun.xml" pos="1.5 0.8 0.7" rot="0.0 0.0 0.0">
+		<group name="eye_space">
+			<location name="fp_action" tags="name=fp_action" pos="0.25 -0.475 -0.5" rot="1.0 2.0 3.0"/>
+			<location name="tp_action" tags="name=tp_action" pos="0.25 -0.65 -0.15" rot="0.0 0.0 5.0"/>
+			<location name="tp_action_crouch" tags="name=tp_action_crouch" pos="0.35 -0.7 -0.1" rot="0.0 0.0 5.0"/>
+			<location name="tp_run" tags="name=tp_run" pos="0.25 -0.6 -0.2" rot="5.0 10.0 15.0"/>
+			<location name="tp_jump" tags="name=tp_jump" pos="0.25 -0.5 -0.25" rot="35.0 10.0 15.0"/>
+			<location name="tp_crouch" tags="name=tp_crouch" pos="0.35 -0.7 -0.2" rot="5.0 10.0 15.0"/>
+			<group name="originals" pos="0.2 -0.7 -0.4" layer="originals_hide">
+				<location name="fp_action_original" tags="name=fp_action_original" pos="-0.05 0.4 0.0"/>
+				<location name="tp_action_original" tags="name=tp_action_original" pos="0.05 0.15 0.0"/>
+				<location name="tp_action_nice" tags="name=tp_action_nice" pos="0.05 0.05 0.25" rot="0.0 0.0 0.0"/>
+				<location name="tp_run_nice" tags="name=tp_run_nice" pos="0.05 0.1 0.2" rot="5.0 25.0 15.0"/>
+			</group>
+		</group>
+		<group name="tool_space">
+			<body dynamic="false">
+				<vox texture="12 0.65" blendtexture="3 0.0" file="MOD/vox/papergun.vox" scale="0.5"/>
+			</body>
+			<location name="tp_action_lh" tags="name=tp_action_lh ik_hand" pos="-0.2 0.125 -0.275" rot="90.0 90.0 0.0"/>
+			<location name="tp_action_rh" tags="name=tp_action_rh ik_hand" pos="0.025 0.0 -0.075" rot="0.0 90.0 0.0"/>
+			<location name="muzzle" tags="name=muzzle" pos="0.0 0.175 -0.7" rot="0.0 0.0 0.0"/>
+		</group>
+	</group>
+</prefab>
+

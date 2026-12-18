@@ -1,0 +1,36 @@
+<prefab version="1.5.4">
+	<group name="instance=MOD/prefab/intro_cinematic.xml" pos="25.1 45.3 -2.2" rot="0.0 50.0 0.0">
+		<group pos="-65.2 0.5 -40.0" layer="intro">
+			<script pos="2.848 37.7 -170.589" rot="0.0 -40.0 0.0" file="MOD/script/cinematic.lua" param0="letterbox=true" param1="time=18">
+				<group name="shot_1" pos="-32.0 -26.7 -122.1">
+					<location name="Camera start" pos="20.7 -2.8 319.5" rot="0.0 -65.0 0.0"/>
+					<location name="Camera end" pos="65.59998 -4.5 317.19995" rot="0.0 -30.0 0.0"/>
+				</group>
+			</script>
+			<group name="propping" pos="2.84811 37.7 -170.58951" rot="0.0 -40.0 0.0">
+				<instance pos="28.774 -35.7 127.282" rot="0.0 110.0 0.0" file="BUILT-IN/prefab/vehicle/sea/fishingboat_big_white_beige.xml"/>
+				<instance pos="43.906 -34.0 187.951" rot="0.0 44.0 0.0" file="BUILT-IN/prefab/vehicle/land/gelato_truck_yellow_white.xml"/>
+				<instance pos="60.813 -34.6 206.802" rot="0.0 77.0 0.0" file="BUILT-IN/prefab/vehicle/sea/motorboat_small_blue_light.xml"/>
+				<instance pos="60.402 -34.6 210.283" rot="0.0 88.0 0.0" file="BUILT-IN/prefab/vehicle/sea/motorboat_small_blue_light.xml"/>
+				<group name="dirty boats" pos="18.2 -35.1 184.2" prop0="texture=22 1" prop1="blendtexture=4 0.35">
+					<instance pos="-9.70896 0.50001 8.55212" rot="0.0 -22.0 0.0" file="BUILT-IN/prefab/vehicle/sea/motorboat_small_blue_light.xml"/>
+					<instance pos="9.791 0.5 8.552" rot="0.0 -22.0 0.0" file="BUILT-IN/prefab/vehicle/sea/motorboat_small_blue_light.xml"/>
+					<instance pos="8.26524 0.50001 6.21394" rot="0.0 -52.0 0.0" file="BUILT-IN/prefab/vehicle/sea/motorboat_small_blue_light.xml"/>
+					<instance pos="-3.04648 0.50001 -8.50409" rot="0.0 -142.0 0.0" file="BUILT-IN/prefab/vehicle/sea/motorboat_small_blue_light.xml"/>
+				</group>
+				<instance pos="59.152 -34.6 217.37399" rot="0.0 88.0 0.0" file="BUILT-IN/prefab/vehicle/sea/motorboat_small_blue_light.xml"/>
+				<instance pos="46.636 -34.6 215.312" rot="0.0 -97.0 0.0" file="BUILT-IN/prefab/vehicle/sea/motorboat_small_blue_light.xml"/>
+				<instance pos="108.931 -35.3 215.87199" rot="0.0 -157.0 0.0" file="BUILT-IN/prefab/vehicle/sea/patrolboat_green_white.xml"/>
+				<instance pos="47.197 -34.6 211.55299" rot="0.0 75.0 0.0" file="BUILT-IN/prefab/vehicle/sea/motorboat_small_blue_light.xml"/>
+				<instance pos="47.689 -34.6 208.187" rot="0.0 -100.0 0.0" file="BUILT-IN/prefab/vehicle/sea/motorboat_small_blue_light.xml"/>
+			</group>
+			<script file="MOD/script/artvandalssetup.lua"/>
+			<group name="instance=MOD/prefab/env_1.3_sunset.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+				<environment name="env_1.3_sunset" skybox="MOD/env/CGSkies_0274_8k.dds" skyboxrot="115" constant="0.002 0.0025 0.003" ambient="2.25" fogColor="0.2 0.135 0.085" fogParams="100 450 1.0 7.5" sunBrightness="3.14" sunColorTint="1.0 0.7 0.5" sunSpread="0.025" sunFogScale="0.1" sunGlare="0.25" exposure="1 9">
+					<postprocessing name="pp" brightness="1.1" gamma="0.7" bloom="3"/>
+				</environment>
+			</group>
+		</group>
+	</group>
+</prefab>
+

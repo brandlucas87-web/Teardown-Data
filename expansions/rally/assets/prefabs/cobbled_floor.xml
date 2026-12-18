@@ -1,0 +1,14 @@
+<prefab version="0.9.4">
+	<group id_="1797106816" open_="true" name="cobbled_floor" prop0="texture=13 1" prop1="blendtexture=3 0.25">
+		<voxbox id_="1538092672" name="fan_cobbles" pos="9.8 5.4 -32.9" rot="0.0 0.0 0.0" blendtexture="3 0.25" size="352 2 171" brush="MOD/assets/brushes/fan_cobblestone.vox" object="fan_clean" color="0.75 0.75 0.75"/>
+		<voxbox id_="546931328" name="trim" pos="9.1 5.4 -37.7" rot="0.0 0.0 0.0" texture="17 0.75" blendtexture="4 0.25" size="7 2 219" brush="MOD/assets/brushes/fan_cobblestone.vox" object="trim"/>
+		<voxbox id_="435513312" name="trim" pos="9.7 5.4 -18.4" rot="0.0 90.0 0.0" texture="17 0.75" blendtexture="4 0.25" size="7 2 353" brush="MOD/assets/brushes/fan_cobblestone.vox" object="trim"/>
+		<voxbox id_="560694720" name="trim" pos="9.7 5.4 -32.2" rot="0.0 90.0 0.0" texture="17 0.75" blendtexture="4 0.25" size="7 2 353" brush="MOD/assets/brushes/fan_cobblestone.vox" object="trim"/>
+		<voxbox id_="211628656" name="trim" pos="9.8 5.4 -15.1" rot="0.0 90.0 0.0" texture="17 0.75" blendtexture="4 0.25" size="7 2 18" brush="MOD/assets/brushes/fan_cobblestone.vox" object="trim" offset="0 0 8"/>
+		<voxbox id_="1908000512" name="trim" pos="9.1 5.4 -15.1" rot="0.0 90.0 0.0" texture="17 0.75" blendtexture="4 0.25" size="7 2 7" brush="MOD/assets/brushes/fan_cobblestone.vox" object="trim_corner"/>
+		<voxbox id_="201076720" name="manhole" pos="15.2 5.4 -28.1" rot="0.0 0.0 0.0" texture="12 1" size="13 2 13" brush="MOD/assets/brushes/fan_cobblestone.vox" object="manhole"/>
+		<voxbox id_="1734581632" name="manhole" pos="10.4 5.4 -21.5" rot="0.0 0.0 0.0" texture="12 1" size="13 2 13" brush="MOD/assets/brushes/fan_cobblestone.vox" object="manhole"/>
+		<voxbox id_="30279480" name="manhole" pos="29.6 5.4 -21.5" rot="0.0 0.0 0.0" texture="12 1" size="13 2 13" brush="MOD/assets/brushes/fan_cobblestone.vox" object="manhole"/>
+	</group>
+</prefab>
+

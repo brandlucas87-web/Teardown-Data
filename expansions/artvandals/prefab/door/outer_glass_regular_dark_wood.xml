@@ -1,0 +1,11 @@
+<prefab version="0.9.6">
+	<group id_="557286592" open_="true" name="instance=MOD/prefab/door/outer_glass_regular_dark_wood.xml" pos="0.9 1.1 -12.5" rot="0.0 0.0 0.0">
+		<vox id_="674799872" pos="0.0 0.1 0.0" file="MOD/vox/building/door/outer_glass_regular_dark_wood.vox" object="hole"/>
+		<vox id_="805552128" pos="0.0 0.0 0.0" file="MOD/vox/building/door/outer_glass_regular_dark_wood.vox" object="frame"/>
+		<vox id_="1237329664" open_="true" pos="0.0 0.1 -0.2" prop="true" file="MOD/vox/building/door/outer_glass_regular_dark_wood.vox" object="door">
+			<joint id_="6685080" pos="-0.6 0.3 -0.1" rotstrength="0.01" rotspring="0" sound="true"/>
+			<joint id_="1263414528" pos="-0.6 2.2 -0.1" rotstrength="0.01" rotspring="0"/>
+		</vox>
+	</group>
+</prefab>
+
