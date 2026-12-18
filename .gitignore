@@ -1,0 +1,23 @@
+# Generated binaries and build intermediates
+/release/*
+/build/app.res
+/build/android/*.apk
+/build/android/*.idsig
+/build/android/lib/
+/build/android/obj/
+/build/android/*.keystore
+/build/android/screen.png
+/build/android/text-crop.png
+
+# Local build and editor files
+.vs/
+.vscode/
+*.user
+*.suo
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exe
+*.apk
+*.idsig

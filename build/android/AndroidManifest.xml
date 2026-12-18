@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.teardown.app" android:versionCode="1" android:versionName="1.0">
+    <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="28" />
+    <uses-feature android:name="android.hardware.vulkan.version" android:required="true" android:version="0x00400000" />
+    <application android:label="Teardown" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:hasCode="false" android:theme="@style/TeardownTheme" android:allowBackup="false">
+        <activity android:name="android.app.NativeActivity" android:label="Teardown" android:icon="@mipmap/ic_launcher" android:configChanges="orientation|keyboardHidden|screenSize" android:screenOrientation="landscape" android:resizeableActivity="true" android:maxAspectRatio="2.4" android:exported="true">
+            <meta-data android:name="android.app.lib_name" android:value="main" />
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+    </application>
+</manifest>
+
