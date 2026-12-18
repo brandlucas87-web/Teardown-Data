@@ -1,0 +1,13 @@
+<prefab version="3">
+	<group id_="1604681344" open_="true" name="instance=LEVEL/hanglight.xml" pos="5.1 -0.3 13.5" rot="0.0 0.0 0.0">
+		<body id_="263143104" open_="true" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" dynamic="true">
+			<voxbox id_="502757344" open_="true" template="wood" pos="0.0 -1.0 0.0" rot="0.0 0.0 0.0" density="10" size="1 10 1">
+				<joint id_="1491297152" pos="0.05 1.0 0.05" rot="0.0 0.0 0.0" rotstrength="0.004" rotspring="0"/>
+			</voxbox>
+			<voxbox id_="902485824" open_="true" pos="-0.1 -1.2 -0.1" rot="0.0 0.0 0.0" density="10" size="3 3 3" material="glass" color="1 .8 .6" pbr="0 0 0 5">
+				<light id_="2035148032" pos="0.15 0.15 0.15" rot="0.0 0.0 0.0" color="1 .8 .6" scale="10" size=".1" unshadowed="0.3" glare="0.5"/>
+			</voxbox>
+		</body>
+	</group>
+</prefab>
+

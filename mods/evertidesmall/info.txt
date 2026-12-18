@@ -1,0 +1,27 @@
+en_name = The Evertides Mall
+ru_name = Торговый центр «Эвертайдс»
+de_name = Das Einkaufszentrum "Evertides"
+es_name = El centro comercial Evertides
+it_name = Il centro commerciale Evertides
+fr_name = Le centre commercial Evertides
+jp_name = エヴァータイド・モール
+pl_name = Centrum Handlowe Evertides
+sc_name = 永潮商城
+
+author = Tuxedo Labs
+
+en_description = An upscale shopping center by the waterfront managed by Gordon Woo. Also in the area is Löckelle municipality folk museum.
+ru_description = Элитный торговый центр, управляемый Гордоном Ву. Также в этой области расположен краеведческий музей муниципалитета Лёкелле.
+de_description = Ein luxuriöses Einkaufszentrum direkt am Wasser, geführt von Gordon Woo. In der gleichen Gegend befindet sich auch das Heimatmuseum von Löckelle.
+es_description = Lujoso complejo comercial gestionado por Gordon Woo que se ubica junto al litoral. Además, en la zona se encuentra el Museo Cultural de Löckelle.
+it_description = Un lussuoso centro commerciale sul lungomare, gestito da Gordon Woo. In zona c'è anche il museo folkloristico del comune di Löckelle.
+fr_description = Un centre commercial de bord de mer chic sous la direction de Gordon Woo. Dans le secteur se trouve également le musée folklorique de la municipalité de Löckelle.
+jp_description = ゴードン・ウーが管理している、ウォーターフロントに位置する高級ショッピングモール。近辺にはルーケレー市郷土博物館も存在する。
+pl_description = Położone na nadbrzeżu luksusowe centrum handlowe, zarządzane przez Gordona Woo. W okolicy znajduje się też muzeum folkloru gminy Löckelle.
+sc_description = 海滨高档购物中心，戈登·吴在其中担任经理。附近还坐落着洛克勒市的民俗博物馆。
+
+preview = preview.png
+
+tags=Map
+
+version = 2

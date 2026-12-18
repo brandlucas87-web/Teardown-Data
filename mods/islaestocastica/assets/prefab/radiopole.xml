@@ -1,0 +1,18 @@
+<prefab version="0.9.3">
+	<group id_="1573025536" open_="true" name="instance=MOD/assets/prefab/radiopole.xml" pos="46.65 10.1 -33.35" rot="0.0 -180.0 0.0">
+		<script id_="686859200" open_="true" pos="0.0 0.0 0.0" file="blink.lua" param0="duration=0.2" param1="speed=1">
+			<vox id_="996601216" open_="true" tags="blink" pos="-0.25 0.1 0.05" rot="0.0 90.0 0.0" file="MOD/assets/vox/building/factory/wall_lights.vox" object="radiopole">
+				<light id_="1014493632" tags="light" pos="0.05 15.15 0.35" rot="0.0 0.0 0.0" color="1.0 0.1 0.1" scale="3" size="1"/>
+			</vox>
+			<rope id_="245119600" open_="true" name="power_cable" pos="0.1 14.85 -0.35" rot="0.0 0.0 0.0" color="0.035 0.05 0.05">
+				<location id_="212677296" pos="-0.0 0.0 -0.0" rot="0.0 0.0 0.0"/>
+				<location id_="978118976" pos="-0.7 -1.2 0.0" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope id_="1007939648" open_="true" name="power_cable" pos="-0.6 13.65 -0.35" rot="0.0 0.0 0.0" color="0.035 0.05 0.05">
+				<location id_="1633387904" pos="-0.0 0.0 -0.0" rot="0.0 0.0 0.0"/>
+				<location id_="645044672" pos="-0.2 -13.05 0.15" rot="0.0 0.0 0.0"/>
+			</rope>
+		</script>
+	</group>
+</prefab>
+

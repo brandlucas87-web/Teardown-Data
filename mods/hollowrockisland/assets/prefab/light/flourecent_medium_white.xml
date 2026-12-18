@@ -1,0 +1,7 @@
+<scene id_="1950404864" version="2">
+	<vox id_="407003392" open_="true" pos="0.1 -0.2 0.1" file="BIULT-IN/vox/light/ceiling_fluorecent_medium_yellow.vox">
+		<light id_="1264528768" pos="0.0 -0.1 -0.15" color="1.0 0.99 0.91" size=".2" reach="6" fogscale=".5"/>
+	</vox>
+	<layers/>
+</scene>
+

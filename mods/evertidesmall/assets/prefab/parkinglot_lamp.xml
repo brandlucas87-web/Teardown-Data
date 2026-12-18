@@ -1,0 +1,9 @@
+<prefab version="0.7.0">
+	<group id_="972482496" open_="true" name="instance=MOD/assets/prefab/parkinglot_lamp.xml" pos="-17.0 -0.1 -54.8" rot="0.0 0.0 0.0">
+		<vox id_="716352192" open_="true" pos="-0.1 0.1 0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/lamp_parking_lot.vox" object="double">
+			<light id_="50990120" tags="night" pos="0.05 5.8 -1.4" rot="90.0 0.0 0.0" type="area" color="1.0 0.89 0.81" scale="15" size="0.3 0.6" unshadowed="0.15" fogscale="1" fogiter="1"/>
+			<light id_="1020457792" tags="night" pos="0.05 5.8 1.4" rot="90.0 0.0 0.0" type="area" color="1.0 0.89 0.81" scale="15" size="0.3 0.6" unshadowed="0.15" fogscale="1" fogiter="1"/>
+		</vox>
+	</group>
+</prefab>
+

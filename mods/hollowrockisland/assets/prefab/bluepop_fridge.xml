@@ -1,0 +1,16 @@
+<prefab version="3">
+	<group id_="1291531264" open_="true" name="instance=MOD/assets/prefab/bluepop_fridge.xml" pos="4.5 0.1 2.9" rot="0.0 90.0 0.0">
+		<vox id_="1065614848" open_="true" pos="-0.1 0.1 -0.1" rot="0.0 180.0 0.0" density="4" prop="true" file="MOD/assets/vox/soda_promostand.vox" object="fridge">
+			<vox id_="1275277312" open_="true" pos="-0.4 0.1 -0.0" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/soda_promostand.vox" object="door_glass">
+				<joint id_="862047616" pos="0.1 0.3 -0.8" rotstrength=".005" rotspring="0" collide="true"/>
+				<joint id_="1625195392" pos="0.1 1.8 -0.8" rotstrength=".005" rotspring="0" collide="true"/>
+			</vox>
+			<light id_="1326398464" pos="-0.55 1.35 -0.05" rot="0.0 -90.0 0.0" color=".7 .7 1" scale="0.5" size="0.7" unshadowed="0.3" fogscale="0"/>
+			<voxbox id_="1618772480" pos="-0.2 0.7 -0.6" rot="0.0 0.0 0.0" size="3 4 11" brush="MOD/assets/store_assets.vox" object="bluepop"/>
+			<voxbox id_="1741201152" pos="-0.2 0.3 -0.7" rot="0.0 0.0 0.0" size="3 4 13" brush="MOD/assets/store_assets.vox" object="bluepop" offset="0 0 9"/>
+			<voxbox id_="2011750272" pos="-0.2 1.2 -0.7" rot="0.0 0.0 0.0" size="3 4 13" brush="MOD/assets/store_assets.vox" object="bluepop" offset="0 0 11"/>
+			<voxbox id_="797949504" pos="-0.2 1.7 -0.6" rot="0.0 0.0 0.0" size="3 4 11" brush="MOD/assets/store_assets.vox" object="bluepop" offset="0 0 16"/>
+		</vox>
+	</group>
+</prefab>
+

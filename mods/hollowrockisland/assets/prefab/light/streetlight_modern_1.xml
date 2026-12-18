@@ -1,0 +1,8 @@
+<prefab version="3">
+	<group id_="501446528" open_="true" name="instance=MOD/prefab/light/streetlight_modern_1.xml" pos="9.0 7.3 20.2" rot="0.0 -180.0 0.0">
+		<vox id_="924048448" open_="true" pos="0.0 0.0 0.2" rot="0.0 0.0 0.0" file="MOD/assets/vox/lamp/streetlight_modern_1.vox">
+			<light id_="1018688192" tags="night" pos="0.0 7.7 0.35" rot="90.0 0.0 0.0" type="area" color=".9 .9 1" scale="25" size=".2 .4" reach="14" fogscale="0.6" glare=".9"/>
+		</vox>
+	</group>
+</prefab>
+

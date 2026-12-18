@@ -1,0 +1,6 @@
+[Merlin]
+description=Merlin The Character
+preview=merlin/merlin/preview.png
+path=merlin/merlin/prefab.xml
+anim_speed=0.8
+height=1.95

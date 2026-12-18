@@ -1,0 +1,27 @@
+en_name = Isla Estocastica
+ru_name = Остров Исла-Эстокастика
+de_name = Isla Estocastica
+es_name = Isla Estocástica
+it_name = Isla Estocastica
+fr_name = Isla Estocastica
+jp_name = エストカスティカ島
+pl_name = Isla Estocastica
+sc_name = 埃斯托卡斯蒂卡岛
+
+author = Tuxedo Labs
+
+en_description = A tucked away tropical island in the Muratoris where the secret BlueTide ingredient is being synthesised and shipped to Löckelle.
+ru_description = На удалённом тропическом острове в Муратори синтезируют секретный ингредиент для «Синей волны» и поставляют его в Лёкелле.
+de_description = Eine versteckte Tropeninsel in Muratoris, wo die Geheimzutat für \"BlueTide\" synthetisiert und nach Löckelle gebracht wird.
+es_description = Isla tropical escondida en el Muratoris, donde se sintetiza el ingrediente secreto de la Mareína y se envía a Löckelle.
+it_description = Un'appartata isoletta tropicale delle Muratori Island dove l'ingrediente segreto del BlueTide viene sintetizzato e spedito a Löckelle.
+fr_description = Une petite île tropicale cachée au cœur du Muratoris où un ingrédient secret de BlueTide est fabriqué avant d'être envoyé à Löckelle.
+jp_description = ミューラトリにひっそり佇む南の島。ここでブルータイドの秘密の材料が生成され、ルーケレーへ運び込まれている。
+pl_description = Skryta wyspa tropikalna w archipelagu Muratori, na której syntetyzuje się sekretny składnik BlueTide i wysyła do Löckelle.
+sc_description = 一座隐秘的热带岛屿，位于穆拉托里。BlueTide饮料的秘密原料在此合成后将运往洛克勒。
+
+preview = preview.png
+
+tags = Map
+
+version = 2

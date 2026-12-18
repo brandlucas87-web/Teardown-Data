@@ -1,0 +1,9 @@
+<prefab version="3">
+	<group id_="1714067584" name="cafe-stool" pos="-1.1 1.0 3.35" rot="0.0 0.0 0.0">
+		<vox id_="1613857024" open_="true" pos="-0.1 0.2 0.0" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/cafeinterior.vox" object="cafestooltop">
+			<joint id_="268189680" pos="0.05 0.0 -0.05" rot="-90.0 0.0 0.0" type="hinge"/>
+		</vox>
+		<vox id_="1007874112" pos="-0.1 0.1 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/cafeinterior.vox" object="cafestoolbase"/>
+	</group>
+</prefab>
+

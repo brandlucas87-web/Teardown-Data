@@ -1,0 +1,8 @@
+<prefab version="3">
+	<group id_="68161600" open_="true" name="instance=MOD/assets/prefab/staffli.xml" pos="6.37 0.0 1.72" rot="0.0 -90.0 0.0">
+		<vox id_="1269444224" rot="0 0 5" prop="true" file="MOD/assets/vox/stafli.vox" object="base"/>
+		<vox id_="1571387008" pos="-0.53 0.0 0.0" rot="0 0 -7" prop="true" file="MOD/assets/vox/stafli.vox" object="leg"/>
+		<joint id_="1005580224" pos="-0.22 1.49 -0.05" type="hinge" rotstrength="1" rotspring="1" collide="true" limits="0 80"/>
+	</group>
+</prefab>
+

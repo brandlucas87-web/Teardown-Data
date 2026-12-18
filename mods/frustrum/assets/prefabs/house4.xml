@@ -1,0 +1,38 @@
+<prefab version="3">
+	<group id_="1499686272" open_="true" name="instance=MOD/assets/prefabs/house4.xml" pos="-277.10001 3.1 2.0" rot="0.0 0.0 0.0">
+		<voxscript id_="1640924928" open_="true" pos="-8.5 0.5 -4.6" file="bwalls.lua">
+			<parameters outside="outerwall/plaster_cracked_yellow.vox" inside="innerwall/plaster_white.vox" size="93 50 89"/>
+			<voxscript id_="1593277440" pos="9.4 5.0 8.9" rot="0.0 -180.0 0.0" file="broof.lua">
+				<parameters outside="outerwall/plaster_cracked_yellow.vox" inside="innerwall/plaster_white.vox" size="94 30 89"/>
+			</voxscript>
+			<voxbox id_="447244960" pos="1.6 1.1 -0.1" rot="0.0 0.0 0.0" size="58 28 7" brush="hole">
+				<vox id_="819249984" pos="2.89999 0.0 0.3" rot="0.0 0.0 0.0" file="building/window/metal_industrial_large.vox"/>
+			</voxbox>
+			<instance id_="1095501056" pos="9.20001 -0.1 4.9" rot="0.0 90.0 0.0" file="door/outer_wood_double.xml"/>
+		</voxscript>
+		<voxscript id_="1360282752" pos="-8.8 0.0 -4.8" rot="0.0 0.0 0.0" file="bfoundation.lua">
+			<parameters size="98 5 93"/>
+		</voxscript>
+		<group id_="1948307584" open_="true" name="garagestuff">
+			<vox id_="309676512" pos="-1.6 1.6 3.5" rot="0.0 180.0 0.0" file="prop/industrial/car_repair_set.vox" object="toolrack_1_tools1"/>
+			<vox id_="453078016" pos="-1.6 0.5 3.3" rot="0.0 0.0 0.0" file="prop/industrial/car_repair_set.vox" object="bench2"/>
+			<vox id_="29165300" pos="-1.7 1.5 3.7" rot="0.0 180.0 0.0" file="prop/industrial/car_repair_set.vox" object="toolrack_1"/>
+			<vox id_="52169840" pos="-3.82698 0.50001 3.21818" rot="0.0 -178.5 0.0" prop="true" file="prop/industrial/car_repair_set.vox" object="toolcart1_small"/>
+			<vox id_="1642956672" pos="-5.9 0.8 3.3" rot="0.0 -180.0 0.0" file="prop/industrial/car_repair_set.vox" object="bench1_props"/>
+			<vox id_="1082458624" pos="-6.1 0.5 3.3" rot="0.0 -180.0 0.0" file="prop/industrial/car_repair_set.vox" object="bench1"/>
+			<vox id_="1320237824" pos="-5.82033 0.50011 -0.25081" rot="0.0 16.8 0.0" prop="true" file="prop/barrel-plastic.vox"/>
+			<vox id_="1955844736" pos="-5.90353 1.00799 -2.24409" rot="84.7 96.4 26.5" prop="true" file="prop/barrel-plastic.vox"/>
+			<vox id_="710191424" pos="-6.84735 1.60147 1.60632" rot="-90.5 34.7 39.2" prop="true" file="prop/barrel-plastic.vox"/>
+			<vox id_="1279144192" pos="-7.08635 1.01748 -0.55058" rot="-1.6 99.0 -49.2" prop="true" file="prop/pallet.vox" object="small"/>
+			<vox id_="1716361472" pos="-6.86908 0.50023 0.6967" rot="-0.1 102.4 0.0" prop="true" file="prop/pallet.vox" object="medium"/>
+			<vox id_="1723243264" pos="-7.00414 0.70095 0.65667" rot="-0.1 92.3 0.1" prop="true" file="prop/pallet.vox" object="medium"/>
+			<vox id_="1369589376" pos="-7.07373 0.90249 0.51348" rot="-0.3 100.7 0.1" prop="true" file="prop/pallet.vox" object="medium"/>
+			<vox id_="1040513024" pos="-5.84685 0.50002 -2.23045" rot="0.0 -12.8 0.0" prop="true" file="prop/industrial/dumpster2.vox"/>
+			<vox id_="1576695808" pos="-6.1 3.4 4.8" rot="0.0 0.0 0.0" file="exterior/ac_medium.vox"/>
+			<instance id_="128065160" pos="-2.5 0.5 -3.2" rot="0.0 173.0 0.0" file="props/trashcan.xml"/>
+			<vox id_="490042592" pos="-0.2 0.5 -2.9" rot="0.0 270.0 0.0" file="prop/industrial/car_repair_set.vox" object="tool_cabinet_1"/>
+		</group>
+		<instance id_="1830204544" pos="-4.2 5.0 -0.2" rot="0.0 -90.0 0.0" file="MOD/assets/prefabs/fluorecent_medium_bluewhite.xml"/>
+	</group>
+</prefab>
+

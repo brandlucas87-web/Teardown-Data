@@ -1,0 +1,27 @@
+en_name = Laser Gun
+ru_name = Лазерная пушка
+de_name = Laserkanone
+es_name = Pistola láser
+it_name = Pistola laser
+fr_name = Pistolet laser
+jp_name = レーザーガン
+pl_name = Karabin laserowy
+sc_name = 激光枪
+
+author = Tuxedo Labs
+
+en_description = Custom tool example mod. Laser gun that cuts through most materials.
+ru_description = Демонстрационный инструмент. Лазерная пушка, способная разрезать большинство материалов.
+de_description = Individuelles Werkzeug-Beispiel-Mod. Laserkanone, die durch die meisten Materialien kommt.
+es_description = Mod de ejemplo de herramienta personalizada. Un rayo láser que atraviesa la mayoría de materiales.
+it_description = Esempio di mod di un attrezzo personalizzato: una pistola laser in grado di tagliare la maggior parte dei materiali.
+fr_description = Mod d'exemple d'outil personnalisé. Canon laser qui découpe la plupart des matériaux.
+jp_description = カスタムツールのサンプルMOD。ほとんどの素材を切断するレーザー銃。
+pl_description = Przykładowy mod z niestandardowymi narzędziami. Pistolet laserowy, który przecina większość materiałów.
+sc_description = 自定义工具模组示例。可以切割大多数材料的激光枪。
+
+tags = Tool
+
+preview = lasergun_thumb.jpg
+
+version = 2

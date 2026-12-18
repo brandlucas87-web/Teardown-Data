@@ -1,0 +1,8 @@
+<prefab version="3">
+	<group id_="254426272" open_="true" name="instance=MOD/assets/prefab/hangwide.xml" pos="0.0 -0.8 0.0" rot="0.0 0.0 0.0">
+		<vox id_="609915264" open_="true" pos="0.0 0.8 0.1" file="lamp/hangwide.vox">
+			<light id_="1538617088" pos="0.0 -0.6 -0.15" rot="90.0 0.0 0.0" type="area" color=".9 .95 1" scale="4" size="1.4 .1" fogscale="0.5"/>
+		</vox>
+	</group>
+</prefab>
+

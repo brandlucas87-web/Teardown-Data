@@ -1,0 +1,8 @@
+<prefab version="0.9.0">
+	<group id_="1756799744" open_="true" name="instance=MOD/assets/prefab/env_carib_dusk_barrels.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<environment id_="1373718400" open_="true" name="carib_dusk" skybox="industrial_sunset_2k.dds" skyboxbrightness="0.15" skyboxrot="159" constant="0.015 0.01 0.025" ambient="1.5" fogColor="0.325 0.125 0.05" fogParams="0 125 1 1.5" sunBrightness="0" sunSpread="0.02" sunFogScale="0.75" sunGlare="0.35" exposure="3 9" nightlight="false" fogscale="2.5">
+			<postprocessing id_="946463168" name="pp_carib_dusk" saturation="0.7" colorbalance="1.05 0.75 0.6" brightness="1" gamma="0.55" bloom="1.5"/>
+		</environment>
+	</group>
+</prefab>
+

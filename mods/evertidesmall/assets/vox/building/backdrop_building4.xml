@@ -1,0 +1,13 @@
+<scene id_="465071840" version="1">
+	<voxbox id_="245316224" name="backdrop_building4" pos="-15.0 0.05 9.75" rot="0.0 0.0 0.0" size="300 500 1" color="0.42 0.39 0.39"/>
+	<voxbox id_="294274592" name="backdrop_building4" pos="-15.0 0.05 -10.05" rot="0.0 0.0 0.0" size="300 500 1" color="0.42 0.39 0.39"/>
+	<voxbox id_="238631136" name="backdrop_building4" pos="-15.0 50.05 -10.05" rot="0.0 0.0 0.0" size="300 1 200" color="0.42 0.39 0.39"/>
+	<voxbox id_="136061040" name="backdrop_building4" pos="-15.0 0.05 -10.05" rot="0.0 270.0 0.0" size="200 500 1" color="0.42 0.39 0.39"/>
+	<voxbox id_="1034942144" name="backdrop_building4" pos="15.1 0.05 -10.05" rot="0.0 270.0 0.0" size="200 500 2" color="0.42 0.39 0.39"/>
+	<voxbox id_="687121344" pos="-1.8 0.95001 9.74996" rot="0.0 0.0 0.0" size="151 488 1" brush="LEVEL/brush/lights.vox"/>
+	<voxbox id_="208351664" pos="-11.7 0.95001 9.74995" rot="0.0 0.0 0.0" size="57 416 1" brush="LEVEL/brush/lights.vox"/>
+	<layers>
+		<layer name="removed" visible="false"/>
+	</layers>
+</scene>
+

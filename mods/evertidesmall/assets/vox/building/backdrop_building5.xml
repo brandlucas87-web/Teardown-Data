@@ -1,0 +1,6 @@
+<prefab version="3">
+	<group id_="1059126400" open_="true" name="instance=LEVEL/vox/building/backdrop_building5.xml" pos="-123.0 2.19998 10.10002" rot="0.0 90.0 0.0">
+		<vox id_="119676040" pos="19.3 0.0 -2.8" rot="0.0 90.0 0.0" file="LEVEL/vox/backdrop_building_1.vox" scale="10"/>
+	</group>
+</prefab>
+

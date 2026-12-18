@@ -1,0 +1,8 @@
+<group id_="579176960" open_="true" name="instance=MOD/assets/prefab/cashregisterdesk.xml" pos="7.7 0.6 19.4" rot="0.0 0.0 0.0">
+	<compound id_="1903740416" pos="-0.1 -0.1 -0.0">
+		<vox id_="894227776" pos="-0.1 0.1 0.0" rot="0.0 270.0 0.0" file="MOD/assets/vox/interior/tshirt/tshirt_store.vox" object="counter"/>
+		<vox id_="1791798016" pos="-1.0 0.1 0.0" rot="0.0 270.0 0.0" file="MOD/assets/vox/interior/tshirt/tshirt_store.vox" object="counter"/>
+		<vox id_="139534656" pos="0.8 0.1 0.0" rot="0.0 270.0 0.0" file="MOD/assets/vox/interior/tshirt/tshirt_store.vox" object="counter"/>
+	</compound>
+</group>
+

@@ -1,0 +1,14 @@
+<prefab version="3">
+	<group id_="34539580" open_="true" name="instance=MOD/assets/brush/balcony-02-x2.xml" pos="-0.04 21.1 -7.03" rot="0.0 -90.0 0.0">
+		<compound id_="1909704576" open_="true" pos="6.0 0.1 -0.7">
+			<vox id_="1561424896" pos="-7.9 0.8 -0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff-red.vox" object="window-wide-x2" scale="2"/>
+			<vox id_="393895392" pos="-3.9 0.2 -0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff-red.vox" object="door-x2" scale="2"/>
+			<vox id_="20841720" pos="-1.9 0.8 -0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff-red.vox" object="window-x2" scale="2"/>
+			<vox id_="278676096" pos="1.5 0.8 -0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff-red.vox" object="window-x2" scale="2"/>
+			<vox id_="1970722304" pos="3.7 0.8 -0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff-red.vox" object="window-narrow-x2" scale="2"/>
+			<vox id_="89134400" pos="9.9 0.8 -0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff-red.vox" object="window-wide-x2" scale="2"/>
+			<vox id_="256916800" pos="-2.7 0.0 0.6" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff-red.vox" object="balcony-wide-x2" scale="2"/>
+		</compound>
+	</group>
+</prefab>
+

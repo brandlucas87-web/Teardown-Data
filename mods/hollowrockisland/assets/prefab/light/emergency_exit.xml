@@ -1,0 +1,8 @@
+<prefab version="3">
+	<group id_="762623424" open_="true" pos="1.65 3.25 0.4" rot="0.0 0.0 0.0">
+		<vox id_="1854061056" open_="true" pos="0.0 -0.2 0.0" rot="0.0 0.0 0.0" file="BUILT-IN/vox/light/wall_emergency_exit.vox">
+			<light id_="1501324800" pos="0.1 0.1 0.3" color=".5 1 .5" scale="0.5"/>
+		</vox>
+	</group>
+</prefab>
+

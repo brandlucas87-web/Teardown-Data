@@ -1,0 +1,9 @@
+<group id_="449211168" open_="true" name="instance=MOD/assets/prefab/kitchen/kitchen_counter_shelf_wood_light.xml" pos="4.0 1.9 6.9" rot="0.0 180.0 0.0">
+	<vox id_="225850848" open_="true" pos="-0.2 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/kitchen/kitchen_counter_shelf_wood_light.vox" object="shelf">
+		<vox id_="1999232128" pos="0.3 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/kitchen/kitchen_counter_shelf_wood_light.vox" object="door_frame"/>
+		<vox id_="1481597184" open_="true" pos="0.4 0.1 0.0" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/kitchen/kitchen_counter_shelf_wood_light.vox" object="door">
+			<joint id_="978053440" pos="0.0 0.4 -0.4" rot="90 0 0" type="hinge" rotstrength=".001" rotspring="0"/>
+		</vox>
+	</vox>
+</group>
+

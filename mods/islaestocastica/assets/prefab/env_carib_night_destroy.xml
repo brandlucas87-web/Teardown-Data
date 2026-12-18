@@ -1,0 +1,8 @@
+<prefab version="0.9.6">
+	<group id_="1533701504" open_="true" name="instance=MOD/assets/prefab/env_carib_night_destroy.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+		<environment id_="958325888" open_="true" name="carib_night" skybox="cannon_2k.dds" skyboxtint="0.6 0.8 1.0" skyboxbrightness="0.065" skyboxrot="125" constant="0.0035 0.0045 0.006" ambient="1.65" ambientexponent="1" fogColor="0.0065 0.0125 0.0175" fogParams="10 125 0.9 1" sunColorTint="0.85 0.9 1.0" sunDir="45 25" sunSpread="0.03" sunFogScale="0" sunGlare="0.01" exposure="0.1 7" brightness="0.75" ambience="outdoor/night.ogg" fogscale="1">
+			<postprocessing id_="1394232448" name="pp_carib_night" saturation="0.9" colorbalance="0.7 0.85 1.05" brightness="1.15" gamma="0.55" bloom="1.5"/>
+		</environment>
+	</group>
+</prefab>
+

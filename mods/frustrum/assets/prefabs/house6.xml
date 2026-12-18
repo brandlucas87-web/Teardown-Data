@@ -1,0 +1,312 @@
+<prefab version="3">
+	<group id_="48434060" open_="true" name="instance=MOD/assets/prefabs/house6.xml" pos="-268.69998 3.1 19.9" rot="0.0 180.0 0.0">
+		<voxscript id_="481915616" pos="-8.7 0.0 -4.8" rot="0.0 0.0 0.0" file="bfoundation.lua">
+			<parameters floor="floor/hardwood.vox" size="172 5 118"/>
+		</voxscript>
+		<group id_="427648512" pos="8.0 5.0 3.9" rot="0.0 0.0 0.0">
+			<voxagon id_="591891712" pos="-16.6 0.7 -8.2" rot="-90.0 -90.0 0.0" brush="outerwall/brick.vox" axis="x" extrude="170">
+				<vertex pos="-0.2 -0.2"/>
+				<vertex pos="-0.6 -0.2"/>
+				<vertex pos="-0.6 -0.4"/>
+				<vertex pos="-0.4 -0.4"/>
+				<vertex pos="-0.45 -0.7"/>
+				<vertex pos="-0.3 -0.7"/>
+				<vertex pos="-0.3 -1.0"/>
+				<vertex pos="0.0 -1.0"/>
+				<vertex pos="0.0 -0.2"/>
+			</voxagon>
+			<voxagon id_="823968896" pos="0.0 0.7 -8.5" rot="-90.0 -180.0 0.0" brush="outerwall/brick.vox" axis="x" extrude="116">
+				<vertex pos="-0.2 -0.2"/>
+				<vertex pos="-0.6 -0.2"/>
+				<vertex pos="-0.6 -0.4"/>
+				<vertex pos="-0.4 -0.4"/>
+				<vertex pos="-0.45 -0.7"/>
+				<vertex pos="-0.3 -0.7"/>
+				<vertex pos="-0.3 -1.0"/>
+				<vertex pos="0.0 -1.0"/>
+				<vertex pos="0.0 -0.2"/>
+			</voxagon>
+			<voxagon id_="1135677184" pos="0.4 0.7 2.6" rot="-90.0 90.0 0.0" brush="outerwall/brick.vox" axis="x" extrude="170">
+				<vertex pos="-0.2 -0.2"/>
+				<vertex pos="-0.6 -0.2"/>
+				<vertex pos="-0.6 -0.4"/>
+				<vertex pos="-0.4 -0.4"/>
+				<vertex pos="-0.45 -0.7"/>
+				<vertex pos="-0.3 -0.7"/>
+				<vertex pos="-0.3 -1.0"/>
+				<vertex pos="0.0 -1.0"/>
+				<vertex pos="0.0 -0.2"/>
+			</voxagon>
+			<voxagon id_="1587968640" pos="-16.2 0.7 3.0" rot="-90.0 0.0 0.0" brush="outerwall/brick.vox" axis="x" extrude="116">
+				<vertex pos="-0.2 -0.2"/>
+				<vertex pos="-0.6 -0.2"/>
+				<vertex pos="-0.6 -0.4"/>
+				<vertex pos="-0.4 -0.4"/>
+				<vertex pos="-0.45 -0.7"/>
+				<vertex pos="-0.3 -0.7"/>
+				<vertex pos="-0.3 -1.0"/>
+				<vertex pos="0.0 -1.0"/>
+				<vertex pos="0.0 -0.2"/>
+			</voxagon>
+		</group>
+		<group id_="1088684928" pos="8.0 8.8 3.9" rot="0.0 0.0 0.0">
+			<voxagon id_="1061420288" pos="-16.6 0.7 -8.2" rot="-90.0 -90.0 0.0" brush="outerwall/brick.vox" axis="x" extrude="170">
+				<vertex pos="-0.2 -0.2"/>
+				<vertex pos="-0.6 -0.2"/>
+				<vertex pos="-0.6 -0.4"/>
+				<vertex pos="-0.4 -0.4"/>
+				<vertex pos="-0.45 -0.7"/>
+				<vertex pos="-0.3 -0.7"/>
+				<vertex pos="-0.3 -1.0"/>
+				<vertex pos="0.0 -1.0"/>
+				<vertex pos="0.0 -0.2"/>
+			</voxagon>
+			<voxagon id_="1502111232" pos="0.0 0.7 -8.5" rot="-90.0 -180.0 0.0" brush="outerwall/brick.vox" offset="4" axis="x" extrude="116">
+				<vertex pos="-0.2 -0.2"/>
+				<vertex pos="-0.6 -0.2"/>
+				<vertex pos="-0.6 -0.4"/>
+				<vertex pos="-0.4 -0.4"/>
+				<vertex pos="-0.45 -0.7"/>
+				<vertex pos="-0.3 -0.7"/>
+				<vertex pos="-0.3 -1.0"/>
+				<vertex pos="0.0 -1.0"/>
+				<vertex pos="0.0 -0.2"/>
+			</voxagon>
+			<voxagon id_="2089021952" pos="0.4 0.7 2.6" rot="-90.0 90.0 0.0" brush="outerwall/brick.vox" axis="x" extrude="170">
+				<vertex pos="-0.2 -0.2"/>
+				<vertex pos="-0.6 -0.2"/>
+				<vertex pos="-0.6 -0.4"/>
+				<vertex pos="-0.4 -0.4"/>
+				<vertex pos="-0.45 -0.7"/>
+				<vertex pos="-0.3 -0.7"/>
+				<vertex pos="-0.3 -1.0"/>
+				<vertex pos="0.0 -1.0"/>
+				<vertex pos="0.0 -0.2"/>
+			</voxagon>
+			<voxagon id_="1752408576" pos="-16.2 0.7 3.0" rot="-90.0 0.0 0.0" brush="outerwall/brick.vox" axis="x" extrude="116">
+				<vertex pos="-0.2 -0.2"/>
+				<vertex pos="-0.6 -0.2"/>
+				<vertex pos="-0.6 -0.4"/>
+				<vertex pos="-0.4 -0.4"/>
+				<vertex pos="-0.45 -0.7"/>
+				<vertex pos="-0.3 -0.7"/>
+				<vertex pos="-0.3 -1.0"/>
+				<vertex pos="0.0 -1.0"/>
+				<vertex pos="0.0 -0.2"/>
+			</voxagon>
+		</group>
+		<voxscript id_="1735302528" pos="8.5 9.3 -4.8" rot="0.0 -90.0 0.0" file="broof.lua">
+			<parameters inside="innerwall/plaster_white.vox" size="120 30 172"/>
+		</voxscript>
+		<voxscript id_="499808032" pos="-8.5 0.5 -4.6" file="bwalls.lua">
+			<parameters outside="outerwall/plaster_cracked_yellow.vox" inside="innerwall/plaster_white.vox" size="168 50 114"/>
+		</voxscript>
+		<voxscript id_="767014592" pos="-8.5 5.5 -4.6" file="bwalls.lua">
+			<parameters inside="innerwall/plaster_white.vox" size="168 41 114"/>
+		</voxscript>
+		<instance id_="1041365056" pos="-2.5 0.6 6.7" rot="0.0 0.0 0.0" file="door/outer_metal_regular_locked.xml"/>
+		<group id_="199110528" open_="true" name="walls" pos="-1.2 0.5 1.6">
+			<compound id_="1371817728" open_="true" pos="0.1 0.0 0.0">
+				<voxbox id_="522878112" pos="-0.0 0.0 -5.7" rot="0.0 -90.0 0.0" size="104 43 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="1843443584" pos="0.2 -0.0 -5.7" rot="0.0 -90.0 0.0" size="104 43 2" brush="innerwall/wood_framework.vox"/>
+				<voxbox id_="1618182656" pos="0.3 -0.0 -5.7" rot="0.0 -90.0 0.0" size="104 43 1" brush="innerwall/plaster_white.vox"/>
+			</compound>
+			<compound id_="575899968" open_="true" pos="-2.2 0.0 0.0" rot="0.0 90.0 0.0">
+				<voxbox id_="785365824" pos="-0.1 0.0 -4.6" rot="0.0 -90.0 0.0" size="68 43 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="1982847104" pos="0.1 0.0 -4.6" rot="0.0 -90.0 0.0" size="68 43 2" brush="innerwall/wood_framework.vox"/>
+				<voxbox id_="1879752704" pos="0.2 0.0 -4.6" rot="0.0 -90.0 0.0" size="68 43 1" brush="innerwall/plaster_white.vox"/>
+			</compound>
+			<compound id_="255999232" open_="true" pos="4.6 0.0 0.9" rot="0.0 90.0 0.0">
+				<voxbox id_="1428837504" pos="-0.1 0.0 -4.2" rot="0.0 -90.0 0.0" size="86 43 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="2062412672" pos="0.1 0.0 -4.2" rot="0.0 -90.0 0.0" size="86 43 2" brush="innerwall/wood_framework.vox"/>
+				<voxbox id_="1017967296" pos="0.2 0.0 -4.2" rot="0.0 -90.0 0.0" size="86 43 1" brush="innerwall/plaster_white.vox"/>
+			</compound>
+			<voxbox id_="1375815680" pos="-6.8 4.4 -5.7" size="158 6 104" brush="floor/wood_planks_beams.vox"/>
+			<voxbox id_="1731828992" pos="-6.8 4.3 -5.7" size="158 1 104" brush="innerwall/plaster_white.vox"/>
+			<compound id_="31393660" open_="true" pos="-0.1 5.0 0.0" rot="0.0 0.0 0.0">
+				<voxbox id_="1862777856" pos="-0.0 0.0 -5.7" rot="0.0 -90.0 0.0" size="49 43 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="2032067712" pos="0.2 -0.0 -5.7" rot="0.0 -90.0 0.0" size="49 43 2" brush="innerwall/wood_framework.vox"/>
+				<voxbox id_="2082664576" pos="0.3 -0.0 -5.7" rot="0.0 -90.0 0.0" size="49 43 1" brush="innerwall/plaster_white.vox"/>
+			</compound>
+			<compound id_="525303104" open_="true" pos="-2.1 5.0 -0.7" rot="0.0 270.0 0.0">
+				<voxbox id_="1499555200" pos="-0.0 0.0 -5.7" rot="0.0 -90.0 0.0" size="104 43 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="1754112512" pos="0.2 -0.0 -5.59999" rot="0.0 -90.0 0.0" size="103 43 2" brush="innerwall/wood_framework.vox"/>
+				<voxbox id_="1054866304" pos="0.3 -0.0 -5.7" rot="0.0 -90.0 0.0" size="104 43 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="1557164800" pos="0.3 0.0 -5.7" rot="0.0 180.0 0.0" size="4 43 1" brush="innerwall/plaster_white.vox"/>
+			</compound>
+			<instance id_="92804640" pos="-0.0 5.0 -4.0" rot="0.0 0.0 0.0" file="door/inner_wood_simple_white_6thick.xml"/>
+			<voxbox id_="539132032" pos="0.2 4.3 4.7" rot="-90.0 90.0 0.0" size="16 36 8" brush="hole.vox"/>
+			<voxbox id_="1919863168" pos="-5.60001 -0.5 4.5" rot="0.0 90.0 0.0" size="15 55 58" brush="stair/wood_simple_15.vox"/>
+		</group>
+		<group id_="1455250176" open_="true" name="doors and windows" pos="-0.1 0.4 1.1">
+			<compound id_="2098197504" open_="true" pos="0.4 0.6 -5.4">
+				<vox id_="1717606784" pos="5.5 4.9 0.0" file="building/window/brick_clear.vox" object="1"/>
+				<vox id_="841599168" pos="5.5 0.1 0.0" file="building/window/brick_clear.vox" object="3"/>
+				<vox id_="944890176" pos="2.1 4.9 0.0" file="building/window/brick_clear.vox" object="1"/>
+				<vox id_="1699452160" pos="-3.5 0.1 0.0" file="building/window/brick_clear.vox" object="3"/>
+				<vox id_="1951322368" pos="-3.0 4.9 0.0" file="building/window/brick_clear.vox" object="1"/>
+				<vox id_="1889256064" pos="-6.4 4.9 0.0" file="building/window/brick_clear.vox" object="1"/>
+				<vox id_="1160713344" pos="-3.7 1.0 0.1" rot="90.0 180.0 0.0" file="MOD/assets/vox/it-glass-sign.vox"/>
+			</compound>
+			<instance id_="2107373184" pos="-6.49999 0.2 -5.7" rot="0.0 -180.0 0.0" file="door/outer_wood_fansy_dark.xml"/>
+			<instance id_="131735400" pos="1.00001 0.2 -5.7" rot="0.0 -180.0 0.0" file="door/outer_wood_fansy_dark.xml"/>
+			<vox id_="2126510848" open_="true" pos="-8.1 0.7 -3.6" rot="0.0 90.0 0.0" file="building/window/brick_clear.vox" object="4">
+				<vox id_="2081222656" pos="-0.2 0.8 0.1" rot="90.0 180.0 0.0" file="MOD/assets/vox/it-glass-sign.vox"/>
+			</vox>
+			<vox id_="903862144" open_="true" pos="-8.1 0.7 2.4" rot="0.0 90.0 0.0" file="building/window/brick_clear.vox" object="4">
+				<vox id_="2025382656" pos="-0.2 0.8 0.1" rot="90.0 180.0 0.0" file="MOD/assets/vox/it-glass-sign.vox"/>
+			</vox>
+			<vox id_="222377216" pos="8.2 5.5 -3.2" rot="0.0 90.0 0.0" file="building/window/brick_clear.vox" object="1"/>
+			<vox id_="1290285952" pos="8.2 5.5 2.7" rot="0.0 90.0 0.0" file="building/window/brick_clear.vox" object="2"/>
+			<compound id_="246692560" pos="-0.0 5.5 5.5">
+				<vox id_="1274359808" pos="-6.0 0.0 0.0" file="building/window/brick_clear.vox" object="1"/>
+				<vox id_="1259875456" pos="-2.6 0.0 0.0" file="building/window/brick_clear.vox" object="1"/>
+				<vox id_="777369920" pos="2.5 0.0 0.0" file="building/window/brick_clear.vox" object="1"/>
+				<vox id_="1125715072" pos="5.9 0.0 0.0" file="building/window/brick_clear.vox" object="1"/>
+			</compound>
+			<instance id_="2010505088" pos="2.10001 0.2 5.6" rot="0.0 0.0 0.0" file="door/outer_wood_double.xml"/>
+			<instance id_="833078912" pos="-2.8 0.1 0.6" rot="0.0 90.0 0.0" file="door/inner_wood_regular_left.xml"/>
+			<instance id_="1537633920" pos="0.7 0.1 1.5" rot="0.0 90.0 0.0" file="door/inner_wood_regular_left.xml"/>
+		</group>
+		<group id_="661888448" name="plot" pos="0.0 0.0 0.0"/>
+		<vox id_="1805037184" pos="-0.1 7.8 -5.1" rot="0.0 180.0 0.0" file="prop/industrial/powerlinetower.vox" object="house_connectors_small"/>
+		<group id_="638425152" open_="true" name="interior">
+			<vox id_="2143682304" pos="-0.3 0.5 4.9" rot="0.0 90.0 0.0" prop="true" file="prop/industrial/car_repair_set.vox" object="floorlight_off"/>
+			<vox id_="2121202048" pos="7.3 0.5 4.4" rot="0.0 270.0 0.0" file="prop/industrial/car_repair_set.vox" object="sink"/>
+			<vox id_="1868021120" pos="5.2 2.2 3.0" rot="0.0 360.0 0.0" file="prop/industrial/car_repair_set.vox" object="toolrack_1_tools2"/>
+			<vox id_="1391545344" pos="5.1 0.8 3.2" rot="0.0 0.0 0.0" file="prop/industrial/car_repair_set.vox" object="bench2_props1"/>
+			<vox id_="728280448" pos="5.1 0.5 3.2" rot="0.0 0.0 0.0" file="prop/industrial/car_repair_set.vox" object="bench2"/>
+			<vox id_="1194204288" pos="5.2 2.0 2.8" rot="0.0 0.0 0.0" file="prop/industrial/car_repair_set.vox" object="toolrack_1"/>
+			<vox id_="1233659392" pos="5.0 0.5 5.8" rot="0.0 180.0 0.0" file="prop/industrial/car_repair_set.vox" object="toolcart1_large"/>
+			<group id_="578783744" open_="true" name="office">
+				<vox id_="2032723072" pos="-0.1 0.5 -1.2" rot="0.0 -90.0 0.0" prop="true" file="furniture/office_1.vox" object="shelf_3"/>
+				<vox id_="1244539008" pos="-0.3 1.3 -0.5" rot="0.0 106.0 0.0" prop="true" file="furniture/office_supplies.vox" object="paperbox"/>
+				<vox id_="1007546432" pos="0.2 0.5 -0.4" rot="0.0 0.0 0.0" prop="true" file="furniture/office_1.vox" object="table_3"/>
+				<vox id_="1879425024" pos="-0.4 1.3 -0.1" rot="0.0 90.0 0.0" prop="true" file="furniture/office_supplies.vox" object="paperbox"/>
+				<vox id_="1846523904" pos="-0.4 1.7 -0.3" rot="0.0 166.0 0.0" prop="true" file="furniture/office_supplies.vox" object="paperbox"/>
+				<vox id_="1309554688" pos="-0.4 0.5 1.0" rot="0.0 270.0 0.0" prop="true" file="furniture/office_supplies.vox" object="printer"/>
+				<vox id_="1108740224" pos="5.9 1.3 -3.1" rot="0.0 90.0 0.0" prop="true" file="furniture/office_1.vox" object="keyboard_mouse2"/>
+				<vox id_="129900280" pos="5.6 0.5 -3.1" rot="0.0 90.0 0.0" prop="true" file="furniture/office_1.vox" object="table_2"/>
+				<vox id_="754234304" pos="5.5 1.3 -3.1" rot="0.0 90.0 0.0" prop="true" file="furniture/office_1.vox" object="monitor_2"/>
+				<vox id_="141763024" pos="5.6 1.3 -2.4" rot="0.0 90.0 0.0" prop="true" file="furniture/office_1.vox" object="computer"/>
+				<vox id_="1266953728" pos="6.7 0.5 -3.1" rot="0.0 163.0 0.0" prop="true" file="furniture/office_1.vox" object="chair_2"/>
+				<vox id_="484209536" pos="7.6 0.5 -3.0" rot="0.0 -90.0 0.0" prop="true" file="furniture/office_1.vox" object="shelf_2"/>
+				<vox id_="1442666496" pos="7.6 0.5 -1.1" rot="0.0 -90.0 0.0" prop="true" file="furniture/office_1.vox" object="shelf_2"/>
+				<vox id_="1202134656" pos="1.4 0.5 -1.2" rot="0.0 -90.0 0.0" prop="true" file="furniture/office_1.vox" object="shelf_4"/>
+				<vox id_="1601732096" pos="4.90009 1.3 -1.91047" rot="0.0 -91.0 0.0" prop="true" file="furniture/office_1.vox" object="lamp"/>
+				<vox id_="828818816" pos="5.2 0.5 -1.9" rot="0.0 89.0 0.0" prop="true" file="furniture/office_1.vox" object="flat_shelf"/>
+				<vox id_="924769408" pos="-3.3 0.5 -2.2" rot="0.0 90.0 0.0" prop="true" file="furniture/reception_murky.vox" object="frontdesk"/>
+				<vox id_="1219437184" pos="-1.5 0.5 -2.8" rot="0.0 90.0 0.0" prop="true" file="furniture/reception_murky.vox" object="cupboard"/>
+				<vox id_="1372014336" pos="-1.5 0.5 -0.5" rot="0.0 90.0 0.0" prop="true" file="furniture/reception_murky.vox" object="cupboard"/>
+				<vox id_="1149374976" pos="-5.1 0.5 2.1" rot="0.0 180.0 0.0" prop="true" file="furniture/reception_murky.vox" object="cupboard"/>
+				<vox id_="900650688" pos="-2.7 0.5 -2.4" rot="0.0 0 0.0" prop="true" file="furniture/reception_murky.vox" object="stool"/>
+				<vox id_="1491886976" pos="-5.5 0.5 -0.4" rot="0.0 0 0.0" prop="true" file="furniture/reception_murky.vox" object="sofatable"/>
+				<vox id_="1866120448" pos="-5.5 0.5 0.9" rot="0.0 0 0.0" prop="true" file="furniture/reception_murky.vox" object="sofa"/>
+				<vox id_="130227984" pos="-7.2 0.5 -0.6" rot="0.0 -86.0 0.0" prop="true" file="furniture/reception_murky.vox" object="armchair"/>
+				<vox id_="2127231744" pos="-5.5 0.5 -1.6" rot="0.0 179.0 0.0" prop="true" file="furniture/reception_murky.vox" object="armchair"/>
+				<vox id_="891540608" pos="-4.8 5.5 -2.0" rot="0.0 -2.0 0.0" prop="true" file="furniture/office_murky.vox" object="chair"/>
+				<vox id_="1230579072" pos="-6.9 5.5 0.6" rot="0.0 0.0 0.0" prop="true" file="furniture/office_murky.vox" object="bookshelf"/>
+				<vox id_="1050540672" pos="-5.1 5.5 0.6" rot="0.0 0.0 0.0" prop="true" file="furniture/office_murky.vox" object="bookshelf"/>
+				<vox id_="1571059328" pos="-7.0 0.5 2.0" rot="0.0 180.0 0.0" prop="true" file="furniture/office_murky.vox" object="bookshelf"/>
+				<vox id_="755086336" pos="-6.9 5.5 -2.0" rot="0.0 180.0 0.0" prop="true" file="furniture/office_murky.vox" object="chair_boss"/>
+				<vox id_="152511584" pos="-5.8 5.5 -2.0" rot="0.0 180.0 0.0" prop="true" file="furniture/office_murky.vox" object="desk_boss"/>
+				<vox id_="246299328" pos="-0.19392 6.3 0.26946" rot="0.0 90.0 0.0" prop="true" file="furniture/office_2.vox" object="printer"/>
+				<vox id_="974252096" pos="4.7 5.5 4.2" rot="0.0 180.0 0.0" prop="true" file="furniture/office_2.vox" object="small_shelf2"/>
+				<vox id_="1188567936" pos="1.6 5.5 0.3" rot="0.0 90.0 0.0" prop="true" file="furniture/office_2.vox" object="small_shelf1"/>
+				<vox id_="1693160320" pos="0.20608 5.5 0.26946" rot="0.0 90.0 0.0" prop="true" file="furniture/office_2.vox" object="table"/>
+				<vox id_="1053162240" pos="5.8 6.3 -2.0" rot="0.0 80.0 0.0" prop="true" file="furniture/office_2.vox" object="phone"/>
+				<vox id_="1164711296" pos="3.8 6.3 -2.0" rot="0.0 90.0 0.0" prop="true" file="furniture/office_2.vox" object="phone"/>
+				<vox id_="139075872" pos="5.2 5.5 4.8" rot="0.0 180.0 0.0" prop="true" file="furniture/office_2.vox" object="big_table"/>
+				<vox id_="1364280576" pos="5.8 6.3 4.1" rot="0.0 90.0 0.0" prop="true" file="furniture/office_1.vox" object="computer"/>
+				<vox id_="1555526400" pos="4.7 6.3 5.6" rot="0.0 270.0 0.0" prop="true" file="furniture/office_1.vox" object="computer"/>
+				<vox id_="1010757888" pos="4.7 6.3 3.4" rot="0.0 270.0 0.0" prop="true" file="furniture/office_1.vox" object="computer"/>
+				<vox id_="369121280" pos="-0.1 6.3 3.0" rot="0.0 270.0 0.0" prop="true" file="furniture/office_1.vox" object="computer"/>
+				<vox id_="94049904" pos="5.6 6.3 1.9" rot="0.0 90.0 0.0" prop="true" file="furniture/office_1.vox" object="computer"/>
+				<vox id_="1191123968" pos="0.6 6.3 1.5" rot="0.0 90.0 0.0" prop="true" file="furniture/office_1.vox" object="computer"/>
+				<vox id_="1830204544" pos="-7.7 6.3 3.4" rot="0.0 180.0 0.0" prop="true" file="furniture/office_1.vox" object="computer"/>
+				<vox id_="1661111296" pos="-6.2 6.3 4.2" rot="0.0 360.0 0.0" prop="true" file="furniture/office_1.vox" object="computer"/>
+				<vox id_="1952633216" pos="5.2 6.3 -1.3" rot="0.0 360.0 0.0" prop="true" file="furniture/office_1.vox" object="computer"/>
+				<vox id_="1875558144" pos="5.0 6.3 -2.0" rot="0.0 180.0 0.0" prop="true" file="furniture/office_1.vox" object="computer"/>
+				<vox id_="1757389568" pos="7.1 6.3 -2.0" rot="0.0 180.0 0.0" prop="true" file="furniture/office_1.vox" object="computer"/>
+				<vox id_="1026749632" pos="7.2 6.3 -1.3" rot="0.0 360.0 0.0" prop="true" file="furniture/office_1.vox" object="computer"/>
+				<vox id_="1397247232" pos="6.4 5.5 -2.1" rot="0.0 180.0 0.0" prop="true" file="furniture/office_1.vox" object="table_1"/>
+				<vox id_="1136070400" pos="6.4 6.3 -2.3" rot="0.0 180.0 0.0" prop="true" file="furniture/office_1.vox" object="keyboard_mouse2"/>
+				<vox id_="211104336" pos="6.5 6.3 -1.9" rot="0.0 180.0 0.0" prop="true" file="furniture/office_1.vox" object="monitor_2"/>
+				<vox id_="1792519040" pos="6.4 5.5 -3.0" rot="0.0 180.0 0.0" prop="true" file="furniture/office_1.vox" object="chair_2"/>
+				<vox id_="1781311616" pos="-2.9 5.5 1.5" rot="0.0 0.0 0.0" prop="true" file="furniture/office_1.vox" object="shelf_2"/>
+				<vox id_="1762436096" pos="-4.9 5.5 1.5" rot="0.0 0.0 0.0" prop="true" file="furniture/office_1.vox" object="shelf_1"/>
+				<vox id_="129244880" pos="2.58466 0.5 2.05798" rot="0.0 180.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="large_display_unit"/>
+				<vox id_="1007218688" pos="7.46171 0.5 1.08745" rot="0.0 180.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="small_sideboard"/>
+				<vox id_="749777600" pos="-1.5 0.5 2.7" rot="0.0 -180.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="small_sideboard"/>
+				<vox id_="1881981056" pos="5.19982 0.5 1.42094" rot="0.0 89.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="small_table"/>
+				<vox id_="306792736" pos="4.70712 0.5 1.78435" rot="0.0 89.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="chair_2"/>
+				<vox id_="975628416" pos="4.60712 0.5 1.18435" rot="0.0 89.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="chair_2"/>
+				<vox id_="2080829440" pos="5.60712 0.5 1.28435" rot="0.0 270.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="chair_2"/>
+				<vox id_="137371840" pos="4.7 0.5 -3.1" rot="0.0 -90.0 0.0" prop="true" file="furniture/office_1.vox" object="table_2"/>
+				<vox id_="1327119488" pos="4.7 1.3 -3.8" rot="0.0 -90.0 0.0" prop="true" file="furniture/office_1.vox" object="computer"/>
+				<vox id_="207106400" pos="4.4 1.3 -3.2" rot="0.0 -90.0 0.0" prop="true" file="furniture/office_1.vox" object="keyboard_mouse2"/>
+				<vox id_="1430541568" pos="4.8 1.3 -3.1" rot="0.0 -90.0 0.0" prop="true" file="furniture/office_1.vox" object="monitor_2"/>
+				<vox id_="1402883712" pos="3.8 0.5 -3.0" rot="0.0 -109.0 0.0" prop="true" file="furniture/office_1.vox" object="chair_2"/>
+				<vox id_="1838069248" pos="4.4 6.3 -1.9" rot="0.0 180.0 0.0" prop="true" file="furniture/office_1.vox" object="monitor_2"/>
+				<vox id_="1588886272" pos="4.4 6.3 -2.3" rot="0.0 180.0 0.0" prop="true" file="furniture/office_1.vox" object="keyboard_mouse2"/>
+				<vox id_="1517578752" pos="4.4 5.5 -2.1" rot="0.0 180.0 0.0" prop="true" file="furniture/office_1.vox" object="table_1"/>
+				<vox id_="1805102720" pos="4.4 5.5 -3.0" rot="0.0 180.0 0.0" prop="true" file="furniture/office_1.vox" object="chair_2"/>
+				<vox id_="1993595776" pos="4.6 6.3 -1.4" rot="0.0 0.0 0.0" prop="true" file="furniture/office_1.vox" object="monitor_2"/>
+				<vox id_="1195252992" pos="4.6 6.3 -1.0" rot="0.0 0.0 0.0" prop="true" file="furniture/office_1.vox" object="keyboard_mouse2"/>
+				<vox id_="1738448512" pos="4.4 5.5 -1.2" rot="0.0 0.0 0.0" prop="true" file="furniture/office_1.vox" object="table_1"/>
+				<vox id_="1994382208" pos="4.5 5.5 -0.5" rot="0.0 0.0 0.0" prop="true" file="furniture/office_1.vox" object="chair_2"/>
+				<vox id_="1500210560" pos="6.7 6.3 -1.4" rot="0.0 0.0 0.0" prop="true" file="furniture/office_1.vox" object="monitor_2"/>
+				<vox id_="1984747776" pos="6.7 6.3 -1.0" rot="0.0 0.0 0.0" prop="true" file="furniture/office_1.vox" object="keyboard_mouse2"/>
+				<vox id_="1714460800" pos="6.5 5.5 -1.2" rot="0.0 0.0 0.0" prop="true" file="furniture/office_1.vox" object="table_1"/>
+				<vox id_="1808903936" pos="6.6 5.5 -0.5" rot="0.0 0.0 0.0" prop="true" file="furniture/office_1.vox" object="chair_2"/>
+				<vox id_="1996413952" pos="6.5 5.5 4.8" rot="0.0 90.0 0.0" prop="true" file="furniture/office_1.vox" object="chair_2"/>
+				<vox id_="1131285888" pos="3.9 5.5 4.8" rot="0.0 -80.0 0.0" prop="true" file="furniture/office_1.vox" object="chair_2"/>
+				<vox id_="2056120832" pos="3.8 6.3 -1.2" rot="0.0 -90.0 0.0" prop="true" file="furniture/office_2.vox" object="phone"/>
+				<vox id_="745517504" pos="5.96962 6.3 -1.3473" rot="0.0 -80.0 0.0" prop="true" file="furniture/office_2.vox" object="phone"/>
+				<vox id_="1504667264" pos="5.7 6.3 4.8" rot="0.0 90.0 0.0" prop="true" file="furniture/office_1.vox" object="monitor_2"/>
+				<vox id_="232077136" pos="6.0 6.3 4.8" rot="0.0 90.0 0.0" prop="true" file="furniture/office_1.vox" object="keyboard_mouse2"/>
+				<vox id_="705669184" pos="5.7527 6.3 5.53038" rot="0.0 10.0 0.0" prop="true" file="furniture/office_2.vox" object="phone"/>
+				<vox id_="2084630784" pos="4.8 6.3 5.1" rot="0.0 -90.0 0.0" prop="true" file="furniture/office_1.vox" object="monitor_2"/>
+				<vox id_="1610055680" pos="4.4 6.3 5.1" rot="0.0 -90.0 0.0" prop="true" file="furniture/office_1.vox" object="keyboard_mouse2"/>
+				<vox id_="1071054656" pos="4.7473 6.3 4.36962" rot="0.0 -170.0 0.0" prop="true" file="furniture/office_2.vox" object="phone"/>
+				<vox id_="344740416" pos="6.0 6.3 2.5" rot="0.0 90.0 0.0" prop="true" file="furniture/office_1.vox" object="keyboard_mouse2"/>
+				<vox id_="1084424832" pos="6.5 5.5 2.5" rot="0.0 90.0 0.0" prop="true" file="furniture/office_1.vox" object="chair_2"/>
+				<vox id_="497383072" pos="5.2 5.5 2.6" rot="0.0 180.0 0.0" prop="true" file="furniture/office_2.vox" object="big_table"/>
+				<vox id_="395140672" pos="5.7527 6.3 3.23038" rot="0.0 10.0 0.0" prop="true" file="furniture/office_2.vox" object="phone"/>
+				<vox id_="846580160" pos="4.8 6.3 2.8" rot="0.0 -90.0 0.0" prop="true" file="furniture/office_1.vox" object="monitor_2"/>
+				<vox id_="648190592" pos="5.6 6.3 2.5" rot="0.0 90.0 0.0" prop="true" file="furniture/office_1.vox" object="monitor_2"/>
+				<vox id_="944890176" pos="0.4 6.3 2.2" rot="0.0 90.0 0.0" prop="true" file="furniture/office_1.vox" object="monitor_2"/>
+				<vox id_="1617068416" pos="-7.1 6.3 3.7" rot="0.0 180.0 0.0" prop="true" file="furniture/office_1.vox" object="monitor_2"/>
+				<vox id_="785627968" pos="4.7473 6.3 2.06962" rot="0.0 -170.0 0.0" prop="true" file="furniture/office_2.vox" object="phone"/>
+				<vox id_="1751949696" pos="4.4 6.3 2.8" rot="0.0 -90.0 0.0" prop="true" file="furniture/office_1.vox" object="keyboard_mouse2"/>
+				<vox id_="233453472" pos="3.9 5.5 2.5" rot="0.0 -80.0 0.0" prop="true" file="furniture/office_1.vox" object="chair_2"/>
+				<vox id_="2119170304" pos="4.7 5.5 1.9" rot="0.0 180.0 0.0" prop="true" file="furniture/office_2.vox" object="small_shelf2"/>
+				<vox id_="814727744" pos="1.0 6.3 2.2" rot="0.0 90.0 0.0" prop="true" file="furniture/office_1.vox" object="keyboard_mouse2"/>
+				<vox id_="1944768384" pos="1.5 5.5 2.2" rot="0.0 90.0 0.0" prop="true" file="furniture/office_1.vox" object="chair_2"/>
+				<vox id_="162932448" pos="0.2 5.5 2.2" rot="0.0 180.0 0.0" prop="true" file="furniture/office_2.vox" object="big_table"/>
+				<vox id_="357782848" pos="0.7527 6.3 2.93038" rot="0.0 10.0 0.0" prop="true" file="furniture/office_2.vox" object="phone"/>
+				<vox id_="1725930368" pos="-0.2 6.3 2.5" rot="0.0 -90.0 0.0" prop="true" file="furniture/office_1.vox" object="monitor_2"/>
+				<vox id_="275530176" pos="-0.2527 6.3 1.76962" rot="0.0 -170.0 0.0" prop="true" file="furniture/office_2.vox" object="phone"/>
+				<vox id_="500660064" pos="-0.6 6.3 2.5" rot="0.0 -90.0 0.0" prop="true" file="furniture/office_1.vox" object="keyboard_mouse2"/>
+				<vox id_="1276588160" pos="-1.1 5.5 2.2" rot="0.0 -80.0 0.0" prop="true" file="furniture/office_1.vox" object="chair_2"/>
+				<vox id_="1145180416" pos="-0.3 5.5 1.6" rot="0.0 180.0 0.0" prop="true" file="furniture/office_2.vox" object="small_shelf2"/>
+				<vox id_="1067712128" pos="-7.0 6.3 3.2" rot="0.0 180.0 0.0" prop="true" file="furniture/office_1.vox" object="keyboard_mouse2"/>
+				<vox id_="1704433280" pos="-7.0 5.5 2.6" rot="0.0 180.0 0.0" prop="true" file="furniture/office_1.vox" object="chair_2"/>
+				<vox id_="2029511680" pos="-7.0 5.5 4.0" rot="0.0 -90.0 0.0" prop="true" file="furniture/office_2.vox" object="big_table"/>
+				<vox id_="1517054336" pos="-6.26962 6.3 3.4473" rot="0.0 100.0 0.0" prop="true" file="furniture/office_2.vox" object="phone"/>
+				<vox id_="1306867584" pos="-6.7 6.3 4.4" rot="0.0 0.0 0.0" prop="true" file="furniture/office_1.vox" object="monitor_2"/>
+				<vox id_="619877312" pos="-7.43038 6.3 4.4527" rot="0.0 -80.0 0.0" prop="true" file="furniture/office_2.vox" object="phone"/>
+				<vox id_="1021375360" pos="-6.7 6.3 4.8" rot="0.0 0.0 0.0" prop="true" file="furniture/office_1.vox" object="keyboard_mouse2"/>
+				<vox id_="1992678144" pos="-7.0 5.5 5.3" rot="0.0 10.0 0.0" prop="true" file="furniture/office_1.vox" object="chair_2"/>
+				<vox id_="1087964032" pos="-7.6 5.5 4.5" rot="0.0 -90.0 0.0" prop="true" file="furniture/office_2.vox" object="small_shelf2"/>
+			</group>
+		</group>
+		<vox id_="1547923712" pos="0.9 0.0 -5.1" rot="0.0 90.0 0.0" prop="false" file="MOD/assets/vox/stone_stairs.vox" object="stair_2_step"/>
+		<vox id_="27330180" pos="-6.6 0.0 -5.0" rot="0.0 90.0 0.0" prop="false" file="MOD/assets/vox/stone_stairs.vox" object="stair_2_step"/>
+		<instance id_="190197088" pos="5.2 8.8 -1.5" rot="0.0 0.0 0.0" file="MOD/assets/prefabs/fluorecent_medium_bluewhite.xml"/>
+		<instance id_="834258688" pos="-3.2 8.8 3.5" rot="0.0 0.0 0.0" file="MOD/assets/prefabs/fluorecent_medium_bluewhite.xml"/>
+		<instance id_="518945728" pos="-5.1 4.6 -1.2" rot="0.0 0.0 0.0" file="MOD/assets/prefabs/fluorecent_medium_bluewhite.xml"/>
+		<instance id_="1535733248" pos="4.0 4.6 -0.9" rot="0.0 0.0 0.0" file="MOD/assets/prefabs/fluorecent_medium_bluewhite.xml"/>
+	</group>
+</prefab>
+

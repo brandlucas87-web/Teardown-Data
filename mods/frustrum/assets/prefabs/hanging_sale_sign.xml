@@ -1,0 +1,10 @@
+<prefab version="0.9.6">
+	<group id_="1877786496" open_="true" name="instance=MOD/assets/prefabs/hanging_sale_sign.xml" pos="2.5 4.2 0.3" rot="0.0 0.0 0.0">
+		<vox id_="1024652352" open_="true" pos="0.0 0.6 0.0" rot="0.0 -90.0 0.0" texture="12 1" blendtexture="3 0.25" file="MOD/assets/vox/frustrum_props.vox" object="hanging_sale_frame">
+			<vox id_="1411469440" open_="true" pos="0.0 -0.6 -0.2" rot="0.0 0.0 0.0" texture="12 0.75" blendtexture="3 0.15" density="0.1" prop="true" file="MOD/assets/vox/frustrum_props.vox" object="sale_hanging">
+				<joint id_="1742380928" pos="0.0 0.7 -0.1" rot="0.0 90.0 -90.0" type="hinge" rotstrength="0.00003" rotspring="0" limits="-75 75"/>
+			</vox>
+		</vox>
+	</group>
+</prefab>
+

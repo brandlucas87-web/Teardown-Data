@@ -1,0 +1,6 @@
+<group id_="1369851520" open_="true" name="instance=MOD/assets/prefab/lamp_decor_yellow.xml" pos="0.2 -0.0 -1.5" rot="0.0 0.0 0.0">
+	<vox id_="1006497792" open_="true" pos="0.2 0.6 -0.0" rot="0.0 90.0 0.0" file="MOD/assets/vox/lamp_decor_yellow.vox">
+		<light id_="376789472" pos="0.0 1.5 0.0" color="0.96 0.94 0.66" scale=".5" unshadowed=".5"/>
+	</vox>
+</group>
+

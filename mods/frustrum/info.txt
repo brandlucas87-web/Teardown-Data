@@ -1,0 +1,27 @@
+en_name = Frustrum
+ru_name = Фруструм
+de_name = Frustrum
+es_name = Frustrum
+it_name = Frustrum
+fr_name = Frustrum
+jp_name = フルストルム
+pl_name = Frustrum
+sc_name = 弗拉斯顿
+
+author = Tuxedo Labs
+
+en_description = Tiny village of Frustrum along the Löckelle river, featuring an upscale hotel, a nightclub and a gas station.
+ru_description = Крошечная деревушка Фруструм у реки Лёклелле. В ней расположены элитный отель, ночной клуб и заправка.
+de_description = Das winzige Dorf Frustrum am Fluss Löckelle hat ein Luxushotel, einen Nachtclub und eine Tankstelle.
+es_description = La pequeña aldea de Frustrum se encuentra junto al río de Löckelle. Destaca por su lujoso hotel, su club nocturno y su gasolinera.
+it_description = Il villaggio di Frustrum sulle rive del fiume Löckelle, con un albergo di lusso, un nightclub e un distributore di benzina.
+fr_description = Le petit village de Frustrum est posé au bord de la rivière de Löckelle. Il abrite un hôtel de luxe, une boîte de nuit et une station essence.
+jp_description = ルーケレー川沿いに存在する小さな村・フルストルムには、高級ホテル、ナイトクラブ、そしてガソリンスタンドがある。
+pl_description = Frustrum to malutka wioska położona nad rzeką Löckelle. Znajdują się w niej luksusowy hotel, klub nocny i stacja benzynowa.
+sc_description = 小村庄弗拉斯顿坐落于洛克勒河畔，开有一家高档酒店、一家夜总会和一座加油站。
+
+preview = preview.png
+
+tags = Map
+
+version = 2

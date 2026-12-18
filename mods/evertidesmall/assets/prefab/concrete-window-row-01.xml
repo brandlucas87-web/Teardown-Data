@@ -1,0 +1,14 @@
+<prefab version="3">
+	<group id_="1500538240" open_="true" name="instance=MOD/assets/brush/concrete-wondow-row-01.xml" pos="0.0 60.0 -0.0" rot="0.0 0.0 0.0">
+		<compound id_="337793152" open_="true" name="floor row" pos="0.0 -0.1 -0.0">
+			<vox id_="375675264" pos="0.4 0.10001 -6.9" rot="0.0 90.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="balcony-concrete-wide-x4" scale="4"/>
+			<vox id_="1743495040" pos="-0.4 0.5 -2.9" rot="0.0 90.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window-concrete-x4" scale="4"/>
+			<vox id_="535986112" pos="-0.4 0.5 2.7" rot="0.0 90.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="door-concrete-x4" scale="4"/>
+			<vox id_="2116089984" pos="-0.4 0.5 7.5" rot="0.0 90.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window-concrete-x4" scale="4"/>
+			<vox id_="436299776" pos="-0.4 0.5 11.9" rot="0.0 90.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window-concrete-corner_x4" scale="4"/>
+			<vox id_="2131819520" pos="-0.8 0.5 -11.7" rot="0.0 -90.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window-concrete-corner_x4" scale="4"/>
+			<vox id_="2127756160" pos="-0.4 0.5 -6.5" rot="0.0 90.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="door-concrete-x4" scale="4"/>
+		</compound>
+	</group>
+</prefab>
+

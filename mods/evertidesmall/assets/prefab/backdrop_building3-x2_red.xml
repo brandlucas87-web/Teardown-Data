@@ -1,0 +1,40 @@
+<prefab version="0.9.4">
+	<group id_="1658948480" open_="true" name="instance=MOD/assets/prefab/backdrop_building3-x2_red.xml" pos="-4.0 -1.9 -126.9" rot="0.0 140.0 0.0">
+		<group id_="872140800" open_="true" pos="11.2 7.6 0.0" prop0="texture=19 0.75">
+			<compound id_="537559104" pos="37.2 0.1 0.2">
+				<vox id_="2061691776" pos="0.00005 0.1 -0.09992" rot="0.0 180.0 0.0" file="MOD/assets/vox/backdrop-stuff-red.vox" object="bricks-125-129" scale="2"/>
+				<vox id_="1164580224" pos="-0.4 -3.5 0.10001" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff-red.vox" object="concrete-18-121" scale="2"/>
+			</compound>
+			<compound id_="1807068928" pos="12.2 0.1 -13.1">
+				<vox id_="2090660480" pos="-0.00003 0.2 0.59996" rot="0.0 270.0 0.0" file="MOD/assets/vox/backdrop-stuff-red.vox" object="bricks-251-129" scale="2"/>
+				<instance id_="894686528" pos="18.2 21.6 -0.1" rot="0.0 180.0 0.0" file="MOD/assets/prefab/balcony-01-x2-red.xml"/>
+				<instance id_="1263611264" pos="18.2 18.2 -0.1" rot="0.0 180.0 0.0" file="MOD/assets/prefab/balcony-01-x2-red.xml"/>
+				<instance id_="572295296" pos="18.2 14.6 -0.1" rot="0.0 180.0 0.0" file="MOD/assets/prefab/balcony-01-x2-red.xml"/>
+				<instance id_="1862450176" pos="18.2 11.2 -0.1" rot="0.0 180.0 0.0" file="MOD/assets/prefab/balcony-01-x2-red.xml"/>
+				<instance id_="1674612608" pos="18.2 7.6 -0.1" rot="0.0 180.0 0.0" file="MOD/assets/prefab/balcony-01-x2-red.xml"/>
+				<instance id_="810139968" pos="18.2 4.2 -0.1" rot="0.0 180.0 0.0" file="MOD/assets/prefab/balcony-01-x2-red.xml"/>
+				<instance id_="1031992832" pos="18.2 0.6 -0.1" rot="0.0 -180.0 0.0" file="MOD/assets/prefab/balcony-01-x2-red.xml"/>
+				<vox id_="2105996800" pos="-0.0 -3.5 1.0" rot="0.0 -90.0 0.0" file="MOD/assets/vox/backdrop-stuff-red.vox" object="concrete-18-247" scale="2"/>
+			</compound>
+			<compound id_="1356743552" pos="-13.3 0.1 0.2">
+				<vox id_="1035466432" pos="0.70004 0.1 0.10007" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff-red.vox" object="bricks-125-129" scale="2"/>
+				<instance id_="1143541888" pos="-0.3 0.6 -7.2" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/balcony-02-x2-red.xml"/>
+				<instance id_="1918421376" pos="-0.3 21.6 -7.2" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/balcony-02-x2-red.xml"/>
+				<instance id_="890557504" pos="-0.3 18.2 -7.2" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/balcony-02-x2-red.xml"/>
+				<instance id_="157951408" pos="-0.3 14.6 -7.2" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/balcony-02-x2-red.xml"/>
+				<instance id_="1712429184" pos="-0.3 11.2 -7.2" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/balcony-02-x2-red.xml"/>
+				<instance id_="1084621440" pos="-0.3 7.6 -7.2" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/balcony-02-x2-red.xml"/>
+				<instance id_="1996676096" pos="-0.3 4.2 -7.2" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/balcony-02-x2-red.xml"/>
+				<vox id_="750957312" pos="1.1 -3.5 0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff-red.vox" object="concrete-18-121" scale="2"/>
+			</compound>
+		</group>
+		<group id_="1920846336" pos="11.2 4.1 0.0" prop0="texture=12 0.5"/>
+		<group id_="1023931392" open_="true" pos="11.2 33.5 0.0" prop0="texture=12 0.5">
+			<vox id_="557548800" pos="12.2 0.5 -10.1" rot="0.0 -90.0 0.0" file="MOD/assets/vox/backdrop-stuff-red.vox" object="concrete-20-211" scale="2"/>
+			<vox id_="1158222848" pos="33.2 0.5 -0.1" rot="0.0 -180.0 0.0" file="MOD/assets/vox/backdrop-stuff-red.vox" object="concrete-20-99" scale="2"/>
+			<vox id_="633837312" pos="-8.6 0.5 0.09986" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff-red.vox" object="concrete-20-99" scale="2"/>
+			<vox id_="514751168" pos="12.2 0.1 0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff-red.vox" object="concrete-block-dark-253-129" scale="2"/>
+		</group>
+	</group>
+</prefab>
+

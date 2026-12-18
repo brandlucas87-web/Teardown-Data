@@ -1,0 +1,9 @@
+<prefab version="0.7.0">
+	<group id_="571181120" open_="true" name="instance=MOD/assets/prefab/clothes_display_tshirt.xml" pos="10.2 0.4 13.40001" rot="0.0 -90.0 0.0">
+		<vox id_="1201151616" pos="0.0 0.1 0.0" rot="0.0 0.0 0.0" prop="false" file="MOD/assets/vox/storeinterior.vox" object="displayempty"/>
+		<vox id_="2008866560" open_="true" pos="-0.05 0.45 -0.1" rot="0.0 -90.0 0.0" prop="true" file="MOD/assets/vox/storeinterior.vox" object="tshirt1">
+			<joint id_="1697223808" pos="0.06 0.58 -0.05" rot="0.0 90.0 0.0" size="0.2" rotspring="0.01" collide="true"/>
+		</vox>
+	</group>
+</prefab>
+

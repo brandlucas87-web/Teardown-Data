@@ -1,0 +1,103 @@
+<prefab version="3">
+	<group id_="1769121280" open_="true" name="instance=MOD/assets/prefabs/house13.xml" pos="-150.09999 3.1 25.9" rot="0.0 0.0 0.0">
+		<voxscript id_="723496064" pos="-11.0 0.0 -6.1" rot="0.0 0.0 0.0" file="bfoundation.lua">
+			<parameters floor="floor/hardwood.vox" size="182 3 123"/>
+		</voxscript>
+		<voxscript id_="342446496" pos="-10.8 0.1 -5.9" rot="0.0 0.0 0.0" file="bwalls.lua">
+			<parameters outside="MOD/assets/brushes/plaster-on-bricks-02.vox" thickness="1 1" insideOffset="1" inside="outerwall/plaster.vox" size="178 48 119"/>
+		</voxscript>
+		<instance id_="722185280" pos="-1.1 0.3 -5.8" rot="0.0 -180.0 0.0" file="door/outer_metal_regular_locked.xml"/>
+		<voxbox id_="182463360" pos="-10.9 4.9 -6.1" rot="0.0 0.0 0.0" size="181 3 123" brush="floor/epoxy_wet_grey.vox"/>
+		<script id_="1420448384" open_="true" pos="-2.0 5.2 -5.7" file="blink.lua" param0="speed=0.5" param1="duration=0.75">
+			<vox id_="628594112" open_="true" tags="blink" pos="0.1 0.0 0.0" rot="0.0 -180.0 0.0" file="MOD/assets/vox/fancyclub-sign.vox" object="fancyclub">
+				<light id_="1722653312" pos="0.0 1.4 0.2" type="area" color="0.9 0 1" scale="16" size="6.4 2"/>
+			</vox>
+		</script>
+		<group id_="1850652928" name="martini neon sign" pos="3.45 0.6 -6.0">
+			<script id_="1103103744" pos="0.2 0.0 0.0" file="blink.lua" param0="speed=0.5" param1="duration=0.75" param2="offset=0.25">
+				<vox id_="1067515520" tags="blink" pos="0.0 0.0 0.0" rot="0.0 180.0 0.0" file="MOD/assets/vox/martini-neon.vox" object="martiniglass">
+					<light id_="1876672384" pos="0.0 1.35 0.1" type="area" color="0.01 0.0 1.0" scale="16" size="2.4 2.7"/>
+				</vox>
+			</script>
+			<script id_="396058208" pos="0.3 1.8 0.0" file="blink.lua" param0="speed=0.5" param1="duration=0.75" param2="offset=0.5">
+				<vox id_="655989888" tags="blink" pos="0.0 -0.0 0.0" rot="0.0 180.0 0.0" file="MOD/assets/vox/martini-neon.vox" object="fluids">
+					<light id_="2040522368" pos="0.0 0.35 0.1" type="area" color="0.89 1.0 0.0" scale="16" size="1.2 0.7"/>
+				</vox>
+			</script>
+			<script id_="2136145280" pos="-0.6 2.4 0.0" file="blink.lua" param0="speed=0.5" param1="duration=0.75" param2="offset=0.75">
+				<vox id_="1998445696" tags="blink" pos="0.0 0.0 0.0" rot="0.0 180.0 0.0" file="MOD/assets/vox/martini-neon.vox" object="olives">
+					<light id_="774617280" pos="0.0 0.8 0.1" rot="180.0 180.0 -51.0" type="area" color="0.21 1.0 0.0" scale="16" size="2 0.6"/>
+				</vox>
+			</script>
+		</group>
+		<vox id_="1868742016" pos="6.8 1.1 4.4" rot="0.0 -180.0 0.0" file="MOD/assets/brushes/ledges.vox" object="window-01"/>
+		<vox id_="1660259328" pos="6.8 1.1 1.7" rot="0.0 -180.0 0.0" file="MOD/assets/brushes/ledges.vox" object="window-01"/>
+		<vox id_="296175264" pos="-6.2 0.5 -5.9" rot="0.0 90.0 0.0" texture="8 0.6" file="MOD/assets/vox/barsign.vox"/>
+		<group id_="1725864832" open_="true" name="interior" prop0="texture=4">
+			<vox id_="947905024" pos="4.42469 1.24691 -3.13316" rot="25.6 15.3 3.8" prop="true" file="MOD/assets/vox/barset.vox" object="pool_cue-stick"/>
+			<vox id_="1602584064" pos="6.29248 1.30197 -4.84182" rot="-153.7 -174.2 -84.3" prop="true" file="MOD/assets/vox/barset.vox" object="pool_cue-stick"/>
+			<vox id_="107485600" pos="4.5872 1.38637 -2.36735" rot="-123.7 -8.3 4.1" prop="true" file="MOD/assets/vox/barset.vox" object="pool_cue-stick"/>
+			<vox id_="1005055872" pos="2.9 0.3 -3.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/barset.vox" object="pooltable"/>
+			<vox id_="1306408832" pos="-6.4 2.2 5.2" rot="0.0 -180.0 0.0" file="MOD/assets/vox/barset.vox" object="shelf_25"/>
+			<vox id_="847170048" pos="-9.4 2.2 5.2" rot="0.0 -180.0 0.0" file="MOD/assets/vox/barset.vox" object="shelf_15"/>
+			<vox id_="92411400" pos="-7.2 2.3 5.2" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/barset.vox" object="bottle_1"/>
+			<vox id_="1442338816" pos="-9.7 2.3 5.2" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/barset.vox" object="bottle_1"/>
+			<vox id_="538214464" pos="-6.90174 1.70004 2.97351" rot="-0.1 -26.6 -0.1" prop="true" file="MOD/assets/vox/barset.vox" object="beer_1"/>
+			<vox id_="1062010176" pos="4.2 1.3 -4.0" rot="0.0 -30.0 0.0" prop="true" file="MOD/assets/vox/barset.vox" object="beer_1"/>
+			<vox id_="2078994304" pos="4.64154 1.10012 -0.57299" rot="-0.1 -113.1 0.0" prop="true" file="MOD/assets/vox/barset.vox" object="beer_1"/>
+			<vox id_="108534240" pos="3.8 1.3 -3.7" rot="0.0 -360.0 90.0" prop="true" file="MOD/assets/vox/barset.vox" object="beer_3"/>
+			<vox id_="959702208" pos="-6.3 1.7 2.95" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/barset.vox" object="beer_2"/>
+			<vox id_="1900004608" pos="-0.4 2.2 5.1" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/barset.vox" object="beer_2"/>
+			<vox id_="1179916672" pos="-3.4 1.4 3.4" rot="0.0 180.0 0.0" prop="false" file="MOD/assets/vox/barset.vox" object="beer_tap"/>
+			<vox id_="1837086208" pos="-10.1 1.5 0.2" rot="0.0 90.0 0.0" prop="false" file="MOD/assets/vox/barset.vox" object="dartboard"/>
+			<vox id_="698787456" pos="-4.3 1.4 3.4" rot="0.0 180.0 0.0" prop="false" file="MOD/assets/vox/barset.vox" object="beer_tap"/>
+			<vox id_="1241982976" pos="-5.2 1.4 3.4" rot="0.0 180.0 0.0" prop="false" file="MOD/assets/vox/barset.vox" object="beer_tap"/>
+			<vox id_="2120546688" pos="-6.7 2.3 5.2" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/barset.vox" object="bottle_2"/>
+			<vox id_="1507026816" pos="-6.2 2.3 5.2" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/barset.vox" object="bottle_3"/>
+			<vox id_="925883584" pos="-5.7 2.3 5.2" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/barset.vox" object="bottle_4"/>
+			<vox id_="1243818112" pos="-6.0 0.3 5.1" rot="0.0 -180.0 0.0" file="MOD/assets/vox/barset.vox" object="barcounter"/>
+			<vox id_="1181882880" pos="-6.0 0.3 2.4" rot="0.0 -180.0 0.0" file="MOD/assets/vox/barset.vox" object="barstool"/>
+			<vox id_="795721152" pos="-4.4 0.3 2.4" rot="0.0 -180.0 0.0" file="MOD/assets/vox/barset.vox" object="barstool"/>
+			<vox id_="1237722880" pos="-6.4 0.3 -5.1" rot="0.0 360.0 0.0" file="MOD/assets/vox/barset.vox" object="pissoar"/>
+			<vox id_="385244128" pos="-2.7 0.3 2.4" rot="0.0 -180.0 0.0" file="MOD/assets/vox/barset.vox" object="barstool"/>
+			<vox id_="1147343232" pos="-7.5 0.3 2.4" rot="0.0 -180.0 0.0" file="MOD/assets/vox/barset.vox" object="barstool"/>
+			<vox id_="929750464" pos="-9.2 0.3 2.4" rot="0.0 -180.0 0.0" file="MOD/assets/vox/barset.vox" object="barstool"/>
+			<vox id_="1366705664" open_="true" pos="-6.0 0.3 3.2" rot="0.0 -180.0 0.0" file="MOD/assets/vox/barset.vox" object="bar">
+				<vox id_="660118912" pos="-2.3 1.1 -2.0" rot="0.0 90.0 0.0" prop="true" file="MOD/assets/vox/gas_station_assets.vox" object="cash_register"/>
+				<vox id_="1298937216" pos="0.4 1.1 -2.0" rot="0.0 90.0 0.0" prop="true" file="MOD/assets/vox/gas_station_assets.vox" object="cash_register"/>
+			</vox>
+			<voxbox id_="2026431232" pos="-10.3 0.0 -2.2" size="62 49 2" brush="innerwall/clinker_green.vox"/>
+			<voxbox id_="2075586304" pos="-4.3 0.0 -2.2" rot="0.0 90.0 0.0" size="32 49 2" brush="innerwall/clinker_green.vox"/>
+			<vox id_="261176896" open_="true" pos="-9.3 0.3 -3.5" rot="0.0 0.0 0.0" file="interior/restroom_public1.vox" object="stall">
+				<vox id_="669818816" pos="0.9 0.5 0.0" rot="0.0 0.0 0.0" prop="true" file="interior/restroom_public1.vox" object="door"/>
+				<joint id_="746369536" pos="0.95 0.7 0.85" rot="-90.0 180.0 0.0" type="hinge" sound="true"/>
+				<joint id_="1856027264" pos="0.95 2.7 0.85" rot="-90.0 180.0 0.0" type="hinge" sound="true"/>
+			</vox>
+			<vox id_="627873216" pos="-6.05 0.3 -2.7" rot="0.0 -90.0 0.0" file="interior/restroom_public1.vox" object="sink"/>
+			<instance id_="98178920" pos="-4.3 0.3 -3.5" rot="0.0 0.0 0.0" file="door/inner_wood_regular_left_blue_dark.xml"/>
+			<vox id_="1884602752" pos="1.0 0.3 5.2" rot="0.0 180.0 0.0" file="furniture/diningroom_dark_2.vox" object="small_display_unit"/>
+			<vox id_="16385000" pos="-0.1 0.3 5.1" rot="0.0 180.0 0.0" file="furniture/diningroom_dark_2.vox" object="large_display_unit"/>
+			<vox id_="1634895360" pos="3.76086 0.30005 0.6288" rot="0.0 104.7 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="547783296" pos="3.69991 0.30003 -0.10004" rot="0.0 90.0 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="547586688" pos="4.79995 0.30002 -0.10001" rot="0.0 -90.0 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="453012480" pos="5.43333 0.6 0.37781" rot="-90.0 -38.3 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="22742380" pos="4.40142 0.30001 0.02279" rot="0.0 89.9 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="large_table"/>
+			<vox id_="621450304" pos="2.1 0.3 0.6" rot="0.0 -90.0 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="78320304" pos="2.3 0.3 -0.4" rot="0.0 -82.0 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="127016520" pos="1.49263 0.29998 0.10169" rot="0.0 89.5 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="large_table"/>
+			<vox id_="610963904" pos="0.9999 0.30048 -0.10003" rot="-0.1 90.0 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="1053489984" pos="0.98537 0.30006 0.6965" rot="0.0 90.3 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="1809166208" pos="1.29784 1.10022 0.7" rot="-0.1 14.0 -0.1" prop="true" file="MOD/assets/vox/barset.vox" object="beer_1"/>
+			<vox id_="43453020" pos="1.5978 1.1001 -0.4" rot="-0.1 14.0 -0.1" prop="true" file="MOD/assets/vox/barset.vox" object="beer_2"/>
+			<vox id_="1151013504" pos="2.08218 0.3 3.72064" rot="0.0 -92.0 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="2092430080" pos="2.10661 0.3 3.02106" rot="0.0 -86.0 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="1724488448" pos="1.38332 0.30006 3.16863" rot="0.0 82.9 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="large_table"/>
+			<vox id_="498300608" pos="0.88427 0.30004 2.88307" rot="0.0 88.2 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="12649220" pos="0.83583 0.30036 3.71484" rot="-0.1 90.4 0.0" prop="true" file="furniture/diningroom_dark_2.vox" object="chair_1"/>
+			<vox id_="1647216768" pos="1.21119 1.10062 2.6107" rot="-0.2 5.6 -0.4" prop="true" file="MOD/assets/vox/barset.vox" object="beer_2"/>
+		</group>
+		<instance id_="406085824" pos="-5.3 4.9 3.6" rot="0.0 0.0 0.0" file="MOD/assets/prefabs/standard_globe_roof_lamp.xml"/>
+		<instance id_="1941884672" pos="-6.2 4.7 -3.7" rot="0.0 0.0 0.0" file="MOD/assets/prefabs/fluorecent_medium_bluewhite.xml"/>
+	</group>
+</prefab>
+

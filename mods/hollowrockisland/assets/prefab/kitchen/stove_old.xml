@@ -1,0 +1,12 @@
+<scene id_="2091446912" version="1">
+	<vox id_="785759040" open_="true" pos="-0.1 0.0 0.1" file="MOD/assets/vox/kitchen/stove_old.vox" object="stove">
+		<vox id_="776911168" open_="true" pos="-0.0 0.2 -0.3" rot="0.0 0.0 0.0" file="MOD/assets/vox/kitchen/stove_old.vox" object="hatch_frame">
+			<vox id_="1493656576" open_="true" pos="0.0 0.1 -0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/kitchen/stove_old.vox" object="hatch">
+				<joint id_="1757651712" pos="-0.2 0.1 0.0" rotstrength=".005" rotspring="0"/>
+				<joint id_="880267712" pos="-0.2 0.3 0.0" rotstrength=".005" rotspring="0"/>
+			</vox>
+		</vox>
+	</vox>
+	<layers/>
+</scene>
+

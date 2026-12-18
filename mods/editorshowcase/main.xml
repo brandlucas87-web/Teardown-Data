@@ -1,0 +1,942 @@
+<scene id_="1614381312" version="0.7.1" shadowVolume="200 100 200">
+	<group id_="104143056" name="ground" pos="0.0 -0.1 0.0">
+		<voxscript id_="537559104" pos="-100.0 -2.5 -100.0" texture="6" file="MOD/voxscript/ground.lua">
+			<parameters file="MOD/heigthmap.png"/>
+		</voxscript>
+		<water id_="1808314112" pos="0.0 -1.1 0.0"/>
+	</group>
+	<group id_="1452628608" name="spawnpoint" pos="-48.9 -0.3 17.1">
+		<spawnpoint id_="247085792" name="spawnpoint" pos="28.1 0.9 -37.4" rot="0.0 80.0 0.0"/>
+	</group>
+	<group id_="272908544" name="scripts" pos="-16.7 0.0 -12.5">
+		<script id_="1284387328" file="main.lua"/>
+		<script id_="1254697728" file="sandbox.lua"/>
+	</group>
+	<group id_="1581676800" name="boundry" pos="-16.7 0.0 -12.5" rot="0.0 0.0 0.0">
+		<boundary id_="893310208" name="boundry" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+			<vertex pos="-54.3 -45.4"/>
+			<vertex pos="86.5 -39.5"/>
+			<vertex pos="85.1 99.7"/>
+			<vertex pos="-53.8 105.9"/>
+		</boundary>
+	</group>
+	<group id_="853461888" name="environments" pos="-16.7 0.0 -12.5">
+		<group id_="633050880" name="sunny">
+			<environment id_="1985796480" name="sunny" template="sunny" skyboxrot="-45"/>
+		</group>
+	</group>
+	<group id_="778811840" name="demo stations" pos="-16.7 0.0 -12.5">
+		<group id_="1649576320" name="MATERIAL PROPERTIES" pos="10.2 -0.1 6.7">
+			<group id_="441674048" name="roughness" pos="-7.2 0.1 -7.0" prop0="tags=unbreakable">
+				<body id_="1712560256" tags="map" pos="0.0 0.0 0.0" desc="loc@DESC_ROUGHNESS;loc@DESC_ROUGHNESS;loc@INFO_ROUGHNESS"/>
+				<vox id_="1642891136" tags="name=roughness amount=1 unbreakable" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1819521536" tags="name=roughness amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="40176020" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1778231296" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="table60"/>
+				<vox id_="380263072" pos="2.4 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_ROUGHNESS_VALUE,100" prop="true" file="MOD/main/roughness.vox" object="rough100"/>
+				<vox id_="584551232" pos="1.9 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_ROUGHNESS_VALUE,90" prop="true" file="MOD/main/roughness.vox" object="rough90"/>
+				<vox id_="1329020160" pos="1.4 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_ROUGHNESS_VALUE,80" prop="true" file="MOD/main/roughness.vox" object="rough80"/>
+				<vox id_="764786240" pos="0.9 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_ROUGHNESS_VALUE,70" prop="true" file="MOD/main/roughness.vox" object="rough70"/>
+				<vox id_="92739104" pos="0.4 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_ROUGHNESS_VALUE,60" prop="true" file="MOD/main/roughness.vox" object="rough60"/>
+				<vox id_="1505060608" pos="-0.1 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_ROUGHNESS_VALUE,50" prop="true" file="MOD/main/roughness.vox" object="rough50"/>
+				<vox id_="1649379584" pos="-0.6 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_ROUGHNESS_VALUE,40" prop="true" file="MOD/main/roughness.vox" object="rough40"/>
+				<vox id_="1284846208" pos="-1.1 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_ROUGHNESS_VALUE,30" prop="true" file="MOD/main/roughness.vox" object="rough30"/>
+				<vox id_="376330688" pos="-1.6 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_ROUGHNESS_VALUE,20" prop="true" file="MOD/main/roughness.vox" object="rough20"/>
+				<vox id_="2055072256" pos="-2.1 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_ROUGHNESS_VALUE,10" prop="true" file="MOD/main/roughness.vox" object="rough10"/>
+				<vox id_="1681559808" pos="-2.6 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_ROUGHNESS_VALUE,0" prop="true" file="MOD/main/roughness.vox" object="rough0"/>
+			</group>
+			<group id_="1993530240" name="metallic" pos="5.8 0.1 -7.0" prop0="tags=unbreakable">
+				<body id_="595955200" tags="map" pos="0.0 0.0 0.0" desc="loc@DESC_METALLIC;loc@DESC_METALLIC;loc@INFO_METALLIC"/>
+				<vox id_="1857075840" tags="name=metallic amount=1 unbreakable" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1958007552" tags="name=metallic amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="584092480" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="2039539200" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="table60"/>
+				<vox id_="429090368" pos="2.4 1.0 0.1" desc="loc@DESC_METALLIC_VALUE,100" prop="true" file="MOD/main/metallic.vox" object="metallic100"/>
+				<vox id_="1236739840" pos="1.9 1.0 0.1" desc="loc@DESC_METALLIC_VALUE,90" prop="true" file="MOD/main/metallic.vox" object="metallic90"/>
+				<vox id_="1224418304" pos="1.4 1.0 0.1" desc="loc@DESC_METALLIC_VALUE,80" prop="true" file="MOD/main/metallic.vox" object="metallic80"/>
+				<vox id_="1736875520" pos="0.9 1.0 0.1" desc="loc@DESC_METALLIC_VALUE,70" prop="true" file="MOD/main/metallic.vox" object="metallic70"/>
+				<vox id_="2012405760" pos="0.4 1.0 0.1" desc="loc@DESC_METALLIC_VALUE,60" prop="true" file="MOD/main/metallic.vox" object="metallic60"/>
+				<vox id_="479687264" pos="-0.1 1.0 0.1" desc="loc@DESC_METALLIC_VALUE,50" prop="true" file="MOD/main/metallic.vox" object="metallic50"/>
+				<vox id_="265633616" pos="-0.6 1.0 0.1" desc="loc@DESC_METALLIC_VALUE,40" prop="true" file="MOD/main/metallic.vox" object="metallic40"/>
+				<vox id_="301549536" pos="-1.1 1.0 0.1" desc="loc@DESC_METALLIC_VALUE,30" prop="true" file="MOD/main/metallic.vox" object="metallic30"/>
+				<vox id_="1338654464" pos="-1.6 1.0 0.1" desc="loc@DESC_METALLIC_VALUE,20" prop="true" file="MOD/main/metallic.vox" object="metallic20"/>
+				<vox id_="183184304" pos="-2.1 1.0 0.1" desc="loc@DESC_METALLIC_VALUE,10" prop="true" file="MOD/main/metallic.vox" object="metallic10"/>
+				<vox id_="563971712" pos="-2.6 1.0 0.1" desc="loc@DESC_METALLIC_VALUE,0" prop="true" file="MOD/main/metallic.vox" object="metallic0"/>
+			</group>
+			<group id_="677749120" name="metallic and roughness" pos="19.2 0.1 -7.0" rot="0.0 0.0 0.0" prop0="tags=unbreakable">
+				<body id_="1770563072" tags="map" pos="0.0 0.0 0.0" desc="loc@DESC_METALLIC_AND_ROUGHNESS;loc@DESC_METALLIC_AND_ROUGHNESS;loc@INFO_METALLIC_AND_ROUGHNESS"/>
+				<vox id_="308103552" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1078919424" tags="name=metallicandroughness amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="2013257728" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="495482400" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="table60"/>
+				<vox id_="554861632" pos="2.4 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_METALLIC_ROUGHNESS_VALUE,100,100" prop="true" file="MOD/main/metallic_and_roughness.vox" object="metallic100roughness100"/>
+				<vox id_="1625392000" pos="1.9 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_METALLIC_ROUGHNESS_VALUE,100,90" prop="true" file="MOD/main/metallic_and_roughness.vox" object="metallic100roughness90"/>
+				<vox id_="389242048" pos="1.4 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_METALLIC_ROUGHNESS_VALUE,100,80" prop="true" file="MOD/main/metallic_and_roughness.vox" object="metallic100roughness80"/>
+				<vox id_="1921501696" pos="0.9 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_METALLIC_ROUGHNESS_VALUE,100,70" prop="true" file="MOD/main/metallic_and_roughness.vox" object="metallic100roughness70"/>
+				<vox id_="1725406080" pos="0.4 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_METALLIC_ROUGHNESS_VALUE,100,60" prop="true" file="MOD/main/metallic_and_roughness.vox" object="metallic100roughness60"/>
+				<vox id_="31328120" pos="-0.1 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_METALLIC_ROUGHNESS_VALUE,100,50" prop="true" file="MOD/main/metallic_and_roughness.vox" object="metallic100roughness50"/>
+				<vox id_="1367361024" pos="-0.6 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_METALLIC_ROUGHNESS_VALUE,100,40" prop="true" file="MOD/main/metallic_and_roughness.vox" object="metallic100roughness40"/>
+				<vox id_="128196240" pos="-1.1 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_METALLIC_ROUGHNESS_VALUE,100,30" prop="true" file="MOD/main/metallic_and_roughness.vox" object="metallic100roughness30"/>
+				<vox id_="1501652480" pos="-1.6 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_METALLIC_ROUGHNESS_VALUE,100,20" prop="true" file="MOD/main/metallic_and_roughness.vox" object="metallic100roughness20"/>
+				<vox id_="1745002496" pos="-2.1 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_METALLIC_ROUGHNESS_VALUE,100,10" prop="true" file="MOD/main/metallic_and_roughness.vox" object="metallic100roughness10"/>
+				<vox id_="1573222144" pos="-2.6 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@DESC_METALLIC_ROUGHNESS_VALUE,100,0" prop="true" file="MOD/main/metallic_and_roughness.vox" object="metallic100roughness0"/>
+			</group>
+			<group id_="1993202432" name="emissive" pos="5.8 0.1 1.35" rot="0.0 180.0 0.0" prop0="tags=unbreakable">
+				<body id_="225719760" tags="map" pos="0.0 0.0 0.0" desc="loc@DESC_EMISSIVE;loc@DESC_EMISSIVE;loc@INFO_EMISSIVE"/>
+				<vox id_="1626243968" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1675595648" tags="name=emissivepow2 amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="1560114176" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1412845824" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="table60"/>
+				<vox id_="1456560896" pos="2.4 1.0 0.1" desc="loc@DESC_POWER_EMISSION_VALUE,2,100" prop="true" file="MOD/main/emissive_power2.vox" object="emissive100power3"/>
+				<vox id_="1472487168" pos="1.9 1.0 0.1" desc="loc@DESC_POWER_EMISSION_VALUE,2,90" prop="true" file="MOD/main/emissive_power2.vox" object="emissive90power3"/>
+				<vox id_="1385843328" pos="1.4 1.0 0.1" desc="loc@DESC_POWER_EMISSION_VALUE,2,80" prop="true" file="MOD/main/emissive_power2.vox" object="emissive80power3"/>
+				<vox id_="1433949696" pos="0.9 1.0 0.1" desc="loc@DESC_POWER_EMISSION_VALUE,2,70" prop="true" file="MOD/main/emissive_power2.vox" object="emissive70power3"/>
+				<vox id_="1836168704" pos="0.4 1.0 0.1" desc="loc@DESC_POWER_EMISSION_VALUE,2,60" prop="true" file="MOD/main/emissive_power2.vox" object="emissive60power3"/>
+				<vox id_="331108096" pos="-0.1 1.0 0.1" desc="loc@DESC_POWER_EMISSION_VALUE,2,50" prop="true" file="MOD/main/emissive_power2.vox" object="emissive50power3"/>
+				<vox id_="644127104" pos="-0.6 1.0 0.1" desc="loc@DESC_POWER_EMISSION_VALUE,2,40" prop="true" file="MOD/main/emissive_power2.vox" object="emissive40power3"/>
+				<vox id_="758494400" pos="-1.1 1.0 0.1" desc="loc@DESC_POWER_EMISSION_VALUE,2,30" prop="true" file="MOD/main/emissive_power2.vox" object="emissive30power3"/>
+				<vox id_="773372032" pos="-1.6 1.0 0.1" desc="loc@DESC_POWER_EMISSION_VALUE,2,20" prop="true" file="MOD/main/emissive_power2.vox" object="emissive20power3"/>
+				<vox id_="912120192" pos="-2.1 1.0 0.1" desc="loc@DESC_POWER_EMISSION_VALUE,2,10" prop="true" file="MOD/main/emissive_power2.vox" object="emissive10power3"/>
+				<vox id_="1542746112" pos="-2.6 1.0 0.1" desc="loc@DESC_POWER_EMISSION_VALUE,2,0" prop="true" file="MOD/main/emissive_power2.vox" object="emissive0power3"/>
+			</group>
+			<group id_="570591232" name="glass" pos="-7.2 0.1 1.3" rot="0.0 180.0 0.0">
+				<body id_="1513646336" tags="map" pos="0.0 0.0 0.0" desc="loc@DESC_GLASS;loc@DESC_GLASS;loc@INFO_GLASS"/>
+				<vox id_="1599569280" tags="unbreakable" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="2060118784" tags="name=glass amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="1076822144" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="776386816" tags="unbreakable" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="table70"/>
+				<vox id_="1215570432" pos="0.4 1.0 0.1" desc="loc@DESC_TRANSPARENCY_V_VALUE,1,175" prop="true" file="MOD/main/glass1.vox" object="glass175"/>
+				<vox id_="1233724928" pos="-0.1 1.0 0.1" desc="loc@DESC_TRANSPARENCY_V_VALUE,1,150" prop="true" file="MOD/main/glass1.vox" object="glass150"/>
+				<vox id_="1914357888" pos="-0.6 1.0 0.1" desc="loc@DESC_TRANSPARENCY_V_VALUE,1,125" prop="true" file="MOD/main/glass1.vox" object="glass125"/>
+				<vox id_="1588034176" pos="-1.1 1.0 0.1" desc="loc@DESC_TRANSPARENCY_V_VALUE,1,100" prop="true" file="MOD/main/glass1.vox" object="glass100"/>
+				<vox id_="2137587072" pos="-1.6 1.0 0.1" desc="loc@DESC_TRANSPARENCY_V_VALUE,1,75" prop="true" file="MOD/main/glass1.vox" object="glass75"/>
+				<vox id_="548504256" pos="-2.1 1.0 0.1" desc="loc@DESC_TRANSPARENCY_V_VALUE,1,50" prop="true" file="MOD/main/glass1.vox" object="glass50"/>
+				<vox id_="522353792" pos="-2.6 1.0 0.1" desc="loc@DESC_TRANSPARENCY_V_VALUE,1,25" prop="true" file="MOD/main/glass1.vox" object="glass25"/>
+				<vox id_="2143485696" pos="-3.1 1.0 0.1" desc="loc@DESC_TRANSPARENCY_V_VALUE,1,0" prop="true" file="MOD/main/glass1.vox" object="glass0"/>
+				<vox id_="1082982912" pos="1.9 1.0 0.1" desc="loc@DESC_TRANSPARENCY_V_VALUE,1,250" prop="true" file="MOD/main/glass2.vox" object="glass250"/>
+				<vox id_="1230644608" pos="2.4 1.0 0.1" desc="loc@DESC_TRANSPARENCY_V_VALUE,100,75" prop="true" file="MOD/main/glass2.vox" object="trancparancy100_1"/>
+				<vox id_="943841536" pos="2.9 1.0 0.1" desc="loc@DESC_TRANSPARENCY_V_VALUE,100,100" prop="true" file="MOD/main/glass2.vox" object="trancparancy100_2"/>
+				<vox id_="3604700" pos="1.4 1.0 0.1" desc="loc@DESC_TRANSPARENCY_V_VALUE,1,225" prop="true" file="MOD/main/glass2.vox" object="glass225"/>
+				<vox id_="604475392" pos="0.9 1.0 0.1" desc="loc@DESC_TRANSPARENCY_V_VALUE,1,200" prop="true" file="MOD/main/glass2.vox" object="glass200"/>
+			</group>
+		</group>
+		<group id_="230897424" name="EDITOR PROPERTIES" pos="7.5 -9.2 25.5">
+			<group id_="1297692032" name="strength" pos="8.0 9.2 -0.1" rot="0.0 180.0 0.0">
+				<body id_="1203969792" tags="map" pos="0.0 0.0 0.0" desc="loc@DESC_STRENGTH;loc@DESC_STRENGTH;loc@INFO_STRENGTH"/>
+				<vox id_="504985696" tags="unbreakable" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="954590080" tags="name=strength amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="737914880" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1414943104" tags="unbreakable" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="table60"/>
+				<vox id_="195178112" pos="1.5 1.0 0.1" desc="loc@DESC_STRENGTH_VALUE,50" strength="50" prop="true" file="MOD/main/glass2.vox" object="glass200"/>
+				<vox id_="214971200" pos="1.0 1.0 0.1" desc="loc@DESC_STRENGTH_VALUE,20" strength="20" prop="true" file="MOD/main/glass1.vox" object="glass175"/>
+				<vox id_="1704629888" pos="0.5 1.0 0.1" desc="loc@DESC_STRENGTH_VALUE,10" strength="10" prop="true" file="MOD/main/glass1.vox" object="glass150"/>
+				<vox id_="1073086400" pos="0.0 1.0 0.1" desc="loc@DESC_STRENGTH_VALUE,5" strength="5" prop="true" file="MOD/main/glass1.vox" object="glass125"/>
+				<vox id_="1437292160" pos="-0.5 1.0 0.1" desc="loc@DESC_STRENGTH_VALUE,2" strength="2" prop="true" file="MOD/main/glass1.vox" object="glass100"/>
+				<vox id_="1835251072" pos="-1.0 1.0 0.1" desc="loc@DESC_STRENGTH_VALUE,1" strength="1" prop="true" file="MOD/main/glass1.vox" object="glass75"/>
+				<vox id_="102897800" pos="-1.5 1.0 0.1" desc="loc@DESC_STRENGTH_VALUE,0.75" strength="0.75" prop="true" file="MOD/main/glass1.vox" object="glass50"/>
+				<vox id_="484012896" pos="-2.0 1.0 0.1" desc="loc@DESC_STRENGTH_VALUE,0.5" strength="0.5" prop="true" file="MOD/main/glass1.vox" object="glass25"/>
+				<vox id_="1942081280" pos="-2.5 1.0 0.1" desc="loc@DESC_STRENGTH_VALUE,0.1" strength="0.1" prop="true" file="MOD/main/glass1.vox" object="glass0"/>
+				<vox id_="605524032" pos="2.5 1.0 0.1" desc="loc@DESC_STRENGTH_VALUE,100" strength="100" prop="true" file="MOD/main/glass2.vox" object="glass250"/>
+				<vox id_="559777152" pos="2.0 1.0 0.1" desc="loc@DESC_STRENGTH_VALUE,75" strength="75" prop="true" file="MOD/main/glass2.vox" object="glass225"/>
+			</group>
+			<group id_="240269632" name="density" pos="-4.0 9.2 0.0" rot="0.0 180.0 0.0">
+				<body id_="360928768" tags="map" pos="0.0 0.0 0.0" desc="loc@DESC_DENSITY;loc@DESC_DENSITY;loc@INFO_DENSITY"/>
+				<vox id_="1627751424" tags="unbreakable" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1223435136" tags="name=density amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="1432835456" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<water id_="1673563904" name="water" pos="0.5 0.8 0.0" rot="0.0 0.0 0.0" size="7.8 3"/>
+				<vox id_="1292645376" tags="unbreakable" pos="0.5 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="basin"/>
+				<script id_="1381255552" pos="-2.7 -0.1 1.8" file="MOD/script/activatebutton.lua">
+					<vox id_="1130696064" tags="button unbreakable" pos="-0.05 1.3 0.05" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="button"/>
+					<vox id_="756134976" tags="unbreakable" pos="0.0 0.1 0.0" file="MOD/main/demo_stations.vox" object="buttonstand"/>
+					<vox id_="965469760" tags="unbreakable obj" pos="0.5 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@DESC_DENSITY_VALUE,0.1" density="0.1" prop="true" file="MOD/main/metallic.vox" object="metallic10"/>
+					<vox id_="14484340" tags="unbreakable obj" pos="5.0 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@DESC_DENSITY_VALUE,10" density="10" prop="true" file="MOD/main/metallic.vox" object="metallic100"/>
+					<vox id_="414409408" tags="unbreakable obj" pos="5.5 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@DESC_DENSITY_VALUE,20" density="20" prop="true" file="MOD/main/metallic.vox" object="metallic100"/>
+					<vox id_="1593736192" tags="unbreakable obj" pos="4.5 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@DESC_DENSITY_VALUE,5" density="5" prop="true" file="MOD/main/metallic.vox" object="metallic90"/>
+					<vox id_="489387168" tags="unbreakable obj" pos="4.0 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@DESC_DENSITY_VALUE,2" density="2" prop="true" file="MOD/main/metallic.vox" object="metallic80"/>
+					<vox id_="1076691072" tags="unbreakable obj" pos="3.5 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@DESC_DENSITY_VALUE,1" density="1" prop="true" file="MOD/main/metallic.vox" object="metallic70"/>
+					<vox id_="1283142144" tags="unbreakable obj" pos="3.0 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@DESC_DENSITY_VALUE,0.75" density="0.75" prop="true" file="MOD/main/metallic.vox" object="metallic60"/>
+					<vox id_="1574074240" tags="unbreakable obj" pos="2.5 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@DESC_DENSITY_VALUE,0.5" density="0.5" prop="true" file="MOD/main/metallic.vox" object="metallic50"/>
+					<vox id_="75174384" tags="unbreakable obj" pos="2.0 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@DESC_DENSITY_VALUE,0.4" density="0.4" prop="true" file="MOD/main/metallic.vox" object="metallic40"/>
+					<vox id_="1210196096" tags="unbreakable obj" pos="1.5 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@DESC_DENSITY_VALUE,0.3" density="0.3" prop="true" file="MOD/main/metallic.vox" object="metallic30"/>
+					<vox id_="1059978432" tags="unbreakable obj" pos="1.0 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@DESC_DENSITY_VALUE,0.2" density="0.2" prop="true" file="MOD/main/metallic.vox" object="metallic20"/>
+				</script>
+			</group>
+		</group>
+		<group id_="694658432" name="JOINTS" pos="12.2 -0.1 39.8">
+			<group id_="1250699776" name="joint rotspring" pos="-7.8 0.1 4.0" prop0="rotstrength=0.1" prop1="tags=unbreakable">
+				<body id_="1740807936" tags="map" pos="3.0 0.0 -0.9" desc="loc@DESC_HINGE_JOINT_ROTSPRING;loc@NAME_JOINT_ROTSPRING;loc@INFO_JOINT_ROTSPRING"/>
+				<vox id_="1954796032" pos="-3.0 0.0 -1.7" rot="0.0 -180.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1034811072" tags="name=jointrotspring amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="1414812032" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<voxbox id_="816169600" name="displaywall" pos="-3.0 0.0 -1.0" rot="0.0 0.0 0.0" size="96 20 2"/>
+				<vox id_="1342652416" pos="-0.8 0.3 -1.1" desc="loc@DESC_ROTSTRENGTH_ROTSPRING_VALUE,0.1,1" prop="true" file="MOD/main/demo_props.vox" object="wheel">
+					<joint id_="258162064" pos="0.0 1.2 0.1" type="hinge" rotspring="1"/>
+				</vox>
+				<vox id_="1087374080" pos="1.8 0.3 -1.1" desc="loc@DESC_ROTSTRENGTH_ROTSPRING_VALUE,0.1,0.2" prop="true" file="MOD/main/demo_props.vox" object="wheel">
+					<joint id_="254229664" pos="0.0 1.2 0.1" type="hinge" rotspring="0.2"/>
+				</vox>
+				<vox id_="894752064" pos="4.4 0.3 -1.1" desc="loc@DESC_ROTSTRENGTH_ROTSPRING_VALUE,0.1,0" prop="true" file="MOD/main/demo_props.vox" object="wheel">
+					<joint id_="1661897728" pos="0.0 1.2 0.1" type="hinge" rotspring="0"/>
+				</vox>
+			</group>
+			<group id_="1522559744" name="joint rotstrength" pos="13.2 0.1 4.0" prop0="tags=unbreakable">
+				<body id_="39979400" tags="map" pos="3.0 0.0 -1.0" desc="loc@DESC_HINGE_JOINT_ROTSTRENGTH;loc@NAME_JOINT_ROTSTRENGTH;loc@INFO_JOINT_ROTSTRENGTH"/>
+				<vox id_="441674048" pos="-3.0 0.0 -1.7" rot="0.0 -180.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1117325952" tags="name=jointrotstrength amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="905369536" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<voxbox id_="901109440" name="displaywall" pos="-3.0 0.0 -1.0" rot="0.0 0.0 0.0" size="97 20 2"/>
+				<vox id_="1510959104" pos="4.4 0.3 -1.1" desc="loc@DESC_ROTSTRENGTH_VALUE,0.4" prop="true" file="MOD/main/demo_props.vox" object="wheel">
+					<joint id_="228734592" pos="0.0 1.2 0.1" type="hinge" rotstrength="0.4" rotspring="0"/>
+				</vox>
+				<vox id_="1512204416" pos="1.8 0.3 -1.1" desc="loc@DESC_ROTSTRENGTH_VALUE,0.1" prop="true" file="MOD/main/demo_props.vox" object="wheel">
+					<joint id_="1268854400" pos="0.0 1.2 0.1" type="hinge" rotstrength="0.1" rotspring="0"/>
+				</vox>
+				<vox id_="203174000" pos="-0.8 0.3 -1.1" desc="loc@DESC_ROTSTRENGTH_VALUE,0" prop="true" file="MOD/main/demo_props.vox" object="wheel">
+					<joint id_="2113271808" pos="0.0 1.2 0.1" type="hinge" rotspring="0"/>
+				</vox>
+			</group>
+			<group id_="1464098048" name="joint collide" pos="-10.9 0.1 -5.9" prop0="tags=unbreakable">
+				<body id_="451636128" tags="map" pos="1.7 0.0 0.0" desc="loc@DESC_BALL_JOINT_COLLIDE;loc@DESC_BALL_JOINT_COLLIDE;loc@INFO_BALL_JOINT_COLLIDE"/>
+				<vox id_="303384672" pos="-2.1 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="2057038464" tags="name=jointcollide amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="204026016" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1846654976" pos="1.7 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="table60"/>
+				<vox id_="668311360" pos="0.45 1.0 0.0" rot="0.0 0.0 0.0" desc="loc@STICK_DESC" prop="true" file="MOD/main/demo_props.vox" object="stick">
+					<joint id_="1932840192" pos="0.05 0.0 -0.05"/>
+				</vox>
+				<vox id_="1087636352" pos="2.75 1.0 0.0" rot="0.0 0.0 0.0" desc="loc@STICK_DESC_2" prop="true" file="MOD/main/demo_props.vox" object="stick">
+					<joint id_="316885888" pos="0.05 0.0 -0.05" rotspring="0.75" collide="true"/>
+				</vox>
+			</group>
+			<group id_="2081550336" name="prismatic joint" pos="16.59998 0.1 -5.9" prop0="tags=unbreakable">
+				<body id_="1631028480" tags="map" pos="1.7 0.0 0.0" desc="loc@DESC_PRISMATIC_JOINT;loc@DESC_PRISMATIC_JOINT;loc@INFO_PRISMATIC_JOINT"/>
+				<vox id_="917560" pos="-2.1 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1455119104" tags="name=jointprismatic amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="809419008" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1695323136" pos="1.7 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="table60"/>
+				<vox id_="119217264" pos="3.6 1.0 0.0" rot="0.0 0.0 0.0" desc="loc@ARROW_DESC" prop="true" file="MOD/main/demo_props.vox" object="arrow">
+					<joint id_="690791616" pos="0.05 0.0 -0.05" rot="-90.0 0.0 0.0" type="prismatic" collide="true"/>
+				</vox>
+				<vox id_="1970984448" pos="-0.2 1.0 0.0" rot="0.0 0.0 0.0" desc="loc@ARROW_DESC_2" prop="true" file="MOD/main/demo_props.vox" object="arrow">
+					<joint id_="604606528" pos="0.05 0.0 -0.05" rot="-90.0 0.0 0.0" type="prismatic" collide="true" limits="0 1"/>
+				</vox>
+				<vox id_="1074135040" pos="1.7 1.0 0.0" rot="0.0 0.0 0.0" desc="loc@ARROW_DESC_3" prop="true" file="MOD/main/demo_props.vox" object="arrow">
+					<joint id_="1314142592" pos="0.05 0.0 -0.05" rot="-90.0 0.0 0.0" type="prismatic" collide="true" limits="0 5"/>
+				</vox>
+			</group>
+			<group id_="431711968" name="doors" pos="1.3 0.1 -5.9">
+				<body id_="1385646720" tags="map" pos="3.4 0.0 0.0" desc="loc@DESC_DOORS;loc@DESC_DOORS;loc@INFO_DOORS"/>
+				<vox id_="643668352" tags="unbreakable" pos="-2.1 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="863030720" tags="name=doors amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="246561472" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<voxbox id_="1604419200" name="displaywall" tags="unbreakable" pos="-1.3 0.0 -0.2" rot="0.0 0.0 0.0" size="100 31 3"/>
+				<vox id_="1562473600" pos="7.6 0.0 -0.1" rot="0.0 180.0 0.0" desc="loc@DESC_BALL_JOINT_DOOR,false" prop="true" file="MOD/main/demo_props.vox" object="door">
+					<joint id_="1417564672" pos="-0.6 0.45 -0.05"/>
+					<joint id_="378362432" pos="-0.6 2.05 -0.05"/>
+				</vox>
+				<vox id_="1103562496" pos="5.7 0.0 -0.1" rot="0.0 180.0 0.0" desc="loc@DESC_BALL_JOINT_DOOR,true" prop="true" file="MOD/main/demo_props.vox" object="door">
+					<joint id_="898750016" pos="-0.6 0.45 -0.05" collide="true"/>
+					<joint id_="1103038208" pos="-0.6 2.05 -0.05" collide="true"/>
+				</vox>
+				<vox id_="449276704" pos="3.79999 0.0 -0.1" rot="0.0 180.0 0.0" desc="loc@DESC_HING_JOIN_DOOR,-50 50" prop="true" file="MOD/main/demo_props.vox" object="door">
+					<joint id_="1176311936" pos="-0.6 0.45 -0.05" rot="-90.0 0.0 0.0" type="hinge" collide="false" limits="-50 50"/>
+					<joint id_="304433312" pos="-0.6 2.05 -0.05" rot="-90.0 0.0 0.0" type="hinge" collide="false" limits="-50 50"/>
+				</vox>
+				<vox id_="1909901184" pos="1.89999 0.0 -0.1" rot="0.0 180.0 0.0" desc="loc@DESC_HING_JOIN_DOOR,-100 100" prop="true" file="MOD/main/demo_props.vox" object="door">
+					<joint id_="720677824" pos="-0.6 0.45 -0.05" rot="-90.0 0.0 0.0" type="hinge" collide="false" limits="-100 100"/>
+					<joint id_="326520288" pos="-0.6 2.05 -0.05" rot="-90.0 0.0 0.0" type="hinge" collide="false" limits="-100 100"/>
+				</vox>
+				<vox id_="1237264128" pos="-0.00002 0.0 -0.1" rot="0.0 180.0 0.0" desc="loc@DESC_HING_JOIN_DOOR,0 130" prop="true" file="MOD/main/demo_props.vox" object="door">
+					<joint id_="945676672" pos="-0.6 0.45 -0.05" rot="-90.0 0.0 0.0" type="hinge" collide="false" limits="0 130"/>
+					<joint id_="743092544" pos="-0.6 2.05 -0.05" rot="-90.0 0.0 0.0" type="hinge" collide="false" limits="0 130"/>
+				</vox>
+				<voxbox id_="663461440" pos="-0.6 0.0 -0.2" rot="0.0 0.0 0.0" size="12 25 3" brush="hole"/>
+				<voxbox id_="1874312960" pos="7.0 0.0 -0.2" rot="0.0 0.0 0.0" size="12 25 3" brush="hole"/>
+				<voxbox id_="553681920" pos="5.1 0.0 -0.2" rot="0.0 0.0 0.0" size="12 25 3" brush="hole"/>
+				<voxbox id_="1232217600" pos="3.2 0.0 -0.2" rot="0.0 0.0 0.0" size="12 25 3" brush="hole"/>
+				<voxbox id_="1310734464" pos="1.3 0.0 -0.2" rot="0.0 0.0 0.0" size="12 25 3" brush="hole"/>
+			</group>
+		</group>
+		<group id_="1194728704" name="ROPES" pos="10.5 -0.1 17.6">
+			<group id_="172566816" name="rope_slack" pos="-7.5 0.1 -0.2" prop0="tags=unbreakable">
+				<body id_="1085080192" tags="map" pos="0.0 0.0 0.0" desc="loc@DESC_ROPE_SLACK;loc@DESC_ROPE_SLACK;loc@INFO_ROPE_SLACK"/>
+				<vox id_="468611008" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="671260672" tags="name=ropeslack amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="2103309696" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1312504064" pos="0.0 0.0 0.8" rot="0.0 0.0 0.0" desc="loc@DESC_SLACK_VALUE,2" file="MOD/main/demo_stations.vox" object="hanger70ropes">
+					<rope id_="846973440" name="rope" pos="-3.1 3.9 0.0" rot="0.0 0.0 0.0" slack="2">
+						<location id_="855690240" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location id_="139010336" pos="6.2 0.1 -0.1" rot="0.0 0.0 0.0"/>
+					</rope>
+				</vox>
+				<vox id_="602705856" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" desc="loc@DESC_SLACK_VALUE,1" file="MOD/main/demo_stations.vox" object="hanger70ropes">
+					<rope id_="999878272" name="rope" pos="-3.1 3.9 0.0" rot="0.0 0.0 0.0" slack="1">
+						<location id_="1619952128" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location id_="1853274624" pos="6.2 0.1 -0.1" rot="0.0 0.0 0.0"/>
+					</rope>
+				</vox>
+				<vox id_="623678656" pos="0.0 0.0 -0.8" rot="0.0 0.0 0.0" desc="loc@DESC_SLACK_VALUE,0" file="MOD/main/demo_stations.vox" object="hanger70ropes">
+					<rope id_="1883291904" name="rope" pos="-3.1 3.9 0.0" rot="0.0 0.0 0.0">
+						<location id_="1356874624" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location id_="1277505664" pos="6.2 0.1 -0.1" rot="0.0 0.0 0.0"/>
+					</rope>
+				</vox>
+				<vox id_="742830336" pos="0.0 0.0 -1.6" rot="0.0 0.0 0.0" desc="loc@DESC_SLACK_VALUE,-1" file="MOD/main/demo_stations.vox" object="hanger70ropes">
+					<rope id_="384129952" name="rope" pos="-3.1 3.9 0.0" rot="0.0 0.0 0.0" slack="-1">
+						<location id_="262815392" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+						<location id_="1519348224" pos="6.2 0.1 -0.1" rot="0.0 0.0 0.0"/>
+					</rope>
+				</vox>
+			</group>
+			<group id_="2059856640" name="rope_strength" pos="6.0 0.1 -0.2" prop0="tags=unbreakable">
+				<body id_="231618368" tags="map" pos="0.0 0.0 0.0" desc="loc@DESC_ROPE_STRENGTH;loc@DESC_ROPE_STRENGTH;loc@INFO_ROPE_STRENGTH"/>
+				<vox id_="1200037376" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1147801984" tags="name=ropestrength amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="439183552" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="375740832" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="hanger70"/>
+				<rope id_="715041408" name="rope" pos="1.45 2.0 0.1" rot="0.0 0.0 0.0" strength="3">
+					<location id_="1160516736" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="359028128" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="598970048" name="rope" pos="0.45 2.0 0.1" rot="0.0 0.0 0.0" strength="1">
+					<location id_="1681232128" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="1708562304" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="1616478592" name="rope" pos="-0.55 2.0 0.1" rot="0.0 0.0 0.0" strength="0.1">
+					<location id_="2036786560" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="1111689472" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="1090651136" name="rope" pos="-1.55 2.0 0.1" rot="0.0 0.0 0.0" strength="0">
+					<location id_="945283392" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="1761846272" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="959112384" name="rope" pos="-2.55 2.0 0.1" rot="0.0 0.0 0.0" strength="-1">
+					<location id_="119544960" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="2118252800" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="1850128640" name="rope" pos="2.45 2.0 0.1" rot="0.0 0.0 0.0" strength="5">
+					<location id_="1958138624" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="433743712" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<script id_="115874720" pos="-2.7 -0.1 1.6" file="MOD/script/activatebutton.lua">
+					<vox id_="694134144" tags="button" pos="-0.05 1.3 0.05" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="button"/>
+					<vox id_="554861632" pos="0.0 0.1 0.0" file="MOD/main/demo_stations.vox" object="buttonstand"/>
+					<vox id_="1057422336" tags="unbreakable obj" pos="0.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@DESC_STRENGTH_VALUE,-1" prop="true" file="MOD/main/metallic.vox" object="metallic0"/>
+					<vox id_="803454848" tags="unbreakable obj" pos="5.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@DESC_STRENGTH_VALUE,5" prop="true" file="MOD/main/metallic.vox" object="metallic100"/>
+					<vox id_="273891648" tags="unbreakable obj" pos="4.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@DESC_STRENGTH_VALUE,3" prop="true" file="MOD/main/metallic.vox" object="metallic80"/>
+					<vox id_="1625457536" tags="unbreakable obj" pos="3.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@DESC_STRENGTH_VALUE,1" prop="true" file="MOD/main/metallic.vox" object="metallic60"/>
+					<vox id_="952951616" tags="unbreakable obj" pos="2.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@DESC_STRENGTH_VALUE,0.1" prop="true" file="MOD/main/metallic.vox" object="metallic40"/>
+					<vox id_="918215424" tags="unbreakable obj" pos="1.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@DESC_STRENGTH_VALUE,0" prop="true" file="MOD/main/metallic.vox" object="metallic20"/>
+				</script>
+			</group>
+			<group id_="2070932864" name="rope_stretch" pos="19.6 0.1 -0.2" prop0="tags=unbreakable">
+				<body id_="1900922112" tags="map" pos="0.0 0.0 0.0" desc="loc@DESC_ROPE_STRETCH;loc@DESC_ROPE_STRETCH;loc@INFO_ROPE_STRETCH"/>
+				<vox id_="916511360" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1259940992" tags="name=ropemaxstretch amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="385309664" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="102963344" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="hanger70"/>
+				<rope id_="2087383424" name="rope" pos="1.45 2.0 0.1" rot="0.0 0.0 0.0" maxstretch="3.5">
+					<location id_="968025792" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="788315136" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="1486840448" name="rope" pos="0.45 2.0 0.1" rot="0.0 0.0 0.0" maxstretch="2.5">
+					<location id_="915331648" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="760591680" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="1000861312" name="rope" pos="-0.55 2.0 0.1" rot="0.0 0.0 0.0" maxstretch="1">
+					<location id_="797163008" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="782482048" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="832816768" name="rope" pos="-1.55 2.0 0.1" rot="0.0 0.0 0.0" maxstretch="0.1">
+					<location id_="696165888" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="1078788352" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="305088704" name="rope" pos="-2.55 2.0 0.1" rot="0.0 0.0 0.0">
+					<location id_="1979373568" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="1021047680" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="644127104" name="rope" pos="2.45 2.0 0.1" rot="0.0 0.0 0.0" maxstretch="4.5">
+					<location id_="812499392" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="2060970880" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<script id_="1062468928" pos="-2.7 -0.1 1.6" file="MOD/script/activatebutton.lua">
+					<vox id_="616010432" tags="button" pos="-0.05 1.3 0.05" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="button"/>
+					<vox id_="1217208832" pos="0.0 0.1 0.0" file="MOD/main/demo_stations.vox" object="buttonstand"/>
+					<vox id_="701540160" tags="unbreakable obj" pos="0.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@DESC_MAX_STRETCH,0" prop="true" file="MOD/main/metallic.vox" object="metallic0"/>
+					<vox id_="60493420" tags="unbreakable obj" pos="5.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@DESC_MAX_STRETCH,4.5" prop="true" file="MOD/main/metallic.vox" object="metallic100"/>
+					<vox id_="2093347584" tags="unbreakable obj" pos="4.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@DESC_MAX_STRETCH,3.5" prop="true" file="MOD/main/metallic.vox" object="metallic80"/>
+					<vox id_="2032329856" tags="unbreakable obj" pos="3.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@DESC_MAX_STRETCH,2.5" prop="true" file="MOD/main/metallic.vox" object="metallic60"/>
+					<vox id_="439511232" tags="unbreakable obj" pos="2.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@DESC_MAX_STRETCH,1" prop="true" file="MOD/main/metallic.vox" object="metallic40"/>
+					<vox id_="1265905152" tags="unbreakable obj" pos="1.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@DESC_MAX_STRETCH,0.1" prop="true" file="MOD/main/metallic.vox" object="metallic20"/>
+				</script>
+			</group>
+		</group>
+		<group id_="241973680" name="MATERIALS" pos="12.2 -9.2 -11.4">
+			<group id_="1485529600" name="materials buoyancy" pos="15.9 9.2 0.0">
+				<body id_="1726847872" tags="map" pos="0.0 0.0 0.0" desc="loc@DESC_MATERIALS;loc@NAME_MATERIALS_BUOYANCY;loc@INFO_MATERIALS_BUOYANCY"/>
+				<vox id_="1849735424" tags="unbreakable" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1135808256" tags="name=materialbuoyancy amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="1617199488" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<water id_="1764861184" name="water" pos="0.5 0.8 0.0" rot="0.0 0.0 0.0" size="7.8 3"/>
+				<vox id_="243481104" tags="unbreakable" pos="0.5 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="basin"/>
+				<script id_="1642039168" pos="-2.7 -0.1 1.8" file="MOD/script/activatebutton.lua">
+					<vox id_="1784129920" tags="button unbreakable" pos="-0.05 1.3 0.05" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="button"/>
+					<vox id_="1043658944" tags="unbreakable" pos="0.0 0.1 0.0" file="MOD/main/demo_stations.vox" object="buttonstand"/>
+					<vox id_="1398885760" tags="obj" pos="0.1 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@GLASS_DESC" prop="true" file="MOD/main/materials.vox" object="glass"/>
+					<vox id_="821150656" tags="obj" pos="6.1 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@HARD_MASONRY_DESC" prop="true" file="MOD/main/materials.vox" object="hard masonry"/>
+					<vox id_="903796608" tags="obj" pos="5.6 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@HARD_METAL_DESC" prop="true" file="MOD/main/materials.vox" object="hard metal"/>
+					<vox id_="216609696" tags="obj" pos="5.1 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@PLASTIC_DESC" prop="true" file="MOD/main/materials.vox" object="plastic"/>
+					<vox id_="1514694912" tags="obj" pos="4.6 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@HEAVY_METAL_DESC" prop="true" file="MOD/main/materials.vox" object="heavy metal"/>
+					<vox id_="786414464" tags="obj" pos="4.1 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@WEAK_METAL_DESC" prop="true" file="MOD/main/materials.vox" object="weak metal"/>
+					<vox id_="510687680" tags="obj" pos="3.6 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@PLASTER_DESC" prop="true" file="MOD/main/materials.vox" object="plaster"/>
+					<vox id_="1566733696" tags="obj" pos="3.1 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@BRICK_DESC" prop="true" file="MOD/main/materials.vox" object="brick"/>
+					<vox id_="915790400" tags="obj" pos="2.6 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@CONCRETE_DESC" prop="true" file="MOD/main/materials.vox" object="concrete"/>
+					<vox id_="1813295232" tags="obj" pos="2.1 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@WOOD_DESC" prop="true" file="MOD/main/materials.vox" object="wood"/>
+					<vox id_="1052375808" tags="obj" pos="1.6 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@ROCK_DESC" prop="true" file="MOD/main/materials.vox" object="rock"/>
+					<vox id_="169289824" tags="obj" pos="1.1 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@DIRT_DESC" prop="true" file="MOD/main/materials.vox" object="dirt"/>
+					<vox id_="1207640064" tags="obj" pos="0.6 1.1 -1.7" rot="0.0 0.0 0.0" desc="loc@GRASS_DESC" prop="true" file="MOD/main/materials.vox" object="grass"/>
+				</script>
+			</group>
+			<group id_="303056960" name="materials weight" pos="3.8 9.1 0.0" rot="0.0 0.0 0.0" prop0="slack=-1">
+				<body id_="1655933696" tags="map" pos="0.0 0.1 0.0" desc="loc@DESC_MATERIALS;loc@NAME_MATERIAL_WEIGHTS;loc@INFO_MATERIAL_WEIGHTS"/>
+				<vox id_="1834988928" tags="unbreakable" pos="-3.8 0.1 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1436571264" tags="name=materialweight amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="2017583360" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1285698176" tags="unbreakable" pos="0.0 0.1 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="hanger70"/>
+				<script id_="613519936" pos="-2.7 0.0 1.6" rot="0.0 0.0 0.0" file="MOD/script/activatebutton.lua">
+					<vox id_="822199296" tags="button unbreakable" pos="-0.05 1.3 0.05" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="button"/>
+					<vox id_="27854500" tags="unbreakable" pos="0.0 0.1 0.0" file="MOD/main/demo_stations.vox" object="buttonstand"/>
+					<vox id_="753906624" tags="obj" pos="0.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@GRASS_DESC" prop="true" file="MOD/main/materials.vox" object="grass"/>
+					<vox id_="558728512" tags="obj" pos="-0.4 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@GLASS_DESC" prop="true" file="MOD/main/materials.vox" object="glass"/>
+					<vox id_="492074304" tags="obj" pos="5.6 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@HARD_MASONRY_DESC" prop="true" file="MOD/main/materials.vox" object="hard masonry"/>
+					<vox id_="503871520" tags="obj" pos="5.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@HARD_METAL_DESC" prop="true" file="MOD/main/materials.vox" object="hard metal"/>
+					<vox id_="2097345536" tags="obj" pos="4.6 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@PLASTIC_DESC" prop="true" file="MOD/main/materials.vox" object="plastic"/>
+					<vox id_="1049229888" tags="obj" pos="4.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@HEAVY_METAL_DESC" prop="true" file="MOD/main/materials.vox" object="heavy metal"/>
+					<vox id_="428566048" tags="obj" pos="3.6 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@WEAK_METAL_DESC" prop="true" file="MOD/main/materials.vox" object="weak metal"/>
+					<vox id_="954786688" tags="obj" pos="3.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@PLASTER_DESC" prop="true" file="MOD/main/materials.vox" object="plaster"/>
+					<vox id_="1545367680" tags="obj" pos="2.6 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@BRICK_DESC" prop="true" file="MOD/main/materials.vox" object="brick"/>
+					<vox id_="2001984896" tags="obj" pos="2.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@CONCRETE_DESC" prop="true" file="MOD/main/materials.vox" object="concrete"/>
+					<vox id_="1026225344" tags="obj" pos="1.6 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@WOOD_DESC" prop="true" file="MOD/main/materials.vox" object="wood"/>
+					<vox id_="1935330688" tags="obj" pos="1.1 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@ROCK_DESC" prop="true" file="MOD/main/materials.vox" object="rock"/>
+					<vox id_="253246560" tags="obj" pos="0.6 1.5 -1.5" rot="0.0 0.0 0.0" desc="loc@DIRT_DESC" prop="true" file="MOD/main/materials.vox" object="dirt"/>
+				</script>
+				<rope id_="1594063872" name="rope" pos="1.95 2.1 0.1" rot="0.0 0.0 0.0">
+					<location id_="627479936" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="214905664" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="411132416" name="rope" pos="2.45 2.1 0.1" rot="0.0 0.0 0.0">
+					<location id_="1387416320" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="657956032" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="2024137344" name="rope" pos="2.95 2.1 0.1" rot="0.0 0.0 0.0">
+					<location id_="1174738944" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="821085120" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="1226187904" name="rope" pos="1.45 2.1 0.1" rot="0.0 0.0 0.0">
+					<location id_="1535012352" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="1871494656" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="1073938432" name="rope" pos="0.95 2.1 0.1" rot="0.0 0.0 0.0">
+					<location id_="904124288" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="1040316416" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="74584520" name="rope" pos="0.45 2.1 0.1" rot="0.0 0.0 0.0">
+					<location id_="1937100288" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="1075708032" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="2028987264" name="rope" pos="-0.05 2.1 0.1" rot="0.0 0.0 0.0">
+					<location id_="305613024" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="98834320" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="517766016" name="rope" pos="-0.55 2.1 0.1" rot="0.0 0.0 0.0">
+					<location id_="1248012672" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="275530176" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="1640990464" name="rope" pos="-1.05 2.1 0.1" rot="0.0 0.0 0.0">
+					<location id_="1321745152" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="1505781504" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="1180965248" name="rope" pos="-1.55 2.1 0.1" rot="0.0 0.0 0.0">
+					<location id_="1819783680" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="1624867712" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="831964736" name="rope" pos="-2.05 2.1 0.1" rot="0.0 0.0 0.0">
+					<location id_="1108281344" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="204353728" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="730312192" name="rope" pos="-2.55 2.1 0.1" rot="0.0 0.0 0.0" strength="1.5">
+					<location id_="1964364928" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="7995880" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+				<rope id_="985459456" name="rope" pos="-3.05 2.1 0.1" rot="0.0 0.0 0.0">
+					<location id_="1665764608" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+					<location id_="1939328640" pos="0.0 2.0 0.0" rot="0.0 0.0 0.0"/>
+				</rope>
+			</group>
+			<group id_="694723968" name="materials" pos="-9.2 9.2 0.0">
+				<body id_="663133696" tags="map" pos="0.0 0.0 0.0" desc="loc@DESC_MATERIALS;loc@DESC_MATERIALS;loc@INFO_MATERIALS"/>
+				<vox id_="391273792" tags="unbreakable" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1961612160" tags="name=materialpalette amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="1175722112" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="329797280" tags="unbreakable" pos="0.5 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="table70"/>
+				<vox id_="1344618624" pos="3.4 1.0 0.1" desc="loc@HARD_MASONRY_DESC" prop="true" file="MOD/main/materials.vox" object="hard masonry"/>
+				<vox id_="58068440" pos="2.9 1.0 0.1" desc="loc@HARD_METAL_DESC" prop="true" file="MOD/main/materials.vox" object="hard metal"/>
+				<vox id_="728280448" pos="2.4 1.0 0.1" desc="loc@PLASTIC_DESC" prop="true" file="MOD/main/materials.vox" object="plastic"/>
+				<vox id_="255409376" pos="1.9 1.0 0.1" desc="loc@HEAVY_METAL_DESC" prop="true" file="MOD/main/materials.vox" object="heavy metal"/>
+				<vox id_="940236864" pos="1.4 1.0 0.1" desc="loc@WEAK_METAL_DESC" prop="true" file="MOD/main/materials.vox" object="weak metal"/>
+				<vox id_="1257647104" pos="0.9 1.0 0.1" desc="loc@PLASTER_DESC" prop="true" file="MOD/main/materials.vox" object="plaster"/>
+				<vox id_="754168768" pos="0.4 1.0 0.1" desc="loc@BRICK_DESC" prop="true" file="MOD/main/materials.vox" object="brick"/>
+				<vox id_="57019800" pos="-0.1 1.0 0.1" desc="loc@CONCRETE_DESC" prop="true" file="MOD/main/materials.vox" object="concrete"/>
+				<vox id_="1399213440" pos="-0.6 1.0 0.1" desc="loc@WOOD_DESC" prop="true" file="MOD/main/materials.vox" object="wood"/>
+				<vox id_="118824016" pos="-1.1 1.0 0.1" desc="loc@ROCK_DESC" prop="true" file="MOD/main/materials.vox" object="rock"/>
+				<vox id_="1270558464" pos="-1.6 1.0 0.1" desc="loc@DIRT_DESC" prop="true" file="MOD/main/materials.vox" object="dirt"/>
+				<vox id_="1547530496" pos="-2.1 1.0 0.1" desc="loc@GRASS_DESC" prop="true" file="MOD/main/materials.vox" object="grass"/>
+				<vox id_="861916544" pos="-2.6 1.0 0.1" desc="loc@GLASS_DESC" prop="true" file="MOD/main/materials.vox" object="glass"/>
+			</group>
+		</group>
+		<group id_="335826944" name="LIGHTS" pos="15.1 -0.1 54.19999" rot="0.0 180.0 0.0">
+			<group id_="1692504960" name="cone light" pos="-20.0 0.1 2.7">
+				<body id_="1228940544" tags="map" pos="6.0 0.0 -3.4" desc="loc@DESC_CONE_LIGHT;loc@DESC_CONE_LIGHT;loc@INFO_CONE_LIGHT"/>
+				<vox id_="1913047040" tags="unbreakable" pos="3.2 0.0 1.3" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1476288512" tags="name=lightcone amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="1672580864" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="612733440" tags="unbreakable" pos="3.2 0.1 -8.8" rot="0.0 -90.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1997921408" tags="name=lightconeb amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="634623808" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1378568320" tags="unbreakable" pos="3.2 0.1 -1.8" rot="0.0 -90.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="188755200" tags="name=lightconea amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="908974272" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1555723008" tags="unbreakable" pos="3.2 0.1 -15.8" rot="0.0 -90.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="809812224" tags="name=lightconec amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="696296960" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<voxbox id_="211366496" pos="0.0 4.0 -21.0" rot="0.0 0.0 0.0" size="120 3 211" color="0.5 0.5 0.5"/>
+				<voxbox id_="2019221888" pos="0.0 0.0 -21.0" rot="0.0 0.0 0.0" size="120 1 211" color="0.5 0.5 0.5"/>
+				<voxbox id_="1709217664" pos="0.3 0.0 -21.0" rot="0.0 0.0 0.0" size="114 40 3" color="0.5 0.5 0.5"/>
+				<voxbox id_="1814802560" pos="2.0 0.0 -13.9" rot="0.0 0.0 0.0" size="97 40 3" color="0.5 0.5 0.5"/>
+				<voxbox id_="764655168" pos="2.0 0.0 -6.9" rot="0.0 0.0 0.0" size="97 40 3" color="0.5 0.5 0.5"/>
+				<voxbox id_="843106560" pos="12.0 0.0 -0.2" rot="0.0 180.0 0.0" size="3 40 208" color="0.5 0.5 0.5"/>
+				<voxbox id_="1359234048" pos="0.3 0.0 -0.2" rot="0.0 180.0 0.0" size="3 40 208" color="0.5 0.5 0.5"/>
+				<voxbox id_="1261382784" pos="0.0 0.0 -0.2" rot="0.0 0.0 0.0" size="120 40 3" color="0.5 0.5 0.5">
+					<voxbox id_="862178688" pos="0.6 0.1 0.0" size="20 25 3" brush="hole"/>
+				</voxbox>
+				<vox id_="996404608" pos="6.0 3.6 -3.3" file="MOD/main/demo_props.vox" object="spotlight">
+					<light id_="900257408" pos="0.05 0.1 -0.05" rot="90.0 -90.0 0.0" type="cone"/>
+				</vox>
+				<vox id_="471888000" pos="6.0 3.6 -10.2" file="MOD/main/demo_props.vox" object="spotlight">
+					<light id_="707635392" pos="0.05 0.1 -0.05" rot="90.0 -90.0 0.0" type="cone" color="0.6 0.68 0.84" scale="3" angle="30" penumbra="0" size="0.1" fogscale="15"/>
+				</vox>
+				<vox id_="1284911744" pos="6.0 3.6 -17.0" file="MOD/main/demo_props.vox" object="spotlight">
+					<light id_="1982978304" pos="0.05 0.1 -0.05" rot="90.0 -90.0 0.0" type="cone" color="0.88 0.77 0.51" scale="3" angle="30" penumbra="30" size="0.1"/>
+				</vox>
+			</group>
+			<group id_="1129385216" name="sphere light" pos="-6.0 0.1 2.7">
+				<body id_="638621760" tags="map" pos="6.0 0.0 -3.4" desc="loc@DESC_SPHERE_LIGHT;loc@DESC_SPHERE_LIGHT;loc@INFO_SPHERE_LIGHT"/>
+				<vox id_="1059060864" tags="unbreakable" pos="3.2 0.0 1.3" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1089602560" tags="name=lightsphere amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="287786144" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="205336816" tags="unbreakable" pos="3.2 0.1 -8.8" rot="0.0 -90.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="696165888" tags="name=lightsphereb amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="84677680" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1147736448" tags="unbreakable" pos="3.2 0.1 -1.8" rot="0.0 -90.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1976883072" tags="name=lightspherea amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="1174083584" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1807331072" tags="unbreakable" pos="3.2 0.1 -15.8" rot="0.0 -90.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="559187264" tags="name=lightspherec amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="1792715648" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="333074272" pos="7.7 0.1 -3.3" prop="true" file="MOD/main/demo_props.vox" object="floorlamp">
+					<light id_="1497785600" pos="0.05 1.05 -0.05" rot="0.0 0 0.0" type="sphere"/>
+				</vox>
+				<vox id_="643275072" pos="7.7 0.1 -10.4" prop="true" file="MOD/main/demo_props.vox" object="floorlamp">
+					<light id_="147006224" pos="0.05 1.05 -0.05" rot="0.0 0 0.0" type="sphere" color="0.61 0.75 0.24" unshadowed="0.4" sound="MOD/snd/ambience/buzz3.ogg"/>
+				</vox>
+				<vox id_="351491008" pos="7.7 0.1 -17.5" prop="true" file="MOD/main/demo_props.vox" object="floorlamp">
+					<light id_="2045765504" pos="0.05 1.05 -0.05" rot="0.0 0 0.0" type="sphere" color="1 .7 .5" size="0.4" glare="0.5"/>
+				</vox>
+				<voxbox id_="1462590592" pos="0.3 4.0 -21.0" rot="0.0 0.0 0.0" size="120 3 211" color="0.5 0.5 0.5"/>
+				<voxbox id_="1721932416" pos="0.3 0.0 -21.0" rot="0.0 0.0 0.0" size="120 1 211" color="0.5 0.5 0.5"/>
+				<voxbox id_="473854208" pos="0.3 0.0 -0.2" rot="0.0 0.0 0.0" size="120 40 3" color="0.5 0.5 0.5">
+					<voxbox id_="285754400" pos="0.6 0.1 0.0" size="20 25 3" brush="hole"/>
+				</voxbox>
+				<voxbox id_="1155273600" pos="0.3 0.0 -21.0" rot="0.0 0.0 0.0" size="120 1 211" color="0.5 0.5 0.5"/>
+				<voxbox id_="1950339328" pos="0.6 0.0 -21.0" rot="0.0 0.0 0.0" size="114 40 3" color="0.5 0.5 0.5"/>
+				<voxbox id_="1093993728" pos="2.3 0.0 -13.9" rot="0.0 0.0 0.0" size="97 40 3" color="0.5 0.5 0.5"/>
+				<voxbox id_="1441224576" pos="2.3 0.0 -6.9" rot="0.0 0.0 0.0" size="97 40 3" color="0.5 0.5 0.5"/>
+				<voxbox id_="1044445440" pos="12.3 0.0 -0.2" rot="0.0 180.0 0.0" size="3 40 208" color="0.5 0.5 0.5"/>
+				<voxbox id_="105650480" pos="0.6 0.0 -0.2" rot="0.0 180.0 0.0" size="3 40 208" color="0.5 0.5 0.5"/>
+			</group>
+			<group id_="1621066368" name="area light" pos="8.0 0.1 2.7">
+				<body id_="831243840" tags="map" pos="6.0 0.0 -3.4" desc="loc@DESC_AREA_LIGHT;loc@DESC_AREA_LIGHT;loc@INFO_AREA_LIGHT"/>
+				<vox id_="2047928320" tags="unbreakable" pos="3.2 0.0 1.3" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1867169024" tags="name=lightarea amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="1589476096" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1758962560" tags="unbreakable" pos="3.2 0.1 -15.8" rot="0.0 -90.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="101587000" tags="name=lightareac amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="487552064" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1842460416" tags="unbreakable" pos="3.2 0.1 -8.8" rot="0.0 -90.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1257909248" tags="name=lightareab amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="283198336" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1137840000" tags="unbreakable" pos="3.2 0.1 -1.8" rot="0.0 -90.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1797565568" tags="name=lightareaa amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="1694536704" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1798024320" pos="8.0 3.2 -3.3" file="MOD/main/demo_props.vox" object="ceilinglamp">
+					<light id_="662281728" pos="0.0 0.0 -0.05" rot="90.0 0.0 0.0" type="area" size="1.2 0.3"/>
+				</vox>
+				<vox id_="1892401920" pos="8.0 3.2 -10.1" file="MOD/main/demo_props.vox" object="ceilinglamp">
+					<light id_="1980553216" pos="0.0 0.0 -0.05" rot="90.0 0.0 0.0" type="area" color="1 .8 .6" size="1.2 .3" reach="2" fogscale="3"/>
+				</vox>
+				<vox id_="1151931008" pos="8.0 3.2 -17.3" file="MOD/main/demo_props.vox" object="ceilinglamp">
+					<light id_="792509696" pos="0.0 0.0 -0.05" rot="90.0 0.0 0.0" type="area" color="1 .8 .6" scale="8" size="1.2 .3" reach="8"/>
+					<light id_="1461083264" pos="0.0 0.2 -0.05" rot="-90.0 0.0 0.0" type="area" color="1 .8 .6" scale="1" size="1.2 .3"/>
+				</vox>
+				<voxbox id_="1467899392" pos="0.0 4.0 -21.1" rot="0.0 0.0 0.0" size="120 3 211" color="0.5 0.5 0.5"/>
+				<voxbox id_="1196432640" pos="0.0 0.0 -21.1" rot="0.0 0.0 0.0" size="120 1 211" color="0.5 0.5 0.5"/>
+				<voxbox id_="1636992640" pos="0.0 0.0 -0.3" rot="0.0 0.0 0.0" size="120 40 3" color="0.5 0.5 0.5">
+					<voxbox id_="1051916992" pos="0.6 0.1 0.0" size="20 25 3" brush="hole"/>
+				</voxbox>
+				<voxbox id_="1083507328" pos="0.0 0.0 -21.1" rot="0.0 0.0 0.0" size="120 1 211" color="0.5 0.5 0.5"/>
+				<voxbox id_="2047731712" pos="0.3 0.0 -21.1" rot="0.0 0.0 0.0" size="114 40 3" color="0.5 0.5 0.5"/>
+				<voxbox id_="796638720" pos="2.0 0.0 -14.0" rot="0.0 0.0 0.0" size="97 40 3" color="0.5 0.5 0.5"/>
+				<voxbox id_="1276915840" pos="2.0 0.0 -7.0" rot="0.0 0.0 0.0" size="97 40 3" color="0.5 0.5 0.5"/>
+				<voxbox id_="1478647936" pos="12.0 0.0 -0.3" rot="0.0 180.0 0.0" size="3 40 208" color="0.5 0.5 0.5"/>
+				<voxbox id_="72290624" pos="0.3 0.0 -0.3" rot="0.0 180.0 0.0" size="3 40 208" color="0.5 0.5 0.5"/>
+			</group>
+		</group>
+		<group id_="244202048" name="EDITOR_MATERIALS" pos="-9.9 -0.1 -2.2">
+			<group id_="1859304320" name="materials" pos="-0.2 0.1 0.2" rot="0.0 180.0 0.0">
+				<body id_="159786528" tags="map" pos="-0.3 -0.1 0.2" desc="loc@DESC_EDITOR_MATERIALS;loc@DESC_EDITOR_MATERIALS;loc@INFO_EDITOR_MATERIALS"/>
+				<vox id_="1994054528" tags="unbreakable" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1021047680" tags="name=editormaterial amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="2132409472" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1309095936" tags="unbreakable" pos="0.5 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="table70"/>
+			</group>
+			<voxbox id_="906876992" name="glass" pos="2.1 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@GLASS_DESC" prop="true" size="5 10 15" material="glass"/>
+			<voxbox id_="836749184" name="wood" pos="1.5 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@WOOD_DESC" prop="true" size="5 10 15" material="wood"/>
+			<voxbox id_="1251682944" name="masonry" pos="0.9 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@MASONRY_DESC" prop="true" size="5 10 15" material="masonry"/>
+			<voxbox id_="2005196288" name="plaster" pos="0.3 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@PLASTER_DESC" prop="true" size="5 10 15" material="plaster"/>
+			<voxbox id_="490566912" name="metal" pos="-0.3 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@METAL_DESC" prop="true" size="5 10 15" material="metal"/>
+			<voxbox id_="1662291072" name="heavymetal" pos="-0.9 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@HEAVYMETAL_DESC" prop="true" size="5 10 15" material="heavymetal"/>
+			<voxbox id_="1424053120" name="rock" pos="-1.5 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@ROCK_DESC" prop="true" size="5 10 15" material="rock"/>
+			<voxbox id_="2033378560" name="dirt" pos="-2.1 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@DIRT_DESC" prop="true" size="5 10 15" material="dirt"/>
+			<voxbox id_="627217792" name="foliage" pos="-2.7 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@FOLIAGE_DESC" prop="true" size="5 10 15" material="foliage"/>
+			<voxbox id_="1741463296" name="ice" pos="-3.3 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@ICE_DESC" prop="true" size="5 10 15" material="ice"/>
+			<voxbox id_="1614643456" name="unphysical" pos="-3.9 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@UNPHYSICAL_DESC" prop="true" size="5 10 15" material="unphysical"/>
+		</group>
+		<group id_="2102719872" name="EDITOR_TEXTURES" pos="-9.8 -0.1 4.6" rot="0.0 0.0 0.0">
+			<group id_="1990318720" name="textures" pos="-0.2 0.1 0.2" rot="0.0 180.0 0.0">
+				<body id_="887149440" tags="map" pos="-0.3 -0.1 0.2" desc="loc@DESC_EDITOR_TEXTURES;loc@DESC_EDITOR_TEXTURES;loc@INFO_EDITOR_TEXTURES"/>
+				<vox id_="1093797120" tags="unbreakable" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="471035968" tags="name=editortextures amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="1570666112" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1919076736" tags="unbreakable" pos="0.5 1.7 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="table70"/>
+				<vox id_="1339703168" tags="unbreakable" pos="0.5 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="table70">
+					<voxbox id_="1541828480" tags="unbreakable" pos="-3.5 0.0 -1.0" size="1 24 20"/>
+					<voxbox id_="1738448512" tags="unbreakable" pos="3.4 0.0 -1.0" size="1 24 20"/>
+				</vox>
+			</group>
+			<voxbox id_="1168316032" name="texture" pos="2.1 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,1,1.0" texture="1" prop="true" size="5 10 15"/>
+			<voxbox id_="900060800" name="texture" pos="1.5 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,2,1.0," texture="2" prop="true" size="5 10 15"/>
+			<voxbox id_="13960020" name="texture" pos="0.9 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,3,1.0" texture="3" prop="true" size="5 10 15"/>
+			<voxbox id_="2041636480" name="texture" pos="0.3 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,4,1.0" texture="4" prop="true" size="5 10 15"/>
+			<voxbox id_="456944896" name="texture" pos="-0.3 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,5,1.0" texture="5" prop="true" size="5 10 15"/>
+			<voxbox id_="181349184" name="texture" pos="-0.9 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,6,1.0" texture="6" prop="true" size="5 10 15"/>
+			<voxbox id_="433350464" name="texture" pos="-1.5 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,7,1.0" texture="7" prop="true" size="5 10 15"/>
+			<voxbox id_="1398754688" name="texture" pos="-2.1 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,8,1.0" texture="8" prop="true" size="5 10 15"/>
+			<voxbox id_="1524984704" name="texture" pos="-2.7 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,9,1.0" texture="9" prop="true" size="5 10 15"/>
+			<voxbox id_="1308702720" name="texture" pos="-3.3 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,10,1.0" texture="10" prop="true" size="5 10 15"/>
+			<voxbox id_="1867890048" name="texture" pos="-3.9 1.1 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,11,1.0" texture="11" prop="true" size="5 10 15"/>
+			<voxbox id_="368465888" name="texture" pos="2.1 2.8 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,1,0.5" texture="1 0.5" prop="true" size="5 10 15"/>
+			<voxbox id_="1120013056" name="texture" pos="1.5 2.8 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,2,0.5" texture="2 0.5" prop="true" size="5 10 15"/>
+			<voxbox id_="694855104" name="texture" pos="0.9 2.8 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,3,0.5" texture="3 0.5" prop="true" size="5 10 15"/>
+			<voxbox id_="1447385344" name="texture" pos="0.3 2.8 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,4,0.5" texture="4 0.5" prop="true" size="5 10 15"/>
+			<voxbox id_="1969870208" name="texture" pos="-0.3 2.8 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,5,0.5" texture="5 0.5" prop="true" size="5 10 15"/>
+			<voxbox id_="240269632" name="texture" pos="-0.9 2.8 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,6,0.5" texture="6 0.5" prop="true" size="5 10 15"/>
+			<voxbox id_="1782819072" name="texture" pos="-1.5 2.8 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,7,0.5" texture="7 0.5" prop="true" size="5 10 15"/>
+			<voxbox id_="90051960" name="texture" pos="-2.1 2.8 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,8,0.5" texture="8 0.5" prop="true" size="5 10 15"/>
+			<voxbox id_="2121660928" name="texture" pos="-2.7 2.8 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,9,0.5" texture="9 0.5" prop="true" size="5 10 15"/>
+			<voxbox id_="1851767168" name="texture" pos="-3.3 2.8 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,10,0.5" texture="10 0.5" prop="true" size="5 10 15"/>
+			<voxbox id_="499873568" name="texture" pos="-3.9 2.8 -0.6" rot="0.0 0.0 0.0" desc="loc@TEXTURE_DESC,11,0.2" texture="11 0.2" prop="true" size="5 10 15"/>
+		</group>
+		<group id_="1728355328" name="VOXAGON" pos="-9.9 -0.1 21.8">
+			<group id_="1469800064" name="materials" pos="-0.2 0.1 0.2" rot="0.0 180.0 0.0">
+				<body id_="2090201728" tags="map" pos="-0.3 -0.1 0.2" desc="loc@DESC_VOXAGON;loc@DESC_VOXAGON;loc@INFO_VOXAGON"/>
+				<vox id_="102635640" tags="unbreakable" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1300641280" tags="name=voxagon amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="156837216" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="1788521088" tags="unbreakable" pos="0.5 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="table70"/>
+				<voxagon id_="585206656" name="raptor" pos="1.1 2.0 -0.1" rot="-90.0 180.0 0.0" desc="loc@GRASS_DESC_2" prop="true" brush="LEVEL/materials.vox" object="grass" extrude="5">
+					<vertex pos="-1.7 0.7"/>
+					<vertex pos="-2.2 0.5"/>
+					<vertex pos="-1.4 0.4"/>
+					<vertex pos="-1.2 0.2"/>
+					<vertex pos="-1.5 -0.2"/>
+					<vertex pos="-1.5 -0.4"/>
+					<vertex pos="-1.0 0.1"/>
+					<vertex pos="-0.5 -0.4"/>
+					<vertex pos="-0.7 -0.8"/>
+					<vertex pos="-1.1 -1.0"/>
+					<vertex pos="-0.2 -1.0"/>
+					<vertex pos="-0.4 -0.8"/>
+					<vertex pos="-0.2 -0.3"/>
+					<vertex pos="1.8 0.2"/>
+					<vertex pos="-0.1 0.5"/>
+					<vertex pos="-1.1 0.8"/>
+					<vertex pos="-1.2 1.1"/>
+					<vertex pos="-2.3 0.9"/>
+				</voxagon>
+				<voxagon id_="1963512832" name="crown" pos="-1.7 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@METALLIC100ROUGHNESS100_DESC_2" prop="true" brush="MOD/main/metallic_and_roughness.vox" object="metallic100roughness100" extrude="4">
+					<vertex pos="-0.7 -0.7"/>
+					<vertex pos="-0.3 -0.2"/>
+					<vertex pos="0.0 -1.0"/>
+					<vertex pos="0.3 -0.2"/>
+					<vertex pos="0.7 -0.7"/>
+					<vertex pos="0.5 0.5"/>
+					<vertex pos="-0.5 0.5"/>
+				</voxagon>
+			</group>
+		</group>
+		<group id_="1795730432" name="HOLE" pos="-9.9 -0.1 28.9">
+			<group id_="605327424" name="materials" pos="-0.2 0.1 0.2" rot="0.0 180.0 0.0">
+				<body id_="2076634880" tags="map" pos="-0.3 -0.1 0.2" desc="loc@DESC_HOLE;loc@DESC_HOLE;loc@INFO_HOLE"/>
+				<vox id_="822789184" tags="unbreakable" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1389775744" tags="name=hole amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="1146753408" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="882627200" tags="unbreakable" pos="0.5 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="table70"/>
+				<voxagon id_="1766696192" pos="-1.8 2.0 -0.4" rot="-90.0 -180.0 0.0" desc="loc@GRASS_DESC_3" prop="true" brush="LEVEL/materials.vox" object="grass" extrude="5">
+					<vertex pos="-1.7 0.7"/>
+					<vertex pos="-2.2 0.5"/>
+					<vertex pos="-1.4 0.4"/>
+					<vertex pos="-1.2 0.2"/>
+					<vertex pos="-1.5 -0.2"/>
+					<vertex pos="-1.5 -0.4"/>
+					<vertex pos="-1.0 0.1"/>
+					<vertex pos="-0.5 -0.4"/>
+					<vertex pos="-0.7 -0.8"/>
+					<vertex pos="-1.1 -1.0"/>
+					<vertex pos="-0.2 -1.0"/>
+					<vertex pos="-0.4 -0.8"/>
+					<vertex pos="-0.2 -0.3"/>
+					<vertex pos="1.8 0.2"/>
+					<vertex pos="-0.1 0.5"/>
+					<vertex pos="-1.1 0.8"/>
+					<vertex pos="-1.2 1.1"/>
+					<vertex pos="-2.3 0.9"/>
+					<voxagon id_="467496832" pos="-0.6 0.0 0.6" rot="0.0 0.0 0.0" brush="hole" extrude="5">
+						<vertex pos="0.2 -0.8"/>
+						<vertex pos="1.1 -0.5"/>
+						<vertex pos="-0.7 0.0"/>
+					</voxagon>
+				</voxagon>
+				<voxbox id_="743158080" pos="0.6 1.0 -0.2" rot="0.0 0.0 0.0" desc="loc@A_VOXBOX_DESC" prop="true" size="13 13 3">
+					<voxbox id_="1051589312" pos="0.2 0.1 0.0" size="9 7 3" brush="hole"/>
+				</voxbox>
+				<vox id_="874434688" pos="2.9 1.0 0.1" rot="0.0 0.0 0.0" desc="loc@BARREL_YELLOW_DESC" prop="true" file="MOD/assets/props/barrels.vox" object="barrel_yellow">
+					<voxbox id_="54988060" pos="-0.3 0.3 -0.0" size="5 7 5" brush="hole"/>
+				</vox>
+			</group>
+		</group>
+		<group id_="959046848" name="EXPLOSIVE" pos="-21.9 -0.1 42.7" rot="0.0 270.0 0.0">
+			<group id_="915331648" name="explosives" pos="0.50001 0.1 -5.2" rot="0.0 180.0 0.0">
+				<body id_="120855760" tags="map" pos="-0.3 -0.1 0.2" desc="loc@DESC_EXPLOSIVE_TAG;loc@DESC_EXPLOSIVE_TAG;loc@INFO_EXPLOSIVE_TAG"/>
+				<vox id_="1545891968" tags="unbreakable" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="311052832" tags="name=explosive amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="1942015744" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<voxbox id_="290276672" name="explosive" tags="explosive=3" pos="1.9 1.0 -0.2" rot="0.0 0.0 0.0" desc="loc@EXPLOSIVE_DESC,3" prop="true" size="5 5 5 " material="wood" color="0.85 0.27 0.27"/>
+				<voxbox id_="1545236608" name="explosive" tags="explosive=1" pos="0.1 1.0 -0.2" rot="0.0 0.0 0.0" desc="loc@EXPLOSIVE_DESC,1" prop="true" size="5 5 5 " material="wood" color="0.85 0.27 0.27"/>
+				<voxbox id_="1489003264" name="explosive" tags="explosive=0.5" pos="-1.7 1.0 -0.2" rot="0.0 0.0 0.0" desc="loc@EXPLOSIVE_DESC,0.5" prop="true" size="5 5 5 " material="wood" color="0.85 0.27 0.27"/>
+				<vox id_="489649344" tags="unbreakable" pos="0.5 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="table70"/>
+				<voxbox id_="52432000" pos="-9.2 0.0 -11.8" rot="0.0 0.0 0.0" desc="loc@WALLBRICKPLAIN_DESC" prop="false" size="193 50 5" brush="MOD/assets/industrial/components.vox" object="wall-brick-plain"/>
+			</group>
+		</group>
+		<group id_="1052572416" name="UNBREAKABLE" pos="54.9 -0.1 20.6" rot="0.0 90.0 0.0">
+			<group id_="368793568" name="unbreakable" pos="0.5 0.1 -5.2" rot="0.0 180.0 0.0">
+				<body id_="287982752" tags="map" pos="0.1 -0.2 -1.1" desc="loc@DESC_UNBREAKABLE_TAG;loc@DESC_UNBREAKABLE_TAG;loc@INFO_UNBREAKABLE_TAG"/>
+				<vox id_="1796123648" tags="unbreakable" pos="-3.1 0.0 -0.4" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1680838784" tags="name=unbreakable amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="1510959104" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<voxbox id_="1151013504" tags="unbreakable" pos="-4.0 0.0 -3.6" rot="0.0 0.0 0.0" desc="loc@WALLBRICKPLAIN_DESC" prop="false" size="88 50 5" brush="MOD/assets/industrial/components.vox" object="wall-brick-plain"/>
+			</group>
+		</group>
+		<group id_="53611720" name="NOCULL" pos="46.5 -0.1 52.1">
+			<group id_="458780" name="nocull" pos="-0.2 0.1 0.2" rot="0.0 180.0 0.0" prop0="tags=unbreakable">
+				<body id_="2042357504" tags="map" pos="-0.3 -0.1 0.2" desc="loc@DESC_NO_CULL_TAG;loc@DESC_NO_CULL_TAG; loc@INFO_NO_CULL_TAG"/>
+				<vox id_="1227957504" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="1803660800" tags="name=nocull amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="356209888" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<voxbox id_="1287598848" pos="0.8 1.0 -0.3" rot="0.0 0.0 0.0" desc="loc@DOESNT_HAVE_DESC" size="3 20 3" color="1.0 0.0 0.0"/>
+				<voxbox id_="1688310400" tags="nocull" pos="0.1 1.0 -0.3" rot="0.0 0.0 0.0" desc="loc@HAVE_THE_DESC" size="3 20 3" color="0.0 1.0 0.0"/>
+				<voxbox id_="1751294336" tags="nocull" pos="2.5 1.0 -0.3" rot="0.0 0.0 0.0" desc="loc@HAVE_THE_DESC" size="3 10 3" color="0.0 1.0 0.0"/>
+				<voxbox id_="1209671808" pos="3.2 1.0 -0.3" rot="0.0 0.0 0.0" desc="loc@DOESNT_HAVE_DESC" size="3 10 3" color="1.0 0.0 0.0"/>
+				<voxbox id_="1745330176" pos="-1.6 1.0 -0.3" rot="0.0 0.0 0.0" desc="loc@DOESNT_HAVE_DESC" size="3 30 3" color="1.0 0.0 0.0"/>
+				<voxbox id_="1238706048" tags="nocull" pos="-2.3 1.0 -0.3" rot="0.0 0.0 0.0" desc="loc@HAVE_THE_DESC" size="3 30 3" color="0.0 1.0 0.0"/>
+				<vox id_="1204035328" pos="0.5 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="table70"/>
+			</group>
+		</group>
+		<group id_="808501440" name="VOXBOX" pos="-9.7 -0.1 14.1" rot="0.0 360.0 0.0">
+			<group id_="1471635200" name="voxbox" pos="-0.2 0.1 0.2" rot="0.0 180.0 0.0">
+				<body id_="1859435392" tags="map" pos="-0.3 -0.1 0.2" desc="loc@DESC_VOXBOX;loc@DESC_VOXBOX;loc@INFO_VOXBOX"/>
+				<vox id_="761312640" tags="unbreakable" pos="-3.8 0.0 1.2" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="74584520" tags="name=voxbox amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="469856256" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="731557504" tags="unbreakable" pos="0.5 0.0 0.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="table70"/>
+				<voxbox id_="1011216640" pos="-1.2 1.0 -0.7" rot="0.0 0.0 0.0" desc="loc@PLANKSPLAINMEDIUM_BROWN_DESC" prop="true" size="18 3 14" brush="MOD/assets/industrial/innerfloors.vox" object="planks-plain-medium_brown" offset="0 3 0"/>
+				<voxbox id_="1029109056" pos="-2.4 1.0 -0.4" rot="0.0 0.0 0.0" desc="loc@A_VOXBOX_DESC_2" prop="true" size="8 8 8"/>
+				<voxbox id_="1068236480" pos="1.1 1.0 -0.3" rot="0.0 0.0 0.0" desc="loc@WALLBRICKPLAIN_DESC" prop="true" size="23 20 5" brush="MOD/assets/industrial/components.vox" object="wall-brick-plain"/>
+			</group>
+		</group>
+		<group id_="607752448" name="SOUNDTRIGGERS" pos="-32.3 0.0 10.7" rot="0.0 -90.0 0.0">
+			<group id_="610177408" name="soundtriggers" pos="0.0 0.0 -0.1" rot="0.0 -180.0 0.0">
+				<body id_="599953152" tags="map" pos="-0.1 0.0 -0.1" desc="loc@DESC_SOUND_TRIGGER;loc@DESC_SOUND_TRIGGER;loc@INFO_SOUND_TRIGGER"/>
+				<vox id_="704227328" pos="-0.3 0.0 1.0" rot="0.0 0.0 0.0" file="MOD/main/demo_stations.vox" object="monitor1">
+					<screen id_="71635216" tags="name=soundtriggers amount=1 unbreakable" pos="0.0 1.7 0.11" size="1.2 .8" bulge="0.1" resolution="640 480" script="MOD/script/infoscreen.lua" enabled="true" interactive="false" emissive="0.2">
+						<light id_="1876606848" pos="0.0 0.0 0.0" type="area" color=".8 .8 1" scale="4" size="1.2 .8" fogiter="2"/>
+					</screen>
+				</vox>
+				<vox id_="246758096" pos="0.7 0.0 1.3" rot="0.0 -33.0 0.0" desc="loc@BIRD_DESC" prop="true" file="MOD/main/demo_stations.vox" object="bird"/>
+				<vox id_="1283863040" pos="-0.6 2.2 1.1" rot="0.0 20.0 0.0" desc="loc@BIRD_DESC_2" prop="true" file="MOD/main/demo_stations.vox" object="bird"/>
+			</group>
+		</group>
+	</group>
+	<group id_="211825280" name="nature" pos="-16.7 0.0 -12.5">
+		<vox id_="1638041216" pos="23.2 0.0 12.2" rot="0.0 0.0 0.0" file="MOD/assets/nature/pine-huge.vox"/>
+		<vox id_="1433818624" pos="-5.6 0.0 -13.2" rot="0.0 0.0 0.0" file="MOD/assets/nature/pine-huge.vox"/>
+		<vox id_="1239295872" pos="-11.0 0.0 64.1" rot="0.0 0.0 0.0" file="MOD/assets/nature/pine-huge.vox"/>
+		<vox id_="1691390720" pos="-10.0 0.0 -9.7" rot="0.0 0.0 0.0" file="MOD/assets/nature/pine-large.vox"/>
+		<vox id_="1401376256" pos="-10.0 0.0 34.4" rot="0.0 0.0 0.0" file="MOD/assets/nature/pine-large.vox"/>
+		<vox id_="1733991808" pos="-16.9 0.0 7.0" rot="0.0 0.0 0.0" file="MOD/assets/nature/pine-medium.vox"/>
+		<vox id_="100538360" pos="-16.7 0.0 -7.4" rot="0.0 0.0 0.0" file="MOD/assets/nature/pine-small.vox"/>
+		<vox id_="103684280" pos="51.1 0.0 -2.7" rot="0.0 0.0 0.0" file="MOD/assets/nature/pine-small.vox"/>
+		<vox id_="1871166976" pos="-10.8 0.0 56.1" rot="0.0 0.0 0.0" file="MOD/assets/nature/pine-small.vox"/>
+		<vox id_="628200896" pos="-14.6 0.0 52.1" rot="0.0 -20.0 0.0" file="MOD/assets/nature/pine-small.vox"/>
+		<vox id_="774224000" pos="-9.6 0.0 51.7" rot="0.0 -30.0 0.0" file="MOD/assets/nature/pine-small.vox"/>
+		<vox id_="1716885888" pos="9.2 0.0 -2.6" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-birch.vox"/>
+		<vox id_="1140396032" pos="41.4 0.0 55.9" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-birch.vox"/>
+		<vox id_="646486528" pos="37.2 0.0 8.2" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-birch.vox"/>
+		<vox id_="193736240" pos="58.2 0.0 -3.7" rot="0.0 -80.0 0.0" file="MOD/assets/nature/tree-birch.vox"/>
+		<vox id_="883151488" pos="6.3 0.0 -17.6" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-large.vox"/>
+		<vox id_="2015617152" pos="53.7 0.0 40.6" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-large.vox"/>
+		<vox id_="1080164736" pos="21.2 0.0 78.1" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-large.vox"/>
+		<vox id_="1307391872" pos="42.9 0.0 -14.7" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-large.vox"/>
+		<vox id_="1235297920" pos="-17.8 0.0 25.0" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-medium.vox"/>
+		<vox id_="453340192" pos="10.5 0.0 29.3" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-medium.vox"/>
+		<vox id_="2134637824" pos="-17.0 0.0 56.2" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-medium.vox"/>
+		<vox id_="2129329024" pos="10.6 0.0 11.2" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-mediumlarge.vox"/>
+		<vox id_="117447680" pos="24.6 0.0 -17.6" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-mediumlarge.vox"/>
+		<vox id_="812761536" pos="22.3 0.0 -2.4" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-scotspine.vox"/>
+		<vox id_="726969664" pos="17.0 0.0 42.3" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-scotspine.vox"/>
+		<vox id_="440166656" pos="-17.8 0.0 20.3" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-small-variant.vox"/>
+		<vox id_="1483104640" pos="-24.2 0.0 13.5" rot="0.0 60.0 0.0" file="MOD/assets/nature/tree-small-variant.vox"/>
+		<vox id_="193932864" pos="38.2 0.0 0.8" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-small-variant.vox"/>
+		<vox id_="1716754816" pos="18.9 0.0 -18.2" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-small-variant.vox"/>
+		<vox id_="2099442816" pos="28.6 0.0 29.0" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-small.vox"/>
+		<vox id_="167127008" pos="16.4 0.0 77.2" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-small.vox"/>
+		<vox id_="1820242432" pos="-22.8 0.0 26.5" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-small.vox"/>
+		<vox id_="307054912" pos="51.3 0.0 7.1" rot="0.0 0.0 0.0" file="MOD/assets/nature/tree-small.vox"/>
+	</group>
+	<group id_="1869200768" name="ambience sound">
+		<trigger id_="491877696" name="Ocean" pos="-13.3 -0.85 3.95" type="polygon" size="10" sound="MOD/snd/ambience/ocean.ogg" soundramp="10">
+			<vertex pos="155.5 -121.1"/>
+			<vertex pos="154.5 112.9"/>
+			<vertex pos="47.6 43.1"/>
+			<vertex pos="57.4 26.0"/>
+			<vertex pos="52.6 -7.6"/>
+			<vertex pos="58.6 -16.0"/>
+			<vertex pos="54.9 -29.7"/>
+			<vertex pos="35.2 -39.5"/>
+			<vertex pos="13.2 -39.2"/>
+			<vertex pos="-5.2 -34.8"/>
+			<vertex pos="-20.8 -29.4"/>
+			<vertex pos="-27.4 -6.6"/>
+			<vertex pos="-28.1 3.2"/>
+			<vertex pos="-35.5 14.9"/>
+			<vertex pos="-34.6 36.7"/>
+			<vertex pos="-23.9 43.2"/>
+			<vertex pos="-15.8 55.7"/>
+			<vertex pos="0.9 63.7"/>
+			<vertex pos="18.9 64.9"/>
+			<vertex pos="41.4 57.8"/>
+			<vertex pos="47.2 44.0"/>
+			<vertex pos="152.3 113.2"/>
+			<vertex pos="-128.7 112.6"/>
+			<vertex pos="-130.5 -122.1"/>
+		</trigger>
+	</group>
+	<layers/>
+</scene>
+

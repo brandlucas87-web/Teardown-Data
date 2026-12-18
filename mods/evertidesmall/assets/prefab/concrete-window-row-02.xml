@@ -1,0 +1,13 @@
+<prefab version="3">
+	<group id_="881316352" open_="true" name="instance=MOD/assets/brush/concrete-wondow-row-02.xml" pos="0.0 60.0 0.0" rot="0.0 0.0 0.0">
+		<compound id_="1912784896" open_="true" name="floor row" pos="0.0 -0.1 -0.0">
+			<vox id_="109517344" pos="-0.4 0.5 -7.3" rot="0.0 90.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window-concrete-x4" scale="4"/>
+			<vox id_="42011140" pos="-0.4 0.5 2.7" rot="0.0 90.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="door-concrete-x4" scale="4"/>
+			<vox id_="1016197696" pos="-0.4 0.5 -0.5" rot="0.0 90.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window-concrete-x4" scale="4"/>
+			<vox id_="586648512" pos="-0.4 0.5 8.3" rot="0.0 90.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window-concrete-x4" scale="4"/>
+			<vox id_="290800992" pos="-0.4 0.5 12.3" rot="0.0 90.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window-concrete-corner_x4" scale="4"/>
+			<vox id_="593268096" pos="-0.8 0.5 -11.3" rot="0.0 -90.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="window-concrete-corner_x4" scale="4"/>
+		</compound>
+	</group>
+</prefab>
+

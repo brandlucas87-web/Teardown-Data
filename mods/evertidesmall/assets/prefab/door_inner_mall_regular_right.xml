@@ -1,0 +1,9 @@
+<group id_="223884640" open_="true" name="instance=MOD/assets/prefab/door_inner_mall_regular_right.xml" pos="4.0 0.0 0.2" rot="0.0 90.0 0.0">
+	<vox id_="1266298368" pos="0.0 0.0 0.0" rot="0.0 -90.0 0.0" file="MOD/assets/vox/door_inner_wood_mall.vox" object="frame_inner"/>
+	<vox id_="1939852928" pos="0.2 0.0 0.0" rot="0.0 -90.0 0.0" file="MOD/assets/vox/door_inner_wood_mall.vox" object="frame_outer"/>
+	<vox id_="61279900" open_="true" pos="0.1 0.1 0.0" rot="0.0 -90.0 0.0" prop="true" file="MOD/assets/vox/door_inner_wood_mall.vox" object="blade">
+		<joint id_="1578334336" pos="-0.6 1.9 -0.1" rotstrength="0.01" rotspring="0"/>
+		<joint id_="57413040" pos="-0.6 0.3 -0.1" rotstrength="0.01" rotspring="0"/>
+	</vox>
+</group>
+

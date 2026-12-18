@@ -1,0 +1,25 @@
+<prefab version="0.7.0">
+	<group id_="106436960" open_="true" name="instance=MOD/assets/prefab/flagpole.xml" pos="-3.3 -0.00001 14.80001" rot="0.0 90.0 0.0">
+		<group id_="561939968" open_="true" prop0="material=wood">
+			<voxbox id_="507017440" pos="0.1 7.3 0.5" rot="0.0 0.0 0.0" texture="1 0.4" prop="true" size="1 30 14" color="0.18 0.69 0.87">
+				<joint id_="930078144" pos="0.0 3.0 0.2" rot="0.0 0.0 0.0" size="0.2" rotstrength="0" rotspring="0.3"/>
+				<joint id_="86643880" pos="-0.0 3.0 1.1" rot="0.0 0.0 0.0" size="0.2" rotstrength="0" rotspring="0.3"/>
+			</voxbox>
+			<voxbox id_="1866906880" pos="0.1 4.3 0.5" rot="0.0 0.0 0.0" texture="1 0.4" prop="true" size="1 30 14" color="0.18 0.69 0.87">
+				<joint id_="415130368" pos="0.0 3.0 0.3" rot="0.0 0.0 0.0" size="0.2" rotstrength="0" rotspring="0.3"/>
+				<joint id_="2145910656" pos="0.0 3.0 0.9" rot="0.0 0.0 0.0" size="0.2" rotstrength="0" rotspring="0.3"/>
+			</voxbox>
+			<voxbox id_="1268788864" name="weight" pos="0.1 1.2 0.5" rot="0.0 0.0 0.0" texture="1 0.4" density="3" prop="true" size="1 1 14" material="metal" color="0.1 0.1 0.1">
+				<joint id_="1505978112" pos="0.05 0.1 0.3" rot="0.0 0.0 0.0" size="0.2" rotstrength="0" rotspring="0.3"/>
+				<joint id_="1882898688" pos="0.05 0.1 1.0" rot="0.0 0.0 0.0" size="0.2" rotstrength="0" rotspring="0.3"/>
+			</voxbox>
+			<voxbox id_="250100640" pos="0.1 1.3 0.5" rot="0.0 0.0 0.0" texture="1 0.4" prop="true" size="1 30 14" color="0.18 0.69 0.87">
+				<joint id_="115547024" pos="0.0 3.0 0.3" rot="0.0 0.0 0.0" size="0.2" rotstrength="0" rotspring="0.3"/>
+				<joint id_="412902016" pos="0.0 3.0 0.9" rot="0.0 0.0 0.0" size="0.2" rotstrength="0" rotspring="0.3"/>
+				<vox id_="1870380544" pos="0.1 0.0 4.7" rot="0.0 180.0 0.0" file="MOD/assets/vox/sign_evertides_e.vox"/>
+			</voxbox>
+			<vox id_="1686671872" pos="0.3 0.0 1.0" rot="0.0 90.0 0.0" file="MOD/assets/vox/flagpole.vox"/>
+		</group>
+	</group>
+</prefab>
+

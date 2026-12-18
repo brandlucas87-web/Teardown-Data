@@ -1,0 +1,4 @@
+<group id_="872534016" open_="true" name="instance=MOD/assets/prefab/mall_window_large.xml" pos="9.5 4.0 0.1" rot="0.0 0.0 0.0">
+	<vox id_="1160975616" pos="0.2 0.0 0.0" rot="0.0 90.0 0.0" file="MOD/assets/vox/window_mall_large.vox"/>
+</group>
+

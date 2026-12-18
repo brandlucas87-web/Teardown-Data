@@ -1,0 +1,68 @@
+<prefab version="0.9.4">
+	<group id_="756003904" open_="true" name="instance=MOD/assets/prefab/concrete-backdrop_building1-x4.xml" pos="65.2 -3.8 -203.7" rot="0.0 180.0 0.0">
+		<group id_="1528327296" open_="true" pos="-2.0 0.9 -8.3" prop0="texture=6 1">
+			<compound id_="1015542272" open_="true" pos="-12.8 0.0 0.2" rot="0.0 -90.0 0.0">
+				<vox id_="2063789056" pos="-0.3 0.1 0.3" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-mini-flat" scale="4"/>
+				<vox id_="1068629696" pos="-0.3 26.1 0.3" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-mini-flat" scale="4"/>
+				<vox id_="230307552" pos="-0.3 52.1 0.3" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-mini-flat" scale="4"/>
+			</compound>
+			<compound id_="1605402240" pos="0.0 0.0 12.4">
+				<vox id_="485520320" pos="-0.3 0.1 0.3" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-mini-flat" scale="4"/>
+				<vox id_="839829568" pos="-0.3 26.1 0.3" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-mini-flat" scale="4"/>
+				<vox id_="1823257216" pos="-0.3 52.1 0.3" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-mini-flat" scale="4"/>
+				<instance id_="1301755520" pos="0.4 71.3 1.09999" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="944955712" pos="0.4 66.3 1.09999" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="308562336" pos="0.4 61.3 1.09999" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="52563080" pos="0.4 56.29999 1.09999" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="2015027328" pos="0.4 51.3 1.09999" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="428434976" pos="0.4 46.3 1.09999" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="250035104" pos="0.4 41.3 1.09999" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="324685152" pos="0.4 36.3 1.09999" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="1514170624" pos="0.4 31.3 1.09999" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="1134956160" pos="0.4 26.3 1.09999" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="1624408960" pos="0.4 21.3 1.09999" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="1220289280" pos="0.4 16.3 1.09999" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="1016066624" pos="0.4 11.3 1.09999" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+			</compound>
+			<compound id_="364140224" open_="true" pos="-0.2 0.0 -12.2" rot="0 180">
+				<vox id_="1101792896" pos="-0.3 0.1 0.3" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-mini-flat" scale="4"/>
+				<vox id_="849332864" pos="-0.3 26.1 0.3" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-mini-flat" scale="4"/>
+				<vox id_="665689792" pos="-0.3 52.1 0.3" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-mini-flat" scale="4"/>
+				<instance id_="1177491584" pos="0.4 71.3 1.10001" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="548700864" pos="0.4 66.3 1.10001" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="239483168" pos="0.4 61.3 1.10001" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="565675712" pos="0.4 56.3 1.10001" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="1730059392" pos="0.4 51.3 1.10001" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="1381190016" pos="0.4 46.3 1.10001" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="1031206336" pos="0.4 41.3 1.10001" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="2003623296" pos="0.4 36.3 1.10001" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="1649969536" pos="0.4 31.3 1.10001" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="572950656" pos="0.4 26.3 1.10001" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="1527213056" pos="0.4 21.3 1.10001" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="2146107264" pos="0.4 16.3 1.10001" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+				<instance id_="822592512" pos="0.4 11.3 1.10001" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/concrete-window-row-02.xml"/>
+			</compound>
+			<compound id_="968943360" open_="true" pos="13.4 0.1 0.0" rot="0.0 0.0 0.0">
+				<compound id_="695248320" open_="true" pos="-0.8 -0.1 -0.0" rot="0.0 90.0 0.0">
+					<vox id_="547979968" pos="-0.3 0.1 0.3" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-mini-flat" scale="4"/>
+					<vox id_="777959808" pos="-0.3 26.1 0.3" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-mini-flat" scale="4"/>
+					<vox id_="1951453568" pos="-0.3 52.1 0.3" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-mini-flat" scale="4"/>
+				</compound>
+				<instance id_="1651870208" pos="0.3 71.2 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/prefab/concrete-window-row-01.xml"/>
+				<instance id_="2132212864" pos="0.3 66.2 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/prefab/concrete-window-row-01.xml"/>
+				<instance id_="371546272" pos="0.3 61.2 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/prefab/concrete-window-row-01.xml"/>
+				<instance id_="29624080" pos="0.3 56.2 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/prefab/concrete-window-row-01.xml"/>
+				<instance id_="798670464" pos="0.3 51.2 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/prefab/concrete-window-row-01.xml"/>
+				<instance id_="2048977024" pos="0.3 46.2 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/prefab/concrete-window-row-01.xml"/>
+				<instance id_="1717934464" pos="0.3 41.2 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/prefab/concrete-window-row-01.xml"/>
+				<instance id_="1859763072" pos="0.3 36.2 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/prefab/concrete-window-row-01.xml"/>
+				<instance id_="195964608" pos="0.3 31.2 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/prefab/concrete-window-row-01.xml"/>
+				<instance id_="1763812480" pos="0.3 26.2 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/prefab/concrete-window-row-01.xml"/>
+				<instance id_="285361152" pos="0.3 21.2 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/prefab/concrete-window-row-01.xml"/>
+				<instance id_="1859435392" pos="0.3 16.2 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/prefab/concrete-window-row-01.xml"/>
+				<instance id_="1701090688" pos="0.3 11.2 -0.0" rot="0.0 0.0 0.0" file="MOD/assets/prefab/concrete-window-row-01.xml"/>
+			</compound>
+		</group>
+	</group>
+</prefab>
+

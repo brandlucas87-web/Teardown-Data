@@ -1,0 +1,16 @@
+<prefab version="0.9.0">
+	<group id_="1807986432" open_="true" name="Spot" pos="0.05 4.7 2.6" rot="0.0 180.0 0.0">
+		<group id_="2095117184" open_="true" pos="0.0 -0.4 0.0" rot="-30.0 -180.0 0.0">
+			<vox id_="1138626432" open_="true" pos="0.05 -0.6 -0.05" rot="0.0 -180.0 0.0" prop="true" file="MOD/assets/vox/showroom_props.vox" object="spot">
+				<joint id_="445409856" pos="0.05 0.6 -0.05" rotstrength="0.01" rotspring="0"/>
+				<light id_="833799872" pos="0.0 0.35 0.4" type="cone" size="0.25"/>
+				<rope id_="1267740160" open_="true" pos="0.0 0.0 -0.75">
+					<location id_="691905792" pos="0.05 0.35 0.25" rot="0.0 0.0 0.0"/>
+					<location id_="876794112" pos="0.05 0.35 -0.15" rot="0.0 0.0 0.0"/>
+				</rope>
+			</vox>
+		</group>
+		<vox id_="1351041536" pos="-0.05 -0.4 -0.45" file="MOD/assets/vox/showroom_props.vox" object="spot connector"/>
+	</group>
+</prefab>
+

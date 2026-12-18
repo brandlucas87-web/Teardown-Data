@@ -1,0 +1,27 @@
+en_name = Hollowrock Island
+ru_name = Остров Холлоу-Рок
+de_name = Hollowrock Island
+es_name = Isla Hollowrock
+it_name = Hollowrock Island
+fr_name = Île de la Roche Creuse
+jp_name = ホローロック島
+pl_name = Wyspa Hollowrock
+sc_name = 霍勒罗克岛
+
+author = Tuxedo Labs
+
+en_description = Formerly an old fishing hamlet, a few years ago Hollowrock Island was transformed into an energy drink research facility.
+ru_description = Раньше на острове Холлоу-Рок располагалась старая рыбацкая деревушка, но несколько лет назад на нём построили лабораторию по производству энергетических напитков.
+de_description = Hollowrock Island war früher nur ein altes Fischerdorf, seit einigen Jahren aber ein Forschungslabor für Energydrinks.
+es_description = Antiguamente fue una aldea pesquera. Hace unos años, la isla Hollowrock se transformó en una instalación de investigación de bebidas energéticas.
+it_description = Hollowrock Island era un semplice villaggio di pescatori prima che l'arrivo del centro di ricerca di un energy drink lo trasformasse.
+fr_description = L'Île de la Roche Creuse était autrefois un village de pêcheurs, récemment transformée en usine de recherche pour boissons énergétiques.
+jp_description = かつては古い漁村だったホローロック島は、数年前にエナジードリンクの研究施設に生まれ変わった。
+pl_description = Hollowrock niegdyś była starą wioską rybacką, ale kilka lat temu wyspę przemieniono w zakład produkcji napojów energetycznych.
+sc_description = 霍勒罗克岛以前是一个古朴的渔村，几年前被改造成能量饮料研究场地。
+
+preview = preview.png
+
+tags = Map
+
+version = 2

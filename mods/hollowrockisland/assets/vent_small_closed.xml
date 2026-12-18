@@ -1,0 +1,13 @@
+<group id_="1433359744" open_="true" name="instance=MOD/vent_small_closed.xml" pos="0.3 1.9 3.0" rot="0.0 0.0 0.0">
+	<vox id_="1702467072" open_="true" pos="-0.1 0.0 0.0" rot="0.0 -90.0 0.0" file="MOD/assets/vent_small.vox" object="frame">
+		<vox id_="1411207296" open_="true" pos="0.0 0.1 -0.3" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vent_small.vox" object="hatch">
+			<joint id_="617059072" pos="-0.4 0.7 -0.1" rotstrength="0.01" rotspring="0"/>
+			<joint id_="145760960" pos="0.5 0.7 -0.1" rotstrength="0.01" rotspring="0"/>
+		</vox>
+		<vox id_="405102752" open_="true" pos="0.1 0.1 0.2" rot="0.0 180.0 0.0" prop="true" file="MOD/assets/vent_small.vox" object="hatch">
+			<joint id_="1097139584" pos="-0.4 0.7 -0.1" rotstrength="0.01" rotspring="0"/>
+			<joint id_="1665043712" pos="0.5 0.7 -0.1" rotstrength="0.01" rotspring="0"/>
+		</vox>
+	</vox>
+</group>
+

@@ -1,0 +1,80 @@
+<prefab version="3">
+	<group id_="1325874176" open_="true" name="instance=MOD/assets/prefabs/house10.xml" pos="-185.89999 3.0 26.2" rot="0.0 0.0 0.0">
+		<voxscript id_="1833743616" pos="-8.5 0.5 -4.6" file="bwalls.lua">
+			<parameters outside="outerwall/plaster_cracked_yellow.vox" inside="innerwall/plaster_white.vox" size="168 50 115"/>
+		</voxscript>
+		<voxscript id_="1371621120" pos="-8.8 0.0 -4.8" rot="0.0 0.0 0.0" file="bfoundation.lua">
+			<parameters size="173 5 119"/>
+		</voxscript>
+		<voxscript id_="1173690368" pos="8.39999 5.5 6.9" rot="0.0 -180.0 0.0" file="broof.lua">
+			<parameters outside="outerwall/plaster_cracked_yellow.vox" inside="innerwall/plaster_white.vox" size="170 30 115"/>
+		</voxscript>
+		<instance id_="1583511936" pos="-4.0 0.5 -4.5" rot="0.0 180.0 0.0" file="door/outer_wood_double_wide.xml"/>
+		<voxbox id_="1723112192" pos="0.6 1.1 -4.6" rot="0.0 0.0 0.0" size="58 28 7" brush="hole">
+			<vox id_="1618969088" pos="2.89999 0.0 0.3" rot="0.0 0.0 0.0" file="building/window/metal_industrial_large.vox"/>
+		</voxbox>
+		<group id_="1539010304" open_="true" name="interior" pos="0.15 0.5 1.75" rot="0.0 0.0 0.0" prop0="texture=3">
+			<vox id_="2116810880" pos="-2.84244 0.9 2.77393" rot="0.0 -177.5 0.0" prop="true" file="MOD/assets/vox/stallage.vox" object="metal-beam3"/>
+			<vox id_="1607630720" pos="-2.69865 1.10001 3.25751" rot="-90.0 -179.0 0.0" prop="true" file="MOD/assets/vox/stallage.vox" object="metal-beam3"/>
+			<vox id_="446261856" pos="-2.83491 2.30003 3.18994" rot="-90.0 -177.8 0.0" prop="true" file="MOD/assets/vox/stallage.vox" object="metal-beam3"/>
+			<vox id_="773634176" pos="-2.93478 2.20001 2.4159" rot="90.0 -1.0 0.0" prop="true" file="MOD/assets/vox/stallage.vox" object="metal-beam3"/>
+			<vox id_="1229071616" pos="4.05524 0.90001 -3.22654" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/stallage.vox" object="metal-beam2"/>
+			<vox id_="263012016" pos="4.00179 0.89999 -3.79082" rot="0.0 -179.90001 0.0" prop="true" file="MOD/assets/vox/stallage.vox" object="metal-beam2"/>
+			<vox id_="1980422144" pos="4.00192 1.10654 -3.97069" rot="-116.6 0.1 0.0" prop="true" file="MOD/assets/vox/stallage.vox" object="metal-beam2"/>
+			<vox id_="521567328" pos="4.16234 2.0 -4.27434" rot="0.0 0.6 0.0" prop="true" file="MOD/assets/vox/stallage.vox" object="metal-beam2"/>
+			<compound id_="674209984" pos="6.5 0.0 3.2">
+				<vox id_="1552642560" pos="0.15 0.6 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+				<vox id_="453274624" pos="0.15 0.0 1.0" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="foundation"/>
+				<vox id_="982903360" pos="0.15 1.8 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+				<vox id_="937877376" pos="0.15 2.9 0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="short-bar"/>
+			</compound>
+			<vox id_="1368671872" pos="4.0 0.9 3.4" rot="0.0 -180.0 0.0" prop="true" file="MOD/assets/vox/stallage.vox" object="metal-beam1"/>
+			<vox id_="476279168" pos="3.99944 0.90001 2.31033" rot="0.0 -179.8 0.0" prop="true" file="MOD/assets/vox/stallage.vox" object="metal-beam1"/>
+			<vox id_="1309882496" pos="4.09991 0.89993 3.00006" rot="0.0 180.0 0.0" prop="true" file="MOD/assets/vox/stallage.vox" object="metal-beam1"/>
+			<vox id_="877384000" pos="4.06821 0.9999 2.94298" rot="0.0 178.7 0.0" prop="true" file="MOD/assets/vox/stallage.vox" object="metal-beam1"/>
+			<vox id_="258948544" pos="4.41337 3.20021 3.34206" rot="0.1 177.2 0.0" prop="true" file="MOD/assets/vox/stallage.vox" object="metal-beam1"/>
+			<compound id_="125967880" pos="1.5 0.0 3.2">
+				<vox id_="196292304" pos="0.15 0.6 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+				<vox id_="1314601344" pos="0.15 1.8 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+				<vox id_="471560288" pos="0.15 2.9 0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="short-bar"/>
+				<vox id_="762426816" pos="0.15 0.0 1.0" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="foundation"/>
+			</compound>
+			<compound id_="1856092800" pos="-0.5 0.0 3.2">
+				<vox id_="1376077824" pos="0.15 2.9 0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="short-bar"/>
+				<vox id_="1127812352" pos="0.15 0.0 1.0" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="foundation"/>
+				<vox id_="787332032" pos="0.15 1.8 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+				<vox id_="1975834368" pos="0.15 0.6 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+			</compound>
+			<compound id_="1588099712" pos="1.6 0.0 -4.2">
+				<vox id_="995749248" pos="0.05 0.0 -0.9" rot="0.0 0.0 0.0" file="MOD/assets/vox/stallage.vox" object="foundation"/>
+				<vox id_="1227826304" pos="0.05 2.90001 -0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/stallage.vox" object="short-bar"/>
+				<vox id_="1477140480" pos="0.05 1.7 -0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/stallage.vox" object="short-bar"/>
+				<vox id_="1484546560" pos="0.05 0.6 0.3" rot="0.0 0.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+			</compound>
+			<compound id_="1193155712" pos="6.7 0.0 -4.2">
+				<vox id_="1496212608" pos="-0.04999 0.6 0.3" rot="0.0 0.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+				<vox id_="1039136704" pos="-0.04999 1.7 -0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/stallage.vox" object="short-bar"/>
+				<vox id_="13108000" pos="-0.04999 2.90001 -0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/stallage.vox" object="short-bar"/>
+				<vox id_="422798528" pos="-0.04999 0.0 -0.9" rot="0.0 0.0 0.0" file="MOD/assets/vox/stallage.vox" object="foundation"/>
+			</compound>
+			<compound id_="685876096" open_="true" pos="-5.5 0.0 3.2">
+				<vox id_="920378240" pos="0.15 1.8 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+				<vox id_="1858517760" pos="0.15 0.6 -0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="long-bar"/>
+				<vox id_="1229726976" pos="0.15 2.9 0.2" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="short-bar"/>
+				<vox id_="1227564160" pos="0.15 0.0 1.0" rot="0.0 180.0 0.0" file="MOD/assets/vox/stallage.vox" object="foundation"/>
+			</compound>
+		</group>
+		<instance id_="954524544" pos="-2.5 0.5 0.1" rot="0.0 -148.0 0.0" file="vehicle/forklift.xml"/>
+		<group id_="1766761728" open_="true" name="interior2">
+			<vox id_="1213931904" pos="-7.60008 0.49999 2.20003" rot="0.0 90.0 0.0" prop="true" file="furniture/industrial.vox" object="shelf"/>
+			<vox id_="421487744" pos="-7.60008 0.49999 -2.39997" rot="0.0 90.0 0.0" prop="true" file="furniture/industrial.vox" object="shelf"/>
+			<vox id_="690201728" pos="-7.59155 1.8 2.70006" rot="0.0 -270.0 -90.0" prop="true" file="dunk.vox"/>
+			<vox id_="1204690688" pos="-7.72801 2.2 1.81969" rot="0.0 -97.6 0.0" prop="true" file="prop/toolbox.vox"/>
+			<instance id_="1754309120" pos="-7.4 0.5 0.2" rot="0.0 180.0 0.0" file="interior/industrial_cabinet.xml"/>
+			<vox id_="2013388800" pos="-0.4 0.5 -3.3" rot="0.0 -6.0 0.0" prop="true" file="prop/crate.vox" object="small"/>
+			<vox id_="1259875456" pos="7.4 0.5 3.1" rot="0.0 96.9 0.0" prop="true" file="prop/industrial/ladder1.vox"/>
+		</group>
+		<instance id_="1815326976" pos="-0.6 5.0 2.0" rot="0.0 0.0 0.0" file="MOD/assets/prefabs/fluorecent_medium_bluewhite.xml"/>
+	</group>
+</prefab>
+

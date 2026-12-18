@@ -1,0 +1,44 @@
+<prefab version="0.9.4">
+	<group id_="261373520" open_="true" name="instance=MOD/assets/prefab/backdrop_building3-x2.xml" pos="103.60001 -5.6 -107.1" rot="0.0 -180.0 0.0">
+		<group id_="872140800" open_="true" pos="11.2 7.6 0.0">
+			<voxbox id_="1286746880" pos="37.59999 26.0 12.7" rot="0.0 -180.0 0.0" size="508 2 254" brush="MOD/assets/vox/backdrop-stuff.vox" object="concrete-block-dark"/>
+			<compound id_="1446992128" open_="true" pos="12.2 0.1 -13.1">
+				<vox id_="2090660480" pos="-0.00003 0.1 0.59996" rot="0.0 270.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="bricks-251-129" scale="2"/>
+				<group id_="1770759680" open_="true" name="balconies 1" pos="12.22001 0.5 0.02" rot="0.0 0.0 0.0">
+					<instance id_="930930176" pos="5.98 21.1 -0.12" rot="0.0 -180.0 0.0" file="MOD/assets/prefab/balcony-01-x2.xml"/>
+					<instance id_="1420579456" pos="5.98 17.6 -0.12" rot="0.0 -180.0 0.0" file="MOD/assets/prefab/balcony-01-x2.xml"/>
+					<instance id_="1113262464" pos="5.98 14.1 -0.12" rot="0.0 -180.0 0.0" file="MOD/assets/prefab/balcony-01-x2.xml"/>
+					<instance id_="200945648" pos="5.98 10.6 -0.12" rot="0.0 -180.0 0.0" file="MOD/assets/prefab/balcony-01-x2.xml"/>
+					<instance id_="974776448" pos="5.98 7.1 -0.12" rot="0.0 -180.0 0.0" file="MOD/assets/prefab/balcony-01-x2.xml"/>
+					<instance id_="966715008" pos="5.98 3.6 -0.12" rot="0.0 -180.0 0.0" file="MOD/assets/prefab/balcony-01-x2.xml"/>
+					<instance id_="489452736" pos="5.98 0.1 -0.12" rot="0.0 180.0 0.0" file="MOD/assets/prefab/balcony-01-x2.xml"/>
+				</group>
+				<vox id_="609390912" pos="-0.1 -3.5 1.2" rot="0.0 -90.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-18-247" scale="2"/>
+			</compound>
+			<compound id_="1807593216" open_="true" pos="-13.4 0.1 0.0">
+				<vox id_="1035466432" pos="0.70004 0.2 0.10007" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="bricks-125-129" scale="2"/>
+				<group id_="1264397696" name="balconies 2" pos="-0.26 0.5 0.83" rot="0.0 0.0 0.0">
+					<instance id_="1660783616" pos="-0.04 21.1 -7.03" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/balcony-02-x2.xml"/>
+					<instance id_="1741135616" pos="-0.04 17.6 -7.03" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/balcony-02-x2.xml"/>
+					<instance id_="997780992" pos="-0.04 14.1 -7.03" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/balcony-02-x2.xml"/>
+					<instance id_="1346519296" pos="-0.04 10.6 -7.03" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/balcony-02-x2.xml"/>
+					<instance id_="1513384192" pos="-0.04 7.1 -7.03" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/balcony-02-x2.xml"/>
+					<instance id_="1052310272" pos="-0.04 3.6 -7.03" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/balcony-02-x2.xml"/>
+					<instance id_="958129280" pos="-0.04 0.1 -7.03" rot="0.0 -90.0 0.0" file="MOD/assets/prefab/balcony-02-x2.xml"/>
+				</group>
+				<vox id_="550601536" pos="1.1 -3.5 0.3" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-18-121" scale="2"/>
+			</compound>
+			<compound id_="452488160" pos="36.9 -3.5 0.0">
+				<vox id_="50269180" pos="-0.2 0.1 0.30001" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-18-121" scale="2"/>
+				<vox id_="2061691776" pos="0.30005 3.7 -0.09992" rot="0.0 180.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="bricks-125-129" scale="2"/>
+			</compound>
+		</group>
+		<group id_="1023931392" open_="true" pos="11.2 33.49999 0.0">
+			<vox id_="557548800" pos="13.2 0.2 -10.3" rot="0.0 -90.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-20-211" scale="2"/>
+			<vox id_="514751168" pos="12.09998 0.1 0.1" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-block-dark-254-127" scale="2"/>
+			<vox id_="1158222848" pos="34.2 0.2 -0.6" rot="0.0 -180.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-20-99" scale="2"/>
+			<vox id_="633837312" pos="-7.8 0.2 -0.50014" rot="0.0 0.0 0.0" file="MOD/assets/vox/backdrop-stuff.vox" object="concrete-20-99" scale="2"/>
+		</group>
+	</group>
+</prefab>
+

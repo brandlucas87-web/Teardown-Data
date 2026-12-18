@@ -1,0 +1,7 @@
+<scene id_="2072899072" version="2">
+	<vox id_="1577613312" open_="true" pos="-0.1 0.2 0.2" prop="false" file="MOD/assets/vox/lamp/flat_wood_dark.vox">
+		<light id_="1540779904" pos="0.05 -0.05 -0.15" rot="0.0 0.0 0.0" scale="2" reach="5"/>
+	</vox>
+	<layers/>
+</scene>
+

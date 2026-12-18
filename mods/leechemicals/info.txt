@@ -1,0 +1,27 @@
+en_name = Lee Chemicals
+ru_name = Химзавод Ли
+de_name = Lee Chemicals
+es_name = Lee Chemicals
+it_name = Lee Chemicals
+fr_name = Lee Chemicals
+jp_name = リー・ケミカル
+pl_name = Zakłady Chemiczne Lee
+sc_name = 李氏化工
+
+author = Tuxedo Labs
+
+en_description = Operated by the Lee family for three generations. Lawrence Lee Junior showed a promising start, but developed a weakness for fast cash. He is now a well known name in the criminal underworld.
+ru_description = Заводом уже на протяжении трёх поколений управляет семья Ли. Лоуренс Ли Младший начал весьма неплохо, но в итоге пристрастился к быстрым деньгам. Сейчас он хорошо известен в преступном мире.
+de_description = Seit drei Generationen im Besitz der Familie Lee. Lawrence Lee Junior fing vielversprechend an, entdeckte dann aber seine Vorliebe für schnelles Geld. Nun ist er in der Unterwelt bestens bekannt.
+es_description = La familia Lee lleva tres generaciones encargándose de ella. Lawrence Lee júnior tuvo un inicio prometedor, pero no tardó en obsesionarse con el dinero fácil. Su nombre ahora es popular en el mundo criminal.
+it_description = Gestita per tre generazioni dalla famiglia Lee. Dopo un avvio promettente, Lawrence Lee Junior è caduto nella trappola dei guadagni facili, diventando un nome ben noto nel sottobosco criminale.
+fr_description = Dirigée par la famille Lee depuis trois générations. Lawrence Lee Junior avait un avenir prometteur, avant de se prendre de passion pour l'argent facile et de devenir un grand nom du crime...
+jp_description = リー家によって3世代にわたって経営されている。ローレンス・リー・Jr.は有望なスタートを切ったが、徐々にあぶく銭に目が眩むようになった。今や彼は裏社会の有名人だ。
+pl_description = Zarządzane przez rodzinę Lee od trzech pokoleń. Lawrence Lee Junior zaczął obiecująco, lecz nabrał słabości do szybkiej gotówki. Teraz jest dobrze znaną postacią przestępczego półświatka.
+sc_description = 由李氏家族经营三代。小劳伦斯·李接手时前途无量，但随后染上了赚快钱的毛病。如今他成了黑社会中赫赫有名的人物。
+
+preview = preview.png
+
+tags = Map
+
+version = 2

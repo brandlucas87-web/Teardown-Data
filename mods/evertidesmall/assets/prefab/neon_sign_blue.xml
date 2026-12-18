@@ -1,0 +1,9 @@
+<scene id_="1535077888" version="1">
+	<vox id_="1830335616" open_="true" pos="0.02623 0.1 -0.04223" rot="0.0 0.0 0.0" density="-1" prop="false" file="MOD/assets/vox/neon_sign.vox" object="frame">
+		<voxbox id_="881971776" open_="true" pos="-0.5 0.2 0.0" rot="0.0 90.0 0.0" size="1 35 10" material="glass" color="0.1 0.12 0.88" pbr="0 0 0 16">
+			<voxbox id_="2096362496" pos="-0.0 0.1 0.2" size="1 29 6" brush="hole"/>
+		</voxbox>
+	</vox>
+	<layers/>
+</scene>
+

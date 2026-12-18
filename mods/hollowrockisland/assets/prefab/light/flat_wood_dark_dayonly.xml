@@ -1,0 +1,8 @@
+<prefab version="3">
+	<group id_="568100736" open_="true" name="instance=MOD/assets/prefab/light/flat_wood_dark_dayonly.xml" pos="3.0 3.2 -6.8" rot="0.0 0.0 0.0">
+		<vox id_="1577613312" open_="true" pos="-0.1 0.2 0.2" prop="false" file="MOD/assets/vox/lamp/flat_wood_dark.vox">
+			<light id_="1540779904" pos="0.05 -0.1 -0.15" rot="0.0 0.0 0.0" scale="2" size="0.2"/>
+		</vox>
+	</group>
+</prefab>
+

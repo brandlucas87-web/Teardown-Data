@@ -1,0 +1,12 @@
+<group id_="129507040" open_="true" name="instance=MOD/assets/prefab/kitchen/fridge_basic_gray.xml" pos="-3.6 0.1 1.7" rot="0.0 0.0 0.0">
+	<vox id_="1325087744" open_="true" pos="-0.1 0.0 0.1" file="MOD/assets/vox/kitchen/fridge_basic_gray.vox" object="fridge">
+		<vox id_="1983305984" open_="true" pos="0.4 0.1 0.0" rot="0.0 0.0 0.0" file="MOD/assets/vox/kitchen/fridge_basic_gray.vox" object="door_frame">
+			<vox id_="1529244800" open_="true" pos="0.2 0.0 0.0" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/kitchen/fridge_basic_gray.vox" object="door">
+				<joint id_="1522821888" pos="-0.1 0.2 -0.5" rotstrength=".005" rotspring="0"/>
+				<joint id_="1694209024" pos="-0.1 1.7 -0.5" rotstrength=".005" rotspring="0"/>
+			</vox>
+		</vox>
+		<light id_="1830990976" pos="0.1 2.0 -0.05" rot="90.0 0.0 0.0" type="area" angle="60" size=".4 .5" reach="2"/>
+	</vox>
+</group>
+

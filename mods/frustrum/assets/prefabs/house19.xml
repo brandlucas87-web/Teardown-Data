@@ -1,0 +1,83 @@
+<prefab version="3">
+	<group id_="1570010752" open_="true" name="instance=MOD/assets/prefabs/house19.xml" pos="-29.8 3.0 1.8" rot="0.0 0.0 0.0">
+		<voxscript id_="1179523328" pos="-10.6 0.0 -2.4" file="bfoundation.lua">
+			<parameters size="139 3 67"/>
+		</voxscript>
+		<voxscript id_="1964889216" pos="-10.6 0.3 -2.4" file="bwalls.lua">
+			<parameters outside="outerwall/plaster_cracked_white.vox" inside="outerwall/plaster.vox" size="139 32 67"/>
+		</voxscript>
+		<voxscript id_="642357568" pos="-10.5 3.5 4.4" rot="0.0 90.0 0.0" file="broof.lua">
+			<parameters outside="outerwall/plaster_cracked_white.vox" inside="outerwall/plaster.vox" extension="3 4 5 0" size="67 5 136"/>
+		</voxscript>
+		<voxbox id_="1235887744" pos="-3.4 0.3 -2.4" rot="0.0 0.0 0.0" size="14 26 5" brush="hole"/>
+		<voxbox id_="734244608" pos="-10.5 3.5 -2.4" rot="0.0 0.0 0.0" size="137 10 5" brush="outerwall/brick.vox"/>
+		<voxbox id_="234371040" pos="-10.5 3.5 -2.6" rot="0.0 0.0 0.0" size="137 10 5" brush="outerwall/plaster_cracked_white.vox"/>
+		<compound id_="1938476544" pos="-2.8 0.5 -2.2">
+			<vox id_="1466457472" pos="-2.6 0.0 0.0" rot="0.0 -180.0 0.0" file="building/window/brick_clear.vox" object="plain_metal"/>
+			<vox id_="1178605824" pos="2.9 0.0 0.0" rot="0.0 -180.0 0.0" file="building/window/brick_clear.vox" object="plain_metal"/>
+		</compound>
+		<instance id_="837207936" pos="-2.7 0.3 -2.2" file="door/inner_glass_regular.xml"/>
+		<instance id_="1079640448" pos="-2.99999 0.4 4.2" file="door/outer_metal_regular_locked.xml"/>
+		<group id_="976545984" open_="true" name="instance=door/outer_metal_regular.xml" pos="-9.0 0.4 4.2" rot="0.0 0.0 0.0">
+			<group id_="272253152" open_="true" rot="0 180 0">
+				<vox id_="1689752320" pos="0.0 -0.1 0.0" rot="0.0 0.0 0.0" file="building/door/outer_metal_regular.vox" object="frame_front"/>
+				<vox id_="596414016" pos="0.0 0.0 0.3" rot="0.0 0.0 0.0" file="building/door/outer_metal_regular.vox" object="frame_back"/>
+				<vox id_="286803040" open_="true" pos="0.0 0.1 0.1" rot="0.0 0.0 0.0" prop="true" file="building/door/outer_metal_regular.vox" object="blade">
+					<joint id_="1836561920" pos="-0.6 2.1 -0.1" rot="0.0 0.0 0.0" rotstrength="0.005" rotspring="0" sound="true"/>
+					<joint id_="1069874944" pos="-0.6 0.4 -0.1" rot="0.0 0.0 0.0" rotstrength="0.005" rotspring="0" sound="true"/>
+				</vox>
+			</group>
+		</group>
+		<compound id_="430794432" open_="true" pos="-7.8 0.3 -0.9">
+			<voxbox id_="2006310528" pos="0.0 0.0 -1.0" rot="0.0 -90.0 0.0" size="57 30 1" brush="innerwall/plaster_white.vox"/>
+			<voxbox id_="721136640" pos="0.2 0.0 -1.0" rot="0.0 -90.0 0.0" size="57 30 2" brush="innerwall/wood_framework.vox"/>
+			<voxbox id_="295782016" pos="0.3 0.0 -1.0" rot="0.0 -90.0 0.0" size="57 30 1" brush="innerwall/plaster_white.vox"/>
+		</compound>
+		<vox id_="1653508608" pos="-2.8 4.4 -2.4" rot="90.0 180.0 0.0" file="MOD/assets/vox/getgas.vox" object="getgas"/>
+		<vox id_="182397824" tags="explosive=3" pos="-11.9 0.0 0.5" rot="0.0 177.0 0.0" prop="true" file="prop/industrial/gastank3.vox"/>
+		<instance id_="60624500" pos="4.1 0.0 -1.4" rot="0.0 -88.0 0.0" file="props/trashcan.xml"/>
+		<vox id_="1120996096" pos="-2.2 -0.15 -7.2" rot="0.0 90.0 0.0" file="MOD/assets/vox/gg_tallsign.vox" object="center"/>
+		<vox id_="199765920" tags="explosive=3" pos="-5.0 0.25 -7.2" rot="0.0 90.0 0.0" prop="true" file="MOD/assets/vox/gg_tallsign.vox" object="pumps">
+			<joint id_="260455968" rotstrength="1" rotspring="1"/>
+		</vox>
+		<vox id_="220607648" tags="explosive=3" pos="0.6 0.25 -7.2" rot="0.0 90.0 0.0" prop="true" file="MOD/assets/vox/gg_tallsign.vox" object="pumps">
+			<joint id_="1263217920" rotstrength="1" rotspring="1"/>
+		</vox>
+		<vox id_="981789184" pos="-2.2 -0.15 -7.2" rot="0.0 90.0 0.0" file="MOD/assets/vox/gg_tallsign.vox" object="pillar"/>
+		<vox id_="1758897024" pos="10.8 -0.15 -10.4" rot="0.0 90.0 0.0" file="MOD/assets/vox/gg_tallsign.vox" object="sign"/>
+		<voxbox id_="1138298752" pos="3.5 5.3 -5.6" rot="0.0 -90.0 90.0" size="2 34 116" brush="outerwall/corrugated_wall.vox"/>
+		<instance id_="1728289792" pos="-6.0 5.15 -6.2" rot="0.0 0.0 0.0" file="lamp/fluorecent_medium_bluewhite.xml"/>
+		<instance id_="987360128" pos="2.25 5.15 -6.2" rot="0.0 0.0 0.0" file="lamp/fluorecent_medium_bluewhite.xml"/>
+		<instance id_="329207424" pos="2.25 5.15 -8.1" rot="0.0 0.0 0.0" file="lamp/fluorecent_medium_bluewhite.xml"/>
+		<instance id_="473460960" pos="-6.0 5.15 -8.1" rot="0.0 0.0 0.0" file="lamp/fluorecent_medium_bluewhite.xml"/>
+		<instance id_="177416784" pos="2.25 5.15 -8.1" rot="0.0 0.0 0.0" file="lamp/fluorecent_medium_bluewhite.xml"/>
+		<instance id_="664182336" pos="-6.0 5.15 -8.1" rot="0.0 0.0 0.0" file="lamp/fluorecent_medium_bluewhite.xml"/>
+		<group id_="200683488" open_="true" name="interior">
+			<vox id_="323767616" pos="1.6 0.3 2.1" rot="0.0 90.0 0.0" file="MOD/assets/vox/gas_station_assets.vox" object="shelf_double_candy"/>
+			<vox id_="2015027328" pos="1.6 0.3 -0.2" rot="0.0 90.0 0.0" file="MOD/assets/vox/gas_station_assets.vox" object="shelf_double_bread"/>
+			<vox id_="1492673536" pos="-7.0 0.3 -0.5" rot="0.0 0.0 0.0" file="MOD/assets/vox/gas_station_assets.vox" object="shelf_bread"/>
+			<vox id_="469331936" pos="-3.6 1.3 1.6" rot="0.0 90.0 0.0" file="MOD/assets/vox/gas_station_assets.vox" object="bread"/>
+			<vox id_="154150080" pos="-5.5 1.6 3.4" rot="0.0 90.0 0.0" file="MOD/assets/vox/gas_station_assets.vox" object="bread"/>
+			<vox id_="172435744" pos="-5.5 0.6 3.3" rot="0.0 -90.0 0.0" file="MOD/assets/vox/gas_station_assets.vox" object="bread"/>
+			<vox id_="2083582080" pos="-7.1 0.3 2.0" file="MOD/assets/vox/gas_station_assets.vox" object="shelf_pizza"/>
+			<vox id_="1035335360" pos="-5.6 0.3 3.5" rot="0.0 90.0 0.0" file="MOD/assets/vox/gas_station_assets.vox" object="empty_store_shelf_low"/>
+			<vox id_="759870784" pos="-0.1 0.3 -0.2" rot="0.0 90.0 0.0" prop="true" file="MOD/assets/vox/gas_station_assets.vox" object="bluepop_freezer"/>
+			<vox id_="563054144" pos="-1.3 1.3 1.6" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/gas_station_assets.vox" object="slushie_machine"/>
+			<vox id_="1129778560" pos="-1.3 1.3 3.1" rot="0.0 0.0 0.0" prop="true" file="MOD/assets/vox/gas_station_assets.vox" object="more_stuff"/>
+			<vox id_="1848359040" pos="-2.1 1.3 1.7" rot="0.0 90.0 0.0" prop="true" file="MOD/assets/vox/gas_station_assets.vox" object="cash_register"/>
+			<vox id_="297617152" pos="-2.7 0.3 2.5" rot="0.0 90.0 0.0" file="MOD/assets/vox/gas_station_assets.vox" object="store_counter"/>
+			<vox id_="620925952" pos="-9.6 0.3 2.1" rot="0.0 180.0 0.0" file="interior/restroom_public1.vox" object="sink"/>
+			<vox id_="976873728" pos="-8.1824 0.29679 1.144" rot="0.0 -170.10001 3.8" prop="true" file="interior/restroom_public1.vox" object="door"/>
+			<vox id_="601853824" pos="-8.95 0.3 -0.9" rot="0.0 -90.0 0.0" file="interior/restroom_public1.vox" object="stall"/>
+			<vox id_="668966784"/>
+			<vox id_="780122624" pos="-0.1 1.6 3.8" file="MOD/assets/vox/kiosk_props.vox" object="menu_window"/>
+			<vox id_="1332231552" open_="true" pos="-4.7 0.7 -0.95" rot="0.0 66.0 0.0" prop="true" file="MOD/assets/vox/kiosk_props.vox" object="sunglasses">
+				<joint id_="1544253440" pos="0.05 0.0 -0.05" rot="-90.0 0.0 0.0" type="hinge"/>
+			</vox>
+			<vox id_="1002368768" pos="-4.7 0.3 -0.95" rot="0.0 66.0 0.0" file="MOD/assets/vox/kiosk_props.vox" object="signfoot_spinning"/>
+		</group>
+		<instance id_="1060568256" pos="-2.4 3.0 1.2" file="MOD/assets/prefabs/fluorecent_medium_bluewhite.xml"/>
+		<instance id_="1215832576" pos="-9.1 3.0 1.7" rot="0.0 -90.0 0.0" file="MOD/assets/prefabs/fluorecent_medium_bluewhite.xml"/>
+	</group>
+</prefab>
+

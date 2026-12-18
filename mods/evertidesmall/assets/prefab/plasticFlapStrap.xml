@@ -1,0 +1,21 @@
+<prefab version="0.6.0">
+	<group id_="1177950464" open_="true" name="instance=MOD/assets/prefab/plasticFlapStrap.xml" pos="0.35 3.4 0.1" rot="0.0 0.0 0.0">
+		<body id_="1929432064" open_="true" name="flap" pos="-0.15 -0.8 -0.1" rot="0.0 0.0 0.0" dynamic="true">
+			<voxbox id_="671064064" name="flap" pos="-0.05 0.0 0.0" prop="false" size="3 8 1" material="plaster" color=" 1 1 1 .3"/>
+			<joint id_="1795075072" pos="0.1 0.0 0.0" rot="0.0 270.0 0.0" type="hinge" size=".15" rotstrength="0.05" rotspring=".8" collide="true"/>
+			<joint id_="923982912" pos="0.1 0.85 0.0" rot="0.0 270.0 0.0" type="hinge" size=".15" rotstrength="0.05" rotspring=".8" collide="true"/>
+		</body>
+		<body id_="264847136" open_="true" name="flap" pos="-0.15 -1.65 -0.1" rot="0.0 0.0 0.0" dynamic="true">
+			<voxbox id_="1732156672" name="flap" pos="-0.05 0.0 0.0" prop="false" size="3 8 1" material="plaster" color="1 1 1 .3"/>
+			<joint id_="1172510592" pos="0.1 -0.05 0.0" rot="0.0 -90.0 0.0" type="hinge" size=".15" rotstrength="0.05" rotspring=".8" collide="true"/>
+		</body>
+		<body id_="1745526784" open_="true" name="flap" pos="-0.15 -2.5 -0.1" rot="0.0 0.0 0.0" dynamic="true">
+			<voxbox id_="1218323072" name="flap" pos="-0.05 0.0 0.0" prop="false" size="3 8 1" material="plaster" color="1 1 1 .3"/>
+			<joint id_="132849584" pos="0.1 -0.05 0.0" rot="0.0 -90.0 0.0" type="hinge" size=".15" rotstrength="0.05" rotspring=".8" collide="true"/>
+		</body>
+		<body id_="1204231936" open_="true" name="flap" pos="-0.15 -3.4 -0.1" rot="0.0 0.0 0.0" dynamic="true">
+			<voxbox id_="16188380" name="flap" pos="-0.05 0.05 0.0" prop="false" size="3 8 1" material="plaster" color="1 1 1 .3"/>
+		</body>
+	</group>
+</prefab>
+

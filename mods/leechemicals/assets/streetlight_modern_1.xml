@@ -1,0 +1,8 @@
+<prefab version="1.5.2">
+	<group name="instance=MOD/assets/streetlight_modern_1.xml" pos="9.8 0.0 0.0" rot="0.0 -90.0 0.0">
+		<vox pos="0.0 0.0 0.2" rot="0.0 0.0 0.0" file="MOD/assets/streetlight_modern_1.vox">
+			<light tags="night" pos="0.0 7.7 0.35" rot="90.0 0.0 0.0" type="area" color="1.0 0.85 0.65" scale="30" size=".2 .5" reach="20" glare="0.6"/>
+		</vox>
+	</group>
+</prefab>
+

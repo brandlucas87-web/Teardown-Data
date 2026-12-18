@@ -1,0 +1,133 @@
+<prefab version="3">
+	<group id_="1422545664" open_="true" name="instance=MOD/assets/prefabs/house16.xml" pos="-64.8 3.1 -22.7" rot="0.0 180.0 0.0">
+		<voxscript id_="314460928" open_="true" pos="-3.8 0.8 -4.9" rot="0.0 0.0 0.0" file="bwalls.lua">
+			<parameters outside="outerwall/wood_planks_blue.vox" type="innerwall/wood_framework.vox" insideOffset="0" inside="innerwall/plaster_white.vox" outsideOffset="0" size="85 63 99"/>
+			<voxbox id_="963503552" pos="-0.3 0.0 -0.3" size="6 65 6" brush="outerwall/wood_planks_corner_beige.vox" object="plank corner"/>
+			<voxbox id_="589335680" pos="-0.3 0.0 10.2" rot="0.0 90.0 0.0" size="6 65 6" brush="outerwall/wood_planks_corner_beige.vox" object="plank corner"/>
+			<voxbox id_="1639352064" pos="8.8 0.0 -0.3" rot="0.0 -90.0 0.0" size="6 65 6" brush="outerwall/wood_planks_corner_beige.vox" object="plank corner"/>
+			<voxbox id_="874172544" pos="8.8 0.0 10.2" rot="0.0 180.0 0.0" size="6 65 6" brush="outerwall/wood_planks_corner_beige.vox" object="plank corner"/>
+			<voxbox id_="1324301184" pos="8.2 3.3 10.2" rot="0.0 180.0 0.0" size="79 2 2" brush="outerwall/wood_planks_grey.vox" object="plank wall"/>
+			<voxbox id_="1394232448" pos="0.3 3.3 -0.3" rot="0.0 0.0 0.0" size="79 2 2" brush="outerwall/wood_planks_grey.vox" object="plank wall"/>
+			<voxbox id_="1754571392" pos="8.79999 3.3 0.3" rot="0.0 -90.0 0.0" size="93 4 2" brush="outerwall/wood_planks_grey.vox" object="plank wall"/>
+			<voxbox id_="577145216" pos="-0.3 3.3 9.6" rot="0.0 90.0 0.0" size="93 4 2" brush="outerwall/wood_planks_grey.vox" object="plank wall"/>
+			<group id_="630822528" name="interior" pos="7.2 -0.2 4.9">
+				<group id_="1806347904" name="walls" pos="-0.1 0.1 0.0"/>
+			</group>
+			<voxbox id_="1164842368" pos="8.2 6.1 10.2" rot="0.0 180.0 0.0" size="79 2 2" brush="outerwall/wood_planks_grey.vox" object="plank wall"/>
+			<voxbox id_="595299840" pos="8.79999 6.1 0.3" rot="0.0 -90.0 0.0" size="93 4 2" brush="outerwall/wood_planks_grey.vox" object="plank wall"/>
+			<voxbox id_="968091328" pos="0.3 6.1 -0.3" rot="0.0 0.0 0.0" size="79 2 2" brush="outerwall/wood_planks_grey.vox" object="plank wall"/>
+			<voxbox id_="1318337152" pos="-0.3 6.1 9.6" rot="0.0 90.0 0.0" size="93 4 2" brush="outerwall/wood_planks_grey.vox" object="plank wall"/>
+		</voxscript>
+		<voxscript id_="256523552" pos="-4.0 7.1 5.1" rot="0.0 90.0 0.0" file="broof.lua">
+			<parameters type="outerwall/wood_planks_blue.vox" size="102 30 89"/>
+		</voxscript>
+		<group id_="2025644800" name="instance=door/outer_wood_regular.xml" pos="-4.0 0.9 -2.15" rot="0.0 -90.0 0.0">
+			<group id_="1691194112" pos="0.0 0.0 0.0" rot="0.0 -180.0 0.0">
+				<vox id_="1411010688" pos="0.0 -0.1 0.0" rot="0.0 0.0 0.0" file="building/door/outer_wood_rough_light.vox" object="frame_front"/>
+				<vox id_="1411731584" pos="-0.00001 0.0 0.2" rot="0.0 -180.0 0.0" file="building/door/outer_wood_rough_light.vox" object="frame_back"/>
+				<vox id_="1893712768" pos="0.0 0.1 0.1" rot="0.0 0.0 0.0" prop="true" file="building/door/outer_wood_rough_light.vox" object="blade">
+					<joint id_="1880211456" pos="-0.6 2.1 -0.1" rot="0.0 0.0 0.0" rotstrength="0.005" rotspring="0" sound="true"/>
+					<joint id_="780581376" pos="-0.6 0.4 -0.1" rot="0.0 0.0 0.0" rotstrength="0.005" rotspring="0" sound="true"/>
+				</vox>
+			</group>
+			<compound id_="469397472" pos="4.5 0.9 -0.2">
+				<vox id_="479752800" pos="-0.04999 3.0 0.1" rot="0.0 0.0 0.0" file="building/window/wood_rough_light.vox" object="window 2"/>
+				<vox id_="1114376576" pos="-0.04999 0.0 0.1" rot="0.0 0.0 0.0" file="building/window/wood_rough_light.vox" object="window 2"/>
+			</compound>
+		</group>
+		<vox id_="243350016" pos="4.8 1.8 -2.7" rot="0.0 90.0 0.0" file="building/window/wood_rough_light.vox" object="window 2"/>
+		<compound id_="1053031168" pos="0.7 1.8 5.1">
+			<vox id_="1641514880" pos="-2.2 -0.0 0.0" file="building/window/wood_rough_light.vox" object="window 2"/>
+			<vox id_="1248930304" pos="2.0 -0.0 0.0" file="building/window/wood_rough_light.vox" object="window 2"/>
+			<vox id_="533167904" pos="2.0 3.0 0.0" file="building/window/wood_rough_light.vox" object="window 2"/>
+		</compound>
+		<voxscript id_="669163392" pos="-4.2 0.0 -5.3" rot="0.0 0.0 0.0" file="bfoundation.lua">
+			<parameters floor="floor/wood_planks_nogaps.vox" size="93 8 107"/>
+		</voxscript>
+		<vox id_="2072899072" pos="-4.6 8.2 0.00003" rot="0.0 -90.0 0.0" file="prop/industrial/powerlinetower.vox" object="house_connectors_small"/>
+		<compound id_="649435840" pos="0.3 1.8 -4.9">
+			<vox id_="1654884992" pos="1.9 3.0 -0.09999" rot="0.0 -180.0 0.0" file="building/window/wood_rough_light.vox" object="window 2"/>
+			<vox id_="757576832" pos="1.9 -0.0 -0.09999" rot="0.0 -180.0 0.0" file="building/window/wood_rough_light.vox" object="window 2"/>
+			<vox id_="358372736" pos="-2.0 -0.0 -0.09999" rot="0.0 -180.0 0.0" file="building/window/wood_rough_light.vox" object="window 2"/>
+			<vox id_="1991170688" pos="-2.0 3.0 -0.09999" rot="0.0 -180.0 0.0" file="building/window/wood_rough_light.vox" object="window 2"/>
+		</compound>
+		<compound id_="273039648" open_="true" pos="0.4 4.0 0.1">
+			<voxbox id_="265043760" pos="-4.0 0.2 4.6" rot="0.0 90.0 0.0" size="93 1 80" brush="floor/hardwood.vox"/>
+			<voxbox id_="468283296" pos="-4.0 0.0 4.6" rot="0.0 90.0 0.0" size="93 2 80" brush="innerroof/wood_panel.vox"/>
+			<voxbox id_="318131168" pos="-3.9 0.0 -0.1" rot="0.0 0.0 0.0" size="15 4 27" brush="hole.vox"/>
+		</compound>
+		<voxbox id_="2018107648" pos="-3.6 6.9 4.7" rot="0.0 90.0 0.0" size="93 2 79" brush="innerroof/wood_panel.vox"/>
+		<group id_="1229858048" open_="true" name="interior" pos="-2.2 0.6 -0.0" rot="0.0 0.0 0.0">
+			<group id_="1051261568" open_="true" name="walls" pos="-0.1 0.1 0.0">
+				<compound id_="1301886592" open_="true" pos="1.1 0.0 0.0">
+					<voxbox id_="355685568" pos="0.0 0.0 -4.6" rot="0.0 -90.0 0.0" size="93 34 1" brush="innerwall/plaster_white.vox"/>
+					<voxbox id_="1557164800" pos="0.2 0.0 -4.6" rot="0.0 -90.0 0.0" size="93 34 2" brush="innerwall/wood_framework.vox"/>
+					<voxbox id_="2007031424" pos="0.3 0.0 -4.6" rot="0.0 -90.0 0.0" size="93 34 1" brush="innerwall/plaster_white.vox"/>
+				</compound>
+				<compound id_="2039670400" open_="true" pos="8.1 0.0 0.9" rot="0.0 90.0 0.0">
+					<voxbox id_="1908328192" pos="-0.1 0.0 -4.6" rot="0.0 -90.0 0.0" size="32 34 1" brush="innerwall/plaster_white.vox"/>
+					<voxbox id_="1146294656" pos="0.1 0.0 -4.2" rot="0.0 -90.0 0.0" size="28 34 2" brush="innerwall/wood_framework.vox"/>
+					<voxbox id_="1849407744" pos="0.2 0.0 -4.6" rot="0.0 -90.0 0.0" size="32 34 1" brush="innerwall/plaster_white.vox"/>
+				</compound>
+				<compound id_="1388006144" open_="true" pos="3.6 0.0 5.3" rot="0.0 360.0 0.0">
+					<voxbox id_="1761911808" pos="-0.1 0.0 -4.6" rot="0.0 -90.0 0.0" size="40 34 1" brush="innerwall/plaster_white.vox"/>
+					<voxbox id_="1535012352" pos="0.1 0.0 -4.2" rot="0.0 -90.0 0.0" size="36 34 2" brush="innerwall/wood_framework.vox"/>
+					<voxbox id_="570132480" pos="0.2 0.0 -4.2" rot="0.0 -90.0 0.0" size="36 34 1" brush="innerwall/plaster_white.vox"/>
+				</compound>
+				<voxbox id_="682533568" pos="-1.2 -0.2 -0.9" rot="0.0 360.0 0.0" size="15 38 45" brush="stair/wood_simple_15.vox"/>
+			</group>
+			<instance id_="2062609280" pos="1.1 0.3 -2.1" rot="0.0 0.0 0.0" file="door/inner_wood_simple_white_6thick.xml"/>
+			<instance id_="1512335488" pos="3.5 0.3 3.0" rot="0.0 180.0 0.0" file="door/inner_wood_simple_white_6thick.xml"/>
+			<group id_="623744192" open_="true" name="kitchen">
+				<vox id_="1299265024" pos="6.4 0.3 -4.3" rot="0.0 270.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="small_display_unit"/>
+				<vox id_="1424315264" pos="3.7 0.3 0.4" rot="0.0 180.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="small_display_unit"/>
+				<vox id_="331566848" pos="1.6 0.3 -3.9" rot="0.0 90.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="large_display_unit"/>
+				<vox id_="363353760" pos="-1.0 0.2 1.9" rot="0.0 0.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="large_sideboard"/>
+				<vox id_="69800096" pos="-1.0 0.2 3.8" rot="0.0 0.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="large_sideboard"/>
+				<vox id_="1508009856" pos="2.9 0.3 -2.9" rot="0.0 90.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="chair_1"/>
+				<vox id_="1596947584" pos="2.9 0.3 -2.1" rot="0.0 90.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="chair_1"/>
+				<vox id_="173025600" pos="4.0 0.3 -2.1" rot="0.0 -90.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="chair_1"/>
+				<vox id_="83694576" pos="4.0 0.3 -3.1" rot="0.0 -90.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="chair_1"/>
+				<vox id_="1496016000" pos="3.3 0.3 -3.6" rot="0.0 0.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="chair_1"/>
+				<vox id_="649304768" pos="3.5 0.3 -1.4" rot="0.0 180.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="chair_1"/>
+				<vox id_="1541304192" pos="3.5 0.3 -2.5" rot="0.0 90.0 0.0" prop="true" file="furniture/diningroom_bright.vox" object="large_table"/>
+				<vox id_="792771840" pos="5.3 0.3 -1.8" rot="0.0 180.0 0.0" file="interior/kitchen2.vox"/>
+			</group>
+			<group id_="937877376" open_="true" name="restroom">
+				<vox id_="1127615744" pos="6.1 0.3 3.1" rot="0.0 270.0 0.0" file="interior/restroom2.vox"/>
+			</group>
+			<group id_="1752605184" open_="true" name="livingroom" pos="-8.6 0.2 1.9" rot="0.0 0.0 0.0">
+				<vox id_="443509184" pos="10.9 1.2 2.8" rot="0.0 90.0 0.0" file="furniture/livingroom_cosy.vox" object="painting_1"/>
+				<vox id_="444557824" pos="7.7 0.9 -6.0" rot="0.0 0.0 0.0" prop="true" file="furniture/livingroom_cosy.vox" object="vase_1"/>
+				<vox id_="893244672" pos="14.8 1.2 2.0" rot="0.0 0.0 0.0" prop="true" file="furniture/livingroom_cosy.vox" object="vase_2"/>
+				<vox id_="1851242880" pos="7.7 0.0 -6.0" rot="0.0 0.0 0.0" prop="true" file="furniture/livingroom_cosy.vox" object="small_table"/>
+			</group>
+		</group>
+		<vox id_="1280520576" pos="-4.6 -0.1 -2.15" rot="0.0 180.0 0.0" prop="false" file="MOD/assets/vox/stone_stairs.vox" object="stair_3_step"/>
+		<group id_="1728814080" open_="true" name="upstairs" pos="4.7 0.7 5.0" rot="0.0 180.0 0.0">
+			<compound id_="689939584" open_="true" pos="3.6 3.3 4.9">
+				<voxbox id_="709142784" pos="0.0 0.1 -4.6" rot="0.0 -90.0 0.0" size="93 29 1" brush="innerwall/plaster_white.vox"/>
+				<voxbox id_="1973016192" pos="0.2 0.0 -4.6" rot="0.0 -90.0 0.0" size="93 30 2" brush="innerwall/wood_framework.vox"/>
+				<voxbox id_="2022040064" pos="0.3 0.1 -4.6" rot="0.0 -90.0 0.0" size="93 29 1" brush="innerwall/plaster_white.vox"/>
+			</compound>
+			<instance id_="225850848" pos="3.7 3.6 5.5" rot="0.0 0.0 0.0" file="door/inner_wood_simple_white_6thick.xml"/>
+			<vox id_="760526144" pos="1.3 3.6 2.0" rot="0.0 90.0 0.0" prop="true" file="furniture/bedroom_ikea.vox" object="bed"/>
+			<vox id_="850971392" pos="0.9 4.0 9.6" rot="0.0 0.0 0.0" file="furniture/bedroom_oldie.vox" object="mirror"/>
+			<vox id_="1126304896" pos="4.42 4.4 7.92" rot="0.0 90.0 0.0" prop="true" file="furniture/bedroom_oldie.vox" object="tv"/>
+			<vox id_="1758765952" pos="0.7 3.6 3.6" rot="0.0 90.0 0.0" prop="true" file="furniture/bedroom_oldie.vox" object="tv_table"/>
+			<vox id_="149431200" pos="2.8 3.6 8.2" rot="0.0 90.0 0.0" prop="true" file="furniture/bedroom_oldie.vox" object="chair"/>
+			<vox id_="1935592832" pos="3.1 3.6 7.8" rot="0.0 270.0 0.0" prop="true" file="furniture/bedroom_oldie.vox" object="table_1"/>
+			<vox id_="1729469568" pos="7.64 3.6 7.9" rot="0.0 -90.0 0.0" prop="true" file="furniture/livingroom_oldie.vox" object="couch with blanket"/>
+			<vox id_="802340672" pos="4.5 4.4 1.6" rot="0.0 180.0 0.0" prop="true" file="furniture/livingroom_oldie.vox" object="lamp_2"/>
+			<vox id_="752464768" pos="4.44001 3.6 8.0" rot="0.0 100.0 0.0" prop="true" file="furniture/livingroom_oldie.vox" object="table_1"/>
+			<vox id_="678142400" pos="4.4 3.6 1.60001" rot="0.0 10.0 0.0" prop="true" file="furniture/livingroom_oldie.vox" object="table_1"/>
+			<vox id_="880071104" pos="4.4 3.6 2.4" rot="0.0 90.0 0.0" prop="true" file="furniture/livingroom_oldie.vox" object="chair_2"/>
+			<vox id_="1343176704" pos="6.04 3.6 7.7" rot="0.0 -90.0 0.0" prop="true" file="furniture/livingroom_oldie.vox" object="table_2"/>
+		</group>
+		<instance id_="1190992896" pos="2.0 4.0 -2.1" rot="0.0 0.0 0.0" file="MOD/assets/prefabs/standard_globe_roof_lamp.xml"/>
+		<instance id_="1014297024" pos="-2.4 4.0 -2.1" rot="0.0 0.0 0.0" file="MOD/assets/prefabs/standard_globe_roof_lamp.xml"/>
+		<instance id_="337268832" pos="-1.2 6.9 0.1" rot="0.0 0.0 0.0" file="MOD/assets/prefabs/standard_globe_roof_lamp.xml"/>
+		<instance id_="1916848384" pos="2.7 6.9 0.1" rot="0.0 0.0 0.0" file="MOD/assets/prefabs/standard_globe_roof_lamp.xml"/>
+	</group>
+</prefab>
+

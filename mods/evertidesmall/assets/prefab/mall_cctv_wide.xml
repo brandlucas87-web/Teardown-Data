@@ -1,0 +1,12 @@
+<prefab version="3">
+	<group id_="370169920" open_="true" name="instance=MOD/assets/prefab/mall_cctv_wide.xml" pos="15.3 4.0 1.9" rot="0.0 0.0 0.0">
+		<body id_="1769580032" open_="true" tags="cctv" pos="0.0 -0.1 0.1">
+			<vox id_="457207040" open_="true" pos="-0.1 0.0 0.1" rot="180.0 180.0 270.0" file="MOD/assets/vox/security_camera.vox">
+				<group id_="329666208" open_="true" layer="cctv_armed">
+					<light id_="357389632" tags="cctv" pos="0.05 0.15 -0.15" rot="0.0 90.0 0.0" type="cone" color="1.0 1.0 1.0" angle="100" reach="15"/>
+				</group>
+			</vox>
+		</body>
+	</group>
+</prefab>
+
