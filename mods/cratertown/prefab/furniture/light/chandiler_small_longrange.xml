@@ -1,0 +1,43 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/furniture/light/chandiler_small_longrange.xml" pos="6.0 8.0 7.0" rot="0.0 0.0 0.0">
+		<vox tags="light" pos="0.0 4.4 0.0" rot="0.0 -180.0 0.0" density=".6" prop="true" file="MOD/vox/furniture/light/chandiler.vox" object="chandiler2" color="1 1 1">
+			<rope pos="0.7 0.1 0.0" rot="0.0 0.0 0.0" color="0.08 0.08 0.08">
+				<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location pos="-0.6 1.2 0.0" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope pos="0.0 0.1 -0.7" rot="0.0 0.0 0.0" color="0.08 0.08 0.08">
+				<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location pos="0.0 1.2 0.6" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope pos="0.0 0.1 0.7" rot="0.0 0.0 0.0" color="0.08 0.08 0.08">
+				<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location pos="0.0 1.2 -0.6" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope pos="-0.7 0.1 0.0" rot="0.0 0.0 0.0" color="0.08 0.08 0.08">
+				<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location pos="0.6 1.2 0.0" rot="0.0 0.0 0.0"/>
+			</rope>
+		</vox>
+		<vox tags="light" pos="0.0 1.65 0.0" rot="0.0 -180.0 0.0" density=".6" prop="true" file="MOD/vox/furniture/light/chandiler.vox" object="chandiler3" color="1 1 1">
+			<rope pos="0.0 2.05 -0.7" rot="0.0 0.0 0.0" color="0.08 0.08 0.08">
+				<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location pos="0.0 0.7 0.0" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope pos="0.0 2.05 0.7" rot="0.0 0.0 0.0" color="0.08 0.08 0.08">
+				<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location pos="0.0 0.7 0.0" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope pos="-0.7 2.05 0.0" rot="0.0 0.0 0.0" color="0.08 0.08 0.08">
+				<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location pos="0.0 0.7 0.0" rot="0.0 0.0 0.0"/>
+			</rope>
+			<rope pos="0.7 2.05 0.0" rot="0.0 0.0 0.0" color="0.08 0.08 0.08">
+				<location pos="0.0 0.0 0.0" rot="0.0 0.0 0.0"/>
+				<location pos="0.0 0.7 0.0" rot="0.0 0.0 0.0"/>
+			</rope>
+			<light name="disabled-light" pos="0.0 1.3 0.0" scale="0" size="0" enabled="false"/>
+		</vox>
+		<vox pos="0.0 5.7 0.0" rot="0.0 0.0 0.0" file="MOD/vox/furniture/light/chandiler.vox" object="ceiling-attachment"/>
+	</group>
+</prefab>
+

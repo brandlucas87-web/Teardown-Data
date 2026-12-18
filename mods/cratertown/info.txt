@@ -1,0 +1,25 @@
+en_name = Cratertown
+ru_name = Кратертаун
+de_name = Kraterstadt
+es_name = Ciudad Cráter
+it_name = Cratertown
+fr_name = Craterville
+jp_name = クレータータウン
+pl_name = Kraterowo
+sc_name = 火山口镇
+
+en_description = A symmetrical town built inside an asteroid crater.
+ru_description = Симметричный городок, возведенный внутри астероидного кратера.
+de_description = Eine symmetrische Stadt, die in einem Asteroidenkrater erbaut wurde.
+es_description = Una ciudad simétrica construida en un cráter de asteroide.
+it_description = Una città simmetrica costruita all'interno del cratere di un asteroide.
+fr_description = Une ville symétrique bâtie dans un cratère d'astéroïde.
+jp_description = 隕石の落下地点に築かれた、シンメトリカルな街。
+pl_description = Symetryczne miasteczko zbudowane wewnątrz krateru po asteroidzie.
+sc_description = 建造在小行星陨石坑中的一座对称布局的小镇。
+
+preview = preview.png
+
+author = Tuxedo Labs
+tags = Map
+version = 2

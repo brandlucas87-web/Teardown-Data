@@ -1,0 +1,24 @@
+en_name = Drive to Survive
+ru_name = Смертельная гонка
+de_name = Fahren und überleben
+es_name = Conduce para sobrevivir
+it_name = Guida e sopravvivi
+fr_name = Conduire ou mourir
+jp_name = 生き抜くための原動力
+pl_name = Jedź, aby przeżyć
+sc_name = 生死时速
+
+author = Tuxedo Labs
+
+en_description = Some maniac has attached a bomb to you (Or possibly your car. It's unclear), and you need to complete the track in time to neutralize the bomb.
+ru_description = Какой-то безумец прикрепил к вам бомбу (или к вашей  машине... Кто его знает...), и вам необходимо пройти трассу вовремя, чтобы обезвредить её.
+de_description = Ein Irrer hat dir eine Bombe verpasst (oder deinem Wagen, keine Ahnung), und du musst die Strecke innerhalb der Vorgabe schaffen, um die Bombe zu entschärfen.
+es_description = Un loco te ha pegado una bomba (o quizá la ha pegado al coche, no se sabe), tienes que completar la pista a tiempo para neutralizarla.
+it_description = Un pazzo ha collegato una bomba a te (o forse alla tua auto, non è chiaro) e tu devi completare la pista in tempo per neutralizzare la bomba.
+fr_description = Un cinglé t'a attaché à une bombe (Ou peut-être l'a mise dans ta voiture, ce n'est pas clair), et il faut que tu arrives au bout de la piste à temps pour neutraliser la bombe.
+jp_description = 何者かがあなた（またはあなたの車。詳細不明。）に爆弾を取り付けました。爆弾を止めるには、時間内にコースを完了しなければなりません。
+pl_description = Jakiś maniak przyczepił do ciebie bombę (albo do twojego auta, nie jest to jasne) i musisz ukończyć tor na czas, aby ją zneutralizować.
+sc_description = 有个疯子在你身上安了炸弹（也可能是在你车上安了炸弹。目前尚不明确。），你需要在规定时间内完成赛道才能解除炸弹。
+
+tags = Gameplay, Map, Vehicle
+preview = preview.png

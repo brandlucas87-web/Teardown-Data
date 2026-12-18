@@ -1,0 +1,10 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/billboards/blue-landscape.xml" pos="14.7 17.2 -31.5" rot="0.0 0.0 0.0">
+		<joint name="joint" pos="-0.1 1.8 -0.1" rot="0.0 180.0 0.0" collide="true"/>
+		<compound name="PosterCompound" pos="-0.1 -2.7 0.0" rot="0.0 90.0 0.0" prop="true">
+			<voxbox name="Back" pos="0.0 2.8 2.1" rot="0.0 90.0 0.0" prop="false" size="41 18 1" brush="MOD/vox/billboards/blue.vox" object="metal" offset="1.0 27.99999 0.0"/>
+			<voxbox name="Poster" pos="-0.1 2.7 2.2" rot="0.0 90.0 0.0" prop="false" size="43 20 1" brush="MOD/vox/billboards/blue.vox" object="landscape-random"/>
+		</compound>
+	</group>
+</prefab>
+

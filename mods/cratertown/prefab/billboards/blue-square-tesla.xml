@@ -1,0 +1,10 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/billboards/blue-square-tesla.xml" pos="30.3 7.4 -19.4" rot="0.0 90.0 0.0">
+		<compound name="PosterCompound" pos="-0.2 -4.1 -0.0" prop="true">
+			<voxbox name="Back" pos="0.1 0.1 1.9" rot="0.0 90.0 0.0" prop="false" size="38 45 1" brush="MOD/vox/billboards/blue.vox" object="metal" offset="1.0 1.0 0.0"/>
+			<voxbox name="Poster" pos="0.0 0.0 2.0" rot="0.0 90.0 0.0" prop="false" size="40 47 1" brush="MOD/vox/billboards/blue.vox" object="square-tesla"/>
+		</compound>
+		<joint name="joint" pos="-0.0 0.0 -0.0" rot="0.0 90.0 0.0" collide="true"/>
+	</group>
+</prefab>
+

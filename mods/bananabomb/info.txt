@@ -1,0 +1,25 @@
+en_name = Banana Bomb
+ru_name = Банановая бомба
+de_name = Bananenbombe
+es_name = Bomba plátano
+it_name = Bomba banana
+fr_name = Bombes banane
+jp_name = バナナ爆弾
+pl_name = Bomba bananowa
+sc_name = 香蕉炸弹
+
+author = Tuxedo Labs
+
+en_description = This mod replaces pipe bombs with bananas.
+ru_description = Эта модификация заменяет динамит на банан.
+de_description = Dieses Mod ersetzt Rohrbomben durch Bananen.
+es_description = Este mod sustituye las bombas de tubo por plátanos.
+it_description = Questa mod sostituisce i tubi bomba con banane.
+fr_description = Ce mod modifie les bombes tuyaux en les remplaçant par des bananes.
+jp_description = パイプ爆弾をバナナに置き換えたMOD。
+pl_description = Ten mod zastępuje bomby rurowe bananami.
+sc_description = 安装此模组后，管状炸弹将替换为香蕉外形。
+
+preview = banana-bomb-thumb.jpg
+
+version = 2

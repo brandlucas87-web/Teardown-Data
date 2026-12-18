@@ -1,0 +1,576 @@
+<prefab version="0.9.0">
+	<group id_="665362048" pos="41.2 0.1 2.7">
+		<group id_="390290688" name="hut" pos="78.70001 0.0 -25.6" rot="0.0 -90.0 0.0">
+			<body id_="796769792" open_="true" pos="-7.5 3.1 2.0" rot="0.0 -89.99999 0.0">
+				<voxscript id_="162408128" pos="-4.9 -3.0 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/foundation.lua">
+					<parameters floor="BUILT-IN/brush/floor/wood_hardwood.vox" size="60 4 80"/>
+				</voxscript>
+				<voxscript id_="1492149120" pos="-4.9 -2.6 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/walls.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" insideOffset="0" inside="BUILT-IN/brush/innerwall/plaster_off-white_blank.vox" outsideOffset="1" size="60 38 80"/>
+				</voxscript>
+				<voxscript id_="1046608256" pos="-4.9 1.2 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/roof.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" outsideOffset="1" size="60 15 80"/>
+				</voxscript>
+				<vox id_="240859504" pos="-2.0 -1.7 0.5" rot="0.0 0.0 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<vox id_="1873788544" pos="-4.9 -1.7 -3.3" rot="0.0 -89.99999 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<group id_="559646080" pos="0.9 -2.7 -5.6">
+					<instance id_="1863826560" pos="0.3 0.1 0.0" rot="0.0 90 0" file="BUILT-IN/prefab/door/outer_wood_brown_left.xml"/>
+				</group>
+				<voxbox id_="1957614208" pos="-4.6 0.7 -7.4" rot="0.0 0.0 0.0" size="54 2 75" brush="BUILT-IN/brush/innerroof/wood_panel.vox"/>
+				<voxbox id_="439183552" pos="-1.9 1.7 0.5" rot="0.0 0.0 0.0" size="2 2 2" color="1 1 1" pbr="0 0 0 5">
+					<script id_="1721866880" pos="0.1 0.0 0.3" file="alarmlight.lua" param0="type=2">
+						<light id_="966846080" tags="alarm" pos="0.0 0.1 -0.1" rot="0.0 0.0 0.0" color="1 1 1" scale="50" unshadowed="0.2"/>
+					</script>
+				</voxbox>
+			</body>
+			<group id_="167913472" name="stuff" pos="-4.0 0.4 0.2">
+				<vox id_="627479936" pos="-0.2 0.1 -1.9" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="desk"/>
+				<vox id_="865193536" pos="-2.7 1.1 -1.9" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="373250304" pos="-1.0 0.1 2.4" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="bookshelf"/>
+				<vox id_="2082140288" pos="-2.9 2.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1083048448" pos="3.0 0.1 -0.3" rot="0.0 99.99998 -0.0" prop="true" file="BUILT-IN/vox/furniture/other/reception_murky_set.vox" object="sofa"/>
+				<vox id_="1914095744" pos="-2.9 0.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="2113861632" pos="-0.4 0.1 -1.4" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="chair"/>
+				<vox id_="1631225088" pos="-2.7 0.1 -1.9" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="694134144" pos="-2.9 1.1 1.8" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="659397952" pos="-2.7 0.1 -0.5" rot="-0.00001 -104.99999 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1720883840" pos="1.9 0.1 -2.1" rot="0.0 70.0 0.0" prop="true" file="BUILT-IN/vox/light/floor_lamp1.vox">
+					<light id_="151987264" pos="-0.05 1.95 -0.05" rot="0.0 0.0 0.0" color="1 .7 .5" scale="2" size=".2" unshadowed=".3" fogscale="0.3" glare="0.5"/>
+				</vox>
+			</group>
+			<body id_="509704576" name="woodfence" pos="-3.8 1.1 8.0" rot="0.0 0.0 0.0">
+				<voxbox id_="1324760064" pos="12.2 -1.1 -10.7" rot="-0.00001 180.0 0.00001" size="83 24 4" brush="BUILT-IN/brush/fence/wood_plank.vox"/>
+			</body>
+		</group>
+		<group id_="150545376" name="hut" pos="31.40001 0.0 -5.49999" rot="0.0 -90.0 0.0">
+			<body id_="1127681280" pos="-7.5 3.1 2.0" rot="0.0 -89.99999 0.0">
+				<voxscript id_="416310080" pos="-4.9 -3.0 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/foundation.lua">
+					<parameters floor="BUILT-IN/brush/floor/wood_hardwood.vox" size="60 4 80"/>
+				</voxscript>
+				<voxscript id_="1040316416" pos="-4.9 -2.6 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/walls.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" insideOffset="0" inside="BUILT-IN/brush/innerwall/plaster_off-white_blank.vox" outsideOffset="1" size="60 38 80"/>
+				</voxscript>
+				<voxscript id_="60755580" pos="-4.9 1.2 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/roof.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" outsideOffset="1" size="60 15 80"/>
+				</voxscript>
+				<vox id_="1571124864" pos="-2.0 -1.7 0.5" rot="0.0 0.0 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<vox id_="799325824" pos="-4.9 -1.7 -3.3" rot="0.0 -89.99999 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<group id_="929619328" pos="0.9 -2.7 -5.6">
+					<instance id_="218248192" pos="0.3 0.1 0.0" rot="0.0 90 0" file="BUILT-IN/prefab/door/outer_wood_brown_left.xml"/>
+				</group>
+				<voxbox id_="2094002944" pos="-4.6 0.7 -7.4" rot="0.0 0.0 0.0" size="54 2 75" brush="BUILT-IN/brush/innerroof/wood_panel.vox"/>
+				<voxbox id_="975628416" pos="-1.9 1.7 0.5" rot="0.0 0.0 0.0" size="2 2 2" color="1 1 1" pbr="0 0 0 5">
+					<script id_="336023584" pos="0.1 0.0 0.3" file="alarmlight.lua" param0="type=2">
+						<light id_="1717082496" tags="alarm" pos="0.0 0.1 -0.1" rot="0.0 0.0 0.0" color="1 1 1" scale="50" unshadowed="0.2"/>
+					</script>
+				</voxbox>
+			</body>
+			<group id_="1316960768" name="stuff" pos="-4.0 0.4 0.2">
+				<vox id_="1005842368" pos="-0.2 0.1 -1.9" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="desk"/>
+				<vox id_="2017845504" pos="-2.7 1.1 -1.9" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="301090752" pos="-1.0 0.1 2.4" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="bookshelf"/>
+				<vox id_="49548240" pos="-2.9 2.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="939384832" pos="3.0 0.1 -0.3" rot="0.0 99.99998 -0.0" prop="true" file="BUILT-IN/vox/furniture/other/reception_murky_set.vox" object="sofa"/>
+				<vox id_="2049239168" pos="-2.9 0.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1671401088" pos="-0.4 0.1 -1.4" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="chair"/>
+				<vox id_="1549300096" pos="-2.7 0.1 -1.9" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1138626432" pos="-2.9 1.1 1.8" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="78189216" pos="-2.7 0.1 -0.5" rot="-0.00001 -104.99999 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1457216384" pos="1.9 0.1 -2.1" rot="0.0 70.0 0.0" prop="true" file="BUILT-IN/vox/light/floor_lamp1.vox">
+					<light id_="1920846336" pos="-0.05 1.95 -0.05" rot="0.0 0.0 0.0" color="1 .7 .5" scale="2" size=".2" unshadowed=".3" fogscale="0.3" glare="0.5"/>
+				</vox>
+			</group>
+		</group>
+		<group id_="1038874560" name="hut" pos="40.40001 0.0 25.70001" rot="0.0 -90.0 0.0">
+			<body id_="1653901952" pos="-7.5 3.1 2.0" rot="0.0 -89.99999 0.0">
+				<voxscript id_="1473470336" pos="-4.9 -3.0 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/foundation.lua">
+					<parameters floor="BUILT-IN/brush/floor/wood_hardwood.vox" size="60 4 80"/>
+				</voxscript>
+				<voxscript id_="1654622848" pos="-4.9 -2.6 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/walls.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" insideOffset="0" inside="BUILT-IN/brush/innerwall/plaster_off-white_blank.vox" outsideOffset="1" size="60 38 80"/>
+				</voxscript>
+				<voxscript id_="101521456" pos="-4.9 1.2 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/roof.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" outsideOffset="1" size="60 15 80"/>
+				</voxscript>
+				<vox id_="100341744" pos="-2.0 -1.7 0.5" rot="0.0 0.0 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<vox id_="1718721024" pos="-4.9 -1.7 -3.3" rot="0.0 -89.99999 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<group id_="126098960" pos="0.9 -2.7 -5.6">
+					<instance id_="1935723904" pos="0.3 0.1 0.0" rot="0.0 90 0" file="BUILT-IN/prefab/door/outer_wood_brown_left.xml"/>
+				</group>
+				<voxbox id_="520059904" pos="-4.6 0.7 -7.4" rot="0.0 0.0 0.0" size="54 2 75" brush="BUILT-IN/brush/innerroof/wood_panel.vox"/>
+				<voxbox id_="1339178880" pos="-1.9 1.7 0.5" rot="0.0 0.0 0.0" size="2 2 2" color="1 1 1" pbr="0 0 0 5">
+					<script id_="397827808" pos="0.1 0.0 0.3" file="alarmlight.lua" param0="type=2">
+						<light id_="551912320" tags="alarm" pos="0.0 0.1 -0.1" rot="0.0 0.0 0.0" color="1 1 1" scale="50" unshadowed="0.2"/>
+					</script>
+				</voxbox>
+			</body>
+			<group id_="1391414144" name="stuff" pos="-4.0 0.4 0.2">
+				<vox id_="1132793344" pos="-0.2 0.1 -1.9" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="desk"/>
+				<vox id_="1331707264" pos="-2.7 1.1 -1.9" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="2112288640" pos="-1.0 0.1 2.4" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="bookshelf"/>
+				<vox id_="2067918080" pos="-2.9 2.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="718711616" pos="3.0 0.1 -0.3" rot="0.0 99.99998 -0.0" prop="true" file="BUILT-IN/vox/furniture/other/reception_murky_set.vox" object="sofa"/>
+				<vox id_="500332352" pos="-2.9 0.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="362239584" pos="-0.4 0.1 -1.4" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="chair"/>
+				<vox id_="2051926272" pos="-2.7 0.1 -1.9" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1838593664" pos="-2.9 1.1 1.8" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1597144320" pos="-2.7 0.1 -0.5" rot="-0.00001 -104.99999 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1491559296" pos="1.9 0.1 -2.1" rot="0.0 70.0 0.0" prop="true" file="BUILT-IN/vox/light/floor_lamp1.vox">
+					<light id_="760919424" pos="-0.05 1.95 -0.05" rot="0.0 0.0 0.0" color="1 .7 .5" scale="2" size=".2" unshadowed=".3" fogscale="0.3" glare="0.5"/>
+				</vox>
+			</group>
+			<body id_="599101120" name="woodfence" pos="-3.8 1.1 8.0" rot="0.0 0.0 0.0">
+				<voxbox id_="2083844352" pos="12.2 -1.1 -10.7" rot="-0.00001 180.0 0.00001" size="83 24 4" brush="BUILT-IN/brush/fence/wood_plank.vox"/>
+			</body>
+		</group>
+		<group id_="1032386048" name="hut" pos="41.2 0.0 -16.2" rot="0.0 -90.0 0.0">
+			<body id_="1816178944" pos="-7.5 3.1 2.0" rot="0.0 -89.99999 0.0">
+				<voxscript id_="564168320" pos="-4.9 -3.0 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/foundation.lua">
+					<parameters floor="BUILT-IN/brush/floor/wood_hardwood.vox" size="60 4 80"/>
+				</voxscript>
+				<voxscript id_="1335967360" pos="-4.9 -2.6 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/walls.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" insideOffset="0" inside="BUILT-IN/brush/innerwall/plaster_off-white_blank.vox" outsideOffset="1" size="60 38 80"/>
+				</voxscript>
+				<voxscript id_="1663863936" pos="-4.9 1.2 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/roof.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" outsideOffset="1" size="60 15 80"/>
+				</voxscript>
+				<vox id_="2014830720" pos="-2.0 -1.7 0.5" rot="0.0 0.0 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<vox id_="304367744" pos="-4.9 -1.7 -3.3" rot="0.0 -89.99999 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<group id_="591170816" pos="0.9 -2.7 -5.6">
+					<instance id_="1427723392" pos="0.3 0.1 0.0" rot="0.0 90 0" file="BUILT-IN/prefab/door/outer_wood_brown_left.xml"/>
+				</group>
+				<voxbox id_="1332821504" pos="-4.6 0.7 -7.4" rot="0.0 0.0 0.0" size="54 2 75" brush="BUILT-IN/brush/innerroof/wood_panel.vox"/>
+				<voxbox id_="1879359488" pos="-1.9 1.7 0.5" rot="0.0 0.0 0.0" size="2 2 2" color="1 1 1" pbr="0 0 0 5">
+					<script id_="980740544" pos="0.1 0.0 0.3" file="alarmlight.lua" param0="type=2">
+						<light id_="1729600640" tags="alarm" pos="0.0 0.1 -0.1" rot="0.0 0.0 0.0" color="1 1 1" scale="50" unshadowed="0.2"/>
+					</script>
+				</voxbox>
+			</body>
+			<group id_="1275408384" name="stuff" pos="-4.0 0.4 0.2">
+				<vox id_="1890370176" pos="-0.2 0.1 -1.9" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="desk"/>
+				<vox id_="210580016" pos="-2.7 1.1 -1.9" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1322728320" pos="-1.0 0.1 2.4" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="bookshelf"/>
+				<vox id_="1810018176" pos="-2.9 2.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="939319296" pos="3.0 0.1 -0.3" rot="0.0 99.99998 -0.0" prop="true" file="BUILT-IN/vox/furniture/other/reception_murky_set.vox" object="sofa"/>
+				<vox id_="1026159808" pos="-2.9 0.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="932568640" pos="-0.4 0.1 -1.4" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="chair"/>
+				<vox id_="388455584" pos="-2.7 0.1 -1.9" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="98572160" pos="-2.9 1.1 1.8" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1671138944" pos="-2.7 0.1 -0.5" rot="-0.00001 -104.99999 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="372332736" pos="1.9 0.1 -2.1" rot="0.0 70.0 0.0" prop="true" file="BUILT-IN/vox/light/floor_lamp1.vox">
+					<light id_="2127428352" pos="-0.05 1.95 -0.05" rot="0.0 0.0 0.0" color="1 .7 .5" scale="2" size=".2" unshadowed=".3" fogscale="0.3" glare="0.5"/>
+				</vox>
+			</group>
+			<body id_="1489724160" name="woodfence" pos="-3.8 1.1 8.0" rot="0.0 0.0 0.0">
+				<voxbox id_="278086208" pos="12.2 -1.1 -10.7" rot="-0.00001 180.0 0.00001" size="83 24 4" brush="BUILT-IN/brush/fence/wood_plank.vox"/>
+			</body>
+		</group>
+		<group id_="1269182080" name="hut" pos="41.2 0.0 -24.0" rot="0.0 -90.0 0.0">
+			<body id_="316492672" pos="-7.5 3.1 2.0" rot="0.0 -89.99999 0.0">
+				<voxscript id_="358241632" pos="-4.9 -3.0 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/foundation.lua">
+					<parameters floor="BUILT-IN/brush/floor/wood_hardwood.vox" size="60 4 80"/>
+				</voxscript>
+				<voxscript id_="1852225920" pos="-4.9 -2.6 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/walls.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" insideOffset="0" inside="BUILT-IN/brush/innerwall/plaster_off-white_blank.vox" outsideOffset="1" size="60 38 80"/>
+				</voxscript>
+				<voxscript id_="1190534144" pos="-4.9 1.2 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/roof.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" outsideOffset="1" size="60 15 80"/>
+				</voxscript>
+				<vox id_="1117915776" pos="-2.0 -1.7 0.5" rot="0.0 0.0 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<vox id_="1849342208" pos="-4.9 -1.7 -3.3" rot="0.0 -89.99999 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<group id_="1133317632" pos="0.9 -2.7 -5.6">
+					<instance id_="1601207680" pos="0.3 0.1 0.0" rot="0.0 90 0" file="BUILT-IN/prefab/door/outer_wood_brown_left.xml"/>
+				</group>
+				<voxbox id_="880333312" pos="-4.6 0.7 -7.4" rot="0.0 0.0 0.0" size="54 2 75" brush="BUILT-IN/brush/innerroof/wood_panel.vox"/>
+				<voxbox id_="756462656" pos="-1.9 1.7 0.5" rot="0.0 0.0 0.0" size="2 2 2" color="1 1 1" pbr="0 0 0 5">
+					<script id_="1374373760" pos="0.1 0.0 0.3" file="alarmlight.lua" param0="type=2">
+						<light id_="991292480" tags="alarm" pos="0.0 0.1 -0.1" rot="0.0 0.0 0.0" color="1 1 1" scale="50" unshadowed="0.2"/>
+					</script>
+				</voxbox>
+			</body>
+			<group id_="764130880" name="stuff" pos="-4.0 0.4 0.2">
+				<vox id_="1836627456" pos="-0.2 0.1 -1.9" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="desk"/>
+				<vox id_="1144918272" pos="-2.7 1.1 -1.9" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="654023680" pos="-1.0 0.1 2.4" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="bookshelf"/>
+				<vox id_="159524352" pos="-2.9 2.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1104611200" pos="3.0 0.1 -0.3" rot="0.0 99.99998 -0.0" prop="true" file="BUILT-IN/vox/furniture/other/reception_murky_set.vox" object="sofa"/>
+				<vox id_="949084736" pos="-2.9 0.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1995627520" pos="-0.4 0.1 -1.4" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="chair"/>
+				<vox id_="252328992" pos="-2.7 0.1 -1.9" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1547923712" pos="-2.9 1.1 1.8" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1183062528" pos="-2.7 0.1 -0.5" rot="-0.00001 -104.99999 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="447965888" pos="1.9 0.1 -2.1" rot="0.0 70.0 0.0" prop="true" file="BUILT-IN/vox/light/floor_lamp1.vox">
+					<light id_="188755200" pos="-0.05 1.95 -0.05" rot="0.0 0.0 0.0" color="1 .7 .5" scale="2" size=".2" unshadowed=".3" fogscale="0.3" glare="0.5"/>
+				</vox>
+			</group>
+			<body id_="1081082240" name="woodfence" pos="-3.8 1.1 8.0" rot="0.0 0.0 0.0"/>
+		</group>
+		<group id_="820888512" name="hut" pos="72.10001 0.0 36.1" rot="0.0 -90.0 0.0">
+			<body id_="342577568" pos="-7.5 3.1 2.0" rot="0.0 -89.99999 0.0">
+				<voxscript id_="1088619392" pos="-4.9 -3.0 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/foundation.lua">
+					<parameters floor="BUILT-IN/brush/floor/wood_hardwood.vox" size="80 4 120"/>
+				</voxscript>
+				<voxscript id_="236927104" pos="-4.9 -2.6 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/walls.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" insideOffset="0" inside="BUILT-IN/brush/innerwall/plaster_off-white_blank.vox" outsideOffset="1" size="80 38 120"/>
+				</voxscript>
+				<voxscript id_="1748017280" pos="-4.9 1.2 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/roof.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" outsideOffset="1" size="80 15 120"/>
+				</voxscript>
+				<vox id_="130293520" pos="-4.9 -1.7 -3.3" rot="0.0 -89.99999 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<group id_="913955328" pos="0.9 -2.7 -5.6">
+					<instance id_="2103571840" pos="2.3 0.1 0.0" rot="0.0 90 0" file="BUILT-IN/prefab/door/outer_wood_brown_left.xml"/>
+				</group>
+			</body>
+			<group id_="652909504" name="stuff" pos="-4.0 0.4 0.2">
+				<vox id_="1994316672" pos="3.0 0.1 -0.3" rot="0.0 99.99998 -0.0" prop="true" file="BUILT-IN/vox/furniture/other/reception_murky_set.vox" object="sofa"/>
+				<vox id_="1248799104" pos="1.9 0.1 -2.1" rot="0.0 70.0 0.0" prop="true" file="BUILT-IN/vox/light/floor_lamp1.vox">
+					<light id_="1684902272" pos="-0.05 1.95 -0.05" rot="0.0 0.0 0.0" color="1 .7 .5" scale="2" size=".2" unshadowed=".3" fogscale="0.3" glare="0.5"/>
+				</vox>
+			</group>
+		</group>
+		<group id_="887673728" name="hut" pos="32.6 0.0 10.8" rot="0.0 -90.0 0.0">
+			<body id_="340087072" pos="-7.5 3.1 2.0" rot="0.0 -89.99999 0.0">
+				<voxscript id_="385965056" pos="-4.9 -3.0 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/foundation.lua">
+					<parameters floor="BUILT-IN/brush/floor/wood_hardwood.vox" size="80 4 120"/>
+				</voxscript>
+				<voxscript id_="1602649600" pos="-4.9 -2.6 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/walls.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" insideOffset="0" inside="BUILT-IN/brush/innerwall/plaster_off-white_blank.vox" outsideOffset="1" size="80 38 120"/>
+				</voxscript>
+				<voxscript id_="977594624" pos="-4.9 1.2 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/roof.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" outsideOffset="1" size="80 15 120"/>
+				</voxscript>
+				<vox id_="1169102464" pos="-4.9 -1.7 -3.3" rot="0.0 -89.99999 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<group id_="1421431552" pos="0.9 -2.7 -5.6">
+					<instance id_="1496933632" pos="0.3 0.1 0.0" rot="0.0 90 0" file="BUILT-IN/prefab/door/outer_wood_brown_left.xml"/>
+				</group>
+				<voxbox id_="244005424" pos="-1.9 1.7 0.5" rot="0.0 0.0 0.0" size="2 2 2" color="1 1 1" pbr="0 0 0 5">
+					<script id_="1160123520" pos="0.1 0.0 0.3" file="alarmlight.lua" param0="type=2">
+						<light id_="1226318976" tags="alarm" pos="0.0 0.1 -0.1" rot="0.0 0.0 0.0" color="1 1 1" scale="50" unshadowed="0.2"/>
+					</script>
+				</voxbox>
+			</body>
+			<group id_="1089274752" name="stuff" pos="-4.0 0.4 0.2">
+				<vox id_="497120896" pos="3.0 0.1 -0.3" rot="0.0 99.99998 -0.0" prop="true" file="BUILT-IN/vox/furniture/other/reception_murky_set.vox" object="sofa"/>
+				<vox id_="224146800" pos="1.9 0.1 -2.1" rot="0.0 70.0 0.0" prop="true" file="BUILT-IN/vox/light/floor_lamp1.vox">
+					<light id_="1967904000" pos="-0.05 1.95 -0.05" rot="0.0 0.0 0.0" color="1 .7 .5" scale="2" size=".2" unshadowed=".3" fogscale="0.3" glare="0.5"/>
+				</vox>
+			</group>
+		</group>
+		<group id_="221459664" name="hut" pos="13.30001 0.0 -16.9" rot="0.0 -90.0 0.0">
+			<body id_="545686016" pos="-7.5 3.1 2.0" rot="0.0 -89.99999 0.0">
+				<voxscript id_="1161630976" pos="-4.9 -3.0 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/foundation.lua">
+					<parameters floor="BUILT-IN/brush/floor/wood_hardwood.vox" size="60 4 80"/>
+				</voxscript>
+				<voxscript id_="616338176" pos="-4.9 -2.6 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/walls.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" insideOffset="0" inside="BUILT-IN/brush/innerwall/plaster_off-white_blank.vox" outsideOffset="1" size="60 38 80"/>
+				</voxscript>
+				<voxscript id_="541163776" pos="-4.9 1.2 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/roof.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" outsideOffset="1" size="60 15 80"/>
+				</voxscript>
+				<vox id_="383146848" pos="-2.0 -1.7 0.5" rot="0.0 0.0 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<vox id_="303777888" pos="-4.9 -1.7 -3.3" rot="0.0 -89.99999 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<group id_="1945161600" pos="0.9 -2.7 -5.6">
+					<instance id_="1098515968" pos="0.3 0.1 0.0" rot="0.0 90 0" file="BUILT-IN/prefab/door/outer_wood_brown_left.xml"/>
+				</group>
+				<voxbox id_="1795271680" pos="-4.6 0.7 -7.4" rot="0.0 0.0 0.0" size="54 2 75" brush="BUILT-IN/brush/innerroof/wood_panel.vox"/>
+				<voxbox id_="1222845312" pos="-1.9 1.7 0.5" rot="0.0 0.0 0.0" size="2 2 2" color="1 1 1" pbr="0 0 0 5">
+					<script id_="74518976" pos="0.1 0.0 0.3" file="alarmlight.lua" param0="type=2">
+						<light id_="93394496" tags="alarm" pos="0.0 0.1 -0.1" rot="0.0 0.0 0.0" color="1 1 1" scale="50" unshadowed="0.2"/>
+					</script>
+				</voxbox>
+			</body>
+			<group id_="209269216" name="stuff" pos="-4.0 0.4 0.2">
+				<vox id_="668704640" pos="-0.2 0.1 -1.9" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="desk"/>
+				<vox id_="412377664" pos="-2.7 1.1 -1.9" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1144918272" pos="-1.0 0.1 2.4" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="bookshelf"/>
+				<vox id_="880267712" pos="-2.9 2.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="68751456" pos="3.0 0.1 -0.3" rot="0.0 99.99998 -0.0" prop="true" file="BUILT-IN/vox/furniture/other/reception_murky_set.vox" object="sofa"/>
+				<vox id_="108272080" pos="-2.9 0.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1963643904" pos="-0.4 0.1 -1.4" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="chair"/>
+				<vox id_="739029056" pos="-2.7 0.1 -1.9" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="330321600" pos="-2.9 1.1 1.8" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="938008448" pos="-2.7 0.1 -0.5" rot="-0.00001 -104.99999 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1984354560" pos="1.9 0.1 -2.1" rot="0.0 70.0 0.0" prop="true" file="BUILT-IN/vox/light/floor_lamp1.vox">
+					<light id_="1154814848" pos="-0.05 1.95 -0.05" rot="0.0 0.0 0.0" color="1 .7 .5" scale="2" size=".2" unshadowed=".3" fogscale="0.3" glare="0.5"/>
+				</vox>
+			</group>
+			<body id_="1545760896" name="woodfence" pos="-3.8 1.1 8.0" rot="0.0 0.0 0.0">
+				<voxbox id_="1836889600" pos="12.2 -1.1 -10.7" rot="-0.00001 180.0 0.00001" size="83 24 4" brush="BUILT-IN/brush/fence/wood_plank.vox"/>
+			</body>
+		</group>
+		<group id_="1556837120" name="hut" pos="-10.7 0.0 28.2" rot="0.0 -90.0 0.0">
+			<body id_="1542352768" pos="-7.5 3.1 2.0" rot="0.0 -89.99999 0.0">
+				<voxscript id_="536051648" pos="-4.9 -3.0 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/foundation.lua">
+					<parameters floor="BUILT-IN/brush/floor/wood_hardwood.vox" size="60 4 80"/>
+				</voxscript>
+				<voxscript id_="193277456" pos="-4.9 -2.6 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/walls.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" insideOffset="0" inside="BUILT-IN/brush/innerwall/plaster_off-white_blank.vox" outsideOffset="1" size="60 38 80"/>
+				</voxscript>
+				<voxscript id_="1846458368" pos="-4.9 1.2 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/roof.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" outsideOffset="1" size="60 15 80"/>
+				</voxscript>
+				<vox id_="841336960" pos="-2.0 -1.7 0.5" rot="0.0 0.0 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<vox id_="1350582784" pos="-4.9 -1.7 -3.3" rot="0.0 -89.99999 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<group id_="1820439040" pos="0.9 -2.7 -5.6">
+					<instance id_="1317485056" pos="0.3 0.1 0.0" rot="0.0 90 0" file="BUILT-IN/prefab/door/outer_wood_brown_left.xml"/>
+				</group>
+				<voxbox id_="593988992" pos="-4.6 0.7 -7.4" rot="0.0 0.0 0.0" size="54 2 75" brush="BUILT-IN/brush/innerroof/wood_panel.vox"/>
+				<voxbox id_="2077618048" pos="-1.9 1.7 0.5" rot="0.0 0.0 0.0" size="2 2 2" color="1 1 1" pbr="0 0 0 5">
+					<script id_="1867758976" pos="0.1 0.0 0.3" file="alarmlight.lua" param0="type=2">
+						<light id_="825738432" tags="alarm" pos="0.0 0.1 -0.1" rot="0.0 0.0 0.0" color="1 1 1" scale="50" unshadowed="0.2"/>
+					</script>
+				</voxbox>
+			</body>
+			<group id_="508918112" name="stuff" pos="-4.0 0.4 0.2">
+				<vox id_="1724422912" pos="-0.2 0.1 -1.9" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="desk"/>
+				<vox id_="629249536" pos="-2.7 1.1 -1.9" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="181807968" pos="-1.0 0.1 2.4" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="bookshelf"/>
+				<vox id_="2033968384" pos="-2.9 2.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="168962112" pos="3.0 0.1 -0.3" rot="0.0 99.99998 -0.0" prop="true" file="BUILT-IN/vox/furniture/other/reception_murky_set.vox" object="sofa"/>
+				<vox id_="1576105984" pos="-2.9 0.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1071251328" pos="-0.4 0.1 -1.4" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="chair"/>
+				<vox id_="1871035904" pos="-2.7 0.1 -1.9" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1451121152" pos="-2.9 1.1 1.8" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="488141920" pos="-2.7 0.1 -0.5" rot="-0.00001 -104.99999 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="2120612224" pos="1.9 0.1 -2.1" rot="0.0 70.0 0.0" prop="true" file="BUILT-IN/vox/light/floor_lamp1.vox">
+					<light id_="68751456" pos="-0.05 1.95 -0.05" rot="0.0 0.0 0.0" color="1 .7 .5" scale="2" size=".2" unshadowed=".3" fogscale="0.3" glare="0.5"/>
+				</vox>
+			</group>
+			<body id_="1533308288" name="woodfence" pos="-3.8 1.1 8.0" rot="0.0 0.0 0.0">
+				<voxbox id_="750236352" pos="12.2 -1.1 -10.7" rot="-0.00001 180.0 0.00001" size="83 24 4" brush="BUILT-IN/brush/fence/wood_plank.vox"/>
+			</body>
+		</group>
+		<group id_="74781136" name="hut" pos="-24.8 0.0 -24.4" rot="0.0 -90.0 0.0">
+			<body id_="729198016" pos="-7.5 3.1 2.0" rot="0.0 -89.99999 0.0">
+				<voxscript id_="1019278080" pos="-4.9 -3.0 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/foundation.lua">
+					<parameters floor="BUILT-IN/brush/floor/wood_hardwood.vox" size="60 4 80"/>
+				</voxscript>
+				<voxscript id_="900716224" pos="-4.9 -2.6 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/walls.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" insideOffset="0" inside="BUILT-IN/brush/innerwall/plaster_off-white_blank.vox" outsideOffset="1" size="60 38 80"/>
+				</voxscript>
+				<voxscript id_="1164973440" pos="-4.9 1.2 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/roof.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" outsideOffset="1" size="60 15 80"/>
+				</voxscript>
+				<vox id_="1673039616" pos="-2.0 -1.7 0.5" rot="0.0 0.0 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<vox id_="683188992" pos="-4.9 -1.7 -3.3" rot="0.0 -89.99999 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<group id_="551060352" pos="0.9 -2.7 -5.6">
+					<instance id_="788577280" pos="0.3 0.1 0.0" rot="0.0 90 0" file="BUILT-IN/prefab/door/outer_wood_brown_left.xml"/>
+				</group>
+				<voxbox id_="1379551488" pos="-4.6 0.7 -7.4" rot="0.0 0.0 0.0" size="54 2 75" brush="BUILT-IN/brush/innerroof/wood_panel.vox"/>
+				<voxbox id_="1078788352" pos="-1.9 1.7 0.5" rot="0.0 0.0 0.0" size="2 2 2" color="1 1 1" pbr="0 0 0 5">
+					<script id_="326323648" pos="0.1 0.0 0.3" file="alarmlight.lua" param0="type=2">
+						<light id_="55053600" tags="alarm" pos="0.0 0.1 -0.1" rot="0.0 0.0 0.0" color="1 1 1" scale="50" unshadowed="0.2"/>
+					</script>
+				</voxbox>
+			</body>
+			<group id_="1939525248" name="stuff" pos="-4.0 0.4 0.2">
+				<vox id_="808042688" pos="-0.2 0.1 -1.9" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="desk"/>
+				<vox id_="723299456" pos="-2.7 1.1 -1.9" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1556902656" pos="-1.0 0.1 2.4" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="bookshelf"/>
+				<vox id_="47450960" pos="-2.9 2.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="929816000" pos="3.0 0.1 -0.3" rot="0.0 99.99998 -0.0" prop="true" file="BUILT-IN/vox/furniture/other/reception_murky_set.vox" object="sofa"/>
+				<vox id_="1573287680" pos="-2.9 0.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="902420288" pos="-0.4 0.1 -1.4" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="chair"/>
+				<vox id_="1178016000" pos="-2.7 0.1 -1.9" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="511015392" pos="-2.9 1.1 1.8" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1079116160" pos="-2.7 0.1 -0.5" rot="-0.00001 -104.99999 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1164383616" pos="1.9 0.1 -2.1" rot="0.0 70.0 0.0" prop="true" file="BUILT-IN/vox/light/floor_lamp1.vox">
+					<light id_="1994382208" pos="-0.05 1.95 -0.05" rot="0.0 0.0 0.0" color="1 .7 .5" scale="2" size=".2" unshadowed=".3" fogscale="0.3" glare="0.5"/>
+				</vox>
+			</group>
+			<body id_="1581414656" name="woodfence" pos="-3.8 1.1 8.0" rot="0.0 0.0 0.0">
+				<voxbox id_="988015488" pos="12.2 -1.1 -10.7" rot="-0.00001 180.0 0.00001" size="83 24 4" brush="BUILT-IN/brush/fence/wood_plank.vox"/>
+			</body>
+		</group>
+		<group id_="751088384" name="hut" pos="-37.9 0.0 7.7" rot="0.0 -90.0 0.0">
+			<body id_="2112944000" pos="-7.5 3.1 2.0" rot="0.0 -89.99999 0.0">
+				<voxscript id_="1757192960" pos="-4.9 -3.0 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/foundation.lua">
+					<parameters floor="BUILT-IN/brush/floor/wood_hardwood.vox" size="60 4 80"/>
+				</voxscript>
+				<voxscript id_="1994775424" pos="-4.9 -2.6 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/walls.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" insideOffset="0" inside="BUILT-IN/brush/innerwall/plaster_off-white_blank.vox" outsideOffset="1" size="60 38 80"/>
+				</voxscript>
+				<voxscript id_="1685230080" pos="-4.9 1.2 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/roof.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" outsideOffset="1" size="60 15 80"/>
+				</voxscript>
+				<vox id_="144712320" pos="-2.0 -1.7 0.5" rot="0.0 0.0 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<vox id_="1992416000" pos="-4.9 -1.7 -3.3" rot="0.0 -89.99999 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<group id_="2026627840" pos="0.9 -2.7 -5.6">
+					<instance id_="941416576" pos="0.3 0.1 0.0" rot="0.0 90 0" file="BUILT-IN/prefab/door/outer_wood_brown_left.xml"/>
+				</group>
+				<voxbox id_="1698600192" pos="-4.6 0.7 -7.4" rot="0.0 0.0 0.0" size="54 2 75" brush="BUILT-IN/brush/innerroof/wood_panel.vox"/>
+				<voxbox id_="843893056" pos="-1.9 1.7 0.5" rot="0.0 0.0 0.0" size="2 2 2" color="1 1 1" pbr="0 0 0 5">
+					<script id_="152904816" pos="0.1 0.0 0.3" file="alarmlight.lua" param0="type=2">
+						<light id_="417358720" tags="alarm" pos="0.0 0.1 -0.1" rot="0.0 0.0 0.0" color="1 1 1" scale="50" unshadowed="0.2"/>
+					</script>
+				</voxbox>
+			</body>
+			<group id_="39979400" name="stuff" pos="-4.0 0.4 0.2">
+				<vox id_="992603328" pos="-0.2 0.1 -1.9" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="desk"/>
+				<vox id_="836945792" pos="-2.7 1.1 -1.9" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="666869504" pos="-1.0 0.1 2.4" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="bookshelf"/>
+				<vox id_="1082262016" pos="-2.9 2.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="769439616" pos="3.0 0.1 -0.3" rot="0.0 99.99998 -0.0" prop="true" file="BUILT-IN/vox/furniture/other/reception_murky_set.vox" object="sofa"/>
+				<vox id_="181807968" pos="-2.9 0.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1627096064" pos="-0.4 0.1 -1.4" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="chair"/>
+				<vox id_="1120013056" pos="-2.7 0.1 -1.9" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="780319232" pos="-2.9 1.1 1.8" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1056111552" pos="-2.7 0.1 -0.5" rot="-0.00001 -104.99999 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1035925248" pos="1.9 0.1 -2.1" rot="0.0 70.0 0.0" prop="true" file="BUILT-IN/vox/light/floor_lamp1.vox">
+					<light id_="1869921792" pos="-0.05 1.95 -0.05" rot="0.0 0.0 0.0" color="1 .7 .5" scale="2" size=".2" unshadowed=".3" fogscale="0.3" glare="0.5"/>
+				</vox>
+			</group>
+			<body id_="1421366016" name="woodfence" pos="-3.8 1.1 8.0" rot="0.0 0.0 0.0">
+				<voxbox id_="1739759360" pos="12.2 -1.1 -10.7" rot="-0.00001 180.0 0.00001" size="83 24 4" brush="BUILT-IN/brush/fence/wood_plank.vox"/>
+			</body>
+		</group>
+		<group id_="1981405312" name="hut" pos="-42.19999 0.0 27.2" rot="0.0 -90.0 0.0">
+			<body id_="1278357760" pos="-7.5 3.1 2.0" rot="0.0 -89.99999 0.0">
+				<voxscript id_="114170680" pos="-4.9 -3.0 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/foundation.lua">
+					<parameters floor="BUILT-IN/brush/floor/wood_hardwood.vox" size="60 4 80"/>
+				</voxscript>
+				<voxscript id_="728477120" pos="-4.9 -2.6 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/walls.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" insideOffset="0" inside="BUILT-IN/brush/innerwall/plaster_off-white_blank.vox" outsideOffset="1" size="60 38 80"/>
+				</voxscript>
+				<voxscript id_="1588099712" pos="-4.9 1.2 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/roof.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" outsideOffset="1" size="60 15 80"/>
+				</voxscript>
+				<vox id_="1181686144" pos="-2.0 -1.7 0.5" rot="0.0 0.0 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<vox id_="479621728" pos="-4.9 -1.7 -3.3" rot="0.0 -89.99999 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<group id_="2077749120" pos="0.9 -2.7 -5.6">
+					<instance id_="1515874688" pos="0.3 0.1 0.0" rot="0.0 90 0" file="BUILT-IN/prefab/door/outer_wood_brown_left.xml"/>
+				</group>
+				<voxbox id_="223753568" pos="-4.6 0.7 -7.4" rot="0.0 0.0 0.0" size="54 2 75" brush="BUILT-IN/brush/innerroof/wood_panel.vox"/>
+				<voxbox id_="1167005184" pos="-1.9 1.7 0.5" rot="0.0 0.0 0.0" size="2 2 2" color="1 1 1" pbr="0 0 0 5">
+					<script id_="594972096" pos="0.1 0.0 0.3" file="alarmlight.lua" param0="type=2">
+						<light id_="687842304" tags="alarm" pos="0.0 0.1 -0.1" rot="0.0 0.0 0.0" color="1 1 1" scale="50" unshadowed="0.2"/>
+					</script>
+				</voxbox>
+			</body>
+			<group id_="1641449344" name="stuff" pos="-4.0 0.4 0.2">
+				<vox id_="628331968" pos="-0.2 0.1 -1.9" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="desk"/>
+				<vox id_="1894433664" pos="-2.7 1.1 -1.9" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1770694144" pos="-1.0 0.1 2.4" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="bookshelf"/>
+				<vox id_="1422807808" pos="-2.9 2.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="554009600" pos="3.0 0.1 -0.3" rot="0.0 99.99998 -0.0" prop="true" file="BUILT-IN/vox/furniture/other/reception_murky_set.vox" object="sofa"/>
+				<vox id_="705079296" pos="-2.9 0.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1056373696" pos="-0.4 0.1 -1.4" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="chair"/>
+				<vox id_="1165891072" pos="-2.7 0.1 -1.9" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="576096576" pos="-2.9 1.1 1.8" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="959177920" pos="-2.7 0.1 -0.5" rot="-0.00001 -104.99999 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="813416960" pos="1.9 0.1 -2.1" rot="0.0 70.0 0.0" prop="true" file="BUILT-IN/vox/light/floor_lamp1.vox">
+					<light id_="189672768" pos="-0.05 1.95 -0.05" rot="0.0 0.0 0.0" color="1 .7 .5" scale="2" size=".2" unshadowed=".3" fogscale="0.3" glare="0.5"/>
+				</vox>
+			</group>
+			<body id_="469725184" name="woodfence" pos="-3.8 1.1 8.0" rot="0.0 0.0 0.0">
+				<voxbox id_="471888000" pos="12.2 -1.1 -10.7" rot="-0.00001 180.0 0.00001" size="83 24 4" brush="BUILT-IN/brush/fence/wood_plank.vox"/>
+			</body>
+		</group>
+		<group id_="720088000" name="hut" pos="-58.3 0.0 10.4" rot="0.0 -90.0 0.0">
+			<body id_="1262562560" pos="-7.5 3.1 2.0" rot="0.0 -89.99999 0.0">
+				<voxscript id_="1798876416" pos="-4.9 -3.0 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/foundation.lua">
+					<parameters floor="BUILT-IN/brush/floor/wood_hardwood.vox" size="80 4 120"/>
+				</voxscript>
+				<voxscript id_="1793043328" pos="-4.9 -2.6 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/walls.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" insideOffset="0" inside="BUILT-IN/brush/innerwall/plaster_off-white_blank.vox" outsideOffset="1" size="80 38 120"/>
+				</voxscript>
+				<voxscript id_="1710200704" pos="-4.9 1.2 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/roof.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" outsideOffset="1" size="80 15 120"/>
+				</voxscript>
+				<vox id_="2132278400" pos="-4.9 -1.7 -3.3" rot="0.0 -89.99999 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<group id_="1233462784" pos="0.9 -2.7 -5.6"/>
+			</body>
+			<group id_="747024896" name="stuff" pos="-4.0 0.4 0.2">
+				<vox id_="2033247360" pos="3.0 0.1 -0.3" rot="0.0 99.99998 -0.0" prop="true" file="BUILT-IN/vox/furniture/other/reception_murky_set.vox" object="sofa"/>
+				<vox id_="1830007936" pos="1.9 0.1 -2.1" rot="0.0 70.0 0.0" prop="true" file="BUILT-IN/vox/light/floor_lamp1.vox">
+					<light id_="103094416" pos="-0.05 1.95 -0.05" rot="0.0 0.0 0.0" color="1 .7 .5" scale="2" size=".2" unshadowed=".3" fogscale="0.3" glare="0.5"/>
+				</vox>
+			</group>
+		</group>
+		<group id_="1756799744" name="hut" pos="-57.9 0.0 -28.2" rot="0.0 -90.0 0.0">
+			<body id_="336154656" pos="-7.5 3.1 2.0" rot="0.0 -89.99999 0.0">
+				<voxscript id_="184036320" pos="-4.9 -3.0 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/foundation.lua">
+					<parameters floor="BUILT-IN/brush/floor/wood_hardwood.vox" size="60 4 80"/>
+				</voxscript>
+				<voxscript id_="1537044096" pos="-4.9 -2.6 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/walls.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" insideOffset="0" inside="BUILT-IN/brush/innerwall/plaster_off-white_blank.vox" outsideOffset="1" size="60 38 80"/>
+				</voxscript>
+				<voxscript id_="684565312" pos="-4.9 1.2 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/roof.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" outsideOffset="1" size="60 15 80"/>
+				</voxscript>
+				<vox id_="630494784" pos="-2.0 -1.7 0.5" rot="0.0 0.0 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<vox id_="1562473600" pos="-4.9 -1.7 -3.3" rot="0.0 -89.99999 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<group id_="1543860224" pos="0.9 -2.7 -5.6">
+					<instance id_="556565696" pos="0.3 0.1 0.0" rot="0.0 90 0" file="BUILT-IN/prefab/door/outer_wood_brown_left.xml"/>
+				</group>
+				<voxbox id_="1504798464" pos="-4.6 0.7 -7.4" rot="0.0 0.0 0.0" size="54 2 75" brush="BUILT-IN/brush/innerroof/wood_panel.vox"/>
+				<voxbox id_="1962136576" pos="-1.9 1.7 0.5" rot="0.0 0.0 0.0" size="2 2 2" color="1 1 1" pbr="0 0 0 5">
+					<script id_="1236870912" pos="0.1 0.0 0.3" file="alarmlight.lua" param0="type=2">
+						<light id_="1136070400" tags="alarm" pos="0.0 0.1 -0.1" rot="0.0 0.0 0.0" color="1 1 1" scale="50" unshadowed="0.2"/>
+					</script>
+				</voxbox>
+			</body>
+			<group id_="1761190912" name="stuff" pos="-4.0 0.4 0.2">
+				<vox id_="183380928" pos="-0.2 0.1 -1.9" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="desk"/>
+				<vox id_="1300968960" pos="-2.7 1.1 -1.9" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="858770624" pos="-1.0 0.1 2.4" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="bookshelf"/>
+				<vox id_="1158026240" pos="-2.9 2.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="631477888" pos="3.0 0.1 -0.3" rot="0.0 99.99998 -0.0" prop="true" file="BUILT-IN/vox/furniture/other/reception_murky_set.vox" object="sofa"/>
+				<vox id_="1712691328" pos="-2.9 0.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1338982144" pos="-0.4 0.1 -1.4" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="chair"/>
+				<vox id_="1537961600" pos="-2.7 0.1 -1.9" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1047263680" pos="-2.9 1.1 1.8" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="517831552" pos="-2.7 0.1 -0.5" rot="-0.00001 -104.99999 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1347699072" pos="1.9 0.1 -2.1" rot="0.0 70.0 0.0" prop="true" file="BUILT-IN/vox/light/floor_lamp1.vox">
+					<light id_="1019081472" pos="-0.05 1.95 -0.05" rot="0.0 0.0 0.0" color="1 .7 .5" scale="2" size=".2" unshadowed=".3" fogscale="0.3" glare="0.5"/>
+				</vox>
+			</group>
+			<body id_="1234314880" name="woodfence" pos="-3.8 1.1 8.0" rot="0.0 0.0 0.0">
+				<voxbox id_="1871953536" pos="12.2 -1.1 -10.7" rot="-0.00001 180.0 0.00001" size="83 24 4" brush="BUILT-IN/brush/fence/wood_plank.vox"/>
+			</body>
+		</group>
+		<group id_="729656832" name="hut" pos="-78.4 0.0 12.7" rot="0.0 -90.0 0.0">
+			<body id_="1851242880" pos="-7.5 3.1 2.0" rot="0.0 -89.99999 0.0">
+				<voxscript id_="1878245376" pos="-4.9 -3.0 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/foundation.lua">
+					<parameters floor="BUILT-IN/brush/floor/wood_hardwood.vox" size="60 4 80"/>
+				</voxscript>
+				<voxscript id_="2107176576" pos="-4.9 -2.6 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/walls.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" insideOffset="0" inside="BUILT-IN/brush/innerwall/plaster_off-white_blank.vox" outsideOffset="1" size="60 38 80"/>
+				</voxscript>
+				<voxscript id_="174860720" pos="-4.9 1.2 -7.6" rot="0.0 0.0 0.0" file="BUILT-IN/voxscript/roof.lua">
+					<parameters outside="BUILT-IN/brush/outerwall/wood_panel_brown.vox" type="MOD/assets/brush/wood_insulated.vox" outsideOffset="1" size="60 15 80"/>
+				</voxscript>
+				<vox id_="991030336" pos="-2.0 -1.7 0.5" rot="0.0 0.0 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<vox id_="2053368192" pos="-4.9 -1.7 -3.3" rot="0.0 -89.99999 0.0" file="BUILT-IN/vox/building/window/wood_plated_medium.vox"/>
+				<group id_="77861520" pos="0.9 -2.7 -5.6">
+					<instance id_="426665408" pos="0.3 0.1 0.0" rot="0.0 90 0" file="BUILT-IN/prefab/door/outer_wood_brown_left.xml"/>
+				</group>
+				<voxbox id_="332156736" pos="-4.6 0.7 -7.4" rot="0.0 0.0 0.0" size="54 2 75" brush="BUILT-IN/brush/innerroof/wood_panel.vox"/>
+				<voxbox id_="290407744" pos="-1.9 1.7 0.5" rot="0.0 0.0 0.0" size="2 2 2" color="1 1 1" pbr="0 0 0 5">
+					<script id_="1419727488" pos="0.1 0.0 0.3" file="alarmlight.lua" param0="type=2">
+						<light id_="47975280" tags="alarm" pos="0.0 0.1 -0.1" rot="0.0 0.0 0.0" color="1 1 1" scale="50" unshadowed="0.2"/>
+					</script>
+				</voxbox>
+			</body>
+			<group id_="1284715136" name="stuff" pos="-4.0 0.4 0.2">
+				<vox id_="2068966656" pos="-0.2 0.1 -1.9" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="desk"/>
+				<vox id_="1877720960" pos="-2.7 1.1 -1.9" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1649379584" pos="-1.0 0.1 2.4" rot="0.0 0.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="bookshelf"/>
+				<vox id_="1652394496" pos="-2.9 2.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1141772288" pos="3.0 0.1 -0.3" rot="0.0 99.99998 -0.0" prop="true" file="BUILT-IN/vox/furniture/other/reception_murky_set.vox" object="sofa"/>
+				<vox id_="7995880" pos="-2.9 0.1 1.8" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1367885312" pos="-0.4 0.1 -1.4" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/furniture/office/office_murky_set.vox" object="chair"/>
+				<vox id_="240466256" pos="-2.7 0.1 -1.9" rot="0.0 -65.0 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1061027072" pos="-2.9 1.1 1.8" rot="0.0 -85.00001 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1358644224" pos="-2.7 0.1 -0.5" rot="-0.00001 -104.99999 0.0" prop="true" file="BUILT-IN/vox/prop/crate_set.vox" object="small"/>
+				<vox id_="1595374720" pos="1.9 0.1 -2.1" rot="0.0 70.0 0.0" prop="true" file="BUILT-IN/vox/light/floor_lamp1.vox">
+					<light id_="414802656" pos="-0.05 1.95 -0.05" rot="0.0 0.0 0.0" color="1 .7 .5" scale="2" size=".2" unshadowed=".3" fogscale="0.3" glare="0.5"/>
+				</vox>
+			</group>
+			<body id_="1981405312" name="woodfence" pos="-3.8 1.1 8.0" rot="0.0 0.0 0.0">
+				<voxbox id_="1553232512" pos="12.2 -1.1 -10.7" rot="-0.00001 180.0 0.00001" size="83 24 4" brush="BUILT-IN/brush/fence/wood_plank.vox"/>
+			</body>
+		</group>
+	</group>
+</prefab>
+

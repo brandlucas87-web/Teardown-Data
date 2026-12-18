@@ -1,0 +1,18 @@
+<prefab version="2.0.0">
+	<group name="small-pocket-door" pos="11.9 0.4 7.2" rot="0.0 0.0 0.0">
+		<script pos="0.4 0.0 0.3" rot="0.0 90.0 0.0" file="MOD/script/doors.lua">
+			<voxscript pos="1.3 0.0 -0.1" rot="0.0 180.0 0.0" texture="3 0.3" blendtexture="3 0.2" file="MOD/voxscript/doorframe.lua">
+				<parameters size="20 29 7" verticalDividers="1" frameColor=".22 .22 .22" frameThickness="1"/>
+				<voxbox name="hole" pos="0.1 0.1 0.3" rot="0.0 0.0 0.0" size="37 27 1" brush="BUILT-IN/brush/hole.vox" offset="-30.0 0.0 0.0"/>
+				<voxbox name="hole" pos="2.0 0.0 0.2" rot="0.0 0.0 0.0" size="19 29 3" brush="BUILT-IN/brush/hole.vox" offset="-2.0 -1.0 -1.0"/>
+				<voxscript name="Door" pos="0.1 0.1 0.3" rot="0.0 0.0 0.0" prop="true" file="MOD/voxscript/window.lua">
+					<parameters size="18 27 1" frameColor=".5 .5 .5" frameThickness="1"/>
+				</voxscript>
+				<joint tags="motor" pos="1.1 2.8 0.35" rot="0.0 90.0 0.0" type="prismatic" limits="0 1.8"/>
+				<joint tags="motor" pos="1.1 0.1 0.35" rot="0.0 90.0 0.0" type="prismatic" limits="0 1.8"/>
+			</voxscript>
+			<trigger tags="open" pos="0.3 0.0 -0.4" type="box" size="6 4 6"/>
+		</script>
+	</group>
+</prefab>
+

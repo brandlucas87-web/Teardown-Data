@@ -1,0 +1,14 @@
+<prefab version="0.7.2">
+	<group id_="237189264" open_="true" name="instance=MOD/assets/prefab/shopping_cart_shed.xml" pos="30.4 0.0 26.0" rot="0.0 0.0 0.0">
+		<voxbox id_="862375296" pos="-2.5 2.4 -2.0" rot="0.0 0.0 0.0" size="50 3 40" brush="MOD/assets/brush/mall_glass_roof.vox" offset="15 0 20"/>
+		<voxbox id_="1096156544" pos="-2.5 0.1 1.9" rot="0.0 0.0 0.0" size="1 25 1" material="metal" color="0.23 0.23 0.23"/>
+		<voxbox id_="77795984" pos="-2.5 0.1 -2.0" rot="0.0 0.0 0.0" size="1 25 1" material="metal" color="0.23 0.23 0.23"/>
+		<voxbox id_="1825616640" pos="2.4 0.1 -2.0" rot="0.0 0.0 0.0" size="1 25 1" material="metal" color="0.23 0.23 0.23"/>
+		<voxbox id_="1779476480" pos="2.4 0.1 1.4" rot="0.0 90.0 0.0" size="28 10 1" brush="BUILT-IN/brush/fence/metal_industrial_gray.vox"/>
+		<voxbox id_="884003520" pos="2.4 0.1 -1.9" rot="0.0 -180.0 0.0" size="48 10 1" brush="BUILT-IN/brush/fence/metal_industrial_gray.vox"/>
+		<voxbox id_="580618880" pos="1.3 0.1 0.1" rot="0.0 -180.0 0.0" size="28 10 1" brush="BUILT-IN/brush/fence/metal_industrial_gray.vox"/>
+		<voxbox id_="1889583744" pos="2.4 0.1 2.0" rot="0.0 -180.0 0.0" size="48 10 1" brush="BUILT-IN/brush/fence/metal_industrial_gray.vox"/>
+		<voxbox id_="2075782912" pos="2.4 0.1 1.9" rot="0.0 0.0 0.0" size="1 25 1" offset="0.23 0.23 0.23" material="metal" color="0.23 0.23 0.239"/>
+	</group>
+</prefab>
+

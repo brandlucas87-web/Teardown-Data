@@ -1,0 +1,61 @@
+<scene version="2.0.0" shadowVolume="150 25 100">
+	<group name="Level" pos="0.3 0.0 0.8">
+		<voxscript pos="-51.1 0.0 -25.6" texture="1 0.5" file="BUILT-IN/voxscript/ground.lua">
+			<parameters file="MOD/heightmap.png"/>
+		</voxscript>
+		<voxscript pos="-15.3 3.2 -7.6" file="BUILT-IN/voxscript/tree.lua">
+			<parameters/>
+		</voxscript>
+		<voxscript pos="21.1 3.2 8.3" rot="0.0 100.0 0.0" file="BUILT-IN/voxscript/tree.lua">
+			<parameters/>
+		</voxscript>
+		<voxscript pos="-9.6 3.2 11.1" rot="0.0 -120.0 0.0" file="BUILT-IN/voxscript/tree.lua">
+			<parameters/>
+		</voxscript>
+		<voxscript pos="11.1 3.2 -10.2" rot="0.0 -120.0 0.0" file="BUILT-IN/voxscript/tree.lua">
+			<parameters/>
+		</voxscript>
+		<voxscript pos="-31.8 3.2 -11.0" file="BUILT-IN/voxscript/tree.lua">
+			<parameters randomseed="3"/>
+		</voxscript>
+		<voxscript pos="19.1 3.2 -5.8" rot="0.0 -90.0 0.0" file="BUILT-IN/voxscript/tree.lua">
+			<parameters randomseed="3"/>
+		</voxscript>
+		<voxscript pos="-3.5 3.2 6.9" rot="0.0 -60.0 0.0" file="BUILT-IN/voxscript/tree.lua">
+			<parameters randomseed="3"/>
+		</voxscript>
+		<voxscript pos="-1.8 3.2 -8.1" rot="0.0 20.0 0.0" file="BUILT-IN/voxscript/tree.lua">
+			<parameters randomseed="5"/>
+		</voxscript>
+		<voxscript pos="-28.7 3.2 3.4" rot="0.0 20.0 0.0" file="BUILT-IN/voxscript/tree.lua">
+			<parameters randomseed="6"/>
+		</voxscript>
+		<voxscript pos="-9.1 3.2 -5.0" rot="0.0 -80.0 0.0" file="BUILT-IN/voxscript/tree.lua">
+			<parameters randomseed="6"/>
+		</voxscript>
+		<voxscript pos="7.2 3.2 0.0" rot="0.0 160.0 0.0" file="BUILT-IN/voxscript/tree.lua">
+			<parameters randomseed="6"/>
+		</voxscript>
+		<water pos="0.0 2.2 0.0"/>
+	</group>
+	<group name="Default" pos="0.0 -0.2 0.0" layer="-race">
+		<environment template="sunny"/>
+		<script pos="0.0 0.2 0.0" rot="0.0 0.0 0.0" file="main.lua"/>
+		<script pos="0.0 0.2 0.0" rot="0.0 0.0 0.0" file="sandbox.lua"/>
+	</group>
+	<group name="Race game mode" layer="race">
+		<environment template="sunset"/>
+		<instance pos="-38.3 3.2 -3.5" rot="0.0 -90.0 0.0" file="BUILT-IN/prefab/vehicle/land/musclecar_green.xml"/>
+		<instance pos="-38.2 3.2 -0.4" rot="0.0 -90.0 0.0" file="BUILT-IN/prefab/vehicle/land/sportscar_green.xml"/>
+		<instance pos="-38.3 3.2 2.5" rot="0.0 -90.0 0.0" file="BUILT-IN/prefab/vehicle/land/racingcar_red.xml"/>
+		<script file="MOD/race.lua">
+			<trigger tags="goal" pos="40.3 0.0 -3.4" type="box" size="20 10 30">
+				<voxbox pos="-10.1 3.2 -1.4" size="2 30 2" material="wood" color="0.6 0.4 0.2"/>
+				<voxbox pos="-10.1 3.2 4.4" size="2 30 2" material="wood" color="0.6 0.4 0.2"/>
+				<voxbox pos="-10.1 6.2 -1.4" size="1 10 60" material="wood" color="0.6 0.4 0.2"/>
+			</trigger>
+			<spawnpoint pos="-42.3 3.2 -0.3" rot="0.0 90.0 0.0"/>
+		</script>
+	</group>
+</scene>
+

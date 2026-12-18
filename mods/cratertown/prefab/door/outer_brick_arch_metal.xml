@@ -1,0 +1,13 @@
+<prefab version="1.2.0">
+	<group pos="-7.8 0.1 -3.3" rot="0.0 0.0 0.0">
+		<group prop0="texture=1 .4">
+			<vox pos="-0.0 -0.1 -0.0" rot="0.0 0.0 0.0" file="MOD/vox/building/door/brick_arch_door_metal.vox" object="brickframe"/>
+			<vox pos="-0.0 0.0 -0.0" rot="0.0 0.0 0.0" file="MOD/vox/building/door/brick_arch_door_metal.vox" object="doorframe"/>
+			<vox pos="-0.0 0.1 -0.1" rot="0.0 0.0 0.0" density="5" prop="true" file="MOD/vox/building/door/brick_arch_door_metal.vox" object="door">
+				<joint pos="-1.8 0.4 -0.1" rot="-90.0 0.0 0.0" type="hinge" rotstrength="0.005" rotspring="0" collide="false" limits="0 160" sound="true"/>
+				<joint pos="-1.8 2.4 -0.1" rot="-90.0 0.0 0.0" type="hinge" rotstrength="0.005" rotspring="0" collide="false" limits="0 160" sound="true"/>
+			</vox>
+		</group>
+	</group>
+</prefab>
+

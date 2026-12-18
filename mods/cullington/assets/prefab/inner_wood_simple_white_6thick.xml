@@ -1,0 +1,11 @@
+<prefab version="1.5.2">
+	<group name="instance=MOD/assets/prefab/inner_wood_simple_white_6thick.xml" pos="3.7 3.6 5.5" rot="0.0 0.0 0.0">
+		<vox pos="-0.2 0.0 0.0" rot="0.0 -90.0 0.0" file="MOD/assets/vox/building/door/inner_wood_simple_white.vox" object="frame_inner"/>
+		<vox pos="0.1 0.0 -0.0" rot="0.0 -90.0 0.0" file="MOD/assets/vox/building/door/inner_wood_simple_white.vox" object="frame_outer"/>
+		<vox pos="0.0 0.1 0.0" rot="0.0 -90.0 0.0" prop="true" file="MOD/assets/vox/building/door/inner_wood_simple_white.vox" object="blade">
+			<joint pos="-0.5 1.7 -0.1" rotstrength="0.001" rotspring="0"/>
+			<joint pos="-0.5 0.3 -0.1" rotstrength="0.001" rotspring="0"/>
+		</vox>
+	</group>
+</prefab>
+

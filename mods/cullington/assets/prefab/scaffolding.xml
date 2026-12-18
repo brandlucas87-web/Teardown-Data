@@ -1,0 +1,71 @@
+<prefab version="0.9.3">
+	<group id_="539459712" open_="true" name="scaffolding">
+		<group id_="2006703744" name="scaffolding.xml" pos="-6.9 0.1 -1.7" rot="0.0 0.0 0.0" prop0="rotstrength=0.001">
+			<group id_="1757192960" name="part 3" pos="0.1 0.0 1.6" rot="0.0 90.0 0.0">
+				<voxbox id_="1245260032" name="pole" pos="-1.9 0.0 1.2" prop="true" size="6 68 6" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="pole"/>
+				<voxbox id_="558859584" name="pole" pos="5.3 0.1 1.3" prop="true" size="6 68 6" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="pole" offset="0 1"/>
+				<compound id_="449997632" pos="-1.7 0.0 -1.7" prop="true">
+					<voxbox id_="497317536" name="pole" pos="-7.5 0.0 -0.4" prop="true" size="6 85 6" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="pole"/>
+					<voxbox id_="1141837824" name="crossbar" pos="-7.1 6.7 -0.1" rot="0.0 0.0 0.0" size="70 6 1" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="support"/>
+					<voxbox id_="224343424" name="crossbar" pos="-7.1 3.6 -0.1" rot="0.0 0.0 0.0" size="70 6 1" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="support"/>
+					<joint id_="1613857024" pos="-0.1 4.2 -0.0" rot="0.0 0.0 0.0"/>
+					<joint id_="1847572608" pos="-0.1 7.3 -0.0" rot="0.0 0.0 0.0"/>
+				</compound>
+				<voxbox id_="958588032" name="pole" pos="-2.0 0.0 -2.0" rot="0.0 0.0 0.0" prop="true" size="6 85 6" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="pole"/>
+				<compound id_="568362880" pos="-1.7 0.0 -1.7" prop="true">
+					<voxbox id_="1370900224" name="pole" pos="6.9 0.0 -0.2" prop="true" size="6 85 6" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="pole"/>
+					<voxbox id_="1841084160" name="crossbar" pos="0.1 6.7 0.0" rot="0.0 0.0 0.0" size="70 6 1" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="support"/>
+					<voxbox id_="437086272" name="crossbar" pos="0.1 3.6 0.0" rot="0.0 0.0 0.0" size="70 6 1" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="support"/>
+					<joint id_="1260006528" pos="0.1 7.3 0.0" rot="0.0 0.0 0.0"/>
+					<joint id_="811188608" pos="0.1 4.2 0.0" rot="0.0 0.0 0.0"/>
+				</compound>
+				<group id_="136061040" pos="0.0 2.2 0.0"/>
+				<group id_="1480483072" pos="0.0 8.2 0.0">
+					<voxbox id_="1473470336" name="crossbar" pos="-1.7 -6.1 1.4" rot="0.0 90.0 0.0" prop="true" size="30 6 1" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="support">
+						<joint id_="1721342592" pos="3.0 0.0 0.1"/>
+						<joint id_="962913664" pos="0.0 0.0 0.1"/>
+					</voxbox>
+					<voxbox id_="211235424" name="crossbar" pos="-1.7 -3.1 1.4" rot="0.0 90.0 0.0" prop="true" size="30 6 1" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="support">
+						<joint id_="359028128" pos="3.0 0.0 0.1"/>
+						<joint id_="70062264" pos="0.0 0.0 0.1"/>
+					</voxbox>
+					<voxbox id_="720219072" name="plank 26" pos="5.8 -2.7 0.45" rot="0.0 -90.0 0.0" prop="true" size="9 3 85" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="plank-32"/>
+					<voxbox id_="1902298496" name="plank 26" pos="-1.4 -2.7 -0.5" rot="0.0 -90.0 0.0" prop="true" size="9 3 85" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="plank-32"/>
+					<group id_="1914423424" pos="5.5 0.5 -0.3" rot="0.0 180.0 -20.0"/>
+					<group id_="656317568" pos="5.6 -5.48 0.7" rot="0.0 -180.0 24.6">
+						<voxbox id_="138027248" name="plank 26" pos="-0.3 -0.2 2.15" rot="2.0 90.0 0.0" prop="true" size="9 3 88" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="plank-26"/>
+					</group>
+					<voxbox id_="861982080" name="crossbar" pos="-8.8 -3.1 1.3" rot="0.0 90.0 0.0" prop="true" size="30 6 1" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="support">
+						<joint id_="430794432" pos="3.0 0.0 0.1"/>
+						<joint id_="1979308032" pos="0.0 0.0 0.1"/>
+					</voxbox>
+					<voxbox id_="539852992" name="crossbar" pos="-8.8 -6.1 1.3" rot="0.0 90.0 0.0" prop="true" size="30 6 1" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="support">
+						<joint id_="1581152512" pos="3.0 0.0 0.1"/>
+						<joint id_="1077018880" pos="0.0 0.0 0.1"/>
+					</voxbox>
+				</group>
+				<group id_="257703280" pos="0.0 5.2 0.0">
+					<voxbox id_="645569024" name="crossbar" pos="5.5 -0.1 1.5" rot="0.0 90.0 0.0" prop="true" size="30 6 1" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="support">
+						<joint id_="1747951744" pos="2.9 0.0 0.1"/>
+						<joint id_="253312096" pos="0.1 0.0 0.1"/>
+					</voxbox>
+					<voxbox id_="314198752" name="crossbar" pos="5.5 -3.1 1.5" rot="0.0 90.0 0.0" prop="true" size="30 6 1" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="support">
+						<joint id_="693937536" pos="3.0 0.0 0.1"/>
+						<joint id_="550667072" pos="0.0 0.0 0.1"/>
+					</voxbox>
+				</group>
+				<voxbox id_="1754505856" name="pole" pos="-9.1 0.0 1.1" prop="true" size="6 68 6" brush="BUILT-IN/brush/exterior/scaffolding.vox" object="pole"/>
+			</group>
+			<voxbox id_="643668352" name="longbeam 2" pos="1.18019 0.0 -2.62716" rot="0.0 84.0 0.0" size="22 1 7" brush="log/5x5Log.vox" offset="0 1 -1"/>
+			<voxbox id_="260521504" name="longbeam 2" pos="1.07426 -0.2 -3.52223" rot="0.0 84.0 0.0" size="13 1 7" brush="log/5x5Log.vox" offset="0 1 -1"/>
+			<voxbox id_="123477360" name="longbeam 2" pos="1.38019 -0.1 -2.32716" rot="0.0 94.0 0.0" size="22 1 7" brush="log/5x5Log.vox" offset="0 1 -1"/>
+			<voxbox id_="1964561536" name="longbeam 2" pos="1.27668 -0.1 3.97232" rot="0.0 93.0 0.0" size="16 1 7" brush="log/5x5Log.vox" offset="0 1 -1"/>
+			<voxbox id_="514357920" name="longbeam 2" pos="1.07668 -0.1 10.87232" rot="0.0 76.0 0.0" size="16 1 7" brush="log/5x5Log.vox" offset="0 1 -1"/>
+		</group>
+		<vox id_="845007232" pos="-7.61285 0.1 -6.60475" rot="0.0 -9.0 0.0" prop="true" file="prop/crate.vox" object="medium"/>
+		<vox id_="1274294272" pos="-7.31285 0.1 -8.00475" rot="0.0 1.0 0.0" prop="true" file="prop/crate.vox" object="medium"/>
+		<vox id_="792706304" pos="-6.213 0.1 -7.905" rot="0.0 -93.0 0.0" prop="true" file="prop/crate.vox" object="tiny"/>
+		<vox id_="715106944" pos="-7.61285 1.1 -6.60475" rot="0.0 1.0 0.0" prop="true" file="prop/crate.vox" object="medium"/>
+	</group>
+</prefab>
+

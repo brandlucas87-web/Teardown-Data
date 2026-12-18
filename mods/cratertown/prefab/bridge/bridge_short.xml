@@ -1,0 +1,21 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/bridge/bridge_short.xml" pos="-16.6 7.8 -40.0" rot="0.0 0.0 0.0">
+		<group name="hinges" pos="0.0 0.0 0.0" prop0="texture=7 .4">
+			<voxbox name="hinge" pos="4.4 0.0 -2.0" rot="0.0 -90.0 0.0" size="40 4 1" brush="MOD/brush/hinge/set_long-flat.vox" object="40"/>
+			<voxbox name="hinge" pos="-4.3 0.0 -2.0" rot="0.0 -90.0 0.0" size="40 4 1" brush="MOD/brush/hinge/set_long-flat.vox" object="40"/>
+		</group>
+		<compound name="bridge" pos="0.0 0.1 0.0" rot="0.0 0.0 0.0" texture="8 .4" prop="true">
+			<voxbox pos="4.3 0.2 1.9" rot="0.0 -180.0 0.0" prop="false" size="86 1 38" brush="BUILT-IN/brush/floor/ceramic_tiles_square_gray.vox"/>
+			<voxbox pos="4.3 0.0 1.9" rot="0.0 180.0 0.0" prop="false" size="86 2 38" brush="MOD/brush/roof/reenforced_concrete.vox"/>
+			<voxbox pos="4.3 0.0 -1.9" rot="0.0 180.0 0.0" prop="false" size="86 3 1" brush="MOD/brush/ledge/metal.vox" object="flat"/>
+			<voxbox pos="4.3 0.0 2.0" rot="0.0 180.0 0.0" prop="false" size="86 3 1" brush="MOD/brush/ledge/metal.vox" object="flat"/>
+			<voxbox pos="-4.3 0.3 -2.0" rot="0.0 0.0 0.0" size="86 10 1" brush="MOD/brush/fence/metal_italy_narrow_bronze-detail.vox" offset="-3.0 0.0 0.0"/>
+			<voxbox pos="-4.3 0.3 1.9" rot="0.0 0.0 0.0" size="86 10 1" brush="MOD/brush/fence/metal_italy_narrow_bronze-detail.vox" offset="-3.0 0.0 0.0"/>
+		</compound>
+		<joint pos="-4.3 0.1 1.6" rot="0.0 -180.0 0.0" collide="true"/>
+		<joint pos="-4.3 0.1 -1.6" rot="0.0 -180.0 0.0" collide="true"/>
+		<joint pos="4.3 0.1 -1.6" rot="0.0 -180.0 0.0" collide="true"/>
+		<joint pos="4.3 0.1 1.6" rot="0.0 -180.0 0.0" collide="true"/>
+	</group>
+</prefab>
+

@@ -1,0 +1,8 @@
+<prefab version="2.0.0">
+	<group name="instance=MOD/prefab/light/lamppost_black_oldie.xml" pos="-12.9 -0.0 -24.1" rot="0.0 0.0 0.0">
+		<vox texture="12 0.4" file="MOD/vox/light/lamppost_black_oldie.vox">
+			<light tags="night=true" pos="-0.05 4.35 -0.15" color="1.0 0.8 0.5" scale="3" size="0.4" unshadowed="0.4"/>
+		</vox>
+	</group>
+</prefab>
+

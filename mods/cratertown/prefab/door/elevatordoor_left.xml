@@ -1,0 +1,10 @@
+<prefab version="1.2.0">
+	<group name="instance=MOD/prefab/door/elevatordoor_left.xml" pos="2.9 0.1 1.5" rot="0.0 180.0 0.0">
+		<voxbox name="doorframe" pos="-0.1 0.0 -0.8" rot="0.0 0.0 0.0" size="3 28 16" brush="MOD/vox/furniture/elevator.vox" object="doorframe">
+			<voxbox name="door" pos="0.2 0.1 1.5" rot="0.0 -180.0 0.0" prop="true" size="3 26 14" brush="MOD/vox/furniture/elevator.vox" object="door"/>
+			<joint pos="0.0 0.5 0.1" collide="true"/>
+			<joint pos="0.0 2.3 0.1" collide="true"/>
+		</voxbox>
+	</group>
+</prefab>
+
