@@ -287,7 +287,7 @@ function mainMenu()
 		local padding = 25
 		local specialIndent = 22
 		local bgWidth = 280
-		local bgHeight = MainMenuButtons.PlayDropDown.contentHeight / gPlayScale + padding * 2
+		local bgHeight = MainMenuButtons.PlayDropDown.contentHeight + padding * 2
 		UiPush()
 			if gPlayScale < 1.0 then
 				UiNavSkipUpdate()
@@ -484,7 +484,8 @@ function mainMenu()
 				end
 			end
 
-			_, MainMenuButtons.PlayDropDown.contentHeight = UiEndFrame()
+			local _, scaledContentHeight = UiEndFrame()
+			MainMenuButtons.PlayDropDown.contentHeight = scaledContentHeight / math.max(gPlayScale, 0.001)
 			UiNavGroupEnd()
 
 			if gPlayScale == 1.0 and gPlayDropdownShowRequest == true then
