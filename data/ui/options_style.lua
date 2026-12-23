@@ -42,7 +42,7 @@ Options = {
 		end,
 
 		Init = function(self)
-			if (IsRunningOnPC() and not IsRunningOnSteamDeck()) or IsRunningOnMac() then
+			if (IsRunningOnPC() and not IsRunningOnSteamDeck()) or IsRunningOnMac() or IsRunningOnMobile() then
 				table.insert(self.Names, 1, { name = "display", locKey = "loc@UI_BUTTON_DISPLAY" })
 			end
 		end,
