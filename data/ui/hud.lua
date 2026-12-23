@@ -1668,7 +1668,7 @@ function photoModeTouchScreen()
 		if not gPhotoHideUi then
 			UiDrawJoystickTouchControl(true, true)
 
-			local scale = math.min(UiCanvasSize().w / 2360, UiCanvasSize().h / 1640)
+			local scale = math.min(UiCanvasSize().w / 2100, UiCanvasSize().h / 1400)
 
 			UiPush()
 				UiTranslateToScreenRightEdge(0, 0)
@@ -4716,7 +4716,7 @@ function drawToolTouchControls()
 
 	local touchToolSelectModeSwitchedNow = false
 
-	local scale = math.min(UiCanvasSize().w / 2360, UiCanvasSize().h / 1640)
+	local scale = math.min(UiCanvasSize().w / 2100, UiCanvasSize().h / 1400)
 	local variant = UiGetTouchLayoutVariant()
 
 	UiPush()
@@ -4958,7 +4958,7 @@ end
 
 
 function drawZoomTouchControls()
-	local scale = math.min(UiCanvasSize().w / 2360, UiCanvasSize().h / 1640)
+	local scale = math.min(UiCanvasSize().w / 2100, UiCanvasSize().h / 1400)
 	local variant = UiGetTouchLayoutVariant()
 
 	local inVehicle = GetBool("game.vehicle.interactive")
@@ -5042,7 +5042,7 @@ end
 function drawPlayerTouchControls()
 	UiDrawJoystickTouchControl(true, true)
 
-	local scale = math.min(UiCanvasSize().w / 2360, UiCanvasSize().h / 1640)
+	local scale = math.min(UiCanvasSize().w / 2100, UiCanvasSize().h / 1400)
 	local variant = UiGetTouchLayoutVariant()
 
 	UiPush()
@@ -5273,7 +5273,7 @@ function drawVehicleTouchControls()
 	UiDrawJoystickTouchControl(true, false)
 	drawZoomTouchControls()
 
-	local scale = math.min(UiCanvasSize().w / 2360, UiCanvasSize().h / 1640)
+	local scale = math.min(UiCanvasSize().w / 2100, UiCanvasSize().h / 1400)
 	local variant = UiGetTouchLayoutVariant()
 
 	UiPush()
