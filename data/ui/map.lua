@@ -1484,7 +1484,7 @@ function drawMap(missionId)
 				UiPop()
 			else
 				if LastInputDevice() == UI_DEVICE_TOUCHSCREEN then
-					local scale = math.max(UiCanvasSize().w / 2360, UiCanvasSize().h / 1640)
+					local scale = math.min(UiCanvasSize().w / 2100, UiCanvasSize().h / 1400)
 					local variant = UiGetTouchLayoutVariant()
 					UiPush()
 						UiTranslateToScreenTopEdge(0, 0)
