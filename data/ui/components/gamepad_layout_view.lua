@@ -179,17 +179,17 @@ function drawGpLayoutDropdown(dropdownState, isInFocus)
             offsetX = -33,
             offsetY = mainH,
         
-            draw = function()
+            draw = function(self)
                 -- draw frame FI218_284_388_1413_List
                 UiPush()
                     UiPush()
                         UiColor(0.65, 0.65, 0.65)
                         UiBackgroundBlur(0.5)
-                        UiRoundedRect(135, 350, 8)
+                        UiRoundedRect(self.w + 15, self.h, 8)
                     UiPop()
                     UiPush()
                         UiTranslate(10.0, 12.0)
-                        UiList(100, 330, UiDropDown.listView.listItems, UiDropDown.listView.scrollBar)
+                        UiList(self.w - 20, math.max(1, self.h - 24), UiDropDown.listView.listItems, UiDropDown.listView.scrollBar)
                     UiPop()
                 UiPop()
             end,

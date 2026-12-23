@@ -271,18 +271,18 @@ function drawDropdown(dropdownState, isInFocus)
             offsetX = 97,
             offsetY = 50,
         
-            draw = function()
+            draw = function(self)
                 -- draw frame FI218_284_388_1413_List
                 UiPush()
                     UiPush()
                         UiTranslate(0.0, 1.0)
                         UiColor(0.65, 0.65, 0.65)
                         UiBackgroundBlur(0.5)
-                        UiRoundedRect(252, 402, 8)
+                        UiRoundedRect(self.w, self.h, 8)
                     UiPop()
                     UiPush()
                         UiTranslate(10.0, 12.0)
-                        UiList(232.0, 455.0, UiDropDown.listView.listItems, UiDropDown.listView.scrollBar)
+                        UiList(self.w - 20, math.max(1, self.h - 24), UiDropDown.listView.listItems, UiDropDown.listView.scrollBar)
                     UiPop()
                 UiPop()
             end,
@@ -518,93 +518,62 @@ function sliderBehaviourUpdate(p1, isInFocus)
     p1.rawVal = (p1.currentVal - p1.minVal) / p1.span
 end
 
-local function drawVerticalSlider(config, value, height, range)
-    local thikness = config.barThickness or 8
-    local barBorder = config.barBorder or 3
-    local backgroundBorder = config.backgroundBorder or 4
-    local offset = config.extend or 2
-    local barOffset = config.thumbWidth / 2
-    local fullThikness = config.barThickness + offset * 2
-    local usefulArea = height - offset * 3
-    local thumbOffset = Remap(value, 0, range, 0, usefulArea)
+local function drawSliderTrack(config, ratio, length, vertical)
+    local thickness = config.barThickness or 8
+    local padding = config.extend or 2
+    local thumbW = config.thumbWidth or 8
+    local thumbH = config.thumbHeight or 20
+    local thumbSpan = vertical and thumbH or thumbW
+    local travel = math.max(0, length - thumbSpan - 2 * padding)
+    local start = padding + thumbSpan / 2
+    local position = start + math.max(0, math.min(1, ratio)) * travel
+    local cross = thickness + 2 * padding
     UiPush()
-        UiAlign("top center")
-        Ui.ColorFilter(config.backgroundColor or 0xFFFFFF)
-        UiImageBox(config.background, fullThikness, height, backgroundBorder, backgroundBorder)
-        Ui.ColorFilter(config.barColor or 0xFFFFFF)
-        UiTranslate(0, offset + barOffset + thumbOffset)
-        UiAlign("center middle")
-        UiImageBox(config.thumb, config.thumbWidth, config.thumbHeight)
-        UiTranslate(0, -barOffset - thumbOffset)
-        UiAlign("left middle")
-        UiImageBox(config.bar, thikness, barOffset + thumbOffset, barBorder, barBorder)
-        UiTranslate(0, barOffset)
-        if InputDown("lmb") and config.active then
-            local _, my = UiGetMousePos()
-            value = Remap(my, 0, usefulArea, 0, range)
-        end
-    UiPop()
-    return value
-end
-
-local function drawHorizontalSlider(config, value, width, range)
-    local thikness = config.barThickness or 8
-    local barBorder = config.barBorder or 3
-    local backgroundBorder = config.backgroundBorder or 4
-    local offset = config.extend or 2
-    local barOffset = config.thumbWidth / 2
-    local fullThikness = config.barThickness + offset * 2
-    local usefulArea = width - offset * 3
-    local thumbOffset = Remap(value, 0, range, 0, usefulArea)
-    UiPush()
-        UiAlign("left middle")
-        Ui.ColorFilter(config.backgroundColor or 0xFFFFFF)
-        UiImageBox(config.background, width, fullThikness, backgroundBorder, backgroundBorder)
-        Ui.ColorFilter(config.barColor or 0xFFFFFF)
-        UiTranslate(offset + barOffset + thumbOffset, 0)
-        UiAlign("center middle")
-        UiImageBox(config.thumb, config.thumbWidth, config.thumbHeight)
-        UiTranslate(-barOffset - thumbOffset, 0)
-        UiAlign("left middle")
-        UiImageBox(config.bar, barOffset + thumbOffset, thikness, barBorder, barBorder)
-        UiTranslate(barOffset, 0)
-        if InputDown("lmb") and config.active then
-            local mx, _ = UiGetMousePos()
-            value = Remap(mx, 0, usefulArea, 0, range)
-        end
-    UiPop()
-    return value
-end
-
---- @param p1 Slider
---- @param config table
---- @param focus boolean
-function Slider(p1, config, focus)
-    local length = p1.maxVal - p1.minVal
-    local width = config.width or not config.vertical and length or config.thumbHeight
-    local height = config.height or not config.vertical and config.thumbWidth or length
-    local maxValue = config.vertical and height or width
-    local lastPosition = p1.rawVal * maxValue
-    local current = lastPosition
-    config.active = p1 == activeSlider
-    UiPush()
-        if config.vertical then
-            current = drawVerticalSlider(config, p1.rawVal * maxValue, width, maxValue)
+        if vertical then
+            UiAlign("top center")
+            Ui.ColorFilter(config.backgroundColor or 0xFFFFFF)
+            UiImageBox(config.background, cross, length, config.backgroundBorder or 4, config.backgroundBorder or 4)
         else
-            current = drawHorizontalSlider(config, p1.rawVal * maxValue, width, maxValue)
+            UiAlign("left middle")
+            Ui.ColorFilter(config.backgroundColor or 0xFFFFFF)
+            UiImageBox(config.background, length, cross, config.backgroundBorder or 4, config.backgroundBorder or 4)
         end
+        UiPush()
+            Ui.ColorFilter(config.barColor or 0xFFFFFF)
+            if vertical then
+                UiAlign("top center")
+                UiImageBox(config.bar, thickness, position, config.barBorder or 3, config.barBorder or 3)
+            else
+                UiAlign("left middle")
+                UiImageBox(config.bar, position, thickness, config.barBorder or 3, config.barBorder or 3)
+            end
+        UiPop()
+        UiTranslate(vertical and 0 or position, vertical and position or 0)
+        UiAlign("center middle")
+        UiImageBox(config.thumb, thumbW, thumbH, 0, 0)
     UiPop()
-
-    if focus then
-        p1.rawVal = current / maxValue
-        p1.currentVal = Remap(current, 0, maxValue, p1.minVal, p1.maxVal)
-        if lastPosition ~= current then
-            p1:onValueChanged()
-        end
+    if config.active and InputDown("lmb") and travel > 0 then
+        local x, y = UiGetMousePos()
+        return math.max(0, math.min(1, ((vertical and y or x) - start) / travel))
     end
-    sliderBehaviourUpdate(p1, focus)
+    return ratio
 end
 
+function Slider(p1, config, focus)
+    local span = p1.maxVal - p1.minVal
+    local length = config.vertical and (config.height or 301) or (config.width or 301)
+    config.active = p1 == activeSlider
+    local previous = span > 0 and (p1.currentVal - p1.minVal) / span or 0
+    local current = drawSliderTrack(config, previous, length, config.vertical)
+    if (focus or config.active) and span > 0 and current ~= previous then
+        p1.rawVal = current
+        sliderBehaviourUpdate(p1, focus)
+    else
+        p1.rawVal = previous
+        if span > 0 then sliderBehaviourUpdate(p1, focus) end
+    end
+    if config.active and InputReleased("lmb") then setActiveSlider(nil) end
+end
 
 function drawFocusedSlider(p1)
     UiPush()
@@ -641,8 +610,6 @@ function drawFocusedSlider(p1)
                 if InputPressed("lmb") then
                     setActiveSlider(p1)
                 end
-            else
-                setActiveSlider(nil)
             end
             if InputReleased("lmb") then
                 setActiveSlider(nil)

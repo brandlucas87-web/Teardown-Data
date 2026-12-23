@@ -395,14 +395,14 @@ function UiCreateScrollBar(thumbObj, backgroundObj, isHorizontal)
 			local bgSpan = self.isHorizontal and self.background.w or self.background.h
 			local bgWidth = self.isHorizontal and self.background.h or self.background.w
 
-			self.isShown = self.contentSpan >= listSpan
+			self.isShown = self.contentSpan > listSpan
 
 			if not self.isShown and not self.forceShowScrollbar then
 				return
 			end
 
 			UiPush()
-				thumbSpan = bgSpan * listSpan / self.contentSpan
+				thumbSpan = math.min(bgSpan, math.max(math.min(12, bgSpan), bgSpan * listSpan / math.max(1, self.contentSpan)))
 				if self.isHorizontal then
 					self.thumb.w = thumbSpan
 				else
@@ -429,7 +429,8 @@ function UiCreateScrollBar(thumbObj, backgroundObj, isHorizontal)
 				elseif self.thumbDrag and InputDown("lmb") then
 					local mx, my = UiGetMousePos()
 					local pos = self.isHorizontal and mx or my
-					self.thumbDelta = self.thumbDeltaLerp + pos - self.thumbDragPos
+					self.thumbDelta = self.thumbDelta + pos - self.thumbDragPos
+                    self.thumbDeltaLerp = self.thumbDelta
 					self.thumbDelta = clamp(self.thumbDelta, 0, (bgSpan - thumbSpan))
 
 					self.navIdx = 0
@@ -922,6 +923,20 @@ end
 
 
 function UiDropDownList(mainView, listView, itemTemplate, state)
+    -- Fit the popup to its items and available viewport space.
+    local _, cursorY = UiGetCursorPos()
+    local _, scaleY = UiGetScale()
+    scaleY = math.max(0.001, scaleY)
+    local maxHeight = listView.maxHeight or listView.h
+    listView.maxHeight = maxHeight
+    listView.belowOffset = listView.belowOffset or listView.offsetY
+    local desired = math.min(maxHeight, math.max(24 + itemTemplate.h, #state.values * itemTemplate.h + 24))
+    local below = math.max(0, (UiHeight() - cursorY) / scaleY - listView.belowOffset)
+    local above = math.max(0, cursorY / scaleY)
+    local openAbove = below < desired and above > below
+    listView.h = math.max(1, math.min(desired, openAbove and above or below))
+    listView.offsetY = openAbove and -listView.h or listView.belowOffset
+    listView.list.scrollBar.background.h = math.max(1, listView.h - 24)
 	listView.list.listItems = {}
 
 	for i=1,#state.values do
@@ -1001,7 +1016,8 @@ function UiDropDownList(mainView, listView, itemTemplate, state)
 				main = mainView,
 				list = listView,
 				st = state,
-				scale = UiGetScale(),
+				scaleX = select(1, UiGetScale()),
+            scaleY = select(2, UiGetScale()),
 
 				draw = function(self)
 					for i=1,#self.list.list.listItems do
@@ -1031,7 +1047,7 @@ function UiDropDownList(mainView, listView, itemTemplate, state)
 						UiEnableInput()
 						UiTranslate(x, y)					
 						UiPush()
-							UiScale(self.scale)					
+							UiScale(self.scaleX, self.scaleY)					
 							UiAlign("top left")
 							self.main:drawOpened(self.st.values[self.st.selectedIdx])
 							UiTranslate(self.list.offsetX, self.list.offsetY)

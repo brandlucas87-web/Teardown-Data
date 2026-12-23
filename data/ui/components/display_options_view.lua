@@ -41,10 +41,10 @@ ChosenDisplay.listView.backGround =
     w = 12.0,
     h = 473.0,
 
-    draw = function()
+    draw = function(self)
         UiPush()
             UiColor(1, 1, 1, 1)
-            UiImageBox("common/rect_c#525252_o1.00_cr4.png", 12.0, 473.0, 4, 4)
+            UiImageBox("common/rect_c#525252_o1.00_cr4.png", self.w, self.h, 4, 4)
         UiPop()
     end,
 }
@@ -53,11 +53,11 @@ ChosenDisplay.listView.thumb =
     w = 8.0,
     h = 127.0,
 
-    draw = function()
+    draw = function(self)
         UiPush()
-            UiTranslate(2.0, 10.0)
+            UiTranslate(2.0, 0.0)
             UiColor(1, 1, 1, 1)
-            UiImageBox("common/rect_c#ffffff_o1.00_cr3.png", 8.0, 127.0, 3, 3)
+            UiImageBox("common/rect_c#ffffff_o1.00_cr3.png", self.w, self.h, 3, 3)
         UiPop()
     end,
 }
@@ -244,18 +244,18 @@ function drawComponent_f458_6533_Settings_layout_218_273(p0, p1)
                     offsetX = 95.0,
                     offsetY = 50.0,
                 
-                    draw = function()
+                    draw = function(self)
                         -- draw frame FI458_6533_388_1413_List
                         UiPush()
                             UiPush()
                                 UiTranslate(0.0, 1.0)
                                 UiColor(0.65, 0.65, 0.65)
                                 UiBackgroundBlur(0.5)
-                                UiRoundedRect(252, #p1.values * 42 + 25, 8)
+                                UiRoundedRect(self.w, self.h, 8)
                             UiPop()
                             UiPush()
                                 UiTranslate(10.0, 12.0)
-                                UiList(232.0, 455.0, ChosenDisplay.listView.listItems, ChosenDisplay.listView.scrollBar)
+                                UiList(self.w - 20, math.max(1, self.h - 24), ChosenDisplay.listView.listItems, ChosenDisplay.listView.scrollBar)
                             UiPop()
                         UiPop()
                     end,
@@ -338,16 +338,16 @@ function drawComponent_f458_6533_Settings_layout_218_273(p0, p1)
                     offsetX = 97.0,
                     offsetY = 50.0,
                 
-                    draw = function()
+                    draw = function(self)
                         -- draw frame FI458_6533_388_982_List
                         UiPush()
                             UiPush()
                                 UiColor(1, 1, 1, 1)
-                                UiImageBox("common/rect_c#3a3a3a_o1.00_cr8.png", 252.0, #p1.values * 42 + 25, 8, 8)
+                                UiImageBox("common/rect_c#3a3a3a_o1.00_cr8.png", self.w, self.h, 8, 8)
                             UiPop()
                             UiPush()
                                 UiTranslate(10.0, 11.0)
-                                UiList(232.0, 455.0, ChosenDisplay.listView.listItems, ChosenDisplay.listView.scrollBar)
+                                UiList(self.w - 20, math.max(1, self.h - 24), ChosenDisplay.listView.listItems, ChosenDisplay.listView.scrollBar)
                             UiPop()
                         UiPop()
                     end,
@@ -465,7 +465,7 @@ DisplaySettings.thumb =
         UiPush()
             UiTranslate(2.0, 2.0)
             UiColor(1, 1, 1, 1)
-            UiImageBox("common/rect_c#ffffff_o1.00_cr3.png", 8.0, 127.0, 3, 3)
+            UiImageBox("common/rect_c#ffffff_o1.00_cr3.png", self.w, self.h, 3, 3)
         UiPop()
     end,
 }
