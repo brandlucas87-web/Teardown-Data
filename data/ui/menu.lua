@@ -796,19 +796,22 @@ function draw()
 	end
 
 	UiPush()
+		local screenW, screenH = UiWidth(), UiHeight()
         UiPush()
             UiColor(0, 0, 0, 1)
-            UiRect(UiWidth(), UiHeight())
+            UiRect(screenW, screenH)
         UiPop()
 
 		Slideshow:draw()
 
-		--Create a safe 1920x1080 window that will always be visible on screen
-		local x0, y0, x1, y1 = UiSafeMargins()
-		UiTranslate(x0, y0)
-		UiWindow(x1 - x0, y1 - y0, true)
-
-		mainMenu()
+		-- Scale the 1920x1080 menu uniformly to fit the full screen width (Y scales proportionally)
+		local menuScale = (screenW > 0) and (screenW / 1920) or 1
+		local menuH = (menuScale > 0) and (screenH / menuScale) or 1080
+		UiPush()
+			UiScale(menuScale)
+			UiWindow(1920, menuH, false)
+			mainMenu()
+		UiPop()
 
 		if LastInputDevice() == UI_DEVICE_GAMEPAD then
 			MainMenuButtons.drawGamepadHint()
