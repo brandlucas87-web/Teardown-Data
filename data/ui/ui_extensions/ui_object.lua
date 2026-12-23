@@ -91,7 +91,7 @@ Ui._ObjectHelpers =
 				UiPush()
 					UiColorFilter(unpack(self.colorFilter))
 
-					local mouseInRect = curDevice ~= UI_DEVICE_TOUCHSCREEN and UiIsMouseInRect(self.w, self.h) and UiReceivesInput() and not self.muted
+					local mouseInRect = UiIsMouseInRect(self.w, self.h) and UiReceivesInput() and not self.muted
                     if curDevice ~= UI_DEVICE_MOUSE and self.drawState.hoverOverride ~= nil then
                         mouseInRect = self.drawState.hoverOverride
                     end
