@@ -387,7 +387,7 @@ function mainMenu()
 			UiTranslate(0, bo)
 			UiTranslate(0, specialIndent)
 
-			if IsRunningOnPC() or IsRunningOnMac() or GetBool("options.debug.mods") then
+			if IsRunningOnPC() or IsRunningOnMac() or IsRunningOnMobile() or GetBool("options.debug.mods") then
 				UiPush()
 					if not GetBool("promo.available") then
 						UiDisableInput()
@@ -457,7 +457,7 @@ function mainMenu()
 			end
 
             local isRunningOnConsole = IsRunningOnPlaystation() or IsRunningOnXbox()
-			if isRunningOnConsole or IsRunningOnIOS() or GetBool("mods.pros_enabled") then
+			if not IsRunningOnMobile() and (isRunningOnConsole or IsRunningOnIOS() or GetBool("mods.pros_enabled")) then
 				if UiTextButton("loc@UI_MOD_BROWSER", bw, bh) then
                     if not isRunningOnConsole then
                         Command("mods.refresh")
