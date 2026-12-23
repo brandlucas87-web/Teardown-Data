@@ -57,14 +57,15 @@ function display_options_logic_init()
                 Resolution.dropDownData.values[k] = nil
             end
 
-            if displayMode == 2 then
+            if displayMode == 2 and not IsRunningOnMobile() then
                 local w,h = GetDisplayResolution(clampedDisplayIndex, 2, 0)
                 Resolution.dropDownData.values[1] = w.."x"..h
                 Resolution.dropDownData.selectedIdx = 1
             else
-                local c = GetDisplayResolutionCount(clampedDisplayIndex, displayMode)
+                local queryMode = IsRunningOnMobile() and 0 or displayMode
+                local c = GetDisplayResolutionCount(clampedDisplayIndex, queryMode)
                 for i=0,c-1 do
-                    local w,h = GetDisplayResolution(clampedDisplayIndex, displayMode, i)
+                    local w,h = GetDisplayResolution(clampedDisplayIndex, queryMode, i)
                     Resolution.dropDownData.values[i + 1] = w.."x"..h
                     Resolution.dropDownData.idx[w.."x"..h] = i
                 end
