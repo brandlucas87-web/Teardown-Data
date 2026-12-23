@@ -5031,6 +5031,14 @@ function drawZoomTouchControls()
 end
 
 
+local function getMobileHudUtilityTop(scale)
+    -- Center the utility buttons in the space between the top and bottom controls.
+    local viewportHeight = UiCanvasSize().h / math.max(scale, 0.001)
+    local topControlsBottom = 205
+    local bottomControlsTop = viewportHeight - 600
+    local utilityHeight = 140 + 32 + 140
+    return math.max(topControlsBottom, (topControlsBottom + bottomControlsTop - utilityHeight) / 2)
+end
 function drawPlayerTouchControls()
 	UiDrawJoystickTouchControl(true, true)
 
@@ -5218,11 +5226,7 @@ function drawPlayerTouchControls()
 		UiPush()
 			UiTranslate(UiWidth(), 0)
 			UiScale(scale)
-			if variant == 1 or variant == 2 then
-				UiTranslate(-50, 408)
-			else
-				UiTranslate(-50, 508)
-			end
+			UiTranslate(-50, getMobileHudUtilityTop(scale))
 
 			-- Map button
 			UiPush()
@@ -5497,11 +5501,7 @@ function drawVehicleTouchControls()
 		UiPush()
 			UiTranslate(UiWidth(), 0)
 			UiScale(scale)
-			if variant == 1 or variant == 2 then
-				UiTranslate(-50, 408)
-			else
-				UiTranslate(-50, 508)
-			end
+			UiTranslate(-50, getMobileHudUtilityTop(scale))
 
 			-- Map button
 			UiPush()
