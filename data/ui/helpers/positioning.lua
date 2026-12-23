@@ -224,13 +224,10 @@ end
 
 -- Center the actual button bounds, including localized label padding.
 function UiCenteredTextButton(text, minWidth, height, verticalAlign)
-    local textWidth = UiGetTextSize(text)
-    local width = math.max(minWidth or 0, textWidth + 24)
     UiPush()
-        UiTranslateToScreenCenter(-width / 2, 0)
-        UiAlign("left " .. (verticalAlign or "middle"))
-        UiButtonTextHandling(2)
-        local pressed = UiTextButton(text, width, height)
+        UiTranslateToScreenCenter(0, 0)
+        UiAlign("center " .. (verticalAlign or "middle"))
+        local pressed = UiTextButton(text, minWidth, height)
     UiPop()
     return pressed
 end
