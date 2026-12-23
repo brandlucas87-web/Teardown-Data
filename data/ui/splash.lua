@@ -2,7 +2,7 @@
 
 SplashScreen = {}
 SplashScreen.tuxedoLogoDuration = 3.5
-SplashScreen.publisherLogoDuration = IsRunningOnPC() and 0 or 2.5
+SplashScreen.publisherLogoDuration = (IsRunningOnPC() or IsRunningOnMobile()) and 0 or 2.5
 SplashScreen.totalLogoShowTime = SplashScreen.tuxedoLogoDuration + SplashScreen.publisherLogoDuration
 
 t = nil
