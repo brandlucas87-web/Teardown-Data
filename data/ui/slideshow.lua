@@ -23,8 +23,8 @@ Slide =
 
     draw = function(self)
         UiPush()
-            UiTranslateToScreenCenter()
-            UiTranslateToScreenMiddle()
+            local sw, sh = UiWidth(), UiHeight()
+            UiTranslate(sw * 0.5, sh * 0.5)
 
             UiAlign("center middle")
 
@@ -39,8 +39,10 @@ Slide =
             if UiHasImage(self.image) then
                 local imgW, imgH = UiGetImageSize(self.image)
                 if imgW and imgH and imgW > 0 and imgH > 0 then
-                    local coverScale = math.max(UiWidth() / imgW, UiHeight() / imgH)
+                    local coverScale = math.max(sw / imgW, sh / imgH)
                     UiScale(coverScale)
+                else
+                    UiScale(math.max(sw / 1920, sh / 1080))
                 end
                 UiImage(self.image)
             end
