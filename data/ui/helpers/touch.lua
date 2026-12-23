@@ -40,7 +40,7 @@ end
 
 
 function UiDrawJoystickTouchControl(sendHorizontalInput, sendVerticalInput)
-	local scale = math.min(UiCanvasSize().w / 2360, UiCanvasSize().h / 1640)
+	local scale = math.min(UiCanvasSize().w / 2100, UiCanvasSize().h / 1400)
 
 	UiPush()
 		UiTranslateToScreenLeftEdge(0, 0)
