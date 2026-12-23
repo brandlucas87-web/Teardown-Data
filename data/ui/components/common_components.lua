@@ -1052,13 +1052,14 @@ end
 
 function drawGenericOptionHint(resetCallback, alternateIcons)
     if LastInputDevice() == UI_DEVICE_MOUSE or LastInputDevice() == UI_DEVICE_TOUCHSCREEN then
-        UiPush()        
+        UiPush()
+            UiTranslateToScreenCenter(0, 0)        
             UiAlign("middle center")
             UiColor(0.8, 0.8, 0.8, 1)
             UiButtonHoverColor(1.25, 1.25, 0.625, 1)
             UiButtonImageBox("common/rect_c#000000_o0.00_sw1.50_sc#ffffff_so0.30_cr4.png", 6, 6, 1, 1, 1)        
             UiFont("regular.ttf", 27)
-            if UiTextButton("loc@UI_BUTTON_RESET_TO", 271.5, 39.5) then
+            if UiCenteredTextButton("loc@UI_BUTTON_RESET_TO", 271.5, 39.5) then
                 resetCallback()
             end
         UiPop()

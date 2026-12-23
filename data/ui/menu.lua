@@ -239,10 +239,18 @@ function mainMenu()
 			})
 
 			local buttonsIndent = 36
-			local menuBarOffset = (UiWidth() - #buttons*MainMenuButtons.width - (#buttons-1)*buttonsIndent)/2
-			menuBarOffset = menuBarOffset + (#buttons-3)*36
-
-			menuBarOffset = menuBarOffset + 150
+			
+            local buttonWidths = {}
+            local totalWidth = (#buttons - 1) * buttonsIndent
+            local maxWidth = (UiWidth() - totalWidth) / math.max(1, #buttons)
+            for i, button in ipairs(buttons) do
+                buttonWidths[i] = math.min(maxWidth, math.max(MainMenuButtons.width, UiGetTextSize(button.name) + 24))
+                totalWidth = totalWidth + buttonWidths[i]
+            end
+            local menuBarOffset = (UiWidth() - totalWidth) / 2
+            local buttonX = menuBarOffset
+            local multiplayerButtonCenter = nil
+            local playButtonCenter = menuBarOffset + buttonWidths[1] / 2
 			UiTranslate(menuBarOffset, topMenuBackgroundHeight/2)
 
 			for index = 1,#buttons do
@@ -252,20 +260,24 @@ function mainMenu()
 				end
 				UiButtonHoverColor(1,1,0.5,1)
 				local button = buttons[index]
-				if UiTextButton(button.name, MainMenuButtons.width, MainMenuButtons.height) then
+                if button.name == "loc@UI_BUTTON_MULTIPLAYER" then
+                    multiplayerButtonCenter = buttonX + buttonWidths[index] / 2
+                end
+				if UiTextButton(button.name, buttonWidths[index], MainMenuButtons.height) then
 					UiSound("common/click.ogg")
 					button.cmd()
 				end
 
                 if button.drawNote then
-                    UiTranslate(MainMenuButtons.width - 10, -MainMenuButtons.height / 2)
+                    UiTranslate(buttonWidths[index] - 10, -MainMenuButtons.height / 2)
                     Ui.Color(0xD72626)
                     UiCircle(10)
                     UiColor(1,1,1)
                     UiCircleOutline(10, 1)
                 end
 				UiPop()
-				UiTranslate(MainMenuButtons.width + buttonsIndent, 0)
+				buttonX = buttonX + buttonWidths[index] + buttonsIndent
+                UiTranslate(buttonWidths[index] + buttonsIndent, 0)
 			end
 		UiPop()
 	UiPop()
@@ -295,7 +307,7 @@ function mainMenu()
 			end
 
 			UiButtonHoverColor(1,1,0.5,1)
-		 	local playMenuOffset = menuBarOffset - (bgWidth - MainMenuButtons.width) / 2
+		 	local playMenuOffset = playButtonCenter - bgWidth / 2
 			UiTranslate(playMenuOffset, topMenuBackgroundHeight + 10)
 			UiScale(1, gPlayScale)
 			UiColorFilter(1,1,1,gPlayScale)
@@ -514,7 +526,7 @@ function mainMenu()
 			end
 
 			UiButtonHoverColor(1,1,0.5,1)
-		 	local multiplayerMenuOffset = menuBarOffset - (bgWidth - MainMenuButtons.width) / 2 + bgWidth
+		 	local multiplayerMenuOffset = (multiplayerButtonCenter or UiWidth() / 2) - bgWidth / 2
 			UiTranslate(multiplayerMenuOffset, topMenuBackgroundHeight + 10)
 			UiScale(1, gMultiplayerScale)
 			UiColorFilter(1,1,1,gMultiplayerScale)

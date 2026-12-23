@@ -519,12 +519,12 @@ DisplaySettings.draw = function(self)
     elseif self.showApplyButton then
         UiPush()
             UiTranslateToScreenCenter(0, 620)
-            UiAlign("middle center")
+            UiAlign("center middle")
             UiColor(0.8, 0.8, 0.8, 1)
             UiButtonHoverColor(1.25, 1.25, 0.625, 1)
             UiButtonImageBox("common/rect_c#000000_o0.00_sw1.50_sc#ffffff_so0.30_cr4.png", 6, 6, 1, 1, 1)        
             UiFont("regular.ttf", 25)
-            if UiTextButton("loc@UI_BUTTON_APPLY_DISPLAY", 271.5, 39.5) then
+            if UiCenteredTextButton("loc@UI_BUTTON_APPLY_DISPLAY", 271.5, 39.5) then
                 Command("game.applydisplay")
             end
         UiPop()

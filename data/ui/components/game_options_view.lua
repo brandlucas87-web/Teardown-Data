@@ -323,6 +323,7 @@ GameSettings.scrollBar.scrollbarOffset = 20
 function drawGameOptionsHint()
     if LastInputDevice() == UI_DEVICE_MOUSE or LastInputDevice() == UI_DEVICE_TOUCHSCREEN then
         UiPush()
+            UiTranslateToScreenCenter(0, 0)
             local showSavePath = not IsRunningOnIOS()
             if showSavePath then
                 UiAlign("top center")
@@ -337,7 +338,7 @@ function drawGameOptionsHint()
             
             if IsPlayerHost() then
                 UiFont("regular.ttf", 27)
-                if UiTextButton(resetProgressButtonParams.text, 271.5, 39.5) then
+                if UiCenteredTextButton(resetProgressButtonParams.text, 271.5, 39.5, showSavePath and "top" or "middle") then
                     resetProgressButtonParams:onPressed()
                 end
 
