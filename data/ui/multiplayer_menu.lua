@@ -463,6 +463,10 @@ function MP.StreamCursor(obj)
     return c:new(obj)
 end
 
+local function getPartyScreenLeft()
+    return (UiSafeCanvasSize().w - 1634) / 2
+end
+
 function MP.StreamView(obj)
     local view = Ui.Frame
     {
@@ -792,7 +796,7 @@ function MP.StreamView(obj)
         end,
 
         getFramePos = function(self)
-            local posx = 523
+            local posx = getPartyScreenLeft() + 380
             local posy = 104
             local canvas = UiCanvasSize()
             local safeCanvas = UiSafeCanvasSize()
@@ -1535,7 +1539,7 @@ MultiplayerMenu = Ui.Frame
 
         margin = 
         {
-            left = Ui.bind():call(function() return (UiCanvasSize().w - UiSafeCanvasSize().w) / 2 + 143 end),
+            left = Ui.bind():call(function() return (UiCanvasSize().w - UiSafeCanvasSize().w) / 2 + getPartyScreenLeft() end),
             top  = Ui.bind():call(function() return (UiCanvasSize().h - UiSafeCanvasSize().h) / 2 + 104 end),
         },
 
@@ -4930,7 +4934,7 @@ MultiplayerMenu.PlayerContextMenu = Ui.Window
         local dx = (canvas.w - safeCanvas.w) / 2
         local dy = (canvas.h - safeCanvas.h) / 2
 
-        self.x = math.min(x, dx + 515 - self._maxWidth)
+        self.x = math.min(x, dx + getPartyScreenLeft() + 372 - self._maxWidth)
 
         self.y = y + dy + 2
     end,
