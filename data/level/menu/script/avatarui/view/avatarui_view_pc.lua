@@ -10,6 +10,11 @@ Avatar.ViewPC = function(obj)
     {
         w = 1920,
         h = 1080,
+        onPreDraw = function(self)
+            local cw, ch = UiWidth(), UiHeight()
+            if cw and cw > 0 then self.w = cw end
+            if ch and ch > 0 then self.h = ch end
+        end,
 
         Ui.Frame
         {
@@ -18,6 +23,10 @@ Avatar.ViewPC = function(obj)
             w = 1920,
             h = 50,
             margin = { top = 65 },
+            onPreDraw = function(self)
+                local cw = UiWidth()
+                if cw and cw > 0 then self.w = cw end
+            end,
 
             Ui.Text
             {
@@ -307,7 +316,11 @@ Avatar.ViewPC = function(obj)
                     margin = { left = 7 },
     
                     w = 375,
-                    h = Ui.bind():call(function (self) return 820 - self.y end),
+                    h = Ui.bind():call(function (self)
+                        local ch = UiHeight()
+                        local baseH = (ch and ch > 0) and ch or 1080
+                        return math.max(120, baseH - 260 - self.y)
+                    end),
     
                     id = "modded",
                     state = { itemsPadding = 0, scrollbarOffset = 1, scrollSpeed = 120, preserveState = true },
@@ -338,6 +351,10 @@ Avatar.ViewPC = function(obj)
                 w = 1920,
                 h = 190,
                 margin = { bottom = 0 },
+                onPreDraw = function(self)
+                    local cw = UiWidth()
+                    if cw and cw > 0 then self.w = cw end
+                end,
 
                 Ui.HorizontalLayout
                 {
@@ -386,7 +403,9 @@ Avatar.ViewPC = function(obj)
                         onPreDraw = function(self)
                             local itemWidth = 96
                             local itemsCount = 9
-                            self.w = math.min(1380, (itemWidth + self.padding) * itemsCount + 40)
+                            local cw = UiWidth()
+                            local maxW = (cw and cw > 0) and math.max(200, cw - 220) or 1380
+                            self.w = math.min(maxW, (itemWidth + self.padding) * itemsCount + 40)
                         end,
 
                         padding = 26
@@ -418,6 +437,12 @@ Avatar.ViewPC = function(obj)
 
                 w = 1800,
                 h = 60,
+                onPreDraw = function(self)
+                    local cw = UiWidth()
+                    if cw and cw > 0 then
+                        self.w = math.min(1800, math.max(300, cw - 120))
+                    end
+                end,
 
                 visible = Ui.bind()
                     :call(function() return LastInputDevice() == UI_DEVICE_GAMEPAD end),
