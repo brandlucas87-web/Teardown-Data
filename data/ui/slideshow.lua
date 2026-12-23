@@ -37,6 +37,11 @@ Slide =
             UiScale(1.03 + self.t * 0.01)
 
             if UiHasImage(self.image) then
+                local imgW, imgH = UiGetImageSize(self.image)
+                if imgW and imgH and imgW > 0 and imgH > 0 then
+                    local coverScale = math.max(UiWidth() / imgW, UiHeight() / imgH)
+                    UiScale(coverScale)
+                end
                 UiImage(self.image)
             end
         UiPop()
