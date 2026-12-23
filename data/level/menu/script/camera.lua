@@ -76,8 +76,9 @@ function client.draw()
     UiIgnoreNavigation()
 
     UiPush()
-        local canvas = UiCanvasSize()
-        UiTranslate((canvas.w - Avatar.Ui.w) / 2, (canvas.h - Avatar.Ui.h) / 2)
+        local cw, ch = UiWidth(), UiHeight()
+        if cw and cw > 0 then Avatar.Ui.w = cw end
+        if ch and ch > 0 then Avatar.Ui.h = ch end
         Avatar.Ui:draw()
     UiPop()
 
