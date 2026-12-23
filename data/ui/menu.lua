@@ -226,29 +226,23 @@ function mainMenu()
 					end
 				})
 
-			if IsRunningOnPC() or IsRunningOnMac() then
-				table.insert(buttons,
-				{
-					name = "loc@UI_BUTTON_QUIT",
-                    color = { 1, 1, 1, 1 },
-					cmd = function()
-						Command("game.quit")
-						SetValue("gPlayScale", 0.0, "easein", 0.25)
-						SetValue("gMultiplayerScale", 0.0, "easein", 0.25)
-					end
+			table.insert(buttons,
+			{
+				name = "loc@UI_BUTTON_QUIT",
+				color = { 1, 1, 1, 1 },
+				cmd = function()
+					Command("game.quit")
+					SetValue("gPlayScale", 0.0, "easein", 0.25)
+					SetValue("gMultiplayerScale", 0.0, "easein", 0.25)
+				end
 
-				})
-			end
+			})
 
 			local buttonsIndent = 36
 			local menuBarOffset = (UiWidth() - #buttons*MainMenuButtons.width - (#buttons-1)*buttonsIndent)/2
 			menuBarOffset = menuBarOffset + (#buttons-3)*36
 
-			if IsRunningOnPC() or IsRunningOnMac() then
-				menuBarOffset = menuBarOffset + 150
-			else
-				menuBarOffset =  menuBarOffset + 166
-			end
+			menuBarOffset = menuBarOffset + 150
 			UiTranslate(menuBarOffset, topMenuBackgroundHeight/2)
 
 			for index = 1,#buttons do
