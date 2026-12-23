@@ -26,25 +26,24 @@ Slide =
             local sw, sh = UiWidth(), UiHeight()
             UiTranslate(sw * 0.5, sh * 0.5)
 
-            UiAlign("center middle")
-
             local dt = GetTimeStep()
             self.t = self.t + dt
 
             local alpha = math.min(self.t / self.fadeOutT, 1.0)
-
             UiColor(1, 1, 1, alpha)
-            UiScale(1.03 + self.t * 0.01)
 
             if UiHasImage(self.image) then
                 local imgW, imgH = UiGetImageSize(self.image)
                 if imgW and imgH and imgW > 0 and imgH > 0 then
-                    local coverScale = math.max(sw / imgW, sh / imgH)
-                    UiScale(coverScale)
-                else
-                    UiScale(math.max(sw / 1920, sh / 1080))
+                    -- Cover the viewport while keeping the image centered.
+                    -- A small overscan prevents a one-pixel edge gap.
+                    local scale = math.max((sw + 4) / imgW, (sh + 4) / imgH)
+                    scale = scale * (1.03 + self.t * 0.01)
+                    UiScale(scale)
+                    UiTranslate(-imgW * 0.5, -imgH * 0.5)
+                    UiAlign("left top")
+                    UiImage(self.image)
                 end
-                UiImage(self.image)
             end
         UiPop()
     end
