@@ -5039,6 +5039,75 @@ local function getMobileHudUtilityTop(scale)
     local utilityHeight = 140 + 32 + 140
     return math.max(topControlsBottom, (topControlsBottom + bottomControlsTop - utilityHeight) / 2)
 end
+function drawMapTouchControls()
+	local scale = math.min(UiCanvasSize().w / 2100, UiCanvasSize().h / 1400)
+
+	UiPush()
+		-- Top right icon block: ONLY Pause and Save
+		UiPush()
+			UiTranslate(UiWidth(), 0)
+			UiScale(scale)
+
+			-- Menu / Pause button
+			UiPush()
+				local menuSize = 150.0
+				UiTranslate(-50 - menuSize, 50)
+				UiAlign("left top")
+				local menuTouchId = UiGetScreenTouchIdStartedAndContinuedInCircle(menuSize / 2.0)
+				if menuTouchId ~= 0 then
+					UiTouchPressDefaultColorFilter()
+					UiSetScreenTouchIdHandled(menuTouchId)
+				elseif UiWasScreenTouchCompletedWithoutLeavingCircle(menuSize / 2.0) then
+					UiSendInputScreenTouchAction("pause", menuTouchId, 1)
+				end
+				UiColor(1.0, 1.0, 1.0, 1.0)
+				UiImageBox("hud/touch/menu.png", menuSize, menuSize, 0, 0)
+			UiPop()
+
+			-- Save button
+			local saveDisabled = GetBool("level.alarm") or GetBool("level.dispatch") or GetBool("level.disablequicksave") or GetBool("game.quicksaveinprogress") or GetFloat("game.player.health") == 0
+			if not saveDisabled then
+				UiPush()
+					local saveSize = 140.0
+					UiTranslate(-232 - saveSize, 55)
+					UiAlign("left top")
+					local saveTouchId = UiGetScreenTouchIdStartedAndContinuedInCircle(saveSize / 2.0)
+					if saveTouchId ~= 0 then
+						UiTouchPressDefaultColorFilter()
+						UiSetScreenTouchIdHandled(saveTouchId)
+					elseif UiWasScreenTouchCompletedWithoutLeavingCircle(saveSize / 2.0) then
+						Command("game.quicksave")
+					end
+					UiColor(1.0, 1.0, 1.0, 1.0)
+					UiImageBox("hud/touch/save.png", saveSize, saveSize, 0, 0)
+				UiPop()
+			end
+		UiPop()
+
+		-- Exit Map button
+		UiPush()
+			UiTranslate(UiWidth(), 0)
+			UiScale(scale)
+			UiTranslate(-50, getMobileHudUtilityTop(scale))
+
+			UiPush()
+				local mapSize = 140.0
+				UiTranslate(-mapSize, 0)
+				UiAlign("left top")
+				local mapTouchId = UiGetScreenTouchIdStartedAndContinuedInCircle(mapSize / 2.0)
+				if mapTouchId ~= 0 then
+					UiTouchPressDefaultColorFilter()
+					UiSetScreenTouchIdHandled(mapTouchId)
+				elseif UiWasScreenTouchCompletedWithoutLeavingCircle(mapSize / 2.0) then
+					UiSendInputScreenTouchAction("map", mapTouchId, 1)
+				end
+				UiColor(1.0, 1.0, 1.0, 1.0)
+				UiImageBox("hud/touch/map_off.png", mapSize, mapSize, 0, 0)
+			UiPop()
+		UiPop()
+	UiPop()
+end
+
 function drawPlayerTouchControls()
 	UiDrawJoystickTouchControl(true, true)
 
@@ -5324,6 +5393,7 @@ function drawVehicleTouchControls()
 		hasShoot = true
 		hasBrake = true
 	elseif HasTag(vehicle, "boat") then
+		hasBrake = true
 	else
 		hasBrake = true
 	end
@@ -5497,32 +5567,16 @@ function drawVehicleTouchControls()
 			end
 		UiPop()
 
-		-- Center right icon block
+		-- Center right icon block (Exit Vehicle/Boat only)
 		UiPush()
 			UiTranslate(UiWidth(), 0)
 			UiScale(scale)
 			UiTranslate(-50, getMobileHudUtilityTop(scale))
 
-			-- Map button
-			UiPush()
-				local mapSize = 140.0
-				UiTranslate(-mapSize, 0)
-				UiAlign("left top")
-				local mapTouchId = UiGetScreenTouchIdStartedAndContinuedInCircle(mapSize / 2.0)
-				if mapTouchId ~= 0 then
-					UiTouchPressDefaultColorFilter()
-					UiSetScreenTouchIdHandled(mapTouchId)
-				elseif UiWasScreenTouchCompletedWithoutLeavingCircle(mapSize / 2.0) then
-					UiSendInputScreenTouchAction("map", mapTouchId, 1)
-				end
-				UiColor(1.0, 1.0, 1.0, 1.0)
-				UiImageBox("hud/touch/map_off.png", mapSize, mapSize, 0, 0)
-			UiPop()
-
 			-- Exit Vehicle button
 			UiPush()
 				local exitVehicleSize = 140.0
-				UiTranslate(-exitVehicleSize, 172)
+				UiTranslate(-exitVehicleSize, 0)
 				UiAlign("left top")
 				local exitVehicleTouchId = UiGetScreenTouchIdStartedAndContinuedInCircle(exitVehicleSize / 2.0)
 				if exitVehicleTouchId ~= 0 then
@@ -5658,23 +5712,31 @@ function draw()
 
 	--SetString("level.state", "win")
 	SetInt("game.hud.hintH", healthFade * 50)
-	if GetBool("game.vehicle.interactive") and gState == "" and GetFloat("game.map.fade") == 0 then
-		if LastInputDevice() == UI_DEVICE_TOUCHSCREEN then
-			drawVehicleTouchControls()
-		else
-			drawVehicle()
-		end
-	end
+	local mapOpen = GetBool("game.map.enabled") or GetFloat("game.map.fade") > 0
+	local inVehicle = GetBool("game.vehicle.interactive") or (GetPlayerVehicle() ~= 0)
+	local isTouch = LastInputDevice() == UI_DEVICE_TOUCHSCREEN
 
-	if not GetBool("level.inescapevehicle") and GetBool("game.player.interactive") and gState == "" then
-		crosshair()
-		if LastInputDevice() == UI_DEVICE_TOUCHSCREEN then
-			drawToolTouchControls()
-			drawPlayerTouchControls()
-		else
-			drawTool()
+	if isTouch and mapOpen and gState == "" then
+		drawMapTouchControls()
+	else
+		if inVehicle and gState == "" and not mapOpen then
+			if isTouch then
+				drawVehicleTouchControls()
+			else
+				drawVehicle()
+			end
 		end
-		drawPickInfo()
+
+		if not GetBool("level.inescapevehicle") and GetBool("game.player.interactive") and gState == "" and not mapOpen and (not isTouch or not inVehicle) then
+			crosshair()
+			if isTouch then
+				drawToolTouchControls()
+				drawPlayerTouchControls()
+			else
+				drawTool()
+			end
+			drawPickInfo()
+		end
 	end
 
 	SetBool("level.inescapevehicle", false)
