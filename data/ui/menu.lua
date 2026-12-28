@@ -101,8 +101,6 @@ MainMenuButtons = {}
 MainMenuButtons.width = 250
 MainMenuButtons.height = 48
 MainMenuButtons.totalWidth = 820
-MainMenuButtons.PlayDropDown = {}
-MainMenuButtons.PlayDropDown.contentHeight = 350
 MainMenuButtons.MultiplayerDropDown = {}
 MainMenuButtons.MultiplayerDropDown.contentHeight = 136
 
@@ -128,6 +126,47 @@ MainMenuButtons.drawGamepadHint = function()
 		--	{ ico="[[menu:menu_accept;iconsize=42,42]]", txt="loc@UI_CREATIVE_SELECT" }
 		--})
 	UiPop()
+end
+
+local function playMenuRows(isInSession)
+	local rows = {}
+	local function add(label, action, disabled)
+		local row = {label = label, action = action, disabled = disabled}
+		rows[#rows + 1] = row
+		return row
+	end
+
+	add("loc@UI_BUTTON_CAMPAIGN", function()
+		disableFocusRestore = true
+		startHub()
+	end)
+	add("loc@UI_BUTTON_SANDBOX", openSandboxMenu)
+	add("loc@UI_BUTTON_CHALLENGES", openChallengesMenu, isInSession)
+	add(GetTranslatedStringByKey("UI_BUTTON_EXPANSIONS"), openExpansionsMenu, isInSession)
+
+	if IsRunningOnPC() or IsRunningOnMac() or IsRunningOnMobile() or GetBool("options.debug.mods") then
+		local promo = add("loc@UI_BUTTON_FEATURED_MODS", function() Promo.Window:show() end, not GetBool("promo.available"))
+		promo.section = true
+		promo.isPromo = true
+		add("loc@UI_BUTTON_MOD_MANAGER", openModsMenu, isInSession and not currentSession.modsEnabled)
+		add("loc@UI_BUTTON_MOD_EDITOR", function() Command("mods.openeditor") end, isInSession)
+		if not isInSession then
+			local credits = add("loc@UI_BUTTON_CREDITS", function()
+				saveAndStartLevel("about", "-", "", "about.xml")
+			end)
+			credits.section = true
+		end
+	end
+
+	local console = IsRunningOnPlaystation() or IsRunningOnXbox()
+	if not IsRunningOnMobile() and (console or IsRunningOnIOS() or GetBool("mods.pros_enabled")) then
+		local browser = add("loc@UI_MOD_BROWSER", function()
+			if not console then Command("mods.refresh") end
+			ModViewer.MainWindow:show()
+		end)
+		browser.showModUpdates = console
+	end
+	return rows
 end
 
 function mainMenu()
@@ -283,12 +322,21 @@ function mainMenu()
 	if gPlayScale > 0 then
 		local bw = 230
 		local bh = 40
-		local bo = 48
+		local gap = 8
+		local sectionGap = 22
 		local padding = 25
-		local paddingY = IsRunningOnMobile() and 8 or padding
-		local specialIndent = 22
-		local bgWidth = 280
-		local bgHeight = MainMenuButtons.PlayDropDown.contentHeight + paddingY * 2
+		local bgWidth = bw + 2 * padding
+		local rows = playMenuRows(isInSession)
+		-- Lay out only visible rows in unscaled coordinates before drawing the panel.
+		local bgHeight = padding
+		for i, row in ipairs(rows) do
+			if i > 1 then
+				bgHeight = bgHeight + gap + (row.section and sectionGap or 0)
+			end
+			row.y = bgHeight
+			bgHeight = bgHeight + bh
+		end
+		bgHeight = bgHeight + padding
 		UiPush()
 			if gPlayScale < 1.0 then
 				UiNavSkipUpdate()
@@ -313,7 +361,6 @@ function mainMenu()
 
 			UiColor(0.96, 0.96, 0.96)
 			UiAlign("top left")
-			UiTranslate(padding, paddingY)
 
 			local gId = UiNavGroupBegin()
 
@@ -335,158 +382,40 @@ function mainMenu()
                 end
 			end
 
-			UiBeginFrame()
-
-			if UiTextButton("loc@UI_BUTTON_CAMPAIGN", bw, bh) then
-				gForcedFocus = UiFocusedComponentId()
-				disableFocusRestore = true
-                UiForceFocus("")
-				UiSound("common/click.ogg")
-				startHub()
-			end
-			UiTranslate(0, bo)
-
-			if UiTextButton("loc@UI_BUTTON_SANDBOX", bw, bh) then
-                gForcedFocus = UiFocusedComponentId()
-                UiForceFocus("")
-				UiSound("common/click.ogg")
-				openSandboxMenu()
-			end
-			UiTranslate(0, bo)
-
-			if isInSession then
+			for _, row in ipairs(rows) do
 				UiPush()
-				UiColorFilter(0.7, 0.7, 0.7, 0.5)
-				if UiTextButton("loc@UI_BUTTON_CHALLENGES", bw, bh) then
-				end
-				UiPop()
-			else
-				if UiTextButton("loc@UI_BUTTON_CHALLENGES", bw, bh) then
-                    gForcedFocus = UiFocusedComponentId()
-                    UiForceFocus("")
-                    UiSound("common/click.ogg")
-                    openChallengesMenu()
-				end
-			end
-			UiTranslate(0, bo)
-
-			if isInSession then
-				UiPush()
-				UiColorFilter(0.7, 0.7, 0.7, 0.5)
-				if UiTextButton(GetTranslatedStringByKey("UI_BUTTON_EXPANSIONS"), bw, bh) then
-				end
-				UiPop()
-			else
-				if UiTextButton(GetTranslatedStringByKey("UI_BUTTON_EXPANSIONS"), bw, bh) then
-                    gForcedFocus = UiFocusedComponentId()
-                    UiForceFocus("")
-                    UiSound("common/click.ogg")
-                    openExpansionsMenu()
-				end
-			end
-
-			UiTranslate(0, bo)
-			UiTranslate(0, specialIndent)
-
-			if IsRunningOnPC() or IsRunningOnMac() or IsRunningOnMobile() or GetBool("options.debug.mods") then
-				UiPush()
-					if not GetBool("promo.available") then
-						UiDisableInput()
-						UiIgnoreNavigation()
-						UiColorFilter(1,1,1,0.5)
-					end
-					if UiTextButton("loc@UI_BUTTON_FEATURED_MODS", bw, bh) then
-						gForcedFocus = UiFocusedComponentId()
-                        UiForceFocus("")
-						UiSound("common/click.ogg")
-						Promo.Window:show()
-					end
-					if GetBool("savegame.promoupdated") then
-						UiPush()
-							UiTranslate(bw, 0)
-							UiAlign("center middle")
-							UiImage("menu/promo-notification.png")
-						UiPop()
-					end
-				UiPop()
-				UiTranslate(0, bo)
-
-				if isInSession and not currentSession.modsEnabled then
-					UiPush()
-						UiColorFilter(0.7, 0.7, 0.7, 0.5)
-						if UiTextButton("loc@UI_BUTTON_MOD_MANAGER", bw, bh) then
+					UiTranslate(padding, row.y)
+					if row.disabled then
+						if row.isPromo then
+							UiDisableInput()
+							UiIgnoreNavigation()
+							UiColorFilter(1, 1, 1, 0.5)
+						else
+							UiColorFilter(0.7, 0.7, 0.7, 0.5)
 						end
-					UiPop()
-				else
-					if UiTextButton("loc@UI_BUTTON_MOD_MANAGER", bw, bh) then
+					end
+					if UiTextButton(row.label, bw, bh) and not row.disabled then
 						gForcedFocus = UiFocusedComponentId()
 						UiForceFocus("")
 						UiSound("common/click.ogg")
-						openModsMenu()
+						row.action()
 					end
-				end
-
-				UiTranslate(0, bo)
-
-				if isInSession then
-					UiPush()
-					UiColorFilter(0.7, 0.7, 0.7, 0.5)
-					if UiTextButton("loc@UI_BUTTON_MOD_EDITOR", bw, bh) then
-					end
-					UiPop()
-				else
-					if UiTextButton("loc@UI_BUTTON_MOD_EDITOR", bw, bh) then
-						gForcedFocus = UiFocusedComponentId()
-						UiForceFocus("")
-						UiSound("common/click.ogg")
-						Command("mods.openeditor")
-					end
-				end
-				UiTranslate(0, bo)
-
-				if not isInSession then
-					UiPush()
-			        UiTranslate(0, specialIndent)
-					if UiTextButton("loc@UI_BUTTON_CREDITS", bw, bh) then
-						gForcedFocus = UiFocusedComponentId()
-						UiForceFocus("")
-						UiSound("common/click.ogg")
-                        saveAndStartLevel("about", "-", "", "about.xml")
-					end
-					UiPop()
-			    end
-			end
-
-            local isRunningOnConsole = IsRunningOnPlaystation() or IsRunningOnXbox()
-			if not IsRunningOnMobile() and (isRunningOnConsole or IsRunningOnIOS() or GetBool("mods.pros_enabled")) then
-				if UiTextButton("loc@UI_MOD_BROWSER", bw, bh) then
-                    if not isRunningOnConsole then
-                        Command("mods.refresh")
-                    end
-
-					gForcedFocus = UiFocusedComponentId()
-					UiForceFocus("")
-					UiSound("common/click.ogg")
-					ModViewer.MainWindow:show()
-				end
-
-				if isRunningOnConsole then
-					local modsShown = ListKeys("mods.available")
-					for i = 1, #modsShown do
-						if not GetBool("mods.available." .. modsShown[i] .. ".shown") then
-							UiPush()
+					if row.isPromo and GetBool("savegame.promoupdated") then
+						UiTranslate(bw, 0)
+						UiAlign("center middle")
+						UiImage("menu/promo-notification.png")
+					elseif row.showModUpdates then
+						for _, mod in ipairs(ListKeys("mods.available")) do
+							if not GetBool("mods.available." .. mod .. ".shown") then
 								UiTranslate(bw - 5, 7.5)
 								UiAlign("center middle")
 								UiImage("menu/mod-manager-notification.png")
-							UiPop()
-							break
+								break
+							end
 						end
 					end
-				end
+				UiPop()
 			end
-
-			local _, scaledContentHeight = UiEndFrame()
-			MainMenuButtons.PlayDropDown.contentHeight = scaledContentHeight / math.max(gPlayScale, 0.001)
 			UiNavGroupEnd()
 
 			if gPlayScale == 1.0 and gPlayDropdownShowRequest == true then
