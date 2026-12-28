@@ -5217,19 +5217,21 @@ function drawPlayerTouchControls()
 				end
 				UiAlign("left top")
 				local grabTouchId = UiGetScreenTouchIdStartedInCircle(grabSize / 2.0)
+				-- Started also returns a released finger for one frame. A short tap
+				-- can finish before the game has even processed the first grab.
+				local held = grabTouchId ~= 0 and UiIsScreenTouchValid(grabTouchId)
 				if grabTouchId ~= 0 then
 					UiTouchPressDefaultColorFilter()
 					UiSetScreenTouchIdHandled(grabTouchId)
-					UiSendInputScreenTouchAction("grab", grabTouchId, 1)
-				elseif UiWasScreenTouchCompletedWithoutLeavingCircle(grabSize / 2.0) then
-					gTouchGrabLockMode = isGrabbing and not gTouchGrabLockMode
-				end
-				if gTouchGrabLockMode then
-					if isGrabbing then
-						UiSendInputScreenTouchAction("grab", grabTouchId, 1)
-					else
-						gTouchGrabLockMode = false
+					if not held then
+						local tap = UiWasScreenTouchCompletedWithoutLeavingCircle(grabSize / 2.0, 0.30, grabTouchId)
+						gTouchGrabLockMode = tap and not gTouchGrabLockMode
 					end
+				elseif not isGrabbing then
+					gTouchGrabLockMode = false
+				end
+				if held or gTouchGrabLockMode then
+					UiSendInputScreenTouchAction("grab", grabTouchId, 1)
 				end
 				UiColor(1.0, 1.0, 1.0, 1.0)
 				if gTouchGrabLockMode then
