@@ -285,9 +285,10 @@ function mainMenu()
 		local bh = 40
 		local bo = 48
 		local padding = 25
+		local paddingY = IsRunningOnMobile() and 8 or padding
 		local specialIndent = 22
 		local bgWidth = 280
-		local bgHeight = MainMenuButtons.PlayDropDown.contentHeight + padding * 2
+		local bgHeight = MainMenuButtons.PlayDropDown.contentHeight + paddingY * 2
 		UiPush()
 			if gPlayScale < 1.0 then
 				UiNavSkipUpdate()
@@ -312,7 +313,7 @@ function mainMenu()
 
 			UiColor(0.96, 0.96, 0.96)
 			UiAlign("top left")
-			UiTranslate(padding, padding)
+			UiTranslate(padding, paddingY)
 
 			local gId = UiNavGroupBegin()
 
