@@ -4680,6 +4680,15 @@ function getImagePathForTool(tool)
 end
 
 
+local function touchAmmoText(toolId)
+	local key = "game.tool."..toolId
+	local ammo = GetInt(key..".ammo")
+	if ammo >= 9990 then return "" end
+	if HasKey(key..".ammo.display") then return GetString(key..".ammo.display") end
+	if ammo == 0 and GetBool(key..".selectable") then return "" end
+	return tostring(ammo)
+end
+
 function drawToolTouchControls()
 	local currentTool = string.lower(GetString("game.player.tool"))
 	local toolList = {}
@@ -4822,19 +4831,10 @@ function drawToolTouchControls()
 			UiText(name)
 
 			UiTranslate(0, -30)
-			local display = ""
-			local ammo = GetInt("game.tool."..currentTool..".ammo")
-			--In sandbox mode, ammo is set to 9999, therefore do not display very large values
-			if ammo < 9990 then
-				if HasKey("game.tool."..currentTool..".ammo.display") then
-					display = GetString("game.tool."..currentTool..".ammo.display")
-				else
-					display = (ammo == 0 and GetBool("game.tool."..t..".selectable")) and "" or tostring(ammo) -- custom tools with no ammo set should not display ammo
-				end
-				if display ~= "" then
-					Ui:BoldFont(30)
-					UiText(display)
-				end
+			local display = touchAmmoText(currentTool)
+			if display ~= "" then
+				Ui:BoldFont(30)
+				UiText(display)
 			end
 		end
 	UiPop()
@@ -4936,18 +4936,9 @@ function drawToolTouchControls()
 
 						UiTranslate(itemW / 2, itemH - 18 - 6)
 						UiAlign("center bottom")
-						local display = ""
-						local ammo = GetInt("game.tool."..toolId..".ammo")
-						--In sandbox mode, ammo is set to 9999, therefore do not display very large values
-						if ammo < 9990 then
-							if HasKey("game.tool."..toolId..".ammo.display") then
-								display = GetString("game.tool."..toolId..".ammo.display")
-							else
-								display = (ammo == 0 and GetBool("game.tool."..t..".selectable")) and "" or tostring(ammo) -- custom tools with no ammo set should not display ammo
-							end
-							if display ~= "" then
-								UiText(display)
-							end
+						local display = touchAmmoText(toolId)
+						if display ~= "" then
+							UiText(display)
 						end
 					UiPop()
 				end
