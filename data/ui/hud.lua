@@ -5084,27 +5084,6 @@ function drawMapTouchControls()
 			end
 		UiPop()
 
-		-- Exit Map button
-		UiPush()
-			UiTranslate(UiWidth(), 0)
-			UiScale(scale)
-			UiTranslate(-50, getMobileHudUtilityTop(scale))
-
-			UiPush()
-				local mapSize = 140.0
-				UiTranslate(-mapSize, 0)
-				UiAlign("left top")
-				local mapTouchId = UiGetScreenTouchIdStartedAndContinuedInCircle(mapSize / 2.0)
-				if mapTouchId ~= 0 then
-					UiTouchPressDefaultColorFilter()
-					UiSetScreenTouchIdHandled(mapTouchId)
-				elseif UiWasScreenTouchCompletedWithoutLeavingCircle(mapSize / 2.0) then
-					UiSendInputScreenTouchAction("map", mapTouchId, 1)
-				end
-				UiColor(1.0, 1.0, 1.0, 1.0)
-				UiImageBox("hud/touch/map_off.png", mapSize, mapSize, 0, 0)
-			UiPop()
-		UiPop()
 	UiPop()
 end
 
