@@ -3277,7 +3277,103 @@ function drawMaps(alpha)
 	return not backPressed
 end
 
+-- Touch has no mouse wheel. Keep the sandbox tools on the first page and
+-- reserve room for navigation before laying out the buttons.
+local function drawTouchPauseBar(visible)
+	if visible <= 0 then return end
+	local primary = GetString("game.pausemenu.primary")
+	local actions = {}
+	local priority = { ["loc@CHANGE_WEATHER"] = 1, ["loc@SPAWN"] = 2 }
+	for _, id in ipairs(ListKeys("game.pausemenu.items")) do
+		local key = "game.pausemenu.items." .. id
+		local title = GetString(key)
+		if id ~= primary and title ~= "" then
+			actions[#actions+1] = { id=id, title=title, disabled=GetBool(key..".disabled") }
+		end
+	end
+	table.sort(actions, function(a, b)
+		local x, y = priority[a.title] or 3, priority[b.title] or 3
+		if x == y then return a.id < b.id end
+		return x < y
+	end)
+	if not IsMultiplayer() then
+		actions[#actions+1] = { title="loc@UI_BUTTON_PHOTO_MODE", photo=true }
+	end
+	for _, mod in ipairs(ListKeys("mods.available")) do
+		if GetBool("mods.available."..mod..".active") then
+			actions[#actions+1] = { title="loc@UI_TEXT_ACTIVE_MODS", mods=true }
+			break
+		end
+	end
+	if #actions == 0 then return end
+
+	local width, gap, nav = UiWidth(), 16, 84
+	local available = width - 2*gap
+	local perPage = math.max(1, math.floor((available+gap)/296))
+	local paged = #actions > perPage
+	if paged then
+		available = available - 2*(nav+gap)
+		perPage = math.max(1, math.floor((available+gap)/296))
+	end
+	local pages = math.ceil(#actions/perPage)
+	gPauseBarPage = math.min(gPauseBarPage, pages)
+	local first = (gPauseBarPage-1)*perPage + 1
+	local count = math.min(perPage, #actions-first+1)
+	local bw = math.min(360, (available+gap)/count-gap)
+
+	UiAlign("left top")
+	UiTranslate(0, UiHeight()-118*visible)
+	UiColor(0,0,0,0.75)
+	UiRect(width, 118)
+	UiTranslate(0, 17)
+	UiColor(0.96,0.96,0.96)
+	UiButtonImageBox("common/box-outline-fill-6.png", 6, 6, 0.96, 0.96, 0.96, 0.8)
+	UiButtonTextHandling(2)
+	UiFont("regular.ttf", 30)
+	if visible < 1 then UiDisableInput() end
+	if paged then
+		UiPush()
+			UiTranslate(gap, 0)
+			if UiTextButton("<", nav, 84) then gPauseBarPage = (gPauseBarPage-2)%pages+1 end
+			UiTranslate(width-2*gap-nav, 0)
+			if UiTextButton(">", nav, 84) then gPauseBarPage = gPauseBarPage%pages+1 end
+		UiPop()
+	end
+	UiTranslate((width-count*(bw+gap)+gap)/2, 0)
+	for i=first, first+count-1 do
+		local action = actions[i]
+		local label = GetTranslatedStringByKey(action.title)
+		if label == "" then label = action.title end
+		UiPush()
+			if action.disabled then
+				UiDisableInput()
+				UiColorFilter(1,1,1,0.4)
+			end
+			local textWidth = UiGetTextSize(label)
+			if textWidth > bw-24 then
+				UiFont("regular.ttf", math.max(22, math.floor(30*(bw-24)/textWidth)))
+				if UiGetTextSize(label) > bw-24 then
+					local n = math.floor(UiGetSymbolsCount(label)*(bw-48)/UiGetTextSize(label))
+					label = UiTextSymbolsSub(label, 1, n) .. "..."
+				end
+			end
+			if UiTextButton(label, bw, 84) and visible == 1 and not action.disabled then
+				if action.photo then
+					gPhotoMode = true
+				elseif action.mods then
+					gActiveMods = true
+				else
+					SetPaused(false)
+					Command("game.pausemenu", action.id)
+				end
+			end
+		UiPop()
+		UiTranslate(bw+gap, 0)
+	end
+end
+
 function pauseMenu()
+	local touch = LastInputDevice() == UI_DEVICE_TOUCHSCREEN
 	local paused = GetBool("game.paused")
 
 	local gamepadControl = false
@@ -3300,6 +3396,7 @@ function pauseMenu()
 	end
 
 	if paused and not gPaused then
+		if touch then gPauseBarPage = 1 end
         PauseMenu.updateLoadSaveStatus()
 		SetValue("pauseMenuAlpha", 1, "easeout", 0.25)
 		gPaused = true
@@ -3399,8 +3496,9 @@ function pauseMenu()
 
 		local mouseInBottomBar = false
 		UiPush()
-			UiTranslate(0, UiHeight()-80)
-			mouseInBottomBar = UiIsMouseInRect(UiWidth(), 80)
+			local barHeight = touch and 118 or 80
+			UiTranslate(0, UiHeight()-barHeight)
+			mouseInBottomBar = UiIsMouseInRect(UiWidth(), barHeight)
 		UiPop()
 
 		UiTranslate(UiCenter(), UiMiddle())
@@ -3603,7 +3701,9 @@ function pauseMenu()
 	UiPush()
     
 		local modsBarVisible = math.max(visible - math.min(optionsAlpha + intentConfirmAlpha + gameModesAlpha + gameModesOnly + mapsAlpha + mapsOnly, 1.0), 0.0)
-		if not gamepadControl then
+		if touch then
+			drawTouchPauseBar(modsBarVisible)
+		elseif not gamepadControl then
 			gPauseBarScroll = gPauseBarScroll - InputValue("mousewheel") * 100
 			if InputPressed("left") then
 				gPauseBarScroll = gPauseBarScroll - 100
